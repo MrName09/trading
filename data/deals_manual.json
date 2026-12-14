@@ -1,4 +1,17 @@
 {
   "schema_version": 1,
-  "deals": []
+  "deals": [{
+  "id": "PRTH-2026-09",
+  "target_ticker": "PRTH",
+  "target_name": "Priority Technology Holdings, Inc.",
+  "acquirer_name": "Investor group led by Thomas Priore (Searchlight Capital)",
+  "offer_price_cash": 8.05,
+  "expected_dividends": 0,
+  "downside_price": 5.83,
+  "announced_date": "2026-09-21",
+  "expected_close_date": "2027-06-30",
+  "status": "active",
+  "filing_url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+  "notes": "Management buyout; necesita votul majoritatii minoritarilor"
+}]
 }
