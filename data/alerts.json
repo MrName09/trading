@@ -1,12 +1,54 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T09:46:15Z",
+  "generated_at": "2026-12-14T11:13:47Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132
     }
   },
   "alerts": [
+    {
+      "id": "2d8bf13acba4",
+      "key": "candidate:0001477932-26-007530",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Agentix Corp. (AGTX)",
+      "message": "8-K din 2026-12-14, scor 5; cuvinte: merger agreement, agreement and plan of merger, exchange ratio",
+      "ticker": "AGTX",
+      "link": "https://www.sec.gov/Archives/edgar/data/1603345/000147793226007530/0001477932-26-007530-index.htm",
+      "created_at": "2026-12-14T11:13:47Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "76a3b07c40a6",
+      "key": "candidate:0001213900-26-129034",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Burtech Acquisition Corp II (BRKH)",
+      "message": "425 din 2026-12-14, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "BRKH",
+      "link": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026129034/0001213900-26-129034-index.htm",
+      "created_at": "2026-12-14T11:13:47Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "425"
+    },
     {
       "id": "492f0cfa9cfb",
       "key": "candidate:0001829126-26-013399",

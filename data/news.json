@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T09:46:15Z",
+  "generated_at": "2026-12-14T11:13:47Z",
   "feeds": {
     "businesswire-all": "ok (5)",
     "prnewswire-ma": "ok (20)",
@@ -10,6 +10,520 @@
     "finnhub": "ok (31)"
   },
   "items": [
+    {
+      "title": "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 07 au 11 décembre 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420522/0/fr/fleury-michon-d%C3%A9claration-des-op%C3%A9rations-de-rachat-d-actions-du-07-au-11-d%C3%A9cembre-2026.html",
+      "published": "2026-12-14T11:09:00Z",
+      "summary": "PROGRAMME DE RACHAT",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "70aca3b7c444c62f",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "T1 Submits Section 232 Onshoring Plan to Bolster American Solar Supply Chain",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420521/0/en/t1-submits-section-232-onshoring-plan-to-bolster-american-solar-supply-chain.html",
+      "published": "2026-12-14T11:05:00Z",
+      "summary": "If Approved, Plan Makes Company Eligible for Duty Relief Tied to U.S. Solar Manufacturing Investments, Supporting Expansion of Domestic Solar Cell Production If Approved, Plan Makes Company Eligible for Duty Relief Tied to U.S. Solar Manufacturing Investments, Supporting Expansion of Domestic Solar Cell Production",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "14eed53bc386e580",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Solidion Technology (NASDAQ: STI) to Acquire Expion Energy's (NASDAQ: XPON) Lithium Iron Phosphate Battery Business in All-Cash Deal",
+      "url": "https://www.prnewswire.com/news-releases/solidion-technology-nasdaq-sti-to-acquire-expion-energys-nasdaq-xpon-lithium-iron-phosphate-battery-business-in-all-cash-deal-302966291.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "The Transaction Adds an Established Commercial Battery Business to Solidion's Platform and Supports Expion Energy's Strategic Focus on the Oil and Gas Sector DALLAS and REDMOND, Ore., Dec. 14, 2026 /PRNewswire/ -- Solidion Technology, Inc. (NASDAQ: STI) (\"Solidion Technology\" or...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "STI",
+        "XPON"
+      ],
+      "id": "175e4d0e76ddbf0c",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "As Financial Strain Grows for Military Families, Operation Homefront® and CSX Answer the Call",
+      "url": "https://www.prnewswire.com/news-releases/as-financial-strain-grows-for-military-families-operation-homefront-and-csx-answer-the-call-302964784.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "Longstanding partnership provides critical financial relief, food assistance, and hands-on support to military and veteran families SAN ANTONIO, Dec. 14, 2026 /PRNewswire/ -- Military and veteran families make tremendous sacrifices in service to our country, yet too many are facing a...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "195262545ac30f16",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Pappas Study Shows Glut of TIF Districts Make Taxes Soar",
+      "url": "https://www.prnewswire.com/news-releases/pappas-study-shows-glut-of-tif-districts-make-taxes-soar-302964811.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "CHICAGO, Dec. 14, 2026 /PRNewswire/ -- Cook County is home to 80% of the tax increment financing districts in the 11 most populous U.S. counties, according to a study by Treasurer Maria Pappas that found the districts cause property taxes to soar well above tax-increase limits and fund...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "70a3d80913076173",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "GIGAHEALTH LAUNCHES DATA-DRIVEN LONGEVITY PLATFORM, STARTING WITH LAB-GUIDED TELEHEALTH CARE",
+      "url": "https://www.prnewswire.com/news-releases/gigahealth-launches-data-driven-longevity-platform-starting-with-lab-guided-telehealth-care-302966059.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "Co-founded by pharmaceutical scientist Sanjiv Lal and Dr. Geeta Gupta-Fisker, GigaHealth pairs a 90+ biomarker blood panel with clinician-reviewed treatment for weight management, sexual health, hair and healthy aging, the first step toward one place for your health data and your daily...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4d14984c87084013",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Aflac Incorporated Announces Management Changes",
+      "url": "https://www.prnewswire.com/news-releases/aflac-incorporated-announces-management-changes-302966528.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "COLUMBUS, Ga., Dec. 14, 2026 /PRNewswire/ -- Aflac Incorporated (NYSE: AFL) today announced that Senior Executive Vice President, Chief Financial Officer of Aflac Incorporated Max K. Brodén has decided to leave the company to pursue another opportunity that permits him to be closer to...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "AFL"
+      ],
+      "id": "fa6e849835ef90c2",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Yuchai Marks 20 Years in Saudi Arabia Market with YCK11 Engine Showcase",
+      "url": "https://www.prnewswire.com/news-releases/yuchai-marks-20-years-in-saudi-arabia-market-with-yck11-engine-showcase-302966198.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "SINGAPORE, Dec. 14, 2026 /PRNewswire/ -- China Yuchai International Limited (NYSE: CYD) (\"China Yuchai International\" or the \"Company\"), one of the largest powertrain solution manufacturers through its main operating subsidiary in China, Guangxi Yuchai Machinery Company Limited...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CYD"
+      ],
+      "id": "eae93c66188cdc34",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Coldstream Advances Its Full Financial Service Model with Expansion of Coldstream Tax & Consulting",
+      "url": "https://www.prnewswire.com/news-releases/coldstream-advances-its-full-financial-service-model-with-expansion-of-coldstream-tax--consulting-302966013.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "Firm's Comprehensive Program Integrates Critical Planning Services for Wealthy Families and Individuals All Services Available to Coldstream and External Clients SEATTLE, Dec. 14, 2026 /PRNewswire/ -- Coldstream, an employee-owned financial services firm headquartered in Bellevue,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e4a06ce7375a52f5",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "New National Survey Finds Young Americans Who Join Groups Are More Likely to Vote, Volunteer, Support Democracy, and Embrace National Service",
+      "url": "https://www.prnewswire.com/news-releases/new-national-survey-finds-young-americans-who-join-groups-are-more-likely-to-vote-volunteer-support-democracy-and-embrace-national-service-302965976.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "Survey of nearly 3,000 Americans ages 14-25 from More in Common and More Perfect finds strong link between joining groups and civic life WASHINGTON, Dec. 14, 2026 /PRNewswire/ -- Nearly two centuries after Alexis de Tocqueville tied Americans' habit of joining groups to the health of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "039a87bb6c2bdf49",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Ascentix Partners Continues Expansion of Team of Senior Professionals with Addition of Dr. Alex David as Partner",
+      "url": "https://www.prnewswire.com/news-releases/ascentix-partners-continues-expansion-of-team-of-senior-professionals-with-addition-of-dr-alex-david-as-partner-302964157.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "Addition of Wealth Management Industry Leader Closely Follows Ascentix's Hiring of David Crow, Seasoned Former Pershing and Axos Executive NEW YORK, Dec. 14, 2026 /PRNewswire/ -- Ascentix Partners (\"Ascentix\"), the leading growth strategy consultancy focused on driving value for wealth...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "01721293de8a62bd",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "DAR GLOBAL ERWÄHNT HAUPTAUFTRÄGER FÜR TRUMP PLAZA JEDDAH",
+      "url": "https://www.prnewswire.com/news-releases/dar-global-erwahnt-hauptauftrager-fur-trump-plaza-jeddah-302966537.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "62 Nationalitäten haben bereits in Trump Plaza Jeddah investiert. Dschidda, Saudi-Arabien, 14. Dezember 2026 /PRNewswire/ -- Nach der Vergabe der Infrastrukturarbeiten, die im Mai 2026 begannen, hat Dar Global, der in London börsennotierte internationale Luxusimmobilienentwickler, die...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9b6e7e5f74336c9b",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Two Full-Time Minimum-Wage Workers Can Afford the Median Rent in Just 1 in 5 Major U.S. Metros: Realtor.com® November Rent Report",
+      "url": "https://www.prnewswire.com/news-releases/two-full-time-minimum-wage-workers-can-afford-the-median-rent-in-just-1-in-5-major-us-metros-realtorcom-november-rent-report-302964688.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "January raises will help minimum-wage renters, but if rents hold, they won't put the median rent within reach in any additional metro AUSTIN, Texas, Dec. 14, 2026 /PRNewswire/ -- A household with two full-time minimum-wage workers can only afford the median asking rent in 20% of the 50...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0c658f8dbc6480fc",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Solidion Technology (NASDAQ: STI) to Acquire Expion Energy’s (NASDAQ: XPON) Lithium Iron Phosphate Battery Business in All-Cash Deal",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420514/0/en/solidion-technology-nasdaq-sti-to-acquire-expion-energy-s-nasdaq-xpon-lithium-iron-phosphate-battery-business-in-all-cash-deal.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "Solidion Technology (NASDAQ: STI) to Acquire Expion Energy’s (NASDAQ: XPON) Lithium Iron Phosphate Battery Business in All-Cash Deal",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "STI",
+        "XPON"
+      ],
+      "id": "435b4f62669061dc",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Wallbox Appoints Javier Pujol as New Chief Financial Officer",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420506/0/en/wallbox-appoints-javier-pujol-as-new-chief-financial-officer.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "Wallbox appoints Javier Pujol as interim CFO, effective today. He brings 20+ years of financial leadership at multinational and high-growth companies.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bc05b5343e4bd279",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Global Net Lease Executes 21 Lease Renewals with Truist Bank",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420508/0/en/global-net-lease-executes-21-lease-renewals-with-truist-bank.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "NEW YORK, Dec. 14, 2026 (GLOBE NEWSWIRE) -- Global Net Lease, Inc. (NYSE: GNL) (“GNL” or the “Company”) today announced that it has executed 21 lease renewals with Truist Bank, a tenant with an investment-grade credit rating of Baa1 from Moody’s. The renewals extend the weighted average remaining lease term across the 21 leases by 5.0 years, from 1.3 years to 6.3 years, in each case as of September 30, 2026. GNL achieved a 6.4% renewal spread on a straight-line rent basis and secured contractual annual rent increases of 1.5% over the new lease terms.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "GNL"
+      ],
+      "id": "2c97e6b779d645a1",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "NuCana Advances NUC-7738 into First-Line Melanoma Development with Planned Opdualag Combination Study",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420509/0/en/nucana-advances-nuc-7738-into-first-line-melanoma-development-with-planned-opdualag-combination-study.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "NUC-7738 Increased Anti-Cancer Activity When Added to Nivolumab/Relatlimab in Two Complementary Human Tumor-Immune Models",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bb2ad51b10b74749",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "ISU Chemical Reaches FID on Commercial-Scale Project Deploying KBR’s H2ACT® Ammonia Cracking Technology",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420511/0/en/isu-chemical-reaches-fid-on-commercial-scale-project-deploying-kbr-s-h2act-ammonia-cracking-technology.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "The Suso Project establishes an important commercial proof point for ammonia as a practical global carrier for clean hydrogen.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f4091ee1d2ef17ad",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "RadNet and JVS SoCal Celebrate Successful Completion of the Second Year of ImagingWorks® Medical Imaging Training Program",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420512/10985/en/radnet-and-jvs-socal-celebrate-successful-completion-of-the-second-year-of-imagingworks-medical-imaging-training-program.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "ImagingWorks, a workforce development partnership between RadNet and JVS SoCal, celebrates the conclusion of its second year training program.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b2185aa2789c0870",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "SRX Global Responds to Stockholder Group's December 10 Press Release",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420515/0/en/srx-global-responds-to-stockholder-group-s-december-10-press-release.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "Board Remains Focused on Long-Term Stockholder Value, Disciplined Capital Allocation and Effective Corporate Governance Board Remains Focused on Long-Term Stockholder Value, Disciplined Capital Allocation and Effective Corporate Governance",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "81919e24bb2938ae",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Merlin Completes Autonomous Casualty Evacuation Demonstration for U.S. Africa Command",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420516/0/en/merlin-completes-autonomous-casualty-evacuation-demonstration-for-u-s-africa-command.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "Merlin Pilot autonomously took off and landed at both its departure airfield and an austere dirt landing zone during a 597 nautical mile round trip sortie carrying 804 pounds Merlin Pilot autonomously took off and landed at both its departure airfield and an austere dirt landing zone during a 597 nautical mile round trip sortie carrying 804 pounds",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3a1ec9a7446be7b1",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Townsquare Receives NYSE Continued Listing Standard Notice",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420517/0/en/townsquare-receives-nyse-continued-listing-standard-notice.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "PURCHASE, N.Y., Dec. 14, 2026 (GLOBE NEWSWIRE) -- Townsquare Media, Inc. (NYSE: TSQ) (“Townsquare” or the “Company”), announced today that on December 10, 2026, it received written notice (the “Notice”) from the New York Stock Exchange (the “NYSE”) that the Company is not in compliance with Section 802.01B of the NYSE Listed Company Manual. Under that standard, a company is below compliance if its average global market capitalization over a consecutive 30 trading-day period is less than $50 million and, at the same time, its stockholders’ equity is less than $50 million.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "TSQ"
+      ],
+      "id": "f76ab3928a6e5e52",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "National Healthcare Properties Completes Sale of Virtually All Remaining OMFs and Provides SHOP Pipeline Update",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420518/0/en/national-healthcare-properties-completes-sale-of-virtually-all-remaining-omfs-and-provides-shop-pipeline-update.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "Year-to-Date OMF Dispositions Total 126 Properties for $1.1 Billion $495 Million SHOP Acquisitions Completed Year-to-Date at 7.9% Year-One and 9.3% Year-Three Blended Yields",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "0f9161a76428a53c",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "McEwen Provides El Gallo Mine Construction Update – Expected Completion Q4 2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420519/37420/en/mcewen-provides-el-gallo-mine-construction-update-expected-completion-q4-2027.html",
+      "published": "2026-12-14T11:00:00Z",
+      "summary": "All dollar amounts are expressed in US dollars unless otherwise indicated",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4c12da1a951f6133",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - Gamma Communications Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420505/0/en/man-group-plc-form-8-3-gamma-communications-plc.html",
+      "published": "2026-12-14T10:58:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4bf7a895d412344e",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - RHI Magnesita N.V.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420503/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html",
+      "published": "2026-12-14T10:56:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "587f0af2acaaca17",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "ENJOY AI 2026 Global Final Unites Young Innovators from 81 Countries and Regions to Advance STEM & AI Education",
+      "url": "https://www.prnewswire.com/news-releases/enjoy-ai-2026-global-final-unites-young-innovators-from-81-countries-and-regions-to-advance-stem--ai-education-302966532.html",
+      "published": "2026-12-14T10:52:00Z",
+      "summary": "SHANGHAI, Dec. 14, 2026 /PRNewswire/ -- The ENJOY AI 2026 Global Final concluded on December 6, 2026, at Hengdian World Studios in China, bringing together over 35,000 participants from 81 countries and regions. Hosted by the Federation of Global Youth Artificial Intelligence, organized...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "61d2cadccae46301",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "DAR GLOBAL DÉSIGNE LES PRINCIPAUX ENTREPRENEURS POUR TRUMP PLAZA JEDDAH",
+      "url": "https://www.prnewswire.com/news-releases/dar-global-designe-les-principaux-entrepreneurs-pour-trump-plaza-jeddah-302966530.html",
+      "published": "2026-12-14T10:49:00Z",
+      "summary": "Des investisseurs de 62 nationalités différentes ont déjà investi dans le Trump Plaza Jeddah. JEDDAH, Arabie Saoudite, 14 décembre 2026 /PRNewswire/ -- Après l'attribution des travaux d'infrastructure, qui ont débuté en mai 2026, Dar Global, le promoteur immobilier de luxe international...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "be5ce4caac113577",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "AL Sydbank A/S share buyback programme: transactions in week 50",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420502/0/en/al-sydbank-a-s-share-buyback-programme-transactions-in-week-50.html",
+      "published": "2026-12-14T10:49:00Z",
+      "summary": "AL Sydbank A/S share buyback programme: transactions in week 50 On 25 February 2026 AL Sydbank A/S announced a share buyback programme of DKK 1,100m. The share buyback programme commenced on 2 March 2026 and will be completed by 31 January 2027.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f1cb9006ce7adcf7",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Aktietilbagekøb i AL Sydbank A/S – transaktioner i uge 50",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420502/0/da/aktietilbagek%C3%B8b-i-al-sydbank-a-s-transaktioner-i-uge-50.html",
+      "published": "2026-12-14T10:49:00Z",
+      "summary": "Aktietilbagekøb i AL Sydbank A/S – transaktioner i uge 50 AL Sydbank A/S offentliggjorde den 25. februar 2026 et aktietilbagekøbsprogram på 1.100 mio. kr. Aktietilbagekøbsprogrammet startede den 2. marts 2026 og vil være afsluttet senest den 31. januar 2027.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "88bcfaf1383ab2af",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Form 8.3 - [ADVANCED MEDICAL SOLUTIONS GROUP PLC - 11 12 2026] - (CGWL)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420499/0/en/form-8-3-advanced-medical-solutions-group-plc-11-12-2026-cgwl.html",
+      "published": "2026-12-14T10:44:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8a9f211d258bd848",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Renk Group AG: Dr. Alexander Sagel, Kauf",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420497/0/de/renk-group-ag-dr-alexander-sagel-kauf.html",
+      "published": "2026-12-14T10:44:00Z",
+      "summary": "Renk Group AG: Dr. Alexander Sagel, Kauf",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4fa9fd385de5562e",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Renk Group AG: Dr. Alexander Sagel, Acquisition",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420497/0/en/renk-group-ag-dr-alexander-sagel-acquisition.html",
+      "published": "2026-12-14T10:44:00Z",
+      "summary": "Renk Group AG: Dr. Alexander Sagel, Acquisition",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "43a4c33178c097fd",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Transactions in connection with share buy-back program",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420496/0/en/transactions-in-connection-with-share-buy-back-program.html",
+      "published": "2026-12-14T10:43:00Z",
+      "summary": "ANNOUNCEMENT",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "77727a25cb4ea002",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "From Fundamental Science to Global Industrial Impact: Jianguo Mei, Co-Founder of Ambilight, Named 2026 NAI Fellow",
+      "url": "https://www.prnewswire.com/news-releases/from-fundamental-science-to-global-industrial-impact-jianguo-mei-co-founder-of-ambilight-named-2026-nai-fellow-302966517.html",
+      "published": "2026-12-14T10:34:00Z",
+      "summary": "TAMPA, Fla., Dec. 14, 2026 /PRNewswire/ -- We are proud to announce that Dr. Jianguo Mei, Co-Founder of Ambilight, has been elected a 2026 Fellow of the National Academy of Inventors (NAI). NAI Fellowship is the highest professional distinction accorded solely to inventors, recognizing...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "53a4d60a9310acb9",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Shanghai Electric impulsa soluciones energéticas para centros de datos de IA",
+      "url": "https://www.prnewswire.com/news-releases/shanghai-electric-impulsa-soluciones-energeticas-para-centros-de-datos-de-ia-302966513.html",
+      "published": "2026-12-14T10:29:00Z",
+      "summary": "- Shanghai Electric impulsa soluciones energéticas para centros de datos de IA y mejoras en la red eléctrica en el extranjero SHANGHÁI, 14 de diciembre de 2026 /PRNewswire/ -- Shanghai Electric está impulsando la tecnología de transmisión y distribución de energía (T&D), ampliando con...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1ca107e4020a897b",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Holland America Line Brings Back Book Club for 2027 Grand Voyages",
+      "url": "https://www.prnewswire.com/news-releases/holland-america-line-brings-back-book-club-for-2027-grand-voyages-302966295.html",
+      "published": "2026-12-14T10:28:00Z",
+      "summary": "Curated book selections offer a literary connection to the destinations guests will explore on the Grand World Voyage and Grand South America and Antarctica Voyage Key Highlights: Holland America Line brings back its popular Book Club for the 2027 Grand World Voyage and Grand South...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "55e06ff953fa715e",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Give a Gift with a Story: My Plates Inspires Texans to Get Personal This Holiday Season",
+      "url": "https://www.prnewswire.com/news-releases/give-a-gift-with-a-story-my-plates-inspires-texans-to-get-personal-this-holiday-season-302964963.html",
+      "published": "2026-12-14T10:27:00Z",
+      "summary": "New holiday campaign and online Gift Guide invite Texans to \"Drive Your Story\" with a gift for someone special or for themselves. AUSTIN, Texas, Dec. 14, 2026 /PRNewswire/ -- Some gifts get tucked away. Others become part of your everyday story. This holiday season, My Plates is...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cad79570e7a41719",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "NumbersGame adds Google Workspace and Microsoft 365 email, a client portal and task management for accounting firms",
+      "url": "https://www.prnewswire.com/news-releases/numbersgame-adds-google-workspace-and-microsoft-365-email-a-client-portal-and-task-management-for-accounting-firms-302966505.html",
+      "published": "2026-12-14T10:14:00Z",
+      "summary": "One place for client email, files, requests and tasks, with Claude or ChatGPT drafting and the accountant approving every step NEW YORK, Dec. 14, 2026 /PRNewswire/ -- NumbersGame (https://www.numbersgame.xyz/), the AI bookkeeping platform for accounting firms, today launched new practice...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "29fe64a4a41b92e1",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Global BC Summit 2026 Connects Technology Innovation with the Future of Solar Applications",
+      "url": "https://www.prnewswire.com/news-releases/global-bc-summit-2026-connects-technology-innovation-with-the-future-of-solar-applications-302966504.html",
+      "published": "2026-12-14T10:14:00Z",
+      "summary": "BERLIN, Dec. 14, 2026 /PRNewswire/ -- The Global BC Summit 2026 has concluded in Berlin, bringing together more than 300 representatives from research institutions, manufacturers, testing organisations and solar project developers and operators. Co-hosted by AIKO and ISC Konstanz from...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "70f7aa14006594b5",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
+    {
+      "title": "Shanghai Electric rozwija technologie zasilania centrów danych AI i rozwiązania wspierające modernizację sieci elektroenergetycznych za granicą",
+      "url": "https://www.prnewswire.com/news-releases/shanghai-electric-rozwija-technologie-zasilania-centrow-danych-ai-i-rozwizania-wspierajce-modernizacj-sieci-elektroenergetycznych-za-granic-302966502.html",
+      "published": "2026-12-14T10:10:00Z",
+      "summary": "SZANGHAJ, 14 grudnia 2026 r. /PRNewswire/ -- Shanghai Electric rozwija technologie przesyłu i dystrybucji energii elektrycznej, rozbudowuje swoją sieć zakładów produkcyjnych oraz rozszerza działalność międzynarodową, aby sprostać zmieniającemu się zapotrzebowaniu na energię elektryczną...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ce7bedb26dd37264",
+      "fetched_at": "2026-12-14T11:13:47Z"
+    },
     {
       "title": "The Pavel Haas Quartet Receives the 2026 Antonín Dvořák Award, Celebrated at Prague Castle by Philharmonix and Josef Špaček",
       "url": "https://www.prnewswire.com/news-releases/the-pavel-haas-quartet-receives-the-2026-antonin-dvoak-award-celebrated-at-prague-castle-by-philharmonix-and-josef-paek-302966476.html",

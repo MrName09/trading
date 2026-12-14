@@ -1,7 +1,68 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T09:46:11Z",
+  "generated_at": "2026-12-14T11:13:43Z",
   "candidates": [
+    {
+      "accession": "0001477932-26-007530",
+      "form": "8-K",
+      "filed_date": "2026-12-14",
+      "company_name": "Agentix Corp.",
+      "cik": 1603345,
+      "ticker": "AGTX",
+      "all_tickers": [
+        "AGTX"
+      ],
+      "filer_name": "Agentix Corp.",
+      "filer_cik": 1603345,
+      "filer_ticker": "AGTX",
+      "items": [
+        "1.01",
+        "2.03",
+        "9.01"
+      ],
+      "score": 5,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "exchange ratio"
+      ],
+      "snippet": "agtx_8k.htm UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of Earliest Event Reported): December 10, 2026 AGENTIX CORP. (Exact name of registrant as specified in its charter) Nevada 000-55383 46-2876282 (State or other jurisdiction of incorporation) (Commission File No.) (IRS Employer Identification No.) 32932 Pacific Coast Highway , #14-254 Dana Point , California 92629 (Address, including zip code, of principal executive offices) ( 321 ) 299-2014 (Registrant’s telephone number, including area code) (Former name or former address, if changed since last report) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered None N/A N/A Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒ ITEM 1.01 ENTRY INTO A M",
+      "context": "…evised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☒ ITEM 1.01 ENTRY INTO A MATERIAL DEFINITIVE AGREEMENT. Agreement and Plan of Merger On December 10, 2026, Agentix Corp., a Nevada corporation (the “Company”), entered into an Agreement and Plan of Merger (…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1603345/000147793226007530/0001477932-26-007530-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1603345/0001477932-26-007530.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-14T11:13:43Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-129034",
+      "form": "425",
+      "filed_date": "2026-12-14",
+      "company_name": "Burtech Acquisition Corp II",
+      "cik": 2098707,
+      "ticker": "BRKH",
+      "all_tickers": [
+        "BRKH",
+        "BRKHU",
+        "BRKHW"
+      ],
+      "filer_name": "Burtech Acquisition Corp II",
+      "filer_cik": 2098707,
+      "filer_ticker": "BRKH",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "Filed by Burtech Acquisition Corp II pursuant to Rule 425 under the U.S. Securities Act of 1933, as amended and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934, as amended Subject Company: Lia Invest, LLC Commission File No.: 001-43311 Date: December 10, 2026 As previously disclosed, on December 9, 2026, Burtech Acquisition Corp II, a Cayman Islands exempted company (“BRKH”), entered into an Agreement and Plan of Merger (as it may be amended and/or restated from time to time, the “Merger Agreement”), with Lia Invest, LLC, a Florida limited liability company (to be renamed Power Upp Holdings, LLC, “Power Upp Holdings”), Power Upp Merger Sub LLC, a Florida limited liability company and a direct, wholly owned subsidiary of BRKH, and, for the limited purposes of Sections 6.9, 6.10 and 8.6 of the Merger Agreement, Burkhan Capital LLC, a Delaware limited liability company, for a proposed business combination (the “Business Combination”). In connection with the consummation of the Business Combination, BRKH will change its name to “Power Upp Inc.” (the “Combined Company”). On December 10, 2026, the following article by Michelle Thompson was published online by Hart Energy (www.hartenergy.com). Power Upp’s $1.56B Bet: From Permian Wellhead to Data Center Power Upp Inc. is being formed to supply power to data centers, including from the Permian Basin. (Bloomberg) By Michelle Thompson December 10, 2026 06:07 PM CST Power Upp Holdings is betting that owning the natural gas in the ground will give it a competitive advantage in supplying electricity to the Permian Basin’s growing data center market. The power developer announced a $1.56 billion merger with blank-check company BurTech Acquisition Corp. II on Dec. 10, pursuing a vertically integrated business model that combines upstream natural gas production, power generation and land resources. The strategy begins with a proposed 240-megawatt (MW) behind-the-meter power plant serving a planned dat",
+      "context": "…ember 10, 2026 As previously disclosed, on December 9, 2026, Burtech Acquisition Corp II, a Cayman Islands exempted company (“BRKH”), entered into an Agreement and Plan of Merger (as it may be amended and/or restated from time to time, the “Merger Agreement”), with Lia Invest, LLC, a Florida limited…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026129034/0001213900-26-129034-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2098707/0001213900-26-129034.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-14T11:13:43Z",
+      "status": "new"
+    },
     {
       "accession": "0001829126-26-013399",
       "form": "425",
