@@ -6,5 +6,8 @@
 window.MA_CONFIG = {
   repo: "",
   branch: "main",
-  defaultTaxPct: 16
+  defaultTaxPct: 16,
+  // F5: dacă true, impozitul reduce și pierderea (ca și cum ar fi deductibilă). Implicit false (prudent).
+  // Păstrează aceeași valoare ca breakeven.tax_on_loss din config/settings.yaml.
+  breakevenTaxOnLoss: false
 };

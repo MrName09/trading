@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "demo": true,
+  "generated_at": "2026-12-11T21:00:00Z",
+  "processed": {},
+  "extractor_version": 1,
+  "drafts": [
+    {
+      "accession": "0000000000-26-000001",
+      "form": "8-K",
+      "filed_date": "2026-12-10",
+      "origin": "candidate",
+      "url_index": "https://www.sec.gov/",
+      "deal_id": null,
+      "is_amendment": false,
+      "status": "de verificat",
+      "target_name": {
+        "value": "Exemplu Kappa Inc. (fictivă)",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "target_ticker": {
+        "value": "DMO5",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "acquirer_name": {
+        "value": "Cumpărător Rho Partners (fictiv)",
+        "snippet": null,
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "offer_price_cash": {
+        "value": 27.0,
+        "snippet": "...converted into the right to receive $27.00 per share in cash, without interest [TEXT DEMO FICTIV]",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "...converted into the right to receive $27.00 per share in cash, without interest [TEXT DEMO FICTIV]",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-12-10",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "closing_period": {
+        "value": "first half of 2027",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-06-30",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "milestones": [],
+      "flags": [],
+      "excluded_reason": null,
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Cumpărătorul: încredere mediu – verifică."
+      ],
+      "proposal_block": {
+        "id": "DMO5-2026-12",
+        "target_ticker": "DMO5",
+        "target_name": "Exemplu Kappa Inc. (fictivă)",
+        "acquirer_name": "Cumpărător Rho Partners (fictiv)",
+        "offer_price_cash": 27.0,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-12-10",
+        "expected_close_date": "2027-06-30",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/",
+        "notes": "Draft automat DEMO – DE VERIFICAT"
+      }
+    },
+    {
+      "accession": "0000000000-26-000003",
+      "form": "425",
+      "filed_date": "2026-12-08",
+      "origin": "candidate",
+      "url_index": "https://www.sec.gov/",
+      "deal_id": null,
+      "is_amendment": false,
+      "status": "de verificat",
+      "target_name": {
+        "value": "Exemplu Nu Bancorp (fictivă)",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "target_ticker": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "acquirer_name": {
+        "value": "Exemplu Xi Financial (fictiv)",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "stock",
+        "snippet": "0.85 shares of Xi common stock for each share (Exchange Ratio) [DEMO]",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "consideration_label": "acțiuni",
+      "announced_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "milestones": [],
+      "flags": [],
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație acțiuni – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia."
+      ]
+    },
+    {
+      "accession": "0000000000-26-000020",
+      "form": "DEFM14A/A",
+      "filed_date": "2026-12-09",
+      "origin": "tracked_deal",
+      "url_index": "https://www.sec.gov/",
+      "deal_id": "DMO2-DEMO",
+      "is_amendment": true,
+      "status": "de verificat",
+      "target_name": {
+        "value": "Exemplu Gamma Therapeutics (fictivă)",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "target_ticker": {
+        "value": "DMO2",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "acquirer_name": {
+        "value": "Pharma Sigma (fictiv)",
+        "snippet": null,
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "offer_price_cash": {
+        "value": 43.0,
+        "snippet": "...increased to $43.00 per share in cash [DEMO]",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-08-03",
+        "snippet": null,
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "closing_period": {
+        "value": "second quarter of 2027",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-06-30",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/",
+        "note": null
+      },
+      "milestones": [],
+      "flags": [],
+      "excluded_reason": null,
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia."
+      ],
+      "proposal_block": null,
+      "comparison": {
+        "status": "mismatch",
+        "differences": [
+          "price"
+        ],
+        "price": {
+          "manual": 42.5,
+          "extracted": 43.0,
+          "match": false
+        }
+      }
+    }
+  ]
+}

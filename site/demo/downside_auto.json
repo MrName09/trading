@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "demo": true,
+  "generated_at": "2026-12-11T21:00:00Z",
+  "deals": {
+    "DMO1-DEMO": {
+      "ticker": "DMO1",
+      "status": "ok",
+      "close": 71.2,
+      "trading_day": "2026-05-29",
+      "source": "demo",
+      "used": "announced_date",
+      "label": "estimat automat din închiderea din 2026-05-29",
+      "manual_downside": 70.0,
+      "candidates": [
+        {
+          "reference": "announced_date",
+          "reference_date": "2026-06-01",
+          "trading_day": "2026-05-29",
+          "close": 71.2,
+          "source": "demo"
+        }
+      ]
+    },
+    "DMO4-DEMO": {
+      "ticker": "DMO4",
+      "status": "ok",
+      "close": 12.4,
+      "trading_day": "2026-10-02",
+      "source": "demo",
+      "used": "announced_date",
+      "label": "estimat automat din închiderea din 2026-10-02",
+      "manual_downside": null,
+      "candidates": [
+        {
+          "reference": "announced_date",
+          "reference_date": "2026-10-05",
+          "trading_day": "2026-10-02",
+          "close": 12.4,
+          "source": "demo"
+        }
+      ]
+    }
+  }
+}

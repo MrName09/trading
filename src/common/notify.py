@@ -97,9 +97,10 @@ def dispatch(alerts: list[dict[str, Any]], transport: httpx.BaseTransport | None
     token, repo = get_secret("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY", "").strip()
     digest = [a for a in alerts if "issue_digest" in a.get("notify", [])]
     errors = [a for a in alerts if "issue_errors" in a.get("notify", [])]
+    deal_alerts = [a for a in alerts if "issue_deal" in a.get("notify", [])]
     owner = os.environ.get("GITHUB_REPOSITORY_OWNER", "").strip()
     cc = f"\n\ncc @{owner}" if owner else ""   # mențiunea garantează notificarea pe e-mail
-    if (digest or errors) and token and repo:
+    if (digest or errors or deal_alerts) and token and repo:
         gh = GitHubIssues(token, repo, transport=transport)
         try:
             gh.ensure_label()
@@ -112,6 +113,15 @@ def dispatch(alerts: list[dict[str, Any]], transport: httpx.BaseTransport | None
                 result["issues"].append({"number": num, "action": action, "kind": "candidates"})
                 for a in digest:
                     a["notified"]["issue"] = num
+            if deal_alerts:
+                day = datetime.now(UTC).date().isoformat()
+                body = "Evenimente importante la tranzacțiile urmărite (de verificat manual):\n\n" + \
+                       "\n".join(_candidate_line(a) for a in deal_alerts) + \
+                       "\n\ndeals_manual.json nu este modificat automat. Nu este sfat de investiții." + cc
+                num, action = gh.upsert(f"deal-alerts:{day}", f"Tranzacții urmărite – de verificat – {day}", body)
+                result["issues"].append({"number": num, "action": action, "kind": "deals"})
+                for a in deal_alerts:
+                    a["notified"]["issue"] = num
             for a in errors:
                 body = f"**{a['title']}**\n\nUltimul mesaj: `{a['message']}`\n\nVezi tab-ul Actions și " \
                        "pagina „Starea sistemului”. Închide Issue-ul după rezolvare." + cc
@@ -122,7 +132,7 @@ def dispatch(alerts: list[dict[str, Any]], transport: httpx.BaseTransport | None
             result["warnings"].append(f"GitHub Issues indisponibil: {exc}")
         finally:
             gh.close()
-    elif digest or errors:
+    elif digest or errors or deal_alerts:
         result["warnings"].append("GITHUB_TOKEN/GITHUB_REPOSITORY lipsesc – Issue-urile nu au fost create "
                                   "(normal la rulare locală)")
     topic = get_secret("NTFY_TOPIC")

@@ -57,3 +57,30 @@ def test_javascript_calculator_matches_cases():
                           capture_output=True, text=True, timeout=60)
     assert proc.returncode == 0, proc.stdout + proc.stderr
     assert "TOATE CAZURILE AU TRECUT" in proc.stdout
+
+
+# ---------------------------------------------------------------- F5: probabilitatea minimă (break-even)
+
+from src.finance.calculator import NA_REASONS, breakeven  # noqa: E402
+
+BE_CASES = CASES["breakeven_cases"]
+
+
+@pytest.mark.parametrize("case", BE_CASES, ids=[c["id"] for c in BE_CASES])
+def test_breakeven_python_matches_cases(case):
+    result = breakeven(**case["input"])
+    for key, expected in case["expected"].items():
+        if isinstance(expected, str) or expected is None:
+            assert result[key] == expected, f"{case['id']} {key}"
+        else:
+            assert _close(result[key], expected), f"{case['id']} {key}: {result[key]} != {expected}"
+
+
+def test_breakeven_prth_example_and_reasons():
+    r = breakeven(current_price=7.93, offer_price=8.05, downside_price=5.83)
+    assert round(r["loss"], 2) == 2.10 and round(r["gain"], 2) == 0.12
+    assert round(r["p_min_gross"] * 100, 1) == 94.6
+    assert r["p_min_net"] > r["p_min_gross"]          # impozitul pe câștig ridică pragul
+    for reason in ("missing_data", "invalid_data", "no_gain", "no_loss"):
+        assert reason in NA_REASONS
+    assert breakeven(None, None, None)["status"] == "na"   # nu ridică excepții

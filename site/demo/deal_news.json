@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "demo": true,
+  "generated_at": "2026-12-11T21:00:00Z",
+  "finnhub_last": {},
+  "deals": {
+    "DMO2-DEMO": {
+      "ticker": "DMO2",
+      "target_name": "Exemplu Gamma Therapeutics (fictivă)",
+      "aliases": [
+        "exemplu gamma therapeutics"
+      ],
+      "items": [
+        {
+          "id": "demo3",
+          "title": "[DEMO] Exemplu Gamma (NASDAQ: DMO2) primește un „second request” de la FTC",
+          "source": "demo-feed",
+          "published": "2026-12-10T15:00:00Z",
+          "url": "https://example.com/demo-3",
+          "summary": "Știre fictivă pentru demonstrație.",
+          "match_score": 5,
+          "match_reasons": [
+            "ticker de bursă"
+          ],
+          "risk_tags": [
+            {
+              "category": "antitrust",
+              "label": "Antitrust / reglementare",
+              "severity": "high",
+              "keyword": "second request"
+            }
+          ]
+        },
+        {
+          "id": "demo5",
+          "title": "[DEMO] Firmă de avocați anunță o investigație privind DMO2",
+          "source": "demo-feed",
+          "published": "2026-12-09T19:00:00Z",
+          "url": "https://example.com/demo-5",
+          "summary": "Știre fictivă.",
+          "match_score": 3,
+          "match_reasons": [
+            "ticker în titlu"
+          ],
+          "risk_tags": [
+            {
+              "category": "investigation",
+              "label": "Investigații / avocați",
+              "severity": "low",
+              "keyword": "investigation"
+            }
+          ]
+        }
+      ],
+      "risk_summary": {
+        "highest": "high",
+        "categories": {
+          "antitrust": {
+            "label": "Antitrust / reglementare",
+            "severity": "high",
+            "count": 1,
+            "last_published": "2026-12-10T15:00:00Z",
+            "last_title": "[DEMO] second request",
+            "last_url": "https://example.com/demo-3"
+          },
+          "investigation": {
+            "label": "Investigații / avocați",
+            "severity": "low",
+            "count": 1,
+            "last_published": "2026-12-09T19:00:00Z",
+            "last_title": "[DEMO] investigație",
+            "last_url": "https://example.com/demo-5"
+          }
+        }
+      }
+    }
+  }
+}

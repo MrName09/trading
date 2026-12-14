@@ -17,6 +17,25 @@ from src.finance.calculator import CalcError, calculate_dict
 from .storage import read_items, read_json
 
 STATUSES = {"active", "pending", "closed", "terminated"}
+MILESTONE_TYPES = {"shareholder_meeting", "hsr_expiry", "second_request", "outside_date", "tender_expiry",
+                   "expected_close", "regulatory", "other"}
+
+
+class ManualMilestone(BaseModel):
+    """Reper introdus manual în deals_manual.json (câmpul opțional `milestones`)."""
+
+    date: date
+    type: str = "other"
+    label: str | None = None
+    notes: str | None = None
+    url: str | None = None
+
+    @field_validator("type")
+    @classmethod
+    def known_type(cls, v: str) -> str:
+        if v not in MILESTONE_TYPES:
+            raise ValueError(f"tip de reper necunoscut: {v} (permis: {sorted(MILESTONE_TYPES)})")
+        return v
 
 
 class Deal(BaseModel):
@@ -35,6 +54,10 @@ class Deal(BaseModel):
     status: str = "active"
     filing_url: str | None = None
     notes: str | None = None
+    # Câmpuri opționale noi (retrocompatibile; lipsa lor nu schimbă nimic)
+    unaffected_date: date | None = None              # F4: ultima zi „neafectată” de tranzacționare
+    milestones: list[ManualMilestone] | None = None  # F3: repere manuale
+    aliases: list[str] | None = None                 # F6: alte nume pentru potrivirea știrilor
 
     @field_validator("target_ticker")
     @classmethod
@@ -47,6 +70,12 @@ class Deal(BaseModel):
         if v not in STATUSES:
             raise ValueError(f"status necunoscut: {v} (permis: {sorted(STATUSES)})")
         return v
+
+
+def active_deals(ddir: Path) -> list[dict[str, Any]]:
+    """Tranzacțiile valide cu status active/pending (cele urmărite de funcțiile F2–F7)."""
+    deals, _ = load_deals(ddir)
+    return [d for d in deals if d.get("status") in ("active", "pending")]
 
 
 def deal_key(d: dict[str, Any]) -> str:

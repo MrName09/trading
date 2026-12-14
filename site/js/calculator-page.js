@@ -75,7 +75,21 @@ document.addEventListener("DOMContentLoaded", function () {
       card("Spread net", MA.pct(r.net_spread), MA.signClass(r.net_spread)) +
       card("Net anualizat simplu", MA.pct(r.net_annualized_simple), MA.signClass(r.net_annualized_simple)) +
       card("Net anualizat compus", MA.pct(r.net_annualized_compound), MA.signClass(r.net_annualized_compound));
+    var be = C.breakEven({ current_price: input.current_price, offer_price: input.offer_price,
+      downside_price: input.downside_price, expected_dividends: input.expected_dividends, tax_pct: input.tax_pct,
+      tax_on_loss: !!(window.MA_CONFIG || {}).breakevenTaxOnLoss, my_probability: input.probability });
+    if (be.status === "ok") {
+      html += card("Probabilitate minimă (brut)", MA.pct(be.p_min_gross, 1), "", "pierdere / (pierdere + câștig)") +
+        card("Probabilitate minimă (după impozit)", MA.pct(be.p_min_net, 1), "", "câștigul redus cu impozitul");
+      if (be.expected_profit_net !== null) {
+        html += card("Profit așteptat cu probabilitatea mea (brut, pe acțiune)", MA.usd(be.expected_profit_gross), MA.signClass(be.expected_profit_gross)) +
+          card("Profit așteptat cu probabilitatea mea (după impozit, pe acțiune)", MA.usd(be.expected_profit_net), MA.signClass(be.expected_profit_net));
+      }
+    } else {
+      html += card("Probabilitate minimă", "n/a", "muted", C.NA_REASONS[be.reason] || "");
+    }
     out.innerHTML = html;
+    if (be.status !== "ok") warnBox.textContent += " Probabilitate minimă n/a: " + (C.NA_REASONS[be.reason] || "");
     warnBox.textContent = r.warnings.map(function (w) { return WARN[w] || w; }).join(" ");
   }
 

@@ -36,7 +36,15 @@
       "tickers": [
         "DMO6"
       ],
-      "demo": true
+      "demo": true,
+      "risk_tags": [
+        {
+          "category": "competing",
+          "label": "Ofertă concurentă",
+          "severity": "medium",
+          "keyword": "competing offer"
+        }
+      ]
     },
     {
       "id": "demo3",
@@ -52,7 +60,15 @@
       "tickers": [
         "DMO2"
       ],
-      "demo": true
+      "demo": true,
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "approval received"
+        }
+      ]
     },
     {
       "id": "demo4",

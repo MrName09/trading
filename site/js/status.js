@@ -3,10 +3,14 @@ document.addEventListener("DOMContentLoaded", function () {
   "use strict";
   var MA = window.MA;
   var main = document.getElementById("main");
-  var JOBS = { edgar: "EDGAR", prices: "Prețuri", news: "Știri", alerts: "Alerte" };
+  var JOBS = { edgar: "EDGAR", deal_filings: "Filing-uri tranzacții (F2)", drafts: "Extragere oferte (F1)",
+    prices: "Prețuri", downside: "Downside automat (F4)", news: "Știri", deal_news: "Știri pe tranzacție (F6)",
+    calendar: "Calendar (F3)", alerts: "Alerte" };
   var FILES = [
     ["candidates.json", "candidates"], ["deals.json", "deals"], ["deals_manual.json", "deals"],
-    ["prices_latest.json", "prices"], ["news.json", "items"], ["alerts.json", "alerts"], ["job_runs.json", "runs"]
+    ["prices_latest.json", "prices"], ["news.json", "items"], ["alerts.json", "alerts"], ["job_runs.json", "runs"],
+    ["deal_drafts.json", "drafts"], ["deal_filings_state.json", "deals"], ["downside_auto.json", "deals"],
+    ["milestones.json", "items"], ["deal_news.json", "deals"]
   ];
   var STATUS = { ok: "ok", warning: "avertisment", error: "eroare" };
 

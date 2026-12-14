@@ -21,6 +21,7 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 import yaml
 
+from src.common import risk
 from src.common.config import CONFIG_DIR, data_dir, get_secret, load_settings
 from src.common.http import HttpClient, HttpError
 from src.common.jobs import JobRun, setup_logging
@@ -164,8 +165,12 @@ def run_job(client: HttpClient | None = None, feeds: list[dict[str, Any]] | None
             tagged = [tag_item(i, cfg["ma_keywords"]) for i in collected if i.get("url", "").startswith("http")]
             merged, added = merge_news(read_items(path, "items"), tagged, int(cfg["retention_days"]),
                                        int(cfg["max_items"]))
+            rules = risk.compile_rules()
+            for item in merged:       # F7: etichete de risc (recalculate la fiecare rulare, după config)
+                item["risk_tags"] = risk.tag_text(f"{item.get('title', '')} {item.get('summary', '')}", rules)
             write_json(path, envelope("items", merged, feeds=feed_status))
             job.stats.update({"fetched": len(tagged), "added": added, "total": len(merged),
+                              "risk_tagged": sum(1 for i in merged if i.get("risk_tags")),
                               "ma_total": sum(1 for i in merged if i.get("ma")), "feeds": feed_status})
             if feed_status and all(v == "eroare" for v in feed_status.values()):
                 job.error("Toate sursele de știri au eșuat")

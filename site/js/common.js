@@ -5,6 +5,7 @@
   var PAGES = [
     ["index.html", "Oportunități"],
     ["calculator.html", "Calculator"],
+    ["calendar.html", "Calendar"],
     ["candidati.html", "Candidați noi"],
     ["stiri.html", "Știri"],
     ["alerte.html", "Alerte"],
@@ -12,6 +13,22 @@
   ];
   var STATUS_LABELS = { active: "activă", pending: "în așteptare", closed: "finalizată", terminated: "anulată" };
   var SEVERITY_LABELS = { info: "info", warning: "avertisment", error: "eroare" };
+  var RISK_LABELS = { high: "mare", medium: "mediu", low: "mic", positive: "pozitiv" };
+  var CONS_LABELS = { cash: "cash", stock: "acțiuni", mixed: "mixt", unknown: "necunoscut" };
+
+  /* Insigne comune pentru funcțiile noi */
+  function confBadge(conf) {
+    if (!conf) return "";
+    var cls = conf === "mare" ? "ok" : conf === "mediu" ? "warning" : conf === "manual" ? "info" : "error";
+    return '<span class="badge ' + cls + '" title="Nivel de încredere al extragerii automate">încredere ' + esc(conf) + "</span>";
+  }
+  function riskBadge(tag) {
+    var sev = tag.severity || "low";
+    var cls = sev === "high" ? "error" : sev === "medium" ? "warning" : sev === "positive" ? "ok" : "info";
+    return '<span class="badge ' + cls + '" title="' + esc((tag.keyword ? "Cuvânt-cheie: " + tag.keyword + " · " : "") +
+      "severitate " + (RISK_LABELS[sev] || sev)) + '">' + esc(tag.label || tag.category) + "</span>";
+  }
+  function detailHref(ticker) { return "tranzactie.html#" + encodeURIComponent(String(ticker || "")); }
 
   /* ---------- stocare locală tolerantă la erori (mod privat, iframe etc.) ---------- */
   function storeGet(key, fallback) {
@@ -254,7 +271,8 @@
     mergeDeals: mergeDeals, renderChrome: renderChrome, showModeBanner: showModeBanner,
     setLastUpdate: setLastUpdate, makeSortable: makeSortable, copyText: copyText,
     storeGet: storeGet, storeSet: storeSet, editUrl: editUrl, repoSlug: repoSlug,
-    STATUS_LABELS: STATUS_LABELS, SEVERITY_LABELS: SEVERITY_LABELS
+    STATUS_LABELS: STATUS_LABELS, SEVERITY_LABELS: SEVERITY_LABELS, RISK_LABELS: RISK_LABELS,
+    CONS_LABELS: CONS_LABELS, confBadge: confBadge, riskBadge: riskBadge, detailHref: detailHref
   };
 
   document.addEventListener("DOMContentLoaded", renderChrome);

@@ -15,11 +15,12 @@
 <body>
 <main id="main">
 <h1>Știri</h1>
-<p class="lead">Comunicate din feed-uri RSS gratuite (și Finnhub, dacă există cheie), ultimele 30 de zile. Etichetate „M&amp;A” prin cuvinte-cheie.</p>
+<p class="lead">Comunicate din feed-uri RSS gratuite (și Finnhub, dacă există cheie), ultimele 30 de zile. Etichetate „M&amp;A” și cu etichete de risc (investigații, antitrust, vot, finanțare, reziliere, ofertă concurentă, semnale pozitive) prin cuvinte-cheie din <code>config/settings.yaml</code>.</p>
 <div class="filters" role="search">
   <label>Caută<input id="f-search" type="search" placeholder="titlu sau ticker"></label>
   <label>Sursă<select id="f-source"><option value="">toate</option></select></label>
   <label>Doar M&amp;A<select id="f-ma"><option value="1">da</option><option value="">nu</option></select></label>
+  <label>Risc<select id="f-risk"><option value="">toate</option><option value="any">orice etichetă de risc</option></select></label>
 </div>
 <p id="news-meta" class="meta-line"></p>
 <ul class="list" id="news-list"><li class="muted">Se încarcă…</li></ul>

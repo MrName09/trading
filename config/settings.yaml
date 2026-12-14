@@ -74,3 +74,92 @@ alerts:
 
 tax:
   default_capital_gains_tax_pct: 16
+
+# F5 – probabilitatea minimă de reușită (break-even)
+breakeven:
+  # Presupunere: impozitul se aplică doar câștigului; pierderea NU este redusă de impozit.
+  # Pune true dacă pierderile tale sunt deductibile. Păstrează aceeași valoare în site/js/config.js.
+  tax_on_loss: false
+
+# F1 – extragerea automată a ofertei (draft-uri) și F3 – repere (din aceleași documente)
+extraction:
+  forms: ["8-K", "DEFM14A", "PREM14A", "SC TO-T", "SC 14D9"]
+  min_candidate_score: 6          # se descarcă doar candidații cu scor ≥ acest prag
+  exhibit_prefixes: ["EX-99"]     # pentru 8-K: comunicatul de presă din Exhibit 99.1
+  max_doc_bytes: 1500000          # plafon de mărime pe document descărcat
+  max_docs_per_run: 6             # plafon de documente noi pe rulare (protejează minutele Actions)
+  max_attempts: 3                 # încercări pentru un document care dă eroare
+  retention_days: 120
+  compare_date_tolerance_days: 0  # F2: diferență acceptată între data extrasă și cea din deals_manual
+
+# F2 – filing-uri noi și amendamente la tranzacțiile urmărite
+deal_filings:
+  forms: ["8-K", "8-K/A", "DEFM14A", "DEFM14A/A", "DEFA14A", "PREM14A", "PREM14A/A", "DEFR14A", "PRER14A",
+          "425", "SC TO-T", "SC TO-T/A", "SC TO-C", "SC 14D9", "SC 14D9/A", "SC 13E3", "SC 13E3/A", "S-4", "S-4/A"]
+  completion_forms: ["15-12B", "15-12G", "15-15D", "25-NSE", "25", "15F-12B"]   # semne de finalizare/delistare
+  extract_forms: ["DEFM14A", "DEFM14A/A", "PREM14A", "PREM14A/A", "DEFA14A", "SC TO-T", "SC TO-T/A",
+                  "SC 14D9", "SC 14D9/A", "SC 13E3", "SC 13E3/A"]
+  eight_k_items: ["1.01", "1.02", "2.01", "3.01", "5.01", "7.01", "8.01"]
+  new_badge_days: 7          # cât timp apare indicatorul „filing nou” în Oportunități
+  keep_filings: 40
+
+# F6 – știri legate de fiecare tranzacție
+deal_news:
+  min_score: 3                   # scorul minim de potrivire (ticker de bursă = 5, nume în titlu = 4 ...)
+  retention_days: 60
+  max_items_per_deal: 100
+  finnhub_company_news: true     # folosește /company-news (gratuit) dacă există FINNHUB_API_KEY
+  finnhub_refresh_hours: 6       # cel mult o cerere pe tranzacție la 6 ore
+  finnhub_days_back: 14
+  ignore_ticker_words: ["A", "AN", "ALL", "ARE", "AT", "BE", "BIG", "CEO", "FOR", "IT", "KEY", "NEW", "NOW", "ON",
+                        "ONE", "OR", "OUT", "SO", "TWO", "UP", "US", "USA", "WELL"]
+
+# F7 – etichete de risc în știri. Cuvintele se caută ca expresii întregi, fără diferență majuscule/minuscule.
+# severity: low (mic) | medium (mediu) | high (mare) | positive (semnal pozitiv).
+# Un cuvânt poate avea severitate proprie: {text: "...", severity: high}. „exclude” = contexte ignorate.
+# Alertă doar la apariția unei etichete NOI de severitate high pentru o tranzacție.
+risk_tags:
+  investigation:
+    label: "Investigații / avocați"
+    severity: low
+    keywords: ["investigation", "investigating", "on behalf of shareholders", "on behalf of stockholders",
+               "shareholder alert", "law firm", "fiduciary duty", {text: "class action", severity: medium},
+               {text: "securities fraud", severity: medium}]
+    exclude: ["clinical investigation", "investigational new drug", "investigator-initiated"]
+  antitrust:
+    label: "Antitrust / reglementare"
+    severity: medium
+    keywords: ["FTC", "Federal Trade Commission", "DOJ", "Department of Justice", "antitrust", "SAMR", "CMA",
+               "Competition and Markets Authority", "CFIUS", "European Commission", {text: "second request", severity: high},
+               {text: "sues to block", severity: high}, {text: "lawsuit to block", severity: high},
+               {text: "seeks to block", severity: high}, {text: "challenge the merger", severity: high}]
+    exclude: ["CMA CGM", "FTC disclosure", "DOJ settlement unrelated"]
+  vote:
+    label: "Vot acționari"
+    severity: medium
+    keywords: ["shareholder vote", "stockholder vote", "proxy advisor", "Glass Lewis", "ISS recommends",
+               "vote against", {text: "voted against", severity: high}, {text: "shareholders rejected", severity: high},
+               {text: "stockholders rejected", severity: high}]
+  financing:
+    label: "Finanțare"
+    severity: high
+    keywords: ["financing condition", "unable to obtain financing", "financing risk", "debt commitment",
+               "commitment letter", "financing fell through", "lenders withdrew"]
+  termination:
+    label: "Reziliere / anulare"
+    severity: high
+    keywords: ["terminate the merger agreement", "terminated the merger agreement", "termination of the merger agreement",
+               "deal terminated", "merger terminated", "walk away from the deal", "abandon the merger",
+               "abandoned the merger", "mutually agreed to terminate", "called off"]
+  competing:
+    label: "Ofertă concurentă"
+    severity: medium
+    keywords: ["superior proposal", "go-shop", "competing proposal", "competing bid", "competing offer", "rival bid",
+               "higher offer", "unsolicited proposal", "bidding war"]
+  positive:
+    label: "Semnale pozitive"
+    severity: positive
+    keywords: ["early termination of the waiting period", "waiting period expired", "expiration of the waiting period",
+               "approval received", "received regulatory approval", "regulatory approvals received",
+               "stockholders approved", "shareholders approved", "completed the merger", "completed its acquisition",
+               "completes acquisition", "completion of the merger"]

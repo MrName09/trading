@@ -114,3 +114,66 @@ continui. Întrebările deschise sunt în `INTREBARI.md`.
     nu folosește funcții apărute în 3.13).
 44. **Validarea YAML**: `scripts/validate_workflows.py` (pyyaml + verificarea SHA-urilor) și
     `actionlint`, dacă este instalat (rulat local cu succes; în CI se folosește doar dacă există).
+
+## Etapa 2 (F1–F7), decembrie 2026
+
+45. **Fișiere de date separate pentru fiecare funcție** (`deal_drafts.json`, `deal_filings_state.json`,
+    `downside_auto.json`, `milestones.json`, `deal_news.json`), create automat de `scripts/init_data.py`.
+    Schemele existente nu s-au schimbat; `schema_version` rămâne 1. Câmpuri noi doar opționale:
+    `unaffected_date`, `milestones`, `aliases` în `deals_manual.json` și `risk_tags` în `news.json`.
+46. **Pipeline**: pași noi `deal_filings`, `drafts`, `downside`, `deal_news`, `calendar`; aliasurile `all`
+    (implicit) și `deals`. Workflow-ul de ingestie folosește `all`; un commit în `deals_manual.json` rulează `deals`.
+47. **F1 – ce se descarcă**: candidații cu scor ≥ `extraction.min_candidate_score` (implicit 6) din formularele
+    8-K, DEFM14A, PREM14A, SC TO-T, SC 14D9 (fără 425, de obicei tranzacții pe acțiuni) și filing-urile puse în
+    coadă de F2. Plafon 1,5 MB pe document și 6 documente noi pe rulare. Fiecare accession procesat este ținut
+    minte și nu se mai descarcă; documentele sunt păstrate și într-un cache local ignorat de git (`data/cache/docs`).
+    Nu am adăugat `actions/cache`: memorarea accession-urilor procesate evită deja descărcările repetate.
+48. **F1 – alegerea prețului**: se adună toate sumele „$X per share in cash” (și variantele „in cash for each
+    share”, „right to receive $X”); se penalizează contextele de propunere, interval, preț de închidere, primă,
+    dividend; se ia valoarea cu scorul total cel mai mare. Încredere „mare” doar dacă apare de cel puțin două ori
+    fără concurență; la „mic” valoarea rămâne `null`. Intervalele, „up to”, monedele străine dau `null` + avertisment.
+49. **F1 – tipul contraprestației**: „exchange ratio”, „X shares of … common stock for each”, „all-stock” = acțiuni;
+    cu sumă cash = mixt; opțiune de alegere („elect to receive”, „proration”) = mixt; CVR = cash cu avertisment
+    (plata condiționată nu e inclusă). Doar „cash” primește bloc de copiat.
+50. **F1 – data propusă**: sfârșitul perioadei (H1 → 30 iunie, trimestru → ultima zi a trimestrului, lună →
+    ultima zi, „early/mid/late” → 30 iunie/30 septembrie/31 decembrie cu încredere medie, doar anul → 31 decembrie
+    cu încredere mică; an fiscal → încredere mică).
+51. **F1 – data anunțului**: comunicatul de presă (fraza „issued a press release” sau antetul „/PRNewswire/”) are
+    prioritate; altfel data semnării acordului, marcată „poate fi cu o zi lucrătoare înainte de anunț”.
+52. **F1 – blocul propus** are exact cele 12 câmpuri din schema existentă, `status: "pending"` și `downside_price:
+    null` (downside-ul vine din F4); câmpurile nesigure sunt `null`, iar `notes` conține lista „DE VERIFICAT”.
+53. **F2 – sursa filing-urilor**: API-ul oficial `data.sec.gov/submissions/CIK##########.json` (1 cerere pe
+    tranzacție și rulare, cu User-Agent-ul SEC și aceeași limită de 5 cereri/s), plus candidații EDGAR deja găsiți
+    pentru aceeași companie (pentru SC TO-T depuse de cumpărător). Prima verificare doar memorează (fără alerte).
+    Comparația cu `deals_manual.json` folosește doar valori cu încredere mare/medie; toleranța la dată este 0 zile
+    (configurabilă).
+54. **F2 – finalizare**: 15-12B/15-12G/15-15D/25-NSE/25 sau 8-K cu Item 2.01/5.01 = semn de finalizare.
+55. **F3**: pentru fiecare tip de reper se păstrează valorile din cel mai recent filing; reperele manuale și
+    `expected_close_date` apar mereu. Alerta „termen depășit fără filing de finalizare” are severitate `error`;
+    dacă există un filing de finalizare, alerta devine `completion_filing` (info).
+56. **F4 – regula zilei de referință**: `unaffected_date` = ultima zi neafectată, inclusiv acea zi (dacă e zi
+    liberă, ziua de tranzacționare anterioară); `announced_date` = ultima zi de tranzacționare STRICT înainte de
+    anunț. Sursa: Alpaca `/v2/stocks/bars`, feed SIP (permis pe planul gratuit pentru date mai vechi de 15 minute),
+    cu rezervă pe IEX (marcat „doar bursa IEX”). Finnhub candles nu e folosit (nu e gratuit). Rezultatele se
+    calculează o singură dată pe dată de referință; o eroare se reîncearcă cel mult o dată pe zi.
+57. **F5 – impozitul**: implicit se aplică doar câștigului; pierderea nu e redusă (presupunere prudentă,
+    `breakeven.tax_on_loss` în settings.yaml și `breakevenTaxOnLoss` în `site/js/config.js`, de păstrat la fel).
+    Valoarea impozitului folosită în site este cea din câmpul „Impozit pe câștig” (implicit 16%).
+58. **F6 – scor de potrivire**: ticker de bursă 5, „$XYZ”/„(XYZ)” 4, nume în titlu 4, în rezumat 3, știre Finnhub
+    pe companie 3, ticker simplu în titlu 3 (2 pentru 3 litere; cuvintele comune sunt ignorate), cumpărător +1;
+    prag 3. Numele se normalizează (fără „Inc.”, „Holdings”, „Corp.” etc.); numele de un singur cuvânt scurt nu
+    se folosesc singure. Finnhub `/company-news` cel mult o dată la 6 ore pe tranzacție.
+59. **F7 – reguli**: expresii întregi, fără diferență majuscule/minuscule, cu contexte „exclude” (ex. „clinical
+    investigation”, „CMA CGM”). O etichetă pe categorie (severitatea maximă). Alerta `risk_high` se deduplică pe
+    tranzacție + categorie; poate reapărea după 30 de zile (retenția alertelor) dacă știrea e încă în fereastră.
+60. **Notificări noi**: alertele importante ale tranzacțiilor urmărite intră într-un Issue zilnic
+    „Tranzacții urmărite – de verificat” și pe ntfy (dacă e configurat).
+61. **Site**: coloana „Anualizat compus” a fost mutată sub „Anualizat” și semnalele (filing nou, diferențe,
+    riscuri) sub numele companiei, ca tabelul să încapă pe ecran. Pagini noi: `calendar.html`,
+    `tranzactie.html#TICKER`.
+62. **Diagnostic EDGAR**: statisticile jobului EDGAR includ acum codul HTTP pentru fiecare index zilnic
+    (`index_status`), pentru că în datele reale indexul a lipsit 6 zile din 7.
+63. **Testul „fișiere goale”** a fost înlocuit cu `test_data_files_schema` (verifică chei, tipuri și
+    `schema_version`, nu conținutul).
+64. **`pipeline` – rezumatul de la final** filtrează rulările după ora de start (înainte număra după poziție și
+    putea afișa greșit când `job_runs.json` ajungea la 500 de intrări).

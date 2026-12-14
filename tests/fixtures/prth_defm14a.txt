@@ -1,0 +1,55 @@
+<SEC-DOCUMENT>0001213900-26-128438.txt : 20261210
+<SEC-HEADER>0001213900-26-128438.hdr.sgml : 20261210
+ACCESSION NUMBER:		0001213900-26-128438
+CONFORMED SUBMISSION TYPE:	DEFM14A
+FILED AS OF DATE:		20261210
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Priority Technology Holdings, Inc.
+		CENTRAL INDEX KEY:			0001653558
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>DEFM14A
+<SEQUENCE>1
+<FILENAME>ea0309852-04.htm
+<TEXT>
+<html><body>
+<!-- FIXTURE DE TEST: fraze scurte preluate din DEFM14A-ul real PRTH (2026-12-10), plus fraze SINTETICE marcate [S] -->
+<p>Dear Stockholder:</p>
+<p>You are cordially invited to attend a special meeting of stockholders of Priority Technology Holdings, Inc.
+(the &#8220;Company&#8221;), to be held on January 13, 2027, at 11:00 a.m. Eastern Time.</p>
+<p>If the Merger is completed, you will be entitled to receive $8.05 in cash for each share of Priority&#8217;s common stock
+that you own, without interest and less any applicable withholding taxes.</p>
+<p>&#8220;Equity Financing Source&#8221; or &#8220;Guarantors&#8221; means, collectively, Searchlight Capital IV, L.P., Searchlight
+Capital IV PV, L.P. and Searchlight Capital IV PV (A), L.P.</p>
+<p>&#8220;Outside Date&#8221; means December 18, 2027.</p>
+<p>The Company&#8217;s termination fee is $15,750,000 in cash, payable under certain circumstances.</p>
+<p>Parent is a Delaware corporation formed solely for the purpose of completing the Merger. [S] Parent is controlled by an
+investor group led by Thomas Priore, the Company&#8217;s Chairman and Chief Executive Officer.</p>
+<p>On September 18, 2026, the Company entered into the Merger Agreement. [S] On September 21, 2026, the Company and Parent
+issued a joint press release announcing the execution of the Merger Agreement.</p>
+<p>[S] The Company currently expects the Merger to close in the first half of 2027, subject to the satisfaction of the
+conditions to closing, including the money transmitter license condition.</p>
+<p>On November 9, 2025, Mr. Priore sent the Board an unsolicited, preliminary and non-binding proposal to acquire all
+Shares for $6.00 &#8211; $6.15 per share. On November 7 (the prior trading day), the Company&#8217;s closing share price
+was $4.87.</p>
+<p>On September 18, 2026, the last full trading day before the public announcement of the Merger, the closing price of the
+Shares was $5.83 per Share.</p>
+<p>Each share will be converted into the right to receive $8.05 per share in cash, without interest (the &#8220;Merger
+Consideration&#8221;).</p>
+</body></html>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>GRAPHIC
+<SEQUENCE>2
+<FILENAME>tpriority_logo.jpg
+<TEXT>
+begin 644 tpriority_logo.jpg
+M_]C_X  02D9)1@ ! 0
+end
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

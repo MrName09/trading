@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "demo": true,
+  "generated_at": "2026-12-11T21:00:00Z",
+  "items": [
+    {
+      "deal_id": "DMO2-DEMO",
+      "ticker": "DMO2",
+      "type": "hsr_expiry",
+      "label": "Expirarea perioadei de așteptare HSR",
+      "date": "2026-11-21",
+      "source": "filing",
+      "confidence": "mare",
+      "verify": true,
+      "snippet": "[TEXT DEMO FICTIV]",
+      "url": "https://www.sec.gov/"
+    },
+    {
+      "deal_id": "DMO3-DEMO",
+      "ticker": "DMO3",
+      "type": "shareholder_meeting",
+      "label": "Adunarea acționarilor",
+      "date": "2026-12-23",
+      "source": "filing",
+      "confidence": "mare",
+      "verify": true,
+      "snippet": "[TEXT DEMO FICTIV]",
+      "url": "https://www.sec.gov/"
+    },
+    {
+      "deal_id": "DMO4-DEMO",
+      "ticker": "DMO4",
+      "type": "tender_expiry",
+      "label": "Expirarea ofertei publice (tender offer)",
+      "date": "2027-01-05",
+      "source": "filing",
+      "confidence": "mediu",
+      "verify": true,
+      "snippet": "[TEXT DEMO FICTIV]",
+      "url": "https://www.sec.gov/"
+    },
+    {
+      "deal_id": "DMO1-DEMO",
+      "ticker": "DMO1",
+      "type": "expected_close",
+      "label": "Închiderea estimată (din deals_manual.json)",
+      "date": "2027-06-09",
+      "source": "manual",
+      "confidence": "manual",
+      "verify": false,
+      "snippet": null,
+      "url": "https://www.sec.gov/"
+    },
+    {
+      "deal_id": "DMO1-DEMO",
+      "ticker": "DMO1",
+      "type": "outside_date",
+      "label": "Data limită din contract (outside date)",
+      "date": "2027-10-07",
+      "source": "filing",
+      "confidence": "mare",
+      "verify": true,
+      "snippet": "[TEXT DEMO FICTIV]",
+      "url": "https://www.sec.gov/"
+    }
+  ]
+}

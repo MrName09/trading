@@ -120,6 +120,66 @@ ERROR_CASES = [
 ]
 
 
+def ref_breakeven(c: dict) -> dict:
+    """Referință independentă pentru F5 (fracții exacte)."""
+    def f(k, default=None):
+        v = c.get(k, default)
+        return None if v is None else F(str(v))
+    P, O, D = f("current_price"), f("offer_price"), f("downside_price")
+    Dv, tax, q = f("expected_dividends", 0), f("tax_pct", 16), f("my_probability")
+    na = {"status": "na", "gain": None, "loss": None, "gain_net": None, "loss_net": None, "p_min_gross": None,
+          "p_min_net": None, "expected_profit_gross": None, "expected_profit_net": None}
+    if P is None or O is None or D is None:
+        return {**na, "reason": "missing_data"}
+    if P <= 0 or O <= 0 or D <= 0 or Dv < 0 or not 0 <= tax < 100 or (q is not None and not 0 <= q <= 1):
+        return {**na, "reason": "invalid_data"}
+    gain, loss = O + Dv - P, P - D
+    if gain <= 0:
+        return {**na, "reason": "no_gain", "gain": float(gain), "loss": float(loss)}
+    if loss <= 0:
+        return {**na, "reason": "no_loss", "gain": float(gain), "loss": float(loss)}
+    gn = gain * (1 - tax / 100)
+    ln = loss * (1 - tax / 100) if c.get("tax_on_loss") else loss
+    out = {"status": "ok", "reason": None, "gain": float(gain), "loss": float(loss), "gain_net": float(gn),
+           "loss_net": float(ln), "p_min_gross": float(loss / (loss + gain)), "p_min_net": float(ln / (ln + gn)),
+           "expected_profit_gross": None, "expected_profit_net": None}
+    if q is not None:
+        out["expected_profit_gross"] = float(q * gain - (1 - q) * loss)
+        out["expected_profit_net"] = float(q * gn - (1 - q) * ln)
+    return out
+
+
+BREAKEVEN_CASES = [
+    ("PRTH: ofertă 8,05, preț 7,93, downside 5,83 → ≈94,6%",
+     {"current_price": 7.93, "offer_price": 8.05, "downside_price": 5.83}),
+    ("PRTH cu probabilitatea mea 97%",
+     {"current_price": 7.93, "offer_price": 8.05, "downside_price": 5.83, "my_probability": 0.97}),
+    ("95 → 100, downside 70, impozit 16%",
+     {"current_price": 95, "offer_price": 100, "downside_price": 70, "tax_pct": 16}),
+    ("Fără impozit: brut = net",
+     {"current_price": 95, "offer_price": 100, "downside_price": 70, "tax_pct": 0}),
+    ("Impozitul se aplică și pierderii (opțiune)",
+     {"current_price": 95, "offer_price": 100, "downside_price": 70, "tax_on_loss": True}),
+    ("Cu dividende",
+     {"current_price": 48.5, "offer_price": 50, "downside_price": 40, "expected_dividends": 0.5}),
+    ("Câștig zero → n/a",
+     {"current_price": 100, "offer_price": 100, "downside_price": 80}),
+    ("Spread negativ → n/a",
+     {"current_price": 31.4, "offer_price": 31, "downside_price": 22}),
+    ("Downside peste preț → n/a",
+     {"current_price": 40, "offer_price": 42, "downside_price": 41}),
+    ("Downside egal cu prețul → n/a",
+     {"current_price": 40, "offer_price": 42, "downside_price": 40}),
+    ("Downside lipsă → n/a", {"current_price": 40, "offer_price": 42, "downside_price": None}),
+    ("Preț lipsă → n/a", {"current_price": None, "offer_price": 42, "downside_price": 30}),
+    ("Preț negativ → n/a", {"current_price": -1, "offer_price": 42, "downside_price": 30}),
+    ("Probabilitate peste 1 → n/a",
+     {"current_price": 40, "offer_price": 42, "downside_price": 30, "my_probability": 1.2}),
+    ("Text cu virgulă zecimală",
+     {"current_price": "7,93", "offer_price": "8,05", "downside_price": "5,83"}),
+]
+
+
 def main() -> None:
     cases = []
     for i, (name, inp) in enumerate(OK_CASES, 1):
@@ -131,6 +191,12 @@ def main() -> None:
                        "Valorile așteptate sunt generate cu fracții exacte de scripts/gen_cases.py.",
         "tolerance": 1e-9,
         "cases": cases,
+        "breakeven_cases": [
+            {"id": f"be-{i:02d}", "name": name, "input": inp,
+             "expected": ref_breakeven({k: (str(v).replace(",", ".") if isinstance(v, str) else v)
+                                        for k, v in inp.items()})}
+            for i, (name, inp) in enumerate(BREAKEVEN_CASES, 1)
+        ],
     }
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Scris {len(cases)} cazuri în {OUT}")

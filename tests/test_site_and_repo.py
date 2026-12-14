@@ -11,9 +11,11 @@ from scripts import validate_workflows
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
-PAGES = ["index.html", "calculator.html", "candidati.html", "stiri.html", "alerte.html", "stare.html"]
+PAGES = ["index.html", "calculator.html", "candidati.html", "stiri.html", "alerte.html", "stare.html",
+         "calendar.html", "tranzactie.html"]
 DATA_FILES = ["candidates.json", "deals.json", "deals_manual.json", "prices_latest.json", "news.json",
-              "alerts.json", "job_runs.json"]
+              "alerts.json", "job_runs.json", "deal_drafts.json", "deal_filings_state.json", "downside_auto.json",
+              "milestones.json", "deal_news.json"]
 
 
 @pytest.mark.parametrize("page", PAGES)
@@ -42,13 +44,36 @@ def test_data_readme_documents_every_file():
         assert name in readme, name
 
 
-def _test_initial_data_files_exist_and_are_empty():
-    for name in DATA_FILES:
-        data = json.loads((ROOT / "data" / name).read_text(encoding="utf-8"))
-        assert not data.get("demo")
-        for key in ("candidates", "deals", "items", "alerts", "runs"):
-            assert not data.get(key), f"{name} ar trebui să fie gol la livrare"
+SCHEMA = {   # fișier → (cheia principală, tipul ei); verificăm forma, nu conținutul (datele reale se schimbă)
+    "candidates.json": ("candidates", list), "deals.json": ("deals", list), "deals_manual.json": ("deals", list),
+    "prices_latest.json": ("prices", dict), "news.json": ("items", list), "alerts.json": ("alerts", list),
+    "job_runs.json": ("runs", list),
+    # fișiere noi (F1–F7): pot lipsi până la prima rulare după actualizare
+    "deal_drafts.json": ("drafts", list), "deal_filings_state.json": ("deals", dict),
+    "downside_auto.json": ("deals", dict), "milestones.json": ("items", list), "deal_news.json": ("deals", dict),
+}
+OPTIONAL = {"deal_drafts.json", "deal_filings_state.json", "downside_auto.json", "milestones.json", "deal_news.json"}
 
+
+def test_data_files_schema():
+    """Înlocuiește vechiul test „fișiere goale” (care pica după prima rulare reală): verifică doar schema."""
+    for name, (key, typ) in SCHEMA.items():
+        path = ROOT / "data" / name
+        if not path.exists():
+            assert name in OPTIONAL, f"lipsește data/{name}"
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        assert isinstance(data, dict), name
+        assert data.get("schema_version") == 1, f"{name}: schema_version"
+        assert isinstance(data.get(key), typ), f"{name}: cheia „{key}” trebuie să fie {typ.__name__}"
+        if "generated_at" in data:
+            assert isinstance(data["generated_at"], str), name
+        assert not data.get("demo"), f"{name} conține date DEMO"
+    for d in json.loads((ROOT / "data" / "deals_manual.json").read_text(encoding="utf-8"))["deals"]:
+        assert isinstance(d, dict) and isinstance(d.get("target_ticker"), str)
+        assert isinstance(d.get("offer_price_cash"), int | float)
+    state = json.loads((ROOT / "data" / "edgar_state.json").read_text(encoding="utf-8"))
+    assert isinstance(state.get("seen"), dict) and isinstance(state.get("indexes_done"), list)
 
 def test_workflows_valid_and_pinned():
     for wf in (ROOT / ".github" / "workflows").glob("*.yml"):

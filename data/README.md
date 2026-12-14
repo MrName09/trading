@@ -17,7 +17,15 @@ Datele DEMO pentru site sunt separate, în `site/demo/`, și nu se amestecă nic
 | `alerts.json` | jobul de alerte | alerte (ultimele 30 de zile, max. 500) + stare internă |
 | `job_runs.json` | toate joburile | ultimele 500 de rulări |
 | `edgar_state.json` | jobul EDGAR | stare internă pentru idempotență (nu se publică pe site) |
-| `cache/` | jobul EDGAR | fișierul SEC CIK→ticker; ignorat de git |
+| `deal_drafts.json` | jobul `drafts` (F1) | draft-uri de ofertă extrase automat, „de verificat” |
+| `deal_filings_state.json` | jobul `deal_filings` (F2) | filing-urile tranzacțiilor urmărite, CIK, coada de re-extragere |
+| `downside_auto.json` | jobul `downside` (F4) | downside estimat automat din istoricul de prețuri |
+| `milestones.json` | jobul `calendar` (F3) | reperele (adunări, HSR, outside date, tender, închidere) |
+| `deal_news.json` | jobul `deal_news` (F6, F7) | știrile potrivite pe fiecare tranzacție + rezumatul riscurilor |
+| `cache/` | joburile EDGAR | fișierul SEC CIK→ticker și documentele descărcate (`cache/docs/`); ignorat de git |
+
+Fișierele noi (`deal_*.json`, `downside_auto.json`, `milestones.json`) **se creează automat** la prima rulare
+după actualizare (pasul „Inițializează fișierele de date lipsă”). Nu trebuie create sau editate manual.
 
 ---
 
@@ -58,6 +66,13 @@ Datele DEMO pentru site sunt separate, în `site/demo/`, și nu se amestecă nic
 | `expected_close_date` | **da, pentru calcul** | `AAAA-LL-ZZ`; fără ea nu se pot calcula zilele și randamentul |
 | `status` | nu | `active` (implicit), `pending`, `closed` sau `terminated`; prețurile se descarcă doar pentru `active`/`pending` |
 | `filing_url`, `notes` | nu | link către filing și note |
+| `unaffected_date` | nu (nou) | `AAAA-LL-ZZ` – **ultima zi de tranzacționare neafectată** (ex. înainte de o propunere inițială). Dacă există, downside-ul automat (F4) folosește închiderea din acea zi; altfel, ultima zi de tranzacționare dinaintea `announced_date` |
+| `milestones` | nu (nou) | listă de repere manuale pentru calendar (F3): `[{"date": "2027-01-13", "type": "shareholder_meeting", "label": "...", "notes": "...", "url": "..."}]`. `type` ∈ `shareholder_meeting`, `hsr_expiry`, `second_request`, `outside_date`, `tender_expiry`, `expected_close`, `regulatory`, `other` |
+| `aliases` | nu (nou) | alte nume ale țintei pentru potrivirea știrilor (F6), ex. `["Priority Tech"]` |
+
+Câmpurile noi sunt opționale: intrările existente rămân valide fără ele (`schema_version` rămâne 1).
+Exemplu PRTH cu reper neafectat la propunerea inițială: `"unaffected_date": "2025-11-07"` → downside automat 4,87 $
+(fără el: închiderea din 2026-09-18, ultima zi dinaintea anunțului din 2026-09-21).
 
 Intrările invalide (ex. preț ≤ 0, status necunoscut) sunt ignorate și apar ca alertă „intrare invalidă”.
 Regula de îmbinare cu `deals.json`: la același `id` (sau, fără id, la același ticker) **câștigă intrarea manuală**.
@@ -137,6 +152,98 @@ Tipuri: `candidate`, `spread_negative`, `spread_move`, `closing_soon`, `overdue`
   "status": "ok | warning | error", "message": "…", "stats": { }, "warnings": ["…"], "errors": ["…"] } ] }
 ```
 Se păstrează ultimele 500 de rulări. Aici apar și avertismentele de preț (diferențe > 1% între surse).
+
+## Câmpul nou `risk_tags` în `news.json` (F7)
+
+Fiecare știre primește `"risk_tags": [{"category": "antitrust", "label": "Antitrust / reglementare",
+"severity": "high", "keyword": "second request"}]` – o etichetă pe categorie. Categoriile, cuvintele-cheie și
+severitățile (`low`, `medium`, `high`, `positive`) se editează în `config/settings.yaml` → `risk_tags`.
+
+## `deal_drafts.json` (F1)
+
+```json
+{ "schema_version": 1, "generated_at": "…", "extractor_version": 1,
+  "processed": { "0001213900-26-128438": { "status": "ok", "at": "…" } },
+  "drafts": [ {
+    "accession": "0001213900-26-128438", "form": "DEFM14A", "filed_date": "2026-12-10",
+    "url_index": "https://www.sec.gov/…-index.htm", "origin": "candidate | tracked_deal",
+    "deal_id": "PRTH-2026-09", "is_amendment": false, "truncated": false, "status": "de verificat",
+    "offer_price_cash":   { "value": 8.05, "snippet": "…$8.05 in cash for each share…", "confidence": "mare",
+                            "verify": true, "url": "…", "note": null },
+    "consideration_type": { "value": "cash | stock | mixed | unknown", … },
+    "target_name": {…}, "target_ticker": {…}, "acquirer_name": {…}, "financing": {…},
+    "announced_date": {…}, "closing_period": { "value": "first half of 2027", … },
+    "proposed_close_date": { "value": "2027-06-30", … },
+    "milestones": [ { "type": "shareholder_meeting", "date": "2027-01-13", "label": "…", "snippet": "…",
+                      "confidence": "mare", "verify": true, "url": "…" } ],
+    "flags": ["range", "up_to", "cvr", "election", "multiple_classes", "foreign_currency"],
+    "verify_list": ["Verifică toate valorile…", "…"],
+    "proposal_block": { …exact schema din deals_manual.json, status "pending"… } ,
+    "excluded_reason": null,
+    "comparison": { "status": "ok | mismatch", "differences": ["price"],
+                    "price": { "manual": 8.05, "extracted": 8.05, "match": true },
+                    "close_date": { "manual": "2027-06-30", "extracted": "2027-06-30", "match": true } }
+} ] }
+```
+Fiecare câmp extras are valoare, fragmentul exact din document (≤ 200 de caractere), link, încredere
+(`mare`/`mediu`/`mic`) și `verify: true`. Valorile nesigure rămân `null`. `proposal_block` există doar pentru
+contraprestație 100% cash. `comparison` apare doar pentru draft-urile legate de o tranzacție urmărită.
+
+## `deal_filings_state.json` (F2)
+
+```json
+{ "schema_version": 1, "generated_at": "…",
+  "deals": { "PRTH-2026-09": {
+     "ticker": "PRTH", "cik": 1653558, "cik_source": "company_tickers.json", "baseline_at": "…", "checked_at": "…",
+     "filings": [ { "accession": "…", "form": "DEFM14A/A", "filed_date": "…", "items": [], "url_index": "…",
+                    "is_new": true, "is_amendment": true, "completion": false, "extract": true, "first_seen_at": "…" } ],
+     "latest_new": { …ultimul filing nou din ultimele 7 zile sau null… },
+     "completion": { "accession": "…", "form": "15-12B", "filed_date": "…", "url_index": "…" } | null,
+     "seen": ["…"] } },
+  "extract_queue": [ { "accession": "…", "form": "…", "url_txt": "…", "deal_id": "…" } ] }
+```
+La prima verificare a unei tranzacții, filing-urile existente sunt doar memorate (fără „nou” și fără alerte).
+
+## `downside_auto.json` (F4)
+
+```json
+{ "schema_version": 1, "generated_at": "…", "deals": { "PRTH-2026-09": {
+   "ticker": "PRTH", "status": "ok | missing", "close": 5.83, "trading_day": "2026-09-18",
+   "source": "alpaca-sip | alpaca-iex", "used": "unaffected_date | announced_date",
+   "label": "estimat automat din închiderea din 2026-09-18", "manual_downside": 5.83, "warning": null,
+   "candidates": [ { "reference": "announced_date", "reference_date": "2026-09-21", "trading_day": "2026-09-18",
+                     "close": 5.83, "source": "alpaca-sip", "checked_on": "…" } ] } } }
+```
+Valoarea manuală `downside_price` are prioritate în calcule. Lipsa datelor → `close: null` + avertisment.
+
+## `milestones.json` (F3)
+
+```json
+{ "schema_version": 1, "generated_at": "…", "items": [
+  { "deal_id": "PRTH-2026-09", "ticker": "PRTH", "type": "shareholder_meeting", "label": "Adunarea acționarilor",
+    "date": "2027-01-13", "source": "filing | manual", "confidence": "mare | mediu | mic | manual",
+    "verify": true, "snippet": "…", "url": "…", "accession": "…", "form": "DEFM14A", "filed_date": "…" } ] }
+```
+
+## `deal_news.json` (F6, F7)
+
+```json
+{ "schema_version": 1, "generated_at": "…", "finnhub_last": { "PRTH": "…" },
+  "deals": { "PRTH-2026-09": { "ticker": "PRTH", "target_name": "…", "aliases": ["priority technology"],
+    "items": [ { "id": "…", "title": "…", "source": "…", "published": "…", "url": "…",
+                 "summary": "max. 300 de caractere", "match_score": 5, "match_reasons": ["ticker de bursă"],
+                 "risk_tags": [ … ] } ],
+    "risk_summary": { "highest": "high | medium | low | null",
+                      "categories": { "antitrust": { "label": "…", "severity": "high", "count": 1,
+                                                     "last_published": "…", "last_title": "…", "last_url": "…" } } } } } }
+```
+Se păstrează doar titlu, sursă, dată, link și rezumatul scurt din feed (fără texte integrale), 60 de zile.
+
+## Tipuri noi de alerte în `alerts.json`
+
+`new_filing` (filing nou; amendamentele au severitate `warning`), `deal_mismatch` (prețul/data extrase diferă
+de `deals_manual.json`, severitate `error`), `completion_filing`, `overdue` (acum `error` când lipsește un filing
+de finalizare), `risk_high` (etichetă nouă de risc mare în știri, o dată pe tranzacție și categorie).
 
 ## `edgar_state.json` (intern)
 

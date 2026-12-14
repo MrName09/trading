@@ -129,8 +129,50 @@
     return Math.round((t - today) / 86400000);
   }
 
+  /* F5: probabilitatea minimă (break-even). Nu aruncă erori: întoarce status "na" cu motiv. */
+  function optNum(v) {
+    if (v === null || v === undefined || v === "" || typeof v === "boolean") return null;
+    var n = typeof v === "number" ? v : Number(String(v).trim().replace(",", "."));
+    return isFinite(n) ? n : null;
+  }
+  var NA_REASONS = {
+    missing_data: "Lipsesc date (preț curent, ofertă sau downside).",
+    invalid_data: "Date invalide (prețuri ≤ 0 sau negative).",
+    no_gain: "Câștigul este ≤ 0: prețul curent este peste sau egal cu oferta (+ dividende).",
+    no_loss: "Downside-ul este ≥ prețul curent: nu există pierdere în scenariul de eșec."
+  };
+  function breakEven(a) {
+    a = a || {};
+    var P = optNum(a.current_price), O = optNum(a.offer_price), D = optNum(a.downside_price);
+    var Dv = optNum(a.expected_dividends); if (Dv === null) Dv = 0;
+    var tax = optNum(a.tax_pct); if (tax === null) tax = 16;
+    var q = optNum(a.my_probability);
+    var out = { status: "na", reason: null, gain: null, loss: null, gain_net: null, loss_net: null,
+      p_min_gross: null, p_min_net: null, expected_profit_gross: null, expected_profit_net: null };
+    if (P === null || O === null || D === null) { out.reason = "missing_data"; return out; }
+    if (P <= 0 || O <= 0 || D <= 0 || Dv < 0 || !(tax >= 0 && tax < 100) || (q !== null && !(q >= 0 && q <= 1))) {
+      out.reason = "invalid_data"; return out;
+    }
+    var gain = O + Dv - P, loss = P - D;
+    out.gain = gain; out.loss = loss;
+    if (gain <= 0) { out.reason = "no_gain"; return out; }
+    if (loss <= 0) { out.reason = "no_loss"; return out; }
+    var rate = tax / 100;
+    var gainNet = gain * (1 - rate);
+    var lossNet = a.tax_on_loss ? loss * (1 - rate) : loss;
+    out.status = "ok"; out.gain_net = gainNet; out.loss_net = lossNet;
+    out.p_min_gross = loss / (loss + gain);
+    out.p_min_net = lossNet / (lossNet + gainNet);
+    if (q !== null) {
+      out.expected_profit_gross = q * gain - (1 - q) * loss;
+      out.expected_profit_net = q * gainNet - (1 - q) * lossNet;
+    }
+    return out;
+  }
+
   var api = { calculate: calculate, validate: validate, CalcError: CalcError,
-    annualizeSimple: annualizeSimple, annualizeCompound: annualizeCompound, daysUntil: daysUntil };
+    annualizeSimple: annualizeSimple, annualizeCompound: annualizeCompound, daysUntil: daysUntil,
+    breakEven: breakEven, NA_REASONS: NA_REASONS };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.MergerCalc = api;
 })(this);

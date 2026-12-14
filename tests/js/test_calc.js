@@ -36,6 +36,15 @@ for (const c of data.cases) {
   }
 }
 
+// F5: probabilitatea minimă (break-even)
+for (const c of data.breakeven_cases || []) {
+  const r = calc.breakEven(c.input);
+  for (const [k, v] of Object.entries(c.expected)) {
+    const ok = (typeof v === "string" || v === null) ? r[k] === v : close(r[k], v);
+    if (!ok) { console.log(`EȘEC ${c.id} ${k}: ${r[k]} != ${v}`); failed++; }
+  }
+}
+
 // daysUntil
 if (calc.daysUntil("2026-01-31", "2026-01-01T15:00:00Z") !== 30) { console.log("EȘEC daysUntil"); failed++; }
 
@@ -43,4 +52,4 @@ if (failed) {
   console.log(`${failed} verificări au eșuat`);
   process.exit(1);
 }
-console.log(`TOATE CAZURILE AU TRECUT (${data.cases.length} cazuri)`);
+console.log(`TOATE CAZURILE AU TRECUT (${data.cases.length} cazuri + ${(data.breakeven_cases || []).length} break-even)`);

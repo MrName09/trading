@@ -1,4 +1,99 @@
-# Raport – etapa 1 (fundația)
+# Raport
+
+## Etapa 2 – funcțiile F1–F7 (14 decembrie 2026)
+
+Mediul de lucru: folder temporar, mediu virtual Python 3.12.13, Node.js 22. **Codul nu a avut acces la
+sec.gov, data.sec.gov, Alpaca, Finnhub sau RSS** (blocate de proxy-ul mediului). Pentru a construi un caz de test
+realist PRTH am citit, separat de cod, câteva fraze scurte din DEFM14A-ul real PRTH printr-un instrument de
+citire web; codul proiectului nu a descărcat nimic real.
+
+### Ce este gata
+
+| Funcție | Stare |
+|---|---|
+| F5 Probabilitatea minimă (Python + JS, coloană în Oportunități, câmpuri în Calculator) | gata, testat |
+| F4 Downside automat (Alpaca bars, `unaffected_date`, prioritate pentru valoarea manuală) | gata, testat simulat |
+| F1 Draft-uri de ofertă (reguli, încredere, fragmente, bloc de copiat doar pentru cash) | gata, testat pe texte de test |
+| F3 Calendar de repere (extragere + repere manuale + pagină nouă + alertă termen depășit) | gata, testat simulat |
+| F2 Filing-uri noi și amendamente (CIK, submissions SEC, re-extragere, alertă preț/dată diferită) | gata, testat simulat |
+| F6 Știri pe tranzacție (scor de potrivire, Finnhub company-news opțional, pagină de detaliu) | gata, testat simulat |
+| F7 Etichete de risc (reguli editabile, insigne, filtru, alertă la risc mare nou) | gata, testat |
+| Testul dezactivat `_test_initial_data_files_exist_and_are_empty` | înlocuit cu `test_data_files_schema` |
+
+### Ce a fost testat REAL (rulat efectiv)
+
+- **163 de teste pytest trec** pe Python 3.12.13 cu versiunile fixate (erau 92 active). Testele noi: 22 de reguli
+  de extragere, 5 cap-coadă F1/F2/F3, 5 pentru F4, 20 pentru F6/F7 (inclusiv 6 fals-pozitive), 15+2 pentru F5.
+  Testele rulează pe datele reale din `data/` ale proiectului (copia primită), deci și testul de schemă nou.
+- **Paritate Python/JS**: 30 de cazuri vechi + 15 cazuri noi de probabilitate minimă, în `tests/cases.json`,
+  trec în ambele implementări (exemplul cerut: 8,05 / 7,93 / 5,83 → pierdere 2,10, câștig 0,12, 94,6%).
+- **ruff**: fără erori. **actionlint** și `scripts/validate_workflows.py`: OK; acțiunile rămân fixate pe aceleași SHA.
+- **Site-ul** a fost deschis în Chrome headless, în ambele teme și pe mobil, pe toate paginile, în trei variante:
+  (1) cu datele reale ale proiectului, înainte de crearea fișierelor noi; (2) cu datele reale plus fișierele noi
+  produse de o rulare simulată; (3) în modul DEMO. **Zero erori JavaScript.**
+- **Rularea simulată pe o copie a datelor reale** (PRTH, 19 candidați, 132 de știri), cu răspunsuri SEC/Alpaca/Finnhub
+  false: `deal_filings` ok (1 tranzacție, 1 document pus în coadă), `drafts` ok (6 draft-uri, PRTH coincide cu
+  `deals_manual.json`), `downside` ok (PRTH 5,83 $ din 2026-09-18), `deal_news` ok, `calendar` ok (4 repere),
+  `alerts` ok.
+
+### Ce a fost testat DOAR SIMULAT – de verificat la prima rulare reală
+
+| Ce | Risc | Cum verifici |
+|---|---|---|
+| Formatul `data.sec.gov/submissions` (coloanele `accessionNumber`, `form`, `filingDate`, `items`) | mic | Starea sistemului → „Filing-uri tranzacții (F2)” ok; pagina PRTH → secțiunea Filing-uri are rânduri |
+| Dacă submissions include și filing-urile depuse de cumpărător despre țintă (SC TO-T) | mediu | ca rezervă, F2 folosește și candidații EDGAR cu același CIK |
+| Barele zilnice Alpaca cu `feed=sip` pe planul gratuit (și rezerva IEX) | mic–mediu | pagina PRTH → Downside: „alpaca-sip”, 5,83 $ din 2026-09-18 |
+| Finnhub `/company-news` (gratuit, cheie în antet) | mic | Starea sistemului → „Știri pe tranzacție (F6)” fără avertismente |
+| **Extragerea pe documentul real PRTH** (4,2 MB; se citesc primii 1,5 MB) | **mediu** | Candidați noi → PRTH: preț 8,05 (mare), închidere 2027-06-30, adunare 2027-01-13, outside date 2027-12-18 |
+| Fraza „first half of 2027” în DEFM14A: **nu am găsit-o** în primele ~300.000 de caractere citite; în fixture este sintetică (marcată `[S]`), luată din descrierea ta | **mare** | dacă data propusă lipsește pentru PRTH, fraza e în altă parte sau doar în comunicatul din septembrie |
+| Data anunțului PRTH 2026-09-21: în fixture vine dintr-o frază sintetică despre comunicat; documentul real sigur conține doar „On September 18, 2026, the Company entered into the Merger Agreement” | mediu | dacă draft-ul arată 2026-09-18 cu încredere „mediu”, e data semnării (notat ca atare) |
+| Cumpărătorul PRTH: fraza „investor group led by Thomas Priore” este sintetică; sigur reale sunt „Searchlight Capital IV, L.P.” (sursă de finanțare) și „Parent is a Delaware corporation…” | mediu | draft-ul poate arăta alt nume de cumpărător → de verificat |
+| Formulări reale neobișnuite (alte feluri de a scrie prețul sau perioada) | mediu | lista „De verificat” și nivelul de încredere |
+
+### Presupuneri făcute
+- `unaffected_date` = ultima zi neafectată, inclusiv acea zi; altfel ultima zi STRICT dinaintea anunțului.
+- Impozitul din F5 se aplică doar câștigului (pierderea nu e deductibilă) – configurabil.
+- Blocul propus are `status: "pending"` și `downside_price: null` (downside-ul vine din F4).
+- Prima verificare F2 a unei tranzacții doar memorează filing-urile existente (fără alerte „nou”).
+- Detalii complete în `DECIZII.md` (punctele 45–64).
+
+### Timp suplimentar pe rulare (cerință: max. ~20 s)
+- Rulare obișnuită: `deal_filings` 1 cerere pe tranzacție (~0,3–0,6 s); `downside` 0 cereri (rezultat memorat);
+  `deal_news` o cerere Finnhub la 6 ore pe tranzacție; `drafts` 0 documente; `calendar` local.
+  **Estimat: +1–3 s.**
+- Cel mai rău caz (sosesc mulți candidați noi): max. 6 documente × max. 1,5 MB ≈ 10–20 s, o singură dată pe document.
+- Prima rulare după actualizare: draft-urile pentru candidații existenți cu scor ≥ 6 (în datele tale: 6) se
+  procesează într-o singură rulare.
+- Repository-ul este public, deci minutele GitHub Actions nu sunt facturate; estimarea de ~850–900 de minute pe lună
+  (pentru varianta privată) crește cu cel mult ~5%.
+- `job_runs.json` primește acum 9 rulări la fiecare execuție în loc de 4, deci istoricul de 500 de rulări acoperă
+  ~2–3 zile în loc de ~5.
+
+### Limitări cunoscute
+- Extragerea se bazează pe reguli: formulările neobișnuite pot fi ratate sau interpretate greșit. De aceea
+  valorile nesigure rămân goale și totul e marcat „de verificat”.
+- Documentele foarte mari sunt citite doar parțial (1,5 MB); informațiile de la final pot lipsi (`truncated: true`).
+- Tranzacțiile mixte/pe acțiuni sunt doar marcate, nu calculate. CVR-urile nu sunt incluse în preț.
+- Potrivirea știrilor poate da fals pozitive pentru nume foarte comune; folosește `aliases` sau crește `min_score`.
+- Etichetele de risc sunt pe cuvinte-cheie: o știre poate fi marcată din cauza unui context neprevăzut.
+- **Observat în datele reale:** indexul zilnic EDGAR a lipsit în 6 din 7 zile la prima rulare (doar 2026-12-04 a
+  fost citit); feed-ul „current” a compensat. Am adăugat codul HTTP în statistici (`index_status` în
+  `job_runs.json`) ca să se vadă cauza la următoarea rulare.
+
+### Lista de verificat la prima rulare reală
+1. Actions → „Ingestie date” → Run workflow (`steps` = `all`) → bifă verde; în log, la „Rezumat”, apar 9 joburi.
+2. În `data/` apar fișierele noi: `deal_drafts.json`, `deal_filings_state.json`, `downside_auto.json`,
+   `milestones.json`, `deal_news.json`.
+3. Starea sistemului: cardurile noi (F1, F2, F4, F6, F3) sunt ok/avertisment, nu eroare.
+4. Candidați noi → PRTH (DEFM14A 2026-12-10): draft cu 8,05 $ și încredere „mare”.
+5. Oportunități → PRTH: „Prob. minimă” ≈ 94–95% (depinde de preț); clic pe PRTH → pagina de detaliu.
+6. Pagina PRTH → Downside automat 5,83 $ din 2026-09-18 (sau 4,87 $ din 2025-11-07 dacă adaugi `unaffected_date`).
+7. Calendar → PRTH: adunarea 13.01.2027 și outside date 18.12.2027 (de verificat în document).
+8. În `job_runs.json`, la jobul edgar, `index_status` arată codul HTTP pentru zilele lipsă.
+
+---
+
+## Etapa 1 – fundația (13 decembrie 2026)
 
 Data: 13 decembrie 2026. Mediul de construcție: Linux, Python 3.12.13 și 3.13, Node.js 22,
 **fără acces la internet către sec.gov, stooq.com, finnhub.io, alpaca.markets și site-urile RSS**

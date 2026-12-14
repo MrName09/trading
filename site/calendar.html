@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendar · Merger Arb</title>
+<meta name="description" content="Urmărirea arbitrajului de fuziuni pe piața americană – Calendar">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("ma-theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="js/config.js" defer></script>
+<script src="js/common.js" defer></script>
+<script src="js/calc.js" defer></script>
+<script src="js/calendar.js" defer></script>
+</head>
+<body>
+<main id="main">
+<h1>Calendar de repere</h1>
+<p class="lead">Datele importante ale tranzacțiilor urmărite: adunarea acționarilor, expirarea perioadei HSR sau „second request”,
+data limită din contract (outside date), expirarea ofertei publice și închiderea estimată. Reperele extrase automat au sursă,
+fragment și nivel de încredere și trebuie verificate; cele manuale vin din <code>deals_manual.json</code> (câmpul <code>milestones</code>).</p>
+<div class="filters">
+  <label>Tranzacție<select id="f-deal"><option value="">toate</option></select></label>
+  <label>Afișează<select id="f-when"><option value="upcoming">viitoare + fără dată</option><option value="">toate</option>
+    <option value="30">doar următoarele 30 de zile</option><option value="past">doar trecute</option></select></label>
+</div>
+<div class="table-wrap"><table id="cal-table"><thead><tr><th>Data</th><th>Când</th><th>Tranzacție</th><th>Reper</th><th>Sursă</th><th>Încredere</th><th>Dovadă</th></tr></thead>
+<tbody><tr><td colspan="7" class="muted">Se încarcă…</td></tr></tbody></table></div>
+</main>
+</body>
+</html>

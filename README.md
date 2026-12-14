@@ -24,16 +24,29 @@ Pentru pașii de instalare, în ordine, vezi **[PASI_PENTRU_MINE.md](PASI_PENTRU
 | Știri | RSS (Business Wire, PR Newswire, GlobeNewswire) + Finnhub opțional; dedup, etichetare M&A, 30 de zile | `src/ingest/news.py` |
 | Alerte | candidați noi, spread negativ/schimbări mari, termene, prețuri lipsă/vechi/divergente, erori repetate | `src/common/alerts.py` |
 | Notificări | secțiunea Alerte din site, GitHub Issues (e-mail automat de la GitHub), opțional ntfy.sh | `src/common/notify.py` |
-| Site | Oportunități, Calculator, Candidați noi, Știri, Alerte, Starea sistemului; temă deschisă/închisă; date DEMO | `site/` |
+| Site | Oportunități, Calculator, Calendar, Candidați noi, Știri, Alerte, Starea sistemului, pagina de detaliu a tranzacției; temă deschisă/închisă; date DEMO | `site/` |
 
-**Nu face încă:** extragerea automată a prețului ofertei, analiza cu AI, scoring. Ofertele se
-introduc manual în `data/deals_manual.json` (copiere rapidă din pagina „Candidați noi”).
+### Funcțiile adăugate în etapa 2 (F1–F7)
+
+| Funcție | Ce face | Unde |
+|---|---|---|
+| **F1** Draft-uri de ofertă | pentru candidații peste prag (8-K + Exhibit 99.1, DEFM14A, PREM14A, SC TO-T, SC 14D9) extrage prețul cash pe acțiune, tipul contraprestației, ținta, cumpărătorul, data anunțului, perioada de închidere și o dată propusă prudentă; fiecare valoare cu fragmentul din document, link și încredere; buton „Copiază pentru deals_manual.json” doar pentru tranzacții 100% cash | `src/ingest/extract.py`, `src/ingest/drafts.py`, `data/deal_drafts.json` |
+| **F2** Filing-uri noi și amendamente | pentru fiecare tranzacție activă: CIK din ticker, lista oficială de filing-uri SEC, „filing nou” în Oportunități, amendamentele marcate, re-extragere F1 și alertă de prioritate mare dacă prețul/data diferă de `deals_manual.json` (fișier care NU este modificat niciodată) | `src/ingest/deal_filings.py`, `data/deal_filings_state.json` |
+| **F3** Calendar de repere | adunarea acționarilor, HSR / „second request”, outside date, expirarea ofertei publice, închiderea estimată; repere manuale opționale (`milestones`); alertă dacă data de închidere a trecut fără filing de finalizare | `src/ingest/milestones.py`, `site/calendar.html`, `data/milestones.json` |
+| **F4** Downside automat | închiderea din ultima zi neafectată (`unaffected_date`, opțional) sau dinaintea anunțului, din barele zilnice Alpaca; valoarea manuală are prioritate | `src/ingest/downside.py`, `data/downside_auto.json` |
+| **F5** Probabilitatea minimă | pierdere / (pierdere + câștig), brut și după impozit; „n/a” cu explicație în cazuri-limită; coloană în Oportunități și în Calculator, cu „probabilitatea mea de succes” | `src/finance/calculator.py`, `site/js/calc.js` |
+| **F6** Știri pe tranzacție | potrivire după ticker, nume normalizat, aliasuri și cumpărător, cu scor; opțional Finnhub `/company-news`; pagina `tranzactie.html#TICKER` | `src/ingest/deal_news.py`, `data/deal_news.json` |
+| **F7** Etichete de risc | reguli de cuvinte-cheie editabile (investigații, antitrust, vot, finanțare, reziliere, ofertă concurentă, semnale pozitive); insigne în Oportunități și pe pagina de detaliu, filtru în Știri, alertă doar la o etichetă nouă de risc mare | `src/common/risk.py`, `config/settings.yaml` → `risk_tags` |
+
+Toate extragerile sunt **reguli** (expresii regulate, parsare HTML, cuvinte-cheie), fără AI. Nimic extras automat
+nu intră singur în lista de tranzacții și nu modifică `data/deals_manual.json`.
 
 ## Arhitectură
 
 ```
 GitHub Actions (cron, zile lucrătoare, ~la 30 min)
-  ingest.yml ──► EDGAR ──► prețuri ──► știri ──► alerte ──► git commit data/ [skip ci]
+  ingest.yml ──► EDGAR ──► deal_filings (F2) ──► drafts (F1+F3) ──► prețuri ──► downside (F4)
+             ──► știri (+F7) ──► deal_news (F6) ──► calendar (F3) ──► alerte ──► git commit data/ [skip ci]
                                                    │
                                                    ├─► GitHub Issue (candidați noi / erori repetate) ─► e-mail
                                                    └─► ntfy.sh (opțional)
@@ -104,6 +117,7 @@ cp .env.example .env    # completează valorile; încarcă-le în shell (ex. `se
 python scripts/init_data.py
 python -m scripts.run_pipeline --steps edgar --backfill-days 7
 python -m scripts.run_pipeline --steps prices --test-tickers
+python -m scripts.run_pipeline --steps deals            # doar pașii legați de tranzacțiile urmărite
 python -m http.server 8000          # apoi deschide http://localhost:8000/site/
 pytest && ruff check . && node tests/js/test_calc.js
 ```
@@ -129,5 +143,8 @@ Forțezi modul demo cu `?demo=1` și datele reale cu `?demo=0`.
 | Push respins în workflow | Settings → Actions → General → Workflow permissions → „Read and write” |
 | Site gol / DEMO | jobul de ingestie nu a rulat încă sau Pages nu e configurat |
 | Nu primesc e-mail pentru Issue-uri | verifică Settings → Notifications și „Watch” pe repository |
+| „Prob. minimă” arată n/a | lipsește downside-ul (manual sau automat) sau prețul curent e peste ofertă – vezi tooltipul |
+| Downside automat lipsă | lipsesc cheile Alpaca sau `announced_date`/`unaffected_date` – vezi pagina tranzacției |
+| Niciun draft pentru un candidat | scorul e sub `extraction.min_candidate_score` sau formularul nu e în `extraction.forms` |
 
 Mai multe: `RAPORT.md` (ce e testat și ce nu), `DECIZII.md` (alegerile făcute), `INTREBARI.md`.

@@ -123,7 +123,7 @@ Workflow-ul „Publicare GitHub Pages” se sare singur în repository-urile pri
 ## 8. Prima rulare manuală și verificarea
 
 1. **Actions → Ingestie date → Run workflow**:
-   - `steps`: lasă `edgar,prices,news,alerts`
+   - `steps`: lasă `all`
    - `backfill_days`: `7` (prima dată; durează ~5–10 minute)
    - `test_tickers`: bifează (descarcă prețuri pentru AAPL, MSFT, JNJ, KO, PEP, XOM, PFE, DIS, INTC, CSCO)
 2. Așteaptă bifa verde. Deschide rularea și citește „Rezumat” la final:
@@ -138,9 +138,11 @@ De acum, ingestia rulează singură la fiecare 30 de minute, luni–vineri, în 
 
 ## 9. Cum adaugi o tranzacție în `deals_manual.json`
 
-1. În site, pagina **Candidați noi**, găsește filing-ul și verifică documentul în EDGAR
-   (prețul pe acțiune, cumpărătorul, data estimată de închidere).
-2. Apasă **Copiază pentru deals_manual.json**.
+1. În site, pagina **Candidați noi**, găsește filing-ul. Pentru candidații cu scor mare apare un
+   **draft automat**: prețul, tipul contraprestației, cumpărătorul și datele, fiecare cu fragmentul din
+   document și nivelul de încredere. Citește lista **„De verificat”** și deschide documentul în EDGAR.
+2. Apasă **Copiază pentru deals_manual.json** (apare doar la tranzacțiile 100% cash). Fără draft, butonul
+   „Copiază șablon gol” copiază un bloc de completat.
 3. În GitHub, deschide `data/deals_manual.json` → iconița creion (**Edit this file**).
 4. Lipește intrarea în lista `"deals"`. Între două intrări pune virgulă. Exemplu cu o intrare:
    ```json
@@ -164,7 +166,8 @@ De acum, ingestia rulează singură la fiecare 30 de minute, luni–vineri, în 
      ]
    }
    ```
-5. Înlocuiește tot ce e marcat `COMPLETEAZĂ`, `0` sau `AAAA-LL-ZZ`. Prețul se scrie cu punct (`27.50`).
+5. Înlocuiește tot ce e `null`, `COMPLETEAZĂ`, `0` sau `AAAA-LL-ZZ` și verifică fiecare valoare. Prețul se scrie cu
+   punct (`27.50`). Draft-ul propune `"status": "pending"`; schimbă-l în `"active"` după ce ai verificat.
 6. **Commit changes**. În ~1–2 minute, workflow-ul de ingestie pornește automat (doar prețuri + alerte)
    și tranzacția apare în pagina **Oportunități** cu spread-ul calculat.
 7. Când tranzacția se încheie sau e anulată, schimbă `"status"` în `"closed"` sau `"terminated"`.
@@ -176,16 +179,33 @@ Schema completă: `data/README.md`.
 
 - **E-mail prin GitHub Issues**: implicit ești „Watching” pe propriul repository. Verifică la
   <https://github.com/settings/notifications> că e bifat „Email” pentru Watching/Participating.
-  Primești un Issue pe zi cu candidații noi și un Issue când un job eșuează de 3 ori la rând.
+  Primești un Issue pe zi cu candidații noi, un Issue pe zi „Tranzacții urmărite – de verificat” (amendamente,
+  preț/dată diferită, termen depășit, risc mare în știri) și un Issue când un job eșuează de 3 ori la rând.
   Închide Issue-urile după ce le-ai citit.
 - **ntfy (opțional)**: instalează aplicația ntfy (<https://ntfy.sh>), abonează-te la același nume
   pe care l-ai pus în secretul `NTFY_TOPIC`. Oricine știe numele poate citi notificările, de aceea
   alege unul greu de ghicit.
 
-## 11. Întreținere
+## 11. Câmpuri opționale noi în `deals_manual.json`
+
+Le adaugi doar dacă vrei; intrările vechi rămân valide fără ele.
+- `"unaffected_date": "2025-11-07"` – ultima zi de tranzacționare „neafectată” (ex. înainte de o propunere
+  inițială). Downside-ul automat folosește atunci închiderea din acea zi.
+- `"milestones": [{"date": "2027-01-10", "type": "regulatory", "label": "Aprobare licențe"}]` – repere proprii
+  în Calendar. Tipuri: `shareholder_meeting`, `hsr_expiry`, `second_request`, `outside_date`,
+  `tender_expiry`, `expected_close`, `regulatory`, `other`.
+- `"aliases": ["Priority Tech"]` – alte nume ale companiei, pentru potrivirea știrilor.
+
+Atenție la virgule: între câmpuri pune virgulă, după ultimul câmp nu. O intrare invalidă este ignorată și
+apare o alertă „intrare invalidă”.
+
+## 12. Întreținere
 
 - Nimic de făcut zilnic. O dată pe săptămână uită-te la **Starea sistemului**.
 - Dacă repository-ul e public și nu are activitate 60 de zile, GitHub poate dezactiva cron-urile;
   commit-urile automate ar trebui să mențină activitatea, dar dacă vezi un banner în tab-ul Actions,
   reactivează workflow-ul.
-- Pentru a schimba cuvintele-cheie sau pragurile: `config/settings.yaml`.
+- Pentru a schimba cuvintele-cheie sau pragurile: `config/settings.yaml` (inclusiv `extraction`,
+  `deal_filings`, `deal_news` și etichetele de risc `risk_tags`).
+- Pagina **Calendar** arată reperele; pagina unei tranzacții (clic pe ticker în Oportunități) arată
+  downside-ul automat, extragerile, filing-urile, reperele și știrile.

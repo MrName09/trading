@@ -16,7 +16,8 @@
 <main id="main">
 <h1>Candidați noi</h1>
 <p class="lead">Filing-uri EDGAR marcate automat de un filtru pe cuvinte-cheie (fără AI). <strong>Trebuie verificate manual</strong>; multe pot fi fals pozitive.
-Pentru a urmări o tranzacție, copiază intrarea și adaug-o în <code>data/deals_manual.json</code>, completând prețul ofertei și data estimată.</p>
+Pentru candidații cu scor mare, sistemul extrage automat un <strong>draft</strong> (preț, tip contraprestație, cumpărător, date) cu fragmentul din document ca dovadă și nivel de încredere.
+Doar tranzacțiile 100% cash primesc un bloc gata de copiat; verifică lista „De verificat” înainte să-l lipești în <code>data/deals_manual.json</code> (statusul propus este „pending”; schimbă-l în „active” după verificare).</p>
 <div class="filters" role="search">
   <label>Caută<input id="f-search" type="search" placeholder="companie, ticker, cuvânt"></label>
   <label>Formular<select id="f-form"><option value="">toate</option></select></label>

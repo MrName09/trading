@@ -18,7 +18,7 @@ from .jobs import JobRun, consecutive_failures, load_runs, setup_logging
 from .storage import iso, parse_iso, read_items, read_json, write_json
 
 log = logging.getLogger(__name__)
-JOBS = ("edgar", "prices", "news")
+JOBS = ("edgar", "prices", "news", "deal_filings", "drafts", "downside", "deal_news")
 
 
 def _alert(key: str, type_: str, severity: str, title: str, message: str, now: datetime,
@@ -59,6 +59,7 @@ def build_alerts(ddir: Path, settings: dict[str, Any], state: dict[str, Any],
     # 2. Tranzacții active: spread, termene, prețuri
     deals, errors = load_deals(ddir)
     prices = latest_prices(ddir)
+    filings_state = (read_json(ddir / "deal_filings_state.json", default={}) or {}).get("deals", {})
     spread_state = state.setdefault("spreads", {})
     for err in errors:
         out.append(_alert(f"deal_invalid:{err}", "deal_invalid", "warning", "Intrare invalidă în tranzacții",
@@ -81,10 +82,20 @@ def build_alerts(ddir: Path, settings: dict[str, Any], state: dict[str, Any],
             continue
         if "error" in m:
             if m.get("days", 1) <= 0:
-                out.append(_alert(f"overdue:{k}:{d.get('expected_close_date')}", "overdue", "warning",
-                                  f"{t}: data estimată de închidere a trecut",
-                                  f"Data estimată {d.get('expected_close_date')} a trecut; actualizează "
-                                  "statusul sau data în deals_manual.json.", now, ticker=t, notify=["ntfy"]))
+                done = (filings_state.get(k) or {}).get("completion")
+                if done:   # F3/F2: există un filing de finalizare/delistare
+                    out.append(_alert(f"completion:{k}:{done.get('accession')}", "completion_filing", "info",
+                                      f"{t}: filing de finalizare găsit ({done.get('form')})",
+                                      f"Data estimată {d.get('expected_close_date')} a trecut și există un filing "
+                                      "care indică finalizarea; schimbă statusul în deals_manual.json după "
+                                      "verificare.", now, ticker=t, link=done.get("url_index")))
+                else:
+                    out.append(_alert(f"overdue:{k}:{d.get('expected_close_date')}", "overdue", "error",
+                                      f"{t}: data estimată de închidere a trecut fără filing de finalizare",
+                                      f"Data estimată {d.get('expected_close_date')} a trecut și nu am găsit un "
+                                      "filing de finalizare (15-12B, 25-NSE, 8-K Item 2.01). Verifică stadiul și "
+                                      "actualizează data sau statusul în deals_manual.json.", now, ticker=t,
+                                      notify=["ntfy", "issue_deal"]))
             continue
         spread_pct = m["gross_spread"] * 100
         prev = spread_state.get(k)
@@ -110,6 +121,53 @@ def build_alerts(ddir: Path, settings: dict[str, Any], state: dict[str, Any],
                               f"{t}: surse de preț diferite ({cc.get('diff_pct')}%)",
                               f"{p.get('source')}={p.get('price')} vs {cc.get('source')}={cc.get('price')}",
                               now, ticker=t))
+
+    # 2b. F2: filing-uri noi și amendamente la tranzacțiile urmărite
+    tickers = {deal_key(d): d["target_ticker"] for d in deals}
+    for k, st in filings_state.items():
+        if k not in tickers:
+            continue
+        for f in st.get("filings", []):
+            seen_at = parse_iso(f.get("first_seen_at"))
+            if not f.get("is_new") or not seen_at or now - seen_at > timedelta(days=7):
+                continue
+            amend = bool(f.get("is_amendment"))
+            out.append(_alert(f"deal_filing:{k}:{f['accession']}", "new_filing", "warning" if amend else "info",
+                              f"{tickers[k]}: filing nou {f.get('form')}" + (" (AMENDAMENT)" if amend else ""),
+                              f"Depus {f.get('filed_date')}" + (f", Item {', '.join(f['items'])}" if f.get("items")
+                                                                else "") + ".",
+                              now, ticker=tickers[k], link=f.get("url_index"),
+                              notify=["ntfy", "issue_deal"] if amend or f.get("completion") else []))
+
+    # 2c. F1/F2: prețul sau data extrase diferă de deals_manual.json
+    for dr in read_items(ddir / "deal_drafts.json", "drafts"):
+        comp = dr.get("comparison") or {}
+        if comp.get("status") != "mismatch" or dr.get("deal_id") not in tickers:
+            continue
+        parts = []
+        if "price" in comp.get("differences", []):
+            parts.append(f"preț extras ${comp['price']['extracted']} vs ${comp['price']['manual']} în deals_manual")
+        if "close_date" in comp.get("differences", []):
+            parts.append(f"închidere extrasă {comp['close_date']['extracted']} "
+                         f"(„{comp['close_date'].get('period_text')}”) vs {comp['close_date']['manual']}")
+        out.append(_alert(f"deal_mismatch:{dr['deal_id']}:{dr['accession']}", "deal_mismatch", "error",
+                          f"{tickers[dr['deal_id']]}: preț/dată diferită, verifică",
+                          f"Din {dr.get('form')} {dr.get('filed_date')}: " + "; ".join(parts) +
+                          ". deals_manual.json NU a fost modificat.", now, ticker=tickers[dr["deal_id"]],
+                          link=dr.get("url_index"), notify=["ntfy", "issue_deal"]))
+
+    # 2d. F7: etichetă NOUĂ de risc mare pentru o tranzacție (deduplicată pe tranzacție + categorie)
+    deal_news = (read_json(ddir / "deal_news.json", default={}) or {}).get("deals", {})
+    for k, dn in deal_news.items():
+        if k not in tickers:
+            continue
+        for cat, c in ((dn.get("risk_summary") or {}).get("categories") or {}).items():
+            if c.get("severity") != "high":
+                continue
+            out.append(_alert(f"risk_high:{k}:{cat}", "risk_high", "warning",
+                              f"{tickers[k]}: risc „{c.get('label')}” în știri",
+                              f"{c.get('count')} știri; ultima: {c.get('last_title')}", now, ticker=tickers[k],
+                              link=c.get("last_url"), notify=["ntfy", "issue_deal"]))
 
     # 3. Știri M&A despre tickere urmărite
     watched = {d["target_ticker"] for d in deals if d.get("status") in ("active", "pending")}

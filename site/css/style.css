@@ -66,7 +66,7 @@ button.secondary { background: var(--surface-2); color: var(--text); border: 1px
 .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
 table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
 th, td { padding: .5rem .65rem; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; white-space: nowrap; }
-td.wrap { white-space: normal; min-width: 12rem; max-width: 22rem; }
+td.wrap { white-space: normal; min-width: 10rem; max-width: 18rem; }
 #deals-table td:first-child, #deals-table th:first-child { position: sticky; left: 0; background: var(--surface); z-index: 1; }
 #deals-table th:first-child { background: var(--surface-2); z-index: 2; }
 th { background: var(--surface-2); font-size: .82rem; color: var(--muted); position: sticky; top: 0; }
@@ -118,3 +118,14 @@ footer.site { max-width: 1280px; margin: 2rem auto 1rem; padding: 0 1rem; color:
   .filters label { flex: 1 1 45%; }
 }
 @media (prefers-reduced-motion: no-preference) { nav.main a { transition: background .15s; } }
+
+/* Funcțiile F1–F7 */
+.field-table td { white-space: normal; }
+.field-table td.snip { font-size: .82rem; color: var(--muted); max-width: 34rem; }
+.cal-past { opacity: .6; }
+.cal-soon td:first-child { font-weight: 700; }
+.verify-list { margin: .3rem 0 .5rem 1.1rem; padding: 0; color: var(--warn); font-size: .88rem; }
+.section-nav { display: flex; flex-wrap: wrap; gap: .4rem; margin: .5rem 0; }
+.kv { display: grid; grid-template-columns: max-content 1fr; gap: .25rem .9rem; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; }

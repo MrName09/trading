@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "demo": true,
+  "generated_at": "2026-12-11T21:00:00Z",
+  "deals": {
+    "DMO2-DEMO": {
+      "ticker": "DMO2",
+      "cik": 2,
+      "checked_at": "2026-12-11T20:30:00Z",
+      "baseline_at": "2026-11-25T05:00:00Z",
+      "completion": null,
+      "latest_new": {
+        "accession": "0000000000-26-000020",
+        "form": "DEFM14A/A",
+        "filed_date": "2026-12-09",
+        "url_index": "https://www.sec.gov/",
+        "is_new": true,
+        "is_amendment": true
+      },
+      "filings": [
+        {
+          "accession": "0000000000-26-000020",
+          "form": "DEFM14A/A",
+          "filed_date": "2026-12-09",
+          "items": [],
+          "url_index": "https://www.sec.gov/",
+          "is_new": true,
+          "is_amendment": true,
+          "completion": false,
+          "first_seen_at": "2026-12-11T01:00:00Z"
+        },
+        {
+          "accession": "0000000000-26-000019",
+          "form": "DEFM14A",
+          "filed_date": "2026-11-02",
+          "items": [],
+          "url_index": "https://www.sec.gov/",
+          "is_new": false,
+          "is_amendment": false,
+          "completion": false,
+          "first_seen_at": "2026-11-25T05:00:00Z"
+        }
+      ]
+    }
+  }
+}

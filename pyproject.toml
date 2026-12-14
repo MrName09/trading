@@ -22,6 +22,7 @@ ignore = [
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["S105", "S106", "S108", "S311", "E501"]
 "scripts/make_demo_data.py" = ["E501"]   # date demo, mai lizibile pe o linie
+"src/ingest/extract.py" = ["E501"]       # expresii regulate, mai lizibile nesparte
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

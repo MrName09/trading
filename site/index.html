@@ -17,7 +17,7 @@
 <main id="main">
 <h1>Oportunități</h1>
 <p class="lead">Tranzacții cash urmărite: spread, randament anualizat și zile până la închiderea estimată.
-Ofertele se introduc manual în <code>data/deals_manual.json</code> (extragerea automată vine într-o etapă următoare).</p>
+Ofertele se introduc manual în <code>data/deals_manual.json</code>; draft-urile extrase automat sunt în „Candidați noi”. Apasă pe ticker pentru detalii.</p>
 <div class="filters" role="search">
   <label>Caută<input id="f-search" type="search" placeholder="ticker sau companie"></label>
   <label>Status<select id="f-status">
@@ -31,13 +31,13 @@ Ofertele se introduc manual în <code>data/deals_manual.json</code> (extragerea 
 <table id="deals-table">
   <thead><tr>
     <th data-key="ticker">Ticker</th>
-    <th data-key="name">Companie / cumpărător</th>
+    <th data-key="name" title="Sub nume: filing nou, diferențe față de deals_manual.json și etichete de risc din știri">Companie / cumpărător · semnale</th>
     <th class="num" data-key="offer">Preț ofertă</th>
     <th class="num" data-key="price">Preț curent</th>
     <th class="num" data-key="spread">Spread</th>
-    <th class="num" data-key="annual">Anualizat simplu</th>
-    <th class="num" data-key="compound">Anualizat compus</th>
+    <th class="num" data-key="annual" title="Anualizat simplu; dedesubt, anualizat compus">Anualizat</th>
     <th class="num" data-key="net">Net anualizat</th>
+    <th class="num" data-key="pmin" title="Probabilitatea minimă de reușită la care profitul așteptat este zero (brut și după impozit). Treci cu mouse-ul peste valori pentru detalii.">Prob. minimă</th>
     <th class="num" data-key="days">Zile</th>
     <th data-key="status">Status</th>
     <th>Filing</th>
@@ -47,6 +47,7 @@ Ofertele se introduc manual în <code>data/deals_manual.json</code> (extragerea 
 </table>
 </div>
 <p class="meta-line" id="deals-meta"></p>
+<p class="meta-line">„Prob. minimă” = probabilitatea de reușită de la care tranzacția devine profitabilă în medie (n/a dacă lipsește downside-ul sau câștigul e ≤ 0). Downside-ul manual are prioritate; altfel se folosește cel estimat automat („auto”).</p>
 <p class="meta-line">„Net anualizat” = după impozitul pe câștig de mai sus (fără comisioane, 100 de acțiuni). Pentru calcule detaliate folosește butonul „Calculează”.</p>
 </main>
 </body>

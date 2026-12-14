@@ -7,7 +7,9 @@ document.addEventListener("DOMContentLoaded", function () {
   var items = [];
   var TYPES = { candidate: "candidat nou", spread_negative: "spread negativ", spread_move: "schimbare de spread",
     closing_soon: "închidere apropiată", overdue: "termen depășit", no_price: "preț lipsă", stale_price: "preț vechi",
-    price_mismatch: "surse de preț diferite", news: "știre", job_errors: "erori repetate", deal_invalid: "intrare invalidă" };
+    price_mismatch: "surse de preț diferite", news: "știre", job_errors: "erori repetate", deal_invalid: "intrare invalidă",
+    new_filing: "filing nou", deal_mismatch: "preț/dată diferită", completion_filing: "filing de finalizare",
+    risk_high: "risc mare în știri" };
 
   function render() {
     var sev = document.getElementById("f-sev").value;

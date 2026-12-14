@@ -7,7 +7,8 @@ cd "$(dirname "$0")/.."
 rm -rf _site
 mkdir -p _site/data/prices
 cp -R site/. _site/
-for f in candidates.json deals.json deals_manual.json prices_latest.json news.json alerts.json job_runs.json; do
+for f in candidates.json deals.json deals_manual.json prices_latest.json news.json alerts.json job_runs.json \
+         deal_drafts.json deal_filings_state.json downside_auto.json milestones.json deal_news.json; do
   if [ -f "data/$f" ]; then cp "data/$f" "_site/data/$f"; fi
 done
 # Istoricul de prețuri (CSV) – util pentru grafice ulterioare

@@ -203,3 +203,69 @@ def calculate_dict(params: dict[str, Any]) -> dict[str, Any]:
                 "expected_dividends": 0.0, "commission_total": 0.0, "shares": 100.0, "tax_pct": 16.0}
     merged = {**defaults, **params}
     return calculate(CalcInput(**merged)).to_dict()
+
+
+# ---------------------------------------------------------------- F5: probabilitatea minimă (break-even)
+
+NA_REASONS = {
+    "missing_data": "Lipsesc date (preț curent, ofertă sau downside).",
+    "invalid_data": "Date invalide (prețuri ≤ 0 sau negative).",
+    "no_gain": "Câștigul este ≤ 0: prețul curent este peste sau egal cu oferta (+ dividende).",
+    "no_loss": "Downside-ul este ≥ prețul curent: nu există pierdere în scenariul de eșec.",
+}
+
+
+def _opt_num(value: Any) -> float | None:
+    if value is None or value == "" or isinstance(value, bool):
+        return None
+    if isinstance(value, str):
+        value = value.strip().replace(",", ".")
+    try:
+        number = float(value)
+    except (TypeError, ValueError):
+        return None
+    return number if math.isfinite(number) else None
+
+
+def breakeven(current_price: Any, offer_price: Any, downside_price: Any, expected_dividends: Any = 0,
+              tax_pct: Any = 16.0, tax_on_loss: bool = False, my_probability: Any = None) -> dict[str, Any]:
+    """Probabilitatea minimă de reușită la care tranzacția are așteptare zero.
+
+    câștig = O + Dv − P;  pierdere = P − D;  p_min = pierdere / (pierdere + câștig)
+    Varianta după impozit: câștigul se reduce cu impozitul (tax_pct). Implicit pierderea NU este
+    redusă de impozit (presupunere prudentă, configurabilă prin tax_on_loss).
+    Nu ridică excepții: pentru date lipsă sau cazuri-limită întoarce status „na” și motivul.
+    """
+    P, O, D = _opt_num(current_price), _opt_num(offer_price), _opt_num(downside_price)
+    Dv = _opt_num(expected_dividends) or 0.0
+    tax = _opt_num(tax_pct)
+    tax = 16.0 if tax is None else tax
+    q = _opt_num(my_probability)
+    out: dict[str, Any] = {"status": "na", "reason": None, "gain": None, "loss": None, "gain_net": None,
+                           "loss_net": None, "p_min_gross": None, "p_min_net": None,
+                           "expected_profit_gross": None, "expected_profit_net": None}
+    if P is None or O is None or D is None:
+        out["reason"] = "missing_data"
+        return out
+    if P <= 0 or O <= 0 or D <= 0 or Dv < 0 or not 0 <= tax < 100 or (q is not None and not 0 <= q <= 1):
+        out["reason"] = "invalid_data"
+        return out
+    gain, loss = O + Dv - P, P - D
+    out["gain"], out["loss"] = gain, loss
+    if gain <= 0:
+        out["reason"] = "no_gain"
+        return out
+    if loss <= 0:
+        out["reason"] = "no_loss"
+        return out
+    rate = tax / 100.0
+    gain_net = gain * (1 - rate)
+    loss_net = loss * (1 - rate) if tax_on_loss else loss
+    out.update({
+        "status": "ok", "gain_net": gain_net, "loss_net": loss_net,
+        "p_min_gross": loss / (loss + gain), "p_min_net": loss_net / (loss_net + gain_net),
+    })
+    if q is not None:
+        out["expected_profit_gross"] = q * gain - (1 - q) * loss
+        out["expected_profit_net"] = q * gain_net - (1 - q) * loss_net
+    return out

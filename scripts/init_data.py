@@ -23,6 +23,12 @@ FILES = {
     "alerts.json": lambda: {"schema_version": 1, "generated_at": iso(), "state": {}, "alerts": []},
     "job_runs.json": lambda: envelope("runs", []),
     "edgar_state.json": lambda: {"seen": {}, "indexes_done": [], "pending": {}},
+    # Fișiere noi (F1–F7); se creează automat la prima rulare după actualizare
+    "deal_drafts.json": lambda: envelope("drafts", [], processed={}),
+    "deal_filings_state.json": lambda: {"schema_version": 1, "generated_at": iso(), "deals": {}},
+    "downside_auto.json": lambda: {"schema_version": 1, "generated_at": iso(), "deals": {}},
+    "milestones.json": lambda: envelope("items", []),
+    "deal_news.json": lambda: {"schema_version": 1, "generated_at": iso(), "deals": {}, "finnhub_last": {}},
 }
 
 

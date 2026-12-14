@@ -46,6 +46,31 @@ DEFAULTS: dict[str, Any] = {
         "issue_min_candidate_score": 4,
     },
     "tax": {"default_capital_gains_tax_pct": 16},
+    "breakeven": {"tax_on_loss": False},
+    "extraction": {
+        "forms": ["8-K", "DEFM14A", "PREM14A", "SC TO-T", "SC 14D9"],
+        "min_candidate_score": 6,
+        "exhibit_prefixes": ["EX-99"],
+        "max_doc_bytes": 1_500_000,
+        "max_docs_per_run": 6,
+        "max_attempts": 3,
+        "retention_days": 120,
+        "compare_date_tolerance_days": 0,
+    },
+    "deal_filings": {
+        "forms": ["8-K", "8-K/A", "DEFM14A", "DEFM14A/A", "DEFA14A", "PREM14A", "PREM14A/A", "425",
+                  "SC TO-T", "SC TO-T/A", "SC 14D9", "SC 14D9/A", "SC 13E3", "SC 13E3/A"],
+        "completion_forms": ["15-12B", "15-12G", "15-15D", "25-NSE"],
+        "extract_forms": ["DEFM14A", "DEFM14A/A", "PREM14A", "SC TO-T", "SC TO-T/A", "SC 14D9", "SC 14D9/A"],
+        "eight_k_items": ["1.01", "1.02", "2.01", "3.01", "5.01", "7.01", "8.01"],
+        "new_badge_days": 7,
+        "keep_filings": 40,
+    },
+    "deal_news": {
+        "min_score": 3, "retention_days": 60, "max_items_per_deal": 100, "finnhub_company_news": True,
+        "finnhub_refresh_hours": 6, "finnhub_days_back": 14, "ignore_ticker_words": ["A", "IT", "ALL", "ARE", "NOW"],
+    },
+    "risk_tags": {},
 }
 
 # Valori care NU sunt acceptate ca User-Agent pentru SEC (implicite / exemple).

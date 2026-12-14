@@ -53,3 +53,27 @@ recomandată (marcată ✅). Răspunsurile tale schimbă doar setări sau direc�
    - a) Ignorate (acum) – mai puțin zgomot.
    - b) Incluse – utile pentru urmărirea schimbărilor de preț (ex. ofertă mărită).
    - ✅ Recomandare: **a** acum; **b** în etapa următoare, legat de tranzacțiile deja urmărite.
+
+## Etapa 2 (F1–F7)
+
+9. **Pragul pentru extragerea automată (F1)**
+   - a) Scor ≥ 6 (acum) – cele mai multe tranzacții reale, câteva fals pozitive.
+   - b) Scor ≥ 8 – mai puține descărcări, risc de a rata anunțuri formulate neobișnuit.
+   - ✅ Recomandare: **a** în primele două săptămâni, apoi ajustezi `extraction.min_candidate_score`.
+
+10. **Impozitul în probabilitatea minimă (F5)**
+    - a) Doar pe câștig, pierderea nu e deductibilă (acum).
+    - b) Și pierderea se reduce (dacă îți poți compensa pierderile fiscal).
+    - ✅ Recomandare: **a**; schimbă în **b** doar după ce verifici regulile cu un specialist.
+
+11. **Statusul propus în blocul copiat (F1)**
+    - a) `pending` (acum) – te obligă să confirmi manual trecerea în `active`.
+    - b) `active` – un pas mai puțin.
+    - ✅ Recomandare: **a**.
+
+12. **PRTH – ce zi neafectată folosești pentru downside (F4)?**
+    - a) Fără `unaffected_date`: închiderea din 18.09.2026 (5,83 $, ultima zi dinaintea anunțului) – coincide cu
+      valoarea manuală actuală.
+    - b) `"unaffected_date": "2025-11-07"`: închiderea dinaintea propunerii inițiale (4,87 $) – un downside mai
+      prudent, pentru că prețul a urcat după propunere.
+    - ✅ Recomandare: **b** pentru prudență; păstrează valoarea manuală dacă ai alt motiv.

@@ -635,5 +635,328 @@
       },
       "expected_error": "invalid_number"
     }
+  ],
+  "breakeven_cases": [
+    {
+      "id": "be-01",
+      "name": "PRTH: ofertă 8,05, preț 7,93, downside 5,83 → ≈94,6%",
+      "input": {
+        "current_price": 7.93,
+        "offer_price": 8.05,
+        "downside_price": 5.83
+      },
+      "expected": {
+        "status": "ok",
+        "reason": null,
+        "gain": 0.12,
+        "loss": 2.1,
+        "gain_net": 0.1008,
+        "loss_net": 2.1,
+        "p_min_gross": 0.9459459459459459,
+        "p_min_net": 0.9541984732824428,
+        "expected_profit_gross": null,
+        "expected_profit_net": null
+      }
+    },
+    {
+      "id": "be-02",
+      "name": "PRTH cu probabilitatea mea 97%",
+      "input": {
+        "current_price": 7.93,
+        "offer_price": 8.05,
+        "downside_price": 5.83,
+        "my_probability": 0.97
+      },
+      "expected": {
+        "status": "ok",
+        "reason": null,
+        "gain": 0.12,
+        "loss": 2.1,
+        "gain_net": 0.1008,
+        "loss_net": 2.1,
+        "p_min_gross": 0.9459459459459459,
+        "p_min_net": 0.9541984732824428,
+        "expected_profit_gross": 0.0534,
+        "expected_profit_net": 0.034776
+      }
+    },
+    {
+      "id": "be-03",
+      "name": "95 → 100, downside 70, impozit 16%",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "downside_price": 70,
+        "tax_pct": 16
+      },
+      "expected": {
+        "status": "ok",
+        "reason": null,
+        "gain": 5.0,
+        "loss": 25.0,
+        "gain_net": 4.2,
+        "loss_net": 25.0,
+        "p_min_gross": 0.8333333333333334,
+        "p_min_net": 0.8561643835616438,
+        "expected_profit_gross": null,
+        "expected_profit_net": null
+      }
+    },
+    {
+      "id": "be-04",
+      "name": "Fără impozit: brut = net",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "downside_price": 70,
+        "tax_pct": 0
+      },
+      "expected": {
+        "status": "ok",
+        "reason": null,
+        "gain": 5.0,
+        "loss": 25.0,
+        "gain_net": 5.0,
+        "loss_net": 25.0,
+        "p_min_gross": 0.8333333333333334,
+        "p_min_net": 0.8333333333333334,
+        "expected_profit_gross": null,
+        "expected_profit_net": null
+      }
+    },
+    {
+      "id": "be-05",
+      "name": "Impozitul se aplică și pierderii (opțiune)",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "downside_price": 70,
+        "tax_on_loss": true
+      },
+      "expected": {
+        "status": "ok",
+        "reason": null,
+        "gain": 5.0,
+        "loss": 25.0,
+        "gain_net": 4.2,
+        "loss_net": 21.0,
+        "p_min_gross": 0.8333333333333334,
+        "p_min_net": 0.8333333333333334,
+        "expected_profit_gross": null,
+        "expected_profit_net": null
+      }
+    },
+    {
+      "id": "be-06",
+      "name": "Cu dividende",
+      "input": {
+        "current_price": 48.5,
+        "offer_price": 50,
+        "downside_price": 40,
+        "expected_dividends": 0.5
+      },
+      "expected": {
+        "status": "ok",
+        "reason": null,
+        "gain": 2.0,
+        "loss": 8.5,
+        "gain_net": 1.68,
+        "loss_net": 8.5,
+        "p_min_gross": 0.8095238095238095,
+        "p_min_net": 0.8349705304518664,
+        "expected_profit_gross": null,
+        "expected_profit_net": null
+      }
+    },
+    {
+      "id": "be-07",
+      "name": "Câștig zero → n/a",
+      "input": {
+        "current_price": 100,
+        "offer_price": 100,
+        "downside_price": 80
+      },
+      "expected": {
+        "status": "na",
+        "gain": 0.0,
+        "loss": 20.0,
+        "gain_net": null,
+        "loss_net": null,
+        "p_min_gross": null,
+        "p_min_net": null,
+        "expected_profit_gross": null,
+        "expected_profit_net": null,
+        "reason": "no_gain"
+      }
+    },
+    {
+      "id": "be-08",
+      "name": "Spread negativ → n/a",
+      "input": {
+        "current_price": 31.4,
+        "offer_price": 31,
+        "downside_price": 22
+      },
+      "expected": {
+        "status": "na",
+        "gain": -0.4,
+        "loss": 9.4,
+        "gain_net": null,
+        "loss_net": null,
+        "p_min_gross": null,
+        "p_min_net": null,
+        "expected_profit_gross": null,
+        "expected_profit_net": null,
+        "reason": "no_gain"
+      }
+    },
+    {
+      "id": "be-09",
+      "name": "Downside peste preț → n/a",
+      "input": {
+        "current_price": 40,
+        "offer_price": 42,
+        "downside_price": 41
+      },
+      "expected": {
+        "status": "na",
+        "gain": 2.0,
+        "loss": -1.0,
+        "gain_net": null,
+        "loss_net": null,
+        "p_min_gross": null,
+        "p_min_net": null,
+        "expected_profit_gross": null,
+        "expected_profit_net": null,
+        "reason": "no_loss"
+      }
+    },
+    {
+      "id": "be-10",
+      "name": "Downside egal cu prețul → n/a",
+      "input": {
+        "current_price": 40,
+        "offer_price": 42,
+        "downside_price": 40
+      },
+      "expected": {
+        "status": "na",
+        "gain": 2.0,
+        "loss": 0.0,
+        "gain_net": null,
+        "loss_net": null,
+        "p_min_gross": null,
+        "p_min_net": null,
+        "expected_profit_gross": null,
+        "expected_profit_net": null,
+        "reason": "no_loss"
+      }
+    },
+    {
+      "id": "be-11",
+      "name": "Downside lipsă → n/a",
+      "input": {
+        "current_price": 40,
+        "offer_price": 42,
+        "downside_price": null
+      },
+      "expected": {
+        "status": "na",
+        "gain": null,
+        "loss": null,
+        "gain_net": null,
+        "loss_net": null,
+        "p_min_gross": null,
+        "p_min_net": null,
+        "expected_profit_gross": null,
+        "expected_profit_net": null,
+        "reason": "missing_data"
+      }
+    },
+    {
+      "id": "be-12",
+      "name": "Preț lipsă → n/a",
+      "input": {
+        "current_price": null,
+        "offer_price": 42,
+        "downside_price": 30
+      },
+      "expected": {
+        "status": "na",
+        "gain": null,
+        "loss": null,
+        "gain_net": null,
+        "loss_net": null,
+        "p_min_gross": null,
+        "p_min_net": null,
+        "expected_profit_gross": null,
+        "expected_profit_net": null,
+        "reason": "missing_data"
+      }
+    },
+    {
+      "id": "be-13",
+      "name": "Preț negativ → n/a",
+      "input": {
+        "current_price": -1,
+        "offer_price": 42,
+        "downside_price": 30
+      },
+      "expected": {
+        "status": "na",
+        "gain": null,
+        "loss": null,
+        "gain_net": null,
+        "loss_net": null,
+        "p_min_gross": null,
+        "p_min_net": null,
+        "expected_profit_gross": null,
+        "expected_profit_net": null,
+        "reason": "invalid_data"
+      }
+    },
+    {
+      "id": "be-14",
+      "name": "Probabilitate peste 1 → n/a",
+      "input": {
+        "current_price": 40,
+        "offer_price": 42,
+        "downside_price": 30,
+        "my_probability": 1.2
+      },
+      "expected": {
+        "status": "na",
+        "gain": null,
+        "loss": null,
+        "gain_net": null,
+        "loss_net": null,
+        "p_min_gross": null,
+        "p_min_net": null,
+        "expected_profit_gross": null,
+        "expected_profit_net": null,
+        "reason": "invalid_data"
+      }
+    },
+    {
+      "id": "be-15",
+      "name": "Text cu virgulă zecimală",
+      "input": {
+        "current_price": "7,93",
+        "offer_price": "8,05",
+        "downside_price": "5,83"
+      },
+      "expected": {
+        "status": "ok",
+        "reason": null,
+        "gain": 0.12,
+        "loss": 2.1,
+        "gain_net": 0.1008,
+        "loss_net": 2.1,
+        "p_min_gross": 0.9459459459459459,
+        "p_min_net": 0.9541984732824428,
+        "expected_profit_gross": null,
+        "expected_profit_net": null
+      }
+    }
   ]
 }

@@ -11,13 +11,13 @@ on:
     - cron: "52 21 * * 1-5"        # după închidere (filing-uri de seară, prețuri de închidere)
   push:
     branches: [main]
-    paths: ["data/deals_manual.json"]   # tranzacție nouă adăugată manual → preț imediat
+    paths: ["data/deals_manual.json"]   # tranzacție nouă adăugată manual → pașii „deals” imediat
   workflow_dispatch:
     inputs:
       steps:
-        description: "Pași (separați prin virgulă): edgar,prices,news,alerts"
+        description: "Pași (separați prin virgulă) sau alias: all, deals"
         required: false
-        default: "edgar,prices,news,alerts"
+        default: "all"
       backfill_days:
         description: "Zile lucrătoare de index EDGAR de (re)verificat (gol = implicit 3)"
         required: false
@@ -66,11 +66,11 @@ jobs:
           STOOQ_API_KEY: ${{ secrets.STOOQ_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          IN_STEPS: ${{ github.event_name == 'push' && 'prices,alerts' || inputs.steps }}
+          IN_STEPS: ${{ github.event_name == 'push' && 'deals' || inputs.steps }}
           IN_BACKFILL: ${{ inputs.backfill_days }}
           IN_TEST_TICKERS: ${{ inputs.test_tickers }}
         run: |
-          args=(--steps "${IN_STEPS:-edgar,prices,news,alerts}")
+          args=(--steps "${IN_STEPS:-all}")
           if [[ "${IN_BACKFILL}" =~ ^[0-9]+$ ]]; then args+=(--backfill-days "${IN_BACKFILL}"); fi
           if [[ "${IN_TEST_TICKERS}" == "true" ]]; then args+=(--test-tickers); fi
           python -m scripts.run_pipeline "${args[@]}"

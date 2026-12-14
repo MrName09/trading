@@ -25,7 +25,7 @@
   <label>Zile până la închidere *<input name="days" type="number" step="any" min="0"><span class="hint">Se calculează din dată, dacă e completată</span></label>
   <label>Preț dacă tranzacția eșuează (D)<input name="downside_price" type="number" step="any" min="0"><span class="hint">Opțional – pentru probabilitate și risc</span></label>
   <label>Valoare la închidere (U)<input name="up_value" type="number" step="any" min="0"><span class="hint">Opțional; implicit ofertă + dividende</span></label>
-  <label>Probabilitatea ta de reușită (%)<input name="probability_pct" type="number" step="any" min="0" max="100"><span class="hint">Opțional; implicit = probabilitatea implicită</span></label>
+  <label>Probabilitatea mea de succes (%)<input name="probability_pct" type="number" step="any" min="0" max="100"><span class="hint">Opțional; arată profitul așteptat. Implicit = probabilitatea implicită</span></label>
   <label>Număr acțiuni<input name="shares" type="number" step="any" min="0" value="100"></label>
   <label>Comision total dus-întors ($)<input name="commission_total" type="number" step="any" min="0" value="0"></label>
   <label>Impozit pe câștig (%)<input name="tax_pct" type="number" step="any" min="0" max="99"><span class="hint">Implicit 16%; modificabil</span></label>
@@ -48,6 +48,11 @@
   <p><strong>Câștig, pierdere și raport</strong>: câștig = U − P, pierdere = P − D, raport = câștig / pierdere. Un raport de 0,2 înseamnă că riști 5$ pentru a câștiga 1$.</p>
   <p><strong>Așteptarea (valoarea așteptată)</strong>: <span class="formula">p × câștig − (1 − p) × pierdere</span>.
   Dacă folosești chiar probabilitatea implicită, rezultatul este zero prin construcție; valoarea e utilă când introduci <em>propria</em> estimare de probabilitate.</p>
+  <p><strong>Probabilitatea minimă de succes (break-even)</strong> – de la ce probabilitate de reușită tranzacția devine profitabilă în medie:<br>
+  <span class="formula">p_min = pierdere / (pierdere + câștig)</span>, cu câștig = ofertă + dividende − P și pierdere = P − D.
+  Exemplu: ofertă 8,05, preț 7,93, downside 5,83 → pierdere 2,10, câștig 0,12, p_min ≈ 94,6%.
+  Varianta după impozit reduce câștigul cu impozitul; pierderea rămâne neschimbată (presupunere prudentă, configurabilă).
+  Dacă estimezi o probabilitate mai mare decât p_min, profitul așteptat este pozitiv. Dacă lipsește D, câștigul e ≤ 0 sau D ≥ P, se afișează „n/a”.</p>
   <p><strong>Net după comision și impozit</strong>: profit brut = (ofertă + dividende − P) × acțiuni; se scade comisionul; impozitul (implicit 16%) se aplică doar dacă rezultatul e pozitiv.
   Modelul este simplificat: nu ține cont de reținerea la sursă pe dividende, de cursul valutar sau de regulile fiscale exacte – verifică-le cu un specialist.</p>
 </div>

@@ -310,6 +310,7 @@ class EdgarIngestor:
             if key in done:
                 continue
             status, body, _ = self.client.get(daily_index_url(day))
+            self.stats.setdefault("index_status", {})[key] = status   # diagnostic: codul HTTP pe zi
             if status != 200:
                 self.stats["index_missing"] += 1
                 log.info("Index zilnic indisponibil pentru %s (HTTP %s) – normal în weekend/sărbători "
