@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Candidați noi · Merger Arb</title>
+<meta name="description" content="Urmărirea arbitrajului de fuziuni pe piața americană – Candidați noi">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("ma-theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="js/config.js" defer></script>
+<script src="js/common.js" defer></script>
+<script src="js/candidates.js" defer></script>
+</head>
+<body>
+<main id="main">
+<h1>Candidați noi</h1>
+<p class="lead">Filing-uri EDGAR marcate automat de un filtru pe cuvinte-cheie (fără AI). <strong>Trebuie verificate manual</strong>; multe pot fi fals pozitive.
+Pentru a urmări o tranzacție, copiază intrarea și adaug-o în <code>data/deals_manual.json</code>, completând prețul ofertei și data estimată.</p>
+<div class="filters" role="search">
+  <label>Caută<input id="f-search" type="search" placeholder="companie, ticker, cuvânt"></label>
+  <label>Formular<select id="f-form"><option value="">toate</option></select></label>
+  <label>Scor minim<input id="f-score" type="number" step="1" value="0"></label>
+  <label>Doar cu ticker<select id="f-ticker"><option value="">nu</option><option value="1">da</option></select></label>
+</div>
+<p id="edit-hint" class="meta-line"></p>
+<ul class="list" id="cand-list"><li class="muted">Se încarcă…</li></ul>
+</main>
+</body>
+</html>

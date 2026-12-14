@@ -1,0 +1,22 @@
+# Secrete și configurări locale
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Cache local (nu se comite: fișierul de tickere SEC are ~1 MB)
+data/cache/
+
+# Ieșirea build-ului de site (GitHub Pages / Cloudflare Pages)
+_site/
+
+# Sistem
+.DS_Store
+Thumbs.db

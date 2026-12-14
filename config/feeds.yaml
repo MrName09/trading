@@ -1,0 +1,38 @@
+# Feed-uri RSS gratuite. Scriptul scripts/check_feeds.py testează fiecare URL și
+# setează automat "enabled" (true doar pentru feed-urile care răspund cu RSS/Atom valid).
+# Jobul de știri citește NUMAI feed-urile cu enabled: true.
+#
+# ATENȚIE: URL-urile de mai jos NU au putut fi verificate din mediul în care a fost
+# construit proiectul (acces la internet blocat). Prima rulare a workflow-ului
+# "maintenance" le verifică automat. Vezi RAPORT.md.
+feeds:
+  - id: businesswire-all
+    name: Business Wire – toate știrile
+    url: https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeGVtRWA==
+    enabled: true
+    last_checked: null
+    last_status: unverified
+  - id: prnewswire-ma
+    name: PR Newswire – Acquisitions, Mergers and Takeovers
+    url: https://www.prnewswire.com/rss/financial-services-latest-news/acquisitions-mergers-and-takeovers-list.rss
+    enabled: true
+    last_checked: null
+    last_status: unverified
+  - id: prnewswire-all
+    name: PR Newswire – toate știrile
+    url: https://www.prnewswire.com/rss/news-releases-list.rss
+    enabled: true
+    last_checked: null
+    last_status: unverified
+  - id: globenewswire-ma
+    name: GlobeNewswire – Mergers and Acquisitions
+    url: https://www.globenewswire.com/RssFeed/subjectcode/27-Mergers%20and%20Acquisitions/feedTitle/GlobeNewswire%20-%20Mergers%20and%20Acquisitions
+    enabled: true
+    last_checked: null
+    last_status: unverified
+  - id: globenewswire-public
+    name: GlobeNewswire – companii publice
+    url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies
+    enabled: true
+    last_checked: null
+    last_status: unverified

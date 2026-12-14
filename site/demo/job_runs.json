@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "demo": true,
+  "generated_at": "2026-12-11T21:00:00Z",
+  "runs": [
+    {
+      "job": "edgar",
+      "started_at": "2026-12-11T18:30:00Z",
+      "finished_at": "2026-12-11T18:30:36Z",
+      "duration_s": 21.4,
+      "status": "ok",
+      "message": "0 candidați noi din 12 filing-uri noi",
+      "stats": {},
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "prices",
+      "started_at": "2026-12-11T18:30:36Z",
+      "finished_at": "2026-12-11T18:31:12Z",
+      "duration_s": 4.2,
+      "status": "warning",
+      "message": "4/4 prețuri",
+      "stats": {},
+      "warnings": [
+        "DMO2: demo=40.1000 vs demo-2=40.8000 (diferență 1.75% > 1.0%)"
+      ],
+      "errors": []
+    },
+    {
+      "job": "news",
+      "started_at": "2026-12-11T18:31:12Z",
+      "finished_at": "2026-12-11T18:31:48Z",
+      "duration_s": 6.8,
+      "status": "ok",
+      "message": "3 știri noi (4 în total)",
+      "stats": {},
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "alerts",
+      "started_at": "2026-12-11T18:31:48Z",
+      "finished_at": "2026-12-11T18:31:51Z",
+      "duration_s": 0.3,
+      "status": "ok",
+      "message": "Alerte noi: 1",
+      "stats": {},
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "edgar",
+      "started_at": "2026-12-11T19:00:00Z",
+      "finished_at": "2026-12-11T19:00:36Z",
+      "duration_s": 21.4,
+      "status": "ok",
+      "message": "1 candidați noi din 13 filing-uri noi",
+      "stats": {},
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "prices",
+      "started_at": "2026-12-11T19:00:36Z",
+      "finished_at": "2026-12-11T19:01:12Z",
+      "duration_s": 4.2,
+      "status": "warning",
+      "message": "4/4 prețuri",
+      "stats": {},
+      "warnings": [
+        "DMO2: demo=40.1000 vs demo-2=40.8000 (diferență 1.75% > 1.0%)"
+      ],
+      "errors": []
+    },
+    {
+      "job": "news",
+      "started_at": "2026-12-11T19:01:12Z",
+      "finished_at": "2026-12-11T19:01:48Z",
+      "duration_s": 6.8,
+      "status": "ok",
+      "message": "3 știri noi (4 în total)",
+      "stats": {},
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "alerts",
+      "started_at": "2026-12-11T19:01:48Z",
+      "finished_at": "2026-12-11T19:01:51Z",
+      "duration_s": 0.3,
+      "status": "ok",
+      "message": "Alerte noi: 1",
+      "stats": {},
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "edgar",
+      "started_at": "2026-12-11T19:30:00Z",
+      "finished_at": "2026-12-11T19:30:36Z",
+      "duration_s": 21.4,
+      "status": "ok",
+      "message": "0 candidați noi din 14 filing-uri noi",
+      "stats": {},
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "prices",
+      "started_at": "2026-12-11T19:30:36Z",
+      "finished_at": "2026-12-11T19:31:12Z",
+      "duration_s": 4.2,
+      "status": "warning",
+      "message": "4/4 prețuri",
+      "stats": {},
+      "warnings": [
+        "DMO2: demo=40.1000 vs demo-2=40.8000 (diferență 1.75% > 1.0%)"
+      ],
+      "errors": []
+    },
+    {
+      "job": "news",
+      "started_at": "2026-12-11T19:31:12Z",
+      "finished_at": "2026-12-11T19:31:48Z",
+      "duration_s": 6.8,
+      "status": "ok",
+      "message": "3 știri noi (4 în total)",
+      "stats": {},
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "alerts",
+      "started_at": "2026-12-11T19:31:48Z",
+      "finished_at": "2026-12-11T19:31:51Z",
+      "duration_s": 0.3,
+      "status": "ok",
+      "message": "Alerte noi: 1",
+      "stats": {},
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "edgar",
+      "started_at": "2026-12-11T20:00:00Z",
+      "finished_at": "2026-12-11T20:00:36Z",
+      "duration_s": 21.4,
+      "status": "ok",
+      "message": "1 candidați noi din 15 filing-uri noi",
+      "stats": {},
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "prices",
+      "started_at": "2026-12-11T20:00:36Z",
+      "finished_at": "2026-12-11T20:01:12Z",
+      "duration_s": 4.2,
+      "status": "warning",
+      "message": "4/4 prețuri",
+      "stats": {},
+      "warnings": [
+        "DMO2: demo=40.1000 vs demo-2=40.8000 (diferență 1.75% > 1.0%)"
+      ],
+      "errors": []
+    },
+    {
+      "job": "news",
+      "started_at": "2026-12-11T20:01:12Z",
+      "finished_at": "2026-12-11T20:01:48Z",
+      "duration_s": 6.8,
+      "status": "ok",
+      "message": "3 știri noi (4 în total)",
+      "stats": {},
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "alerts",
+      "started_at": "2026-12-11T20:01:48Z",
+      "finished_at": "2026-12-11T20:01:51Z",
+      "duration_s": 0.3,
+      "status": "ok",
+      "message": "Alerte noi: 1",
+      "stats": {},
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "edgar",
+      "started_at": "2026-12-11T20:30:00Z",
+      "finished_at": "2026-12-11T20:30:36Z",
+      "duration_s": 21.4,
+      "status": "ok",
+      "message": "0 candidați noi din 16 filing-uri noi",
+      "stats": {},
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "prices",
+      "started_at": "2026-12-11T20:30:36Z",
+      "finished_at": "2026-12-11T20:31:12Z",
+      "duration_s": 4.2,
+      "status": "warning",
+      "message": "4/4 prețuri",
+      "stats": {},
+      "warnings": [
+        "DMO2: demo=40.1000 vs demo-2=40.8000 (diferență 1.75% > 1.0%)"
+      ],
+      "errors": []
+    },
+    {
+      "job": "news",
+      "started_at": "2026-12-11T20:31:12Z",
+      "finished_at": "2026-12-11T20:31:48Z",
+      "duration_s": 6.8,
+      "status": "ok",
+      "message": "3 știri noi (4 în total)",
+      "stats": {},
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "alerts",
+      "started_at": "2026-12-11T20:31:48Z",
+      "finished_at": "2026-12-11T20:31:51Z",
+      "duration_s": 0.3,
+      "status": "ok",
+      "message": "Alerte noi: 1",
+      "stats": {},
+      "warnings": [],
+      "errors": []
+    }
+  ]
+}

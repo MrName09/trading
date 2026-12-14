@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "demo": true,
+  "generated_at": "2026-12-11T21:00:00Z",
+  "state": {},
+  "alerts": [
+    {
+      "id": "d1",
+      "key": "demo:1",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Exemplu Kappa Inc. (DMO5)",
+      "message": "8-K din 2026-12-10, scor 10",
+      "ticker": "DMO5",
+      "link": "https://www.sec.gov/",
+      "created_at": "2026-12-11T18:00:00Z",
+      "notify": [
+        "issue_digest"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "demo": true
+    },
+    {
+      "id": "d2",
+      "key": "demo:2",
+      "type": "spread_negative",
+      "severity": "warning",
+      "title": "DMO3: spread negativ (-1,27%)",
+      "message": "Prețul a depășit oferta – piața poate anticipa o ofertă mai mare.",
+      "ticker": "DMO3",
+      "link": null,
+      "created_at": "2026-12-11T16:00:00Z",
+      "notify": [],
+      "notified": {},
+      "demo": true
+    },
+    {
+      "id": "d3",
+      "key": "demo:3",
+      "type": "price_mismatch",
+      "severity": "warning",
+      "title": "DMO2: surse de preț diferite (1,75%)",
+      "message": "demo=40.1 vs demo-2=40.8",
+      "ticker": "DMO2",
+      "link": null,
+      "created_at": "2026-12-11T15:00:00Z",
+      "notify": [],
+      "notified": {},
+      "demo": true
+    },
+    {
+      "id": "d4",
+      "key": "demo:4",
+      "type": "job_errors",
+      "severity": "error",
+      "title": "Jobul „news” a eșuat de 3 ori la rând",
+      "message": "Toate sursele de știri au eșuat",
+      "ticker": null,
+      "link": null,
+      "created_at": "2026-12-08T23:00:00Z",
+      "notify": [
+        "issue_errors"
+      ],
+      "notified": {
+        "issue": 2
+      },
+      "demo": true
+    }
+  ]
+}

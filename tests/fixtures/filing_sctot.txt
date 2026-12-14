@@ -1,0 +1,25 @@
+<SEC-DOCUMENT>0005555555-26-000050.txt : 20261210
+<SEC-HEADER>0005555555-26-000050.hdr.sgml : 20261210
+ACCESSION NUMBER:		0005555555-26-000050
+CONFORMED SUBMISSION TYPE:	SC TO-T
+FILED AS OF DATE:		20261210
+
+SUBJECT COMPANY:	
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			TENDERED TARGET CORP
+		CENTRAL INDEX KEY:			0005555555
+
+FILED BY:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			BIG ACQUIRER CO
+		CENTRAL INDEX KEY:			0008888888
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>SC TO-T
+<TEXT>
+<html><body><p>Offer to Purchase for Cash All Outstanding Shares of Common Stock of Tendered Target Corp at $12.50
+per share, net to the seller in cash, without interest. This tender offer will expire ...</p></body></html>
+</TEXT>
+</DOCUMENT>

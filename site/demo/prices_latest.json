@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "demo": true,
+  "generated_at": "2026-12-11T21:00:00Z",
+  "prices": {
+    "DMO1": {
+      "ticker": "DMO1",
+      "price": 95.0,
+      "source": "demo",
+      "quote_time": "2026-12-11T20:00:00Z",
+      "fetched_at": "2026-12-11T20:30:00Z",
+      "cross_check": {
+        "source": "demo-2",
+        "price": 95.05,
+        "diff_pct": 0.053,
+        "ok": true
+      }
+    },
+    "DMO2": {
+      "ticker": "DMO2",
+      "price": 40.1,
+      "source": "demo",
+      "quote_time": "2026-12-11T20:00:00Z",
+      "fetched_at": "2026-12-11T20:30:00Z",
+      "cross_check": {
+        "source": "demo-2",
+        "price": 40.8,
+        "diff_pct": 1.746,
+        "ok": false
+      }
+    },
+    "DMO3": {
+      "ticker": "DMO3",
+      "price": 31.4,
+      "source": "demo",
+      "quote_time": "2026-12-11T20:00:00Z",
+      "fetched_at": "2026-12-11T20:30:00Z",
+      "cross_check": null
+    },
+    "DMO4": {
+      "ticker": "DMO4",
+      "price": 17.62,
+      "source": "demo",
+      "quote_time": "2026-12-11T20:00:00Z",
+      "fetched_at": "2026-12-11T20:30:00Z",
+      "cross_check": null
+    }
+  }
+}

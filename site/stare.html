@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starea sistemului · Merger Arb</title>
+<meta name="description" content="Urmărirea arbitrajului de fuziuni pe piața americană – Starea sistemului">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("ma-theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="js/config.js" defer></script>
+<script src="js/common.js" defer></script>
+<script src="js/status.js" defer></script>
+</head>
+<body>
+<main id="main">
+<h1>Starea sistemului</h1>
+<p class="lead">Ultima rulare a fiecărui job, erori, vechimea datelor și avertismente de preț.</p>
+<h2>Joburi</h2>
+<div class="grid" id="jobs"></div>
+<h2>Vechimea datelor</h2>
+<div class="table-wrap"><table id="freshness"><thead><tr><th>Fișier</th><th>Generat</th><th>Vechime</th><th class="num">Elemente</th></tr></thead><tbody></tbody></table></div>
+<h2>Avertismente de preț</h2>
+<div id="price-warnings"></div>
+<h2>Feed-uri de știri</h2>
+<div id="feeds"></div>
+<h2>Ultimele rulări</h2>
+<div class="table-wrap"><table id="runs"><thead><tr><th>Job</th><th>Pornit</th><th class="num">Durată</th><th>Status</th><th>Mesaj</th></tr></thead><tbody></tbody></table></div>
+</main>
+</body>
+</html>

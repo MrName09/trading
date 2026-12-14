@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "demo": true,
+  "generated_at": "2026-12-11T21:00:00Z",
+  "deals": [
+    {
+      "id": "DMO1-demo",
+      "target_ticker": "DMO1",
+      "target_name": "Exemplu Alfa Inc. (fictivă)",
+      "acquirer_name": "Grupul Beta Holdings (fictiv)",
+      "offer_price_cash": 100.0,
+      "expected_dividends": 0,
+      "downside_price": 70.0,
+      "demo_close_in_days": 180,
+      "status": "active",
+      "filing_url": null,
+      "notes": "DATE FICTIVE – companie inventată, doar pentru demonstrație",
+      "demo": true
+    },
+    {
+      "id": "DMO2-demo",
+      "target_ticker": "DMO2",
+      "target_name": "Exemplu Gamma Therapeutics (fictivă)",
+      "acquirer_name": "Pharma Sigma (fictiv)",
+      "offer_price_cash": 42.5,
+      "expected_dividends": 0.25,
+      "downside_price": 25.0,
+      "demo_close_in_days": 95,
+      "status": "active",
+      "filing_url": null,
+      "notes": "DATE FICTIVE – companie inventată, doar pentru demonstrație",
+      "demo": true
+    },
+    {
+      "id": "DMO3-demo",
+      "target_ticker": "DMO3",
+      "target_name": "Exemplu Epsilon Software (fictivă)",
+      "acquirer_name": "Fond de investiții Zeta (fictiv)",
+      "offer_price_cash": 31.0,
+      "expected_dividends": 0,
+      "downside_price": 22.0,
+      "demo_close_in_days": 40,
+      "status": "active",
+      "filing_url": null,
+      "notes": "DATE FICTIVE – companie inventată, doar pentru demonstrație; prețul a depășit oferta",
+      "demo": true
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "demo": true,
+  "generated_at": "2026-12-11T21:00:00Z",
+  "candidates": [
+    {
+      "accession": "0000000000-26-000001",
+      "form": "8-K",
+      "filed_date": "2026-12-10",
+      "company_name": "Exemplu Kappa Inc. (fictivă)",
+      "cik": 1,
+      "ticker": "DMO5",
+      "all_tickers": [
+        "DMO5"
+      ],
+      "filer_name": "Exemplu Kappa Inc. (fictivă)",
+      "filer_cik": 1,
+      "filer_ticker": "DMO5",
+      "items": [
+        "1.01",
+        "9.01"
+      ],
+      "score": 10,
+      "matched_keywords": [
+        "agreement and plan of merger",
+        "per share in cash",
+        "in cash, without interest"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT [TEXT DEMO FICTIV] Item 1.01 Entry into a Material Definitive Agreement. On December 10, 2026, Exemplu Kappa Inc. entered into an Agreement and Plan of Merger ... each share will be converted into the right to receive $27.00 per share in cash, without interest ...",
+      "context": "…converted into the right to receive $27.00 per share in cash, without interest…",
+      "url_index": "https://www.sec.gov/",
+      "url_txt": "https://www.sec.gov/",
+      "source": "demo",
+      "found_at": "2026-12-11T18:00:00Z",
+      "status": "new",
+      "demo": true
+    },
+    {
+      "accession": "0000000000-26-000002",
+      "form": "SC TO-T",
+      "filed_date": "2026-12-09",
+      "company_name": "Exemplu Lambda Devices (fictivă)",
+      "cik": 2,
+      "ticker": "DMO6",
+      "all_tickers": [
+        "DMO6"
+      ],
+      "filer_name": "Achizitor Mu Corp. (fictiv)",
+      "filer_cik": 3,
+      "filer_ticker": null,
+      "items": [],
+      "score": 8,
+      "matched_keywords": [
+        "tender offer",
+        "offer to purchase",
+        "in cash, without interest"
+      ],
+      "snippet": "[TEXT DEMO FICTIV] Offer to Purchase for Cash All Outstanding Shares ...",
+      "context": "…Offer to Purchase for Cash all outstanding shares at $12.50 per share…",
+      "url_index": "https://www.sec.gov/",
+      "url_txt": "https://www.sec.gov/",
+      "source": "demo",
+      "found_at": "2026-12-10T17:00:00Z",
+      "status": "new",
+      "demo": true
+    },
+    {
+      "accession": "0000000000-26-000003",
+      "form": "425",
+      "filed_date": "2026-12-08",
+      "company_name": "Exemplu Nu Bancorp (fictivă)",
+      "cik": 4,
+      "ticker": null,
+      "all_tickers": [],
+      "filer_name": "Exemplu Xi Financial (fictiv)",
+      "filer_cik": 5,
+      "filer_ticker": null,
+      "items": [],
+      "score": 4,
+      "matched_keywords": [
+        "merger agreement",
+        "termination fee"
+      ],
+      "snippet": "[TEXT DEMO FICTIV] Communication pursuant to Rule 425 ...",
+      "context": "",
+      "url_index": "https://www.sec.gov/",
+      "url_txt": "https://www.sec.gov/",
+      "source": "demo",
+      "found_at": "2026-12-09T19:00:00Z",
+      "status": "new",
+      "demo": true
+    }
+  ]
+}

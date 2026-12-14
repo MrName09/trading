@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alerte · Merger Arb</title>
+<meta name="description" content="Urmărirea arbitrajului de fuziuni pe piața americană – Alerte">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("ma-theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="js/config.js" defer></script>
+<script src="js/common.js" defer></script>
+<script src="js/alerts.js" defer></script>
+</head>
+<body>
+<main id="main">
+<h1>Alerte</h1>
+<p class="lead">Evenimente detectate automat: candidați noi, spread negativ sau schimbări mari, termene apropiate, prețuri lipsă sau diferite între surse, erori repetate ale joburilor.</p>
+<div class="filters">
+  <label>Severitate<select id="f-sev"><option value="">toate</option><option value="error">eroare</option><option value="warning">avertisment</option><option value="info">info</option></select></label>
+  <label>Tip<select id="f-type"><option value="">toate</option></select></label>
+</div>
+<ul class="list" id="alert-list"><li class="muted">Se încarcă…</li></ul>
+</main>
+</body>
+</html>

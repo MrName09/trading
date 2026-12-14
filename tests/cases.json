@@ -1,0 +1,639 @@
+{
+  "description": "Cazuri comune pentru calculatorul Python (src/finance) și JavaScript (site/js/calc.js). Valorile așteptate sunt generate cu fracții exacte de scripts/gen_cases.py.",
+  "tolerance": 1e-09,
+  "cases": [
+    {
+      "id": "ok-01",
+      "name": "Exemplul de bază: 95$ → 100$ (spread 5,26%)",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "days": 180
+      },
+      "expected": {
+        "gross_spread": 0.05263157894736842,
+        "annualized_simple": 0.1067251461988304,
+        "annualized_compound": 0.10961310721587858,
+        "gain_per_share": 5.0,
+        "up_value": 100.0,
+        "loss_per_share": null,
+        "implied_probability": null,
+        "probability_used": null,
+        "expected_value_per_share": null,
+        "expected_return": null,
+        "win_loss_ratio": null,
+        "gross_profit_total": 500.0,
+        "tax_total": 80.0,
+        "net_profit_total": 420.0,
+        "net_spread": 0.04421052631578947,
+        "net_annualized_simple": 0.08964912280701755,
+        "net_annualized_compound": 0.09168671292264152
+      }
+    },
+    {
+      "id": "ok-02",
+      "name": "Cu dividende așteptate",
+      "input": {
+        "current_price": 48.5,
+        "offer_price": 50,
+        "days": 120,
+        "expected_dividends": 0.5
+      },
+      "expected": {
+        "gross_spread": 0.041237113402061855,
+        "annualized_simple": 0.1254295532646048,
+        "annualized_compound": 0.1307852984973834,
+        "gain_per_share": 2.0,
+        "up_value": 50.5,
+        "loss_per_share": null,
+        "implied_probability": null,
+        "probability_used": null,
+        "expected_value_per_share": null,
+        "expected_return": null,
+        "win_loss_ratio": null,
+        "gross_profit_total": 200.0,
+        "tax_total": 32.0,
+        "net_profit_total": 168.0,
+        "net_spread": 0.03463917525773196,
+        "net_annualized_simple": 0.10536082474226804,
+        "net_annualized_compound": 0.10913129663429788
+      }
+    },
+    {
+      "id": "ok-03",
+      "name": "Cu preț la eșec (probabilitate implicită)",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "days": 180,
+        "downside_price": 70
+      },
+      "expected": {
+        "gross_spread": 0.05263157894736842,
+        "annualized_simple": 0.1067251461988304,
+        "annualized_compound": 0.10961310721587858,
+        "gain_per_share": 5.0,
+        "up_value": 100.0,
+        "loss_per_share": 25.0,
+        "implied_probability": 0.8333333333333334,
+        "probability_used": 0.8333333333333334,
+        "expected_value_per_share": 0.0,
+        "expected_return": 0.0,
+        "win_loss_ratio": 0.2,
+        "gross_profit_total": 500.0,
+        "tax_total": 80.0,
+        "net_profit_total": 420.0,
+        "net_spread": 0.04421052631578947,
+        "net_annualized_simple": 0.08964912280701755,
+        "net_annualized_compound": 0.09168671292264152
+      }
+    },
+    {
+      "id": "ok-04",
+      "name": "Probabilitate proprie 90%",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "days": 180,
+        "downside_price": 70,
+        "probability": 0.9
+      },
+      "expected": {
+        "gross_spread": 0.05263157894736842,
+        "annualized_simple": 0.1067251461988304,
+        "annualized_compound": 0.10961310721587858,
+        "gain_per_share": 5.0,
+        "up_value": 100.0,
+        "loss_per_share": 25.0,
+        "implied_probability": 0.8333333333333334,
+        "probability_used": 0.9,
+        "expected_value_per_share": 2.0,
+        "expected_return": 0.021052631578947368,
+        "win_loss_ratio": 0.2,
+        "gross_profit_total": 500.0,
+        "tax_total": 80.0,
+        "net_profit_total": 420.0,
+        "net_spread": 0.04421052631578947,
+        "net_annualized_simple": 0.08964912280701755,
+        "net_annualized_compound": 0.09168671292264152
+      }
+    },
+    {
+      "id": "ok-05",
+      "name": "Spread negativ (piața așteaptă ofertă mai mare)",
+      "input": {
+        "current_price": 102,
+        "offer_price": 100,
+        "days": 60
+      },
+      "expected": {
+        "gross_spread": -0.0196078431372549,
+        "annualized_simple": -0.119281045751634,
+        "annualized_compound": -0.11349275660102276,
+        "gain_per_share": -2.0,
+        "up_value": 100.0,
+        "loss_per_share": null,
+        "implied_probability": null,
+        "probability_used": null,
+        "expected_value_per_share": null,
+        "expected_return": null,
+        "win_loss_ratio": null,
+        "gross_profit_total": -200.0,
+        "tax_total": 0.0,
+        "net_profit_total": -200.0,
+        "net_spread": -0.0196078431372549,
+        "net_annualized_simple": -0.119281045751634,
+        "net_annualized_compound": -0.11349275660102276
+      }
+    },
+    {
+      "id": "ok-06",
+      "name": "Termen scurt: 30 de zile",
+      "input": {
+        "current_price": 24.6,
+        "offer_price": 25,
+        "days": 30
+      },
+      "expected": {
+        "gross_spread": 0.016260162601626018,
+        "annualized_simple": 0.1978319783197832,
+        "annualized_compound": 0.21681989668892787,
+        "gain_per_share": 0.4,
+        "up_value": 25.0,
+        "loss_per_share": null,
+        "implied_probability": null,
+        "probability_used": null,
+        "expected_value_per_share": null,
+        "expected_return": null,
+        "win_loss_ratio": null,
+        "gross_profit_total": 40.0,
+        "tax_total": 6.4,
+        "net_profit_total": 33.6,
+        "net_spread": 0.013658536585365854,
+        "net_annualized_simple": 0.16617886178861788,
+        "net_annualized_compound": 0.17945705641677656
+      }
+    },
+    {
+      "id": "ok-07",
+      "name": "Termen lung: 400 de zile",
+      "input": {
+        "current_price": 80,
+        "offer_price": 92,
+        "days": 400,
+        "downside_price": 55
+      },
+      "expected": {
+        "gross_spread": 0.15,
+        "annualized_simple": 0.136875,
+        "annualized_compound": 0.1360220978213953,
+        "gain_per_share": 12.0,
+        "up_value": 92.0,
+        "loss_per_share": 25.0,
+        "implied_probability": 0.6756756756756757,
+        "probability_used": 0.6756756756756757,
+        "expected_value_per_share": 0.0,
+        "expected_return": 0.0,
+        "win_loss_ratio": 0.48,
+        "gross_profit_total": 1200.0,
+        "tax_total": 192.0,
+        "net_profit_total": 1008.0,
+        "net_spread": 0.126,
+        "net_annualized_simple": 0.114975,
+        "net_annualized_compound": 0.11436838200500521
+      }
+    },
+    {
+      "id": "ok-08",
+      "name": "Comision 10$ și 200 de acțiuni",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "days": 180,
+        "commission_total": 10,
+        "shares": 200
+      },
+      "expected": {
+        "gross_spread": 0.05263157894736842,
+        "annualized_simple": 0.1067251461988304,
+        "annualized_compound": 0.10961310721587858,
+        "gain_per_share": 5.0,
+        "up_value": 100.0,
+        "loss_per_share": null,
+        "implied_probability": null,
+        "probability_used": null,
+        "expected_value_per_share": null,
+        "expected_return": null,
+        "win_loss_ratio": null,
+        "gross_profit_total": 1000.0,
+        "tax_total": 158.4,
+        "net_profit_total": 831.6,
+        "net_spread": 0.04376842105263158,
+        "net_annualized_simple": 0.08875263157894737,
+        "net_annualized_compound": 0.09074966564987674
+      }
+    },
+    {
+      "id": "ok-09",
+      "name": "Fără impozit (0%)",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "days": 180,
+        "tax_pct": 0
+      },
+      "expected": {
+        "gross_spread": 0.05263157894736842,
+        "annualized_simple": 0.1067251461988304,
+        "annualized_compound": 0.10961310721587858,
+        "gain_per_share": 5.0,
+        "up_value": 100.0,
+        "loss_per_share": null,
+        "implied_probability": null,
+        "probability_used": null,
+        "expected_value_per_share": null,
+        "expected_return": null,
+        "win_loss_ratio": null,
+        "gross_profit_total": 500.0,
+        "tax_total": 0.0,
+        "net_profit_total": 500.0,
+        "net_spread": 0.05263157894736842,
+        "net_annualized_simple": 0.1067251461988304,
+        "net_annualized_compound": 0.10961310721587858
+      }
+    },
+    {
+      "id": "ok-10",
+      "name": "Impozit 10%",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "days": 180,
+        "tax_pct": 10
+      },
+      "expected": {
+        "gross_spread": 0.05263157894736842,
+        "annualized_simple": 0.1067251461988304,
+        "annualized_compound": 0.10961310721587858,
+        "gain_per_share": 5.0,
+        "up_value": 100.0,
+        "loss_per_share": null,
+        "implied_probability": null,
+        "probability_used": null,
+        "expected_value_per_share": null,
+        "expected_return": null,
+        "win_loss_ratio": null,
+        "gross_profit_total": 500.0,
+        "tax_total": 50.0,
+        "net_profit_total": 450.0,
+        "net_spread": 0.04736842105263158,
+        "net_annualized_simple": 0.09605263157894736,
+        "net_annualized_compound": 0.09839176874920508
+      }
+    },
+    {
+      "id": "ok-11",
+      "name": "Comision mai mare decât profitul (fără impozit pe pierdere)",
+      "input": {
+        "current_price": 99.9,
+        "offer_price": 100,
+        "days": 90,
+        "commission_total": 50,
+        "shares": 100
+      },
+      "expected": {
+        "gross_spread": 0.001001001001001001,
+        "annualized_simple": 0.004059615170726282,
+        "annualized_compound": 0.004065827828254598,
+        "gain_per_share": 0.1,
+        "up_value": 100.0,
+        "loss_per_share": null,
+        "implied_probability": null,
+        "probability_used": null,
+        "expected_value_per_share": null,
+        "expected_return": null,
+        "win_loss_ratio": null,
+        "gross_profit_total": 10.0,
+        "tax_total": 0.0,
+        "net_profit_total": -40.0,
+        "net_spread": -0.004004004004004004,
+        "net_annualized_simple": -0.016238460682905128,
+        "net_annualized_compound": -0.016139398545371386
+      }
+    },
+    {
+      "id": "ok-12",
+      "name": "Valoare U explicită (ex. CVR estimat)",
+      "input": {
+        "current_price": 40,
+        "offer_price": 42,
+        "days": 150,
+        "up_value": 43.5,
+        "downside_price": 30
+      },
+      "expected": {
+        "gross_spread": 0.05,
+        "annualized_simple": 0.12166666666666667,
+        "annualized_compound": 0.12605765616080333,
+        "gain_per_share": 3.5,
+        "up_value": 43.5,
+        "loss_per_share": 10.0,
+        "implied_probability": 0.7407407407407407,
+        "probability_used": 0.7407407407407407,
+        "expected_value_per_share": 0.0,
+        "expected_return": 0.0,
+        "win_loss_ratio": 0.35,
+        "gross_profit_total": 200.0,
+        "tax_total": 32.0,
+        "net_profit_total": 168.0,
+        "net_spread": 0.042,
+        "net_annualized_simple": 0.1022,
+        "net_annualized_compound": 0.10529477279564281
+      }
+    },
+    {
+      "id": "ok-13",
+      "name": "Preț sub D: probabilitate implicită negativă (avertisment)",
+      "input": {
+        "current_price": 28,
+        "offer_price": 42,
+        "days": 150,
+        "downside_price": 30
+      },
+      "expected": {
+        "gross_spread": 0.5,
+        "annualized_simple": 1.2166666666666666,
+        "annualized_compound": 1.6821850059229733,
+        "gain_per_share": 14.0,
+        "up_value": 42.0,
+        "loss_per_share": -2.0,
+        "implied_probability": -0.16666666666666666,
+        "probability_used": -0.16666666666666666,
+        "expected_value_per_share": 0.0,
+        "expected_return": 0.0,
+        "win_loss_ratio": null,
+        "gross_profit_total": 1400.0,
+        "tax_total": 224.0,
+        "net_profit_total": 1176.0,
+        "net_spread": 0.42,
+        "net_annualized_simple": 1.022,
+        "net_annualized_compound": 1.3472984104230794
+      }
+    },
+    {
+      "id": "ok-14",
+      "name": "Spread zero",
+      "input": {
+        "current_price": 100,
+        "offer_price": 100,
+        "days": 45,
+        "downside_price": 80
+      },
+      "expected": {
+        "gross_spread": 0.0,
+        "annualized_simple": 0.0,
+        "annualized_compound": 0.0,
+        "gain_per_share": 0.0,
+        "up_value": 100.0,
+        "loss_per_share": 20.0,
+        "implied_probability": 1.0,
+        "probability_used": 1.0,
+        "expected_value_per_share": 0.0,
+        "expected_return": 0.0,
+        "win_loss_ratio": 0.0,
+        "gross_profit_total": 0.0,
+        "tax_total": 0.0,
+        "net_profit_total": 0.0,
+        "net_spread": 0.0,
+        "net_annualized_simple": 0.0,
+        "net_annualized_compound": 0.0
+      }
+    },
+    {
+      "id": "ok-15",
+      "name": "Prețuri fracționare (penny)",
+      "input": {
+        "current_price": 3.17,
+        "offer_price": 3.35,
+        "days": 75,
+        "downside_price": 1.9,
+        "probability": 0.8
+      },
+      "expected": {
+        "gross_spread": 0.056782334384858045,
+        "annualized_simple": 0.2763406940063092,
+        "annualized_compound": 0.3083672101585957,
+        "gain_per_share": 0.18,
+        "up_value": 3.35,
+        "loss_per_share": 1.27,
+        "implied_probability": 0.8758620689655172,
+        "probability_used": 0.8,
+        "expected_value_per_share": -0.11,
+        "expected_return": -0.03470031545741325,
+        "win_loss_ratio": 0.14173228346456693,
+        "gross_profit_total": 18.0,
+        "tax_total": 2.88,
+        "net_profit_total": 15.12,
+        "net_spread": 0.047697160883280756,
+        "net_annualized_simple": 0.2321261829652997,
+        "net_annualized_compound": 0.25452908051207124
+      }
+    },
+    {
+      "id": "ok-16",
+      "name": "Zile fracționare",
+      "input": {
+        "current_price": 61.2,
+        "offer_price": 63,
+        "days": 45.5,
+        "expected_dividends": 0.23
+      },
+      "expected": {
+        "gross_spread": 0.033169934640522876,
+        "annualized_simple": 0.26608848667672197,
+        "annualized_compound": 0.29922851753077273,
+        "gain_per_share": 2.03,
+        "up_value": 63.23,
+        "loss_per_share": null,
+        "implied_probability": null,
+        "probability_used": null,
+        "expected_value_per_share": null,
+        "expected_return": null,
+        "win_loss_ratio": null,
+        "gross_profit_total": 203.0,
+        "tax_total": 32.48,
+        "net_profit_total": 170.52,
+        "net_spread": 0.027862745098039217,
+        "net_annualized_simple": 0.22351432880844646,
+        "net_annualized_compound": 0.2466464743016088
+      }
+    },
+    {
+      "id": "ok-17",
+      "name": "Probabilitate 100%",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "days": 180,
+        "downside_price": 70,
+        "probability": 1
+      },
+      "expected": {
+        "gross_spread": 0.05263157894736842,
+        "annualized_simple": 0.1067251461988304,
+        "annualized_compound": 0.10961310721587858,
+        "gain_per_share": 5.0,
+        "up_value": 100.0,
+        "loss_per_share": 25.0,
+        "implied_probability": 0.8333333333333334,
+        "probability_used": 1.0,
+        "expected_value_per_share": 5.0,
+        "expected_return": 0.05263157894736842,
+        "win_loss_ratio": 0.2,
+        "gross_profit_total": 500.0,
+        "tax_total": 80.0,
+        "net_profit_total": 420.0,
+        "net_spread": 0.04421052631578947,
+        "net_annualized_simple": 0.08964912280701755,
+        "net_annualized_compound": 0.09168671292264152
+      }
+    },
+    {
+      "id": "err-01",
+      "name": "Zile = 0",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "days": 0
+      },
+      "expected_error": "days_not_positive"
+    },
+    {
+      "id": "err-02",
+      "name": "Zile negative",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "days": -5
+      },
+      "expected_error": "days_not_positive"
+    },
+    {
+      "id": "err-03",
+      "name": "Preț curent 0",
+      "input": {
+        "current_price": 0,
+        "offer_price": 100,
+        "days": 10
+      },
+      "expected_error": "price_not_positive"
+    },
+    {
+      "id": "err-04",
+      "name": "Preț ofertă negativ",
+      "input": {
+        "current_price": 10,
+        "offer_price": -1,
+        "days": 10
+      },
+      "expected_error": "offer_not_positive"
+    },
+    {
+      "id": "err-05",
+      "name": "U mai mic decât D",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "days": 30,
+        "downside_price": 120
+      },
+      "expected_error": "up_not_greater_than_down"
+    },
+    {
+      "id": "err-06",
+      "name": "U egal cu D",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "days": 30,
+        "downside_price": 100
+      },
+      "expected_error": "up_not_greater_than_down"
+    },
+    {
+      "id": "err-07",
+      "name": "D zero",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "days": 30,
+        "downside_price": 0
+      },
+      "expected_error": "downside_not_positive"
+    },
+    {
+      "id": "err-08",
+      "name": "Probabilitate peste 1",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "days": 30,
+        "downside_price": 70,
+        "probability": 1.5
+      },
+      "expected_error": "probability_out_of_range"
+    },
+    {
+      "id": "err-09",
+      "name": "Impozit 100%",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "days": 30,
+        "tax_pct": 100
+      },
+      "expected_error": "tax_out_of_range"
+    },
+    {
+      "id": "err-10",
+      "name": "Comision negativ",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "days": 30,
+        "commission_total": -1
+      },
+      "expected_error": "commission_negative"
+    },
+    {
+      "id": "err-11",
+      "name": "Dividende negative",
+      "input": {
+        "current_price": 95,
+        "offer_price": 100,
+        "days": 30,
+        "expected_dividends": -0.1
+      },
+      "expected_error": "dividends_negative"
+    },
+    {
+      "id": "err-12",
+      "name": "Text în loc de număr",
+      "input": {
+        "current_price": "abc",
+        "offer_price": 100,
+        "days": 30
+      },
+      "expected_error": "invalid_number"
+    },
+    {
+      "id": "err-13",
+      "name": "Preț lipsă",
+      "input": {
+        "offer_price": 100,
+        "days": 30
+      },
+      "expected_error": "invalid_number"
+    }
+  ]
+}

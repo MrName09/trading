@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculator · Merger Arb</title>
+<meta name="description" content="Urmărirea arbitrajului de fuziuni pe piața americană – Calculator">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("ma-theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="js/config.js" defer></script>
+<script src="js/common.js" defer></script>
+<script src="js/calc.js" defer></script>
+<script src="js/calculator-page.js" defer></script>
+</head>
+<body>
+<main id="main">
+<h1>Calculator de arbitraj</h1>
+<p class="lead">Introdu datele unei oferte cash. Rezultatele se actualizează pe loc. Câmpurile marcate cu * sunt obligatorii.</p>
+<form id="calc-form" class="card calc-form" novalidate>
+  <label>Preț curent (P) *<input name="current_price" type="number" step="any" min="0" inputmode="decimal" required><span class="hint">Prețul acțiunii țintă acum</span></label>
+  <label>Preț ofertă cash *<input name="offer_price" type="number" step="any" min="0" inputmode="decimal" required><span class="hint">Cât plătește cumpărătorul pe acțiune</span></label>
+  <label>Dividende așteptate<input name="expected_dividends" type="number" step="any" min="0" value="0"><span class="hint">Până la închidere, pe acțiune</span></label>
+  <label>Data estimată de închidere<input name="close_date" type="date"><span class="hint">Completează data SAU zilele</span></label>
+  <label>Zile până la închidere *<input name="days" type="number" step="any" min="0"><span class="hint">Se calculează din dată, dacă e completată</span></label>
+  <label>Preț dacă tranzacția eșuează (D)<input name="downside_price" type="number" step="any" min="0"><span class="hint">Opțional – pentru probabilitate și risc</span></label>
+  <label>Valoare la închidere (U)<input name="up_value" type="number" step="any" min="0"><span class="hint">Opțional; implicit ofertă + dividende</span></label>
+  <label>Probabilitatea ta de reușită (%)<input name="probability_pct" type="number" step="any" min="0" max="100"><span class="hint">Opțional; implicit = probabilitatea implicită</span></label>
+  <label>Număr acțiuni<input name="shares" type="number" step="any" min="0" value="100"></label>
+  <label>Comision total dus-întors ($)<input name="commission_total" type="number" step="any" min="0" value="0"></label>
+  <label>Impozit pe câștig (%)<input name="tax_pct" type="number" step="any" min="0" max="99"><span class="hint">Implicit 16%; modificabil</span></label>
+</form>
+<div id="calc-errors" class="errors" role="alert" aria-live="polite"></div>
+<h2>Rezultate</h2>
+<div id="calc-results" class="results" aria-live="polite"></div>
+<div id="calc-warnings" class="meta-line"></div>
+
+<h2>Cum se calculează</h2>
+<div class="card stack" id="formulas">
+  <p><strong>Spread brut</strong> – câștigul procentual dacă tranzacția se închide la preț:<br>
+  <span class="formula">spread = (preț ofertă + dividende − P) / P</span>. Exemplu: 95$ → 100$ dă 5/95 = 5,26%.</p>
+  <p><strong>Randament anualizat simplu</strong> – spread-ul raportat la un an, fără reinvestire:<br>
+  <span class="formula">spread × 365 / zile</span></p>
+  <p><strong>Randament anualizat compus</strong> – presupune reinvestirea repetată în tranzacții similare:<br>
+  <span class="formula">(1 + spread)^(365 / zile) − 1</span>. Pentru termene scurte poate părea foarte mare; tratează-l cu prudență.</p>
+  <p><strong>Probabilitatea implicită</strong> – ce probabilitate de reușită „crede” piața, dat fiind prețul la eșec D:<br>
+  <span class="formula">p = (P − D) / (U − D)</span>, unde U = valoarea la închidere (implicit ofertă + dividende).</p>
+  <p><strong>Câștig, pierdere și raport</strong>: câștig = U − P, pierdere = P − D, raport = câștig / pierdere. Un raport de 0,2 înseamnă că riști 5$ pentru a câștiga 1$.</p>
+  <p><strong>Așteptarea (valoarea așteptată)</strong>: <span class="formula">p × câștig − (1 − p) × pierdere</span>.
+  Dacă folosești chiar probabilitatea implicită, rezultatul este zero prin construcție; valoarea e utilă când introduci <em>propria</em> estimare de probabilitate.</p>
+  <p><strong>Net după comision și impozit</strong>: profit brut = (ofertă + dividende − P) × acțiuni; se scade comisionul; impozitul (implicit 16%) se aplică doar dacă rezultatul e pozitiv.
+  Modelul este simplificat: nu ține cont de reținerea la sursă pe dividende, de cursul valutar sau de regulile fiscale exacte – verifică-le cu un specialist.</p>
+</div>
+</main>
+</body>
+</html>

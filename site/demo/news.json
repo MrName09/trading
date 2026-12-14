@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "demo": true,
+  "generated_at": "2026-12-11T21:00:00Z",
+  "feeds": {
+    "demo-feed": "ok (4)"
+  },
+  "items": [
+    {
+      "id": "demo1",
+      "title": "[DEMO] Exemplu Kappa (NYSE: DMO5) semnează un acord de fuziune la 27$ pe acțiune",
+      "url": "https://example.com/demo-1",
+      "published": "2026-12-11T17:00:00Z",
+      "summary": "Știre fictivă pentru demonstrație.",
+      "source": "demo-feed",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [
+        "DMO5"
+      ],
+      "demo": true
+    },
+    {
+      "id": "demo2",
+      "title": "[DEMO] Achizitor Mu lansează o ofertă publică pentru Exemplu Lambda (NASDAQ: DMO6)",
+      "url": "https://example.com/demo-2",
+      "published": "2026-12-10T18:00:00Z",
+      "summary": "Știre fictivă pentru demonstrație.",
+      "source": "demo-feed",
+      "ma": true,
+      "ma_keywords": [
+        "tender offer"
+      ],
+      "tickers": [
+        "DMO6"
+      ],
+      "demo": true
+    },
+    {
+      "id": "demo3",
+      "title": "[DEMO] Exemplu Gamma (NASDAQ: DMO2) primește aprobarea autorităților",
+      "url": "https://example.com/demo-3",
+      "published": "2026-12-10T15:00:00Z",
+      "summary": "Știre fictivă pentru demonstrație.",
+      "source": "demo-feed",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "DMO2"
+      ],
+      "demo": true
+    },
+    {
+      "id": "demo4",
+      "title": "[DEMO] Raport trimestrial fără legătură cu fuziuni",
+      "url": "https://example.com/demo-4",
+      "published": "2026-12-10T05:00:00Z",
+      "summary": "Știre fictivă pentru demonstrație.",
+      "source": "demo-feed",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "demo": true
+    }
+  ]
+}

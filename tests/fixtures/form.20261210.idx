@@ -1,0 +1,18 @@
+Description:           Daily Index of EDGAR Dissemination Feed by Form Type
+Last Data Received:    December 10, 2026
+Comments:              webmaster@sec.gov
+Anonymous FTP:         ftp://ftp.sec.gov/edgar/
+ 
+ 
+ 
+ 
+Form Type   Company Name                                                  CIK         Date Filed  File Name
+---------------------------------------------------------------------------------------------------------------------------------------------
+10-Q        SOME OTHER CO                                                 1111111     20261210    edgar/data/1111111/0001111111-26-000010.txt
+425         ACQUIRER PARENT INC                                           2222222     20261210    edgar/data/2222222/0002222222-26-000020.txt
+8-K         TARGETCO INC                                                  3333333     20261210    edgar/data/3333333/0003333333-26-000030.txt
+8-K         BORING EARNINGS CORP                                          4444444     20261210    edgar/data/4444444/0004444444-26-000040.txt
+SC TO-T     TENDERED TARGET CORP                                          5555555     20261210    edgar/data/5555555/0005555555-26-000050.txt
+SC 14D9     TENDERED TARGET CORP                                          5555555     20261210    edgar/data/5555555/0005555555-26-000051.txt
+DEFM14A     PROXY TARGET INC                                              6666666     20261210    edgar/data/6666666/0006666666-26-000060.txt
+S-4/A       SOMETHING AMENDED                                             7777777     20261210    edgar/data/7777777/0007777777-26-000070.txt

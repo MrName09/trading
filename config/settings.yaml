@@ -1,0 +1,76 @@
+# Configurare generală. Toate valorile au și o implicită în cod (src/common/config.py).
+
+edgar:
+  max_requests_per_second: 5          # SEC permite max. 10/s; folosim jumătate
+  backfill_days_default: 3            # câte zile lucrătoare se reverifică la fiecare rulare (index zilnic)
+  current_feed_count: 100             # câte intrări din feed-ul "current" se citesc per formular
+  snippet_chars: 2000                 # câte caractere se salvează din document
+  scan_bytes: 300000                  # câți octeți se citesc din filing pentru filtrul euristic
+  seen_retention_days: 45             # cât timp se ține minte un filing procesat (idempotență)
+  candidates_retention_days: 120
+  # Formulare urmărite. Pentru 8-K se păstrează doar cele cu Item 1.01 sau 8.01.
+  forms:
+    - "8-K"
+    - "425"
+    - "SC TO-T"
+    - "SC TO-C"
+    - "SC 14D9"
+    - "PREM14A"
+    - "DEFM14A"
+    - "S-4"
+  eight_k_items: ["1.01", "8.01"]
+  # Euristica: scor = suma ponderilor cuvintelor găsite; candidat dacă scor >= prag
+  candidate_threshold: 4
+  keywords:
+    "merger agreement": 3
+    "agreement and plan of merger": 4
+    "tender offer": 3
+    "per share in cash": 4
+    "in cash, without interest": 3
+    "all-cash transaction": 3
+    "all cash transaction": 3
+    "to be acquired by": 2
+    "definitive agreement to be acquired": 3
+    "will acquire all of the outstanding": 3
+    "offer to purchase": 2
+    "go-shop": 1
+    "termination fee": 1
+    "hart-scott-rodino": 1
+  negative_keywords:              # scad scorul (ex. tranzacții doar pe acțiuni)
+    "exchange ratio": -2
+    "shares of common stock of parent for each": -2
+
+prices:
+  # Ordinea de prioritate; furnizorii fără cheie configurată sunt săriți automat
+  provider_order: ["alpaca", "finnhub", "stooq"]
+  cross_check: true
+  cross_check_threshold_pct: 1.0
+  test_tickers: ["AAPL", "MSFT", "JNJ", "KO", "PEP", "XOM", "PFE", "DIS", "INTC", "CSCO"]
+
+news:
+  retention_days: 30
+  max_items: 3000
+  ma_keywords:
+    - "merger"
+    - "acquire"
+    - "acquisition"
+    - "to be acquired"
+    - "tender offer"
+    - "definitive agreement"
+    - "per share in cash"
+    - "take private"
+    - "go-private"
+    - "buyout"
+
+alerts:
+  retention_days: 30
+  max_items: 500
+  spread_negative_alert: true
+  spread_change_alert_pct_points: 3.0   # alertă dacă spread-ul se schimbă cu peste 3 puncte procentuale
+  closing_soon_days: 14
+  stale_prices_hours: 30
+  repeated_error_threshold: 3           # eșecuri consecutive ale aceluiași job → Issue
+  issue_min_candidate_score: 4
+
+tax:
+  default_capital_gains_tax_pct: 16

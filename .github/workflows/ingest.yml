@@ -1,0 +1,81 @@
+# Ingestia datelor: EDGAR → prețuri → știri → alerte, apoi commit în data/.
+# Orele sunt în UTC. Piața americană: 9:30–16:00 ET = 13:30–20:00 UTC (vara, EDT)
+# sau 14:30–21:00 UTC (iarna, EST). Intervalul 13:07–21:07 acoperă ambele, plus o rulare după închidere.
+# Minutele :07/:37 evită aglomerarea de la ora fixă (GitHub poate întârzia cron-urile de la :00).
+name: Ingestie date
+
+on:
+  schedule:
+    - cron: "7,37 13-20 * * 1-5"   # la fiecare 30 de minute, luni–vineri
+    - cron: "7 21 * * 1-5"         # închiderea pe timp de iarnă (EST)
+    - cron: "52 21 * * 1-5"        # după închidere (filing-uri de seară, prețuri de închidere)
+  push:
+    branches: [main]
+    paths: ["data/deals_manual.json"]   # tranzacție nouă adăugată manual → preț imediat
+  workflow_dispatch:
+    inputs:
+      steps:
+        description: "Pași (separați prin virgulă): edgar,prices,news,alerts"
+        required: false
+        default: "edgar,prices,news,alerts"
+      backfill_days:
+        description: "Zile lucrătoare de index EDGAR de (re)verificat (gol = implicit 3)"
+        required: false
+        default: ""
+      test_tickers:
+        description: "Descarcă prețuri pentru cele 10 tickere de test"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write   # commit în data/
+  issues: write     # Issue-uri pentru candidați noi și erori repetate
+
+concurrency:
+  group: data-writer      # același grup ca maintenance.yml: o singură scriere în repo odată
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Python 3.12
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Instalează dependențele
+        run: pip install -r requirements.txt
+
+      - name: Inițializează fișierele de date lipsă
+        run: python scripts/init_data.py
+
+      - name: Rulează pipeline-ul
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          STOOQ_API_KEY: ${{ secrets.STOOQ_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          IN_STEPS: ${{ github.event_name == 'push' && 'prices,alerts' || inputs.steps }}
+          IN_BACKFILL: ${{ inputs.backfill_days }}
+          IN_TEST_TICKERS: ${{ inputs.test_tickers }}
+        run: |
+          args=(--steps "${IN_STEPS:-edgar,prices,news,alerts}")
+          if [[ "${IN_BACKFILL}" =~ ^[0-9]+$ ]]; then args+=(--backfill-days "${IN_BACKFILL}"); fi
+          if [[ "${IN_TEST_TICKERS}" == "true" ]]; then args+=(--test-tickers); fi
+          python -m scripts.run_pipeline "${args[@]}"
+
+      - name: Comite datele
+        if: always()
+        run: >-
+          bash scripts/commit_data.sh "chore(data): actualizare automată [skip ci]" data

@@ -1,0 +1,35 @@
+<SEC-DOCUMENT>0003333333-26-000030.txt : 20261210
+<SEC-HEADER>0003333333-26-000030.hdr.sgml : 20261210
+ACCESSION NUMBER:		0003333333-26-000030
+CONFORMED SUBMISSION TYPE:	8-K
+PUBLIC DOCUMENT COUNT:		12
+CONFORMED PERIOD OF REPORT:	20261209
+ITEM INFORMATION:		Entry into a Material Definitive Agreement
+ITEM INFORMATION:		Financial Statements and Exhibits
+FILED AS OF DATE:		20261210
+DATE AS OF CHANGE:		20261210
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			TARGETCO INC
+		CENTRAL INDEX KEY:			0003333333
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-PREPACKAGED SOFTWARE [7372]
+
+	FILING VALUES:
+		FORM TYPE:		8-K
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>8-K
+<SEQUENCE>1
+<FILENAME>d123.htm
+<TEXT>
+<html><head><style>p{color:red}</style></head><body>
+<p>UNITED STATES SECURITIES AND EXCHANGE COMMISSION</p>
+<p>Item&#160;1.01 Entry into a Material Definitive Agreement.</p>
+<p>On December&nbsp;9, 2026, TargetCo Inc. entered into an Agreement and Plan of Merger with Buyer Parent LLC.
+Each share of common stock will be converted into the right to receive $27.00 per share in cash, without interest.
+The merger agreement provides for a termination fee of $50 million.</p>
+</body></html>
+</TEXT>
+</DOCUMENT>

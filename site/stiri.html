@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Știri · Merger Arb</title>
+<meta name="description" content="Urmărirea arbitrajului de fuziuni pe piața americană – Știri">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("ma-theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="js/config.js" defer></script>
+<script src="js/common.js" defer></script>
+<script src="js/news.js" defer></script>
+</head>
+<body>
+<main id="main">
+<h1>Știri</h1>
+<p class="lead">Comunicate din feed-uri RSS gratuite (și Finnhub, dacă există cheie), ultimele 30 de zile. Etichetate „M&amp;A” prin cuvinte-cheie.</p>
+<div class="filters" role="search">
+  <label>Caută<input id="f-search" type="search" placeholder="titlu sau ticker"></label>
+  <label>Sursă<select id="f-source"><option value="">toate</option></select></label>
+  <label>Doar M&amp;A<select id="f-ma"><option value="1">da</option><option value="">nu</option></select></label>
+</div>
+<p id="news-meta" class="meta-line"></p>
+<ul class="list" id="news-list"><li class="muted">Se încarcă…</li></ul>
+</main>
+</body>
+</html>
