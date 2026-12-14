@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-14T11:23:24Z",
+  "items": [
+    {
+      "deal_id": "PRTH-2026-09",
+      "ticker": "PRTH",
+      "target_name": "Priority Technology Holdings, Inc.",
+      "type": "shareholder_meeting",
+      "label": "Adunarea acționarilor",
+      "date": "2027-01-13",
+      "source": "filing",
+      "confidence": "mare",
+      "verify": true,
+      "snippet": "special meeting (such meeting, including any adjournments or postponements thereof, the “Special Meeting”) of the stockholders of Priority Technology Holdings, Inc., which we refer to as the Company o",
+      "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+      "accession": "0001213900-26-128438",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-10",
+      "note": null
+    },
+    {
+      "deal_id": "PRTH-2026-09",
+      "ticker": "PRTH",
+      "target_name": "Priority Technology Holdings, Inc.",
+      "type": "expected_close",
+      "label": "Închiderea estimată (din deals_manual.json)",
+      "date": "2027-06-30",
+      "source": "manual",
+      "confidence": "manual",
+      "verify": false,
+      "snippet": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm"
+    },
+    {
+      "deal_id": "PRTH-2026-09",
+      "ticker": "PRTH",
+      "target_name": "Priority Technology Holdings, Inc.",
+      "type": "outside_date",
+      "label": "Data limită din contract (outside date)",
+      "date": "2027-12-18",
+      "source": "filing",
+      "confidence": "mare",
+      "verify": true,
+      "snippet": "the Majority Stockholder; • “Nasdaq” means the Nasdaq Global Select Market; • “Outside Date” means December 18, 2027; v Table of Contents • “Parent” means WD Capital Partners Parent Inc., a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+      "accession": "0001213900-26-128438",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-10",
+      "note": null
+    }
+  ]
+}

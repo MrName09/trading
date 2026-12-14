@@ -1,0 +1,784 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-14T11:23:16Z",
+  "deals": {
+    "PRTH-2026-09": {
+      "ticker": "PRTH",
+      "cik": 1653558,
+      "cik_ticker": "PRTH",
+      "cik_source": "company_tickers.json",
+      "baseline_at": "2026-12-14T11:23:16Z",
+      "filings": [
+        {
+          "accession": "0001213900-26-128465",
+          "form": "SC 13E3/A",
+          "filed_date": "2026-12-10",
+          "items": [],
+          "primary_document": "ea0314998-13e3a2_priority.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128465/0001213900-26-128465-index.htm",
+          "is_amendment": true,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001213900-26-128438",
+          "form": "DEFM14A",
+          "filed_date": "2026-12-10",
+          "items": [],
+          "primary_document": "ea0309852-04.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001213900-26-126455",
+          "form": "SC 13E3/A",
+          "filed_date": "2026-12-03",
+          "items": [],
+          "primary_document": "ea0313992-13e3a1_priority.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026126455/0001213900-26-126455-index.htm",
+          "is_amendment": true,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001213900-26-126443",
+          "form": "PRER14A",
+          "filed_date": "2026-12-03",
+          "items": [],
+          "primary_document": "ea0309852-02.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026126443/0001213900-26-126443-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": false
+        },
+        {
+          "accession": "0001653558-26-000163",
+          "form": "8-K",
+          "filed_date": "2026-11-05",
+          "items": [
+            "2.02",
+            "7.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20261105.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355826000163/0001653558-26-000163-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": false
+        },
+        {
+          "accession": "0001213900-26-114469",
+          "form": "SC 13E3",
+          "filed_date": "2026-10-30",
+          "items": [],
+          "primary_document": "ea030984401ex-fee.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026114469/0001213900-26-114469-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001213900-26-114372",
+          "form": "PREM14A",
+          "filed_date": "2026-10-30",
+          "items": [],
+          "primary_document": "ea030985201ex-fee.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026114372/0001213900-26-114372-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001213900-26-101653",
+          "form": "DEFA14A",
+          "filed_date": "2026-09-21",
+          "items": [],
+          "primary_document": "ea0306047-8k_priority.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026101653/0001213900-26-101653-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001213900-26-101651",
+          "form": "8-K",
+          "filed_date": "2026-09-21",
+          "items": [
+            "1.01",
+            "5.02",
+            "8.01",
+            "9.01"
+          ],
+          "primary_document": "ea0306047-8k_priority.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026101651/0001213900-26-101651-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001653558-26-000134",
+          "form": "8-K",
+          "filed_date": "2026-08-26",
+          "items": [
+            "1.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20260825.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355826000134/0001653558-26-000134-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001653558-26-000127",
+          "form": "8-K",
+          "filed_date": "2026-08-06",
+          "items": [
+            "2.02",
+            "7.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20260806.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355826000127/0001653558-26-000127-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": false
+        },
+        {
+          "accession": "0001653558-26-000099",
+          "form": "8-K",
+          "filed_date": "2026-05-11",
+          "items": [
+            "2.02",
+            "7.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20260511.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355826000099/0001653558-26-000099-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": false
+        },
+        {
+          "accession": "0001653558-26-000063",
+          "form": "8-K",
+          "filed_date": "2026-03-10",
+          "items": [
+            "2.02",
+            "7.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20260310.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355826000063/0001653558-26-000063-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": false
+        },
+        {
+          "accession": "0001653558-25-000145",
+          "form": "8-K",
+          "filed_date": "2025-12-08",
+          "items": [
+            "8.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20251208.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355825000145/0001653558-25-000145-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001653558-25-000130",
+          "form": "8-K",
+          "filed_date": "2025-11-12",
+          "items": [
+            "8.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20251110.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355825000130/0001653558-25-000130-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001653558-25-000128",
+          "form": "8-K",
+          "filed_date": "2025-11-10",
+          "items": [
+            "8.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20251110.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355825000128/0001653558-25-000128-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001653558-25-000121",
+          "form": "8-K",
+          "filed_date": "2025-11-06",
+          "items": [
+            "2.02",
+            "7.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20251106.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355825000121/0001653558-25-000121-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": false
+        },
+        {
+          "accession": "0001628280-25-043526",
+          "form": "8-K",
+          "filed_date": "2025-10-02",
+          "items": [
+            "1.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20251001.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000162828025043526/0001628280-25-043526-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001653558-25-000107",
+          "form": "8-K",
+          "filed_date": "2025-08-19",
+          "items": [
+            "1.01",
+            "2.03",
+            "9.01"
+          ],
+          "primary_document": "prth-20250819.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355825000107/0001653558-25-000107-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001653558-25-000099",
+          "form": "8-K",
+          "filed_date": "2025-08-07",
+          "items": [
+            "2.02",
+            "7.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20250807.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355825000099/0001653558-25-000099-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": false
+        },
+        {
+          "accession": "0001653558-25-000091",
+          "form": "8-K",
+          "filed_date": "2025-08-04",
+          "items": [
+            "1.01",
+            "2.03",
+            "8.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20250804.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355825000091/0001653558-25-000091-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001653558-25-000081",
+          "form": "8-K",
+          "filed_date": "2025-07-08",
+          "items": [
+            "8.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20250708.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355825000081/0001653558-25-000081-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001653558-25-000069",
+          "form": "8-K",
+          "filed_date": "2025-05-06",
+          "items": [
+            "2.02",
+            "7.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20250506.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355825000069/0001653558-25-000069-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": false
+        },
+        {
+          "accession": "0001653558-25-000057",
+          "form": "DEFA14A",
+          "filed_date": "2025-05-05",
+          "items": [],
+          "primary_document": "prth-20250505.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355825000057/0001653558-25-000057-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001653558-25-000036",
+          "form": "8-K",
+          "filed_date": "2025-03-06",
+          "items": [
+            "2.02",
+            "7.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20250306.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355825000036/0001653558-25-000036-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": false
+        },
+        {
+          "accession": "0001653558-25-000029",
+          "form": "8-K",
+          "filed_date": "2025-02-27",
+          "items": [
+            "5.02",
+            "7.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20250227.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355825000029/0001653558-25-000029-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": false
+        },
+        {
+          "accession": "0001104659-25-004465",
+          "form": "8-K",
+          "filed_date": "2025-01-17",
+          "items": [
+            "1.01",
+            "7.01",
+            "9.01"
+          ],
+          "primary_document": "tm253610d1_8k.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000110465925004465/0001104659-25-004465-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001104659-25-003618",
+          "form": "8-K",
+          "filed_date": "2025-01-15",
+          "items": [
+            "2.02",
+            "7.01",
+            "8.01",
+            "9.01"
+          ],
+          "primary_document": "tm253248d2_8k.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000110465925003618/0001104659-25-003618-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001653558-24-000153",
+          "form": "8-K",
+          "filed_date": "2024-11-21",
+          "items": [
+            "1.01",
+            "1.02",
+            "2.03",
+            "9.01"
+          ],
+          "primary_document": "prth-20241121.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355824000153/0001653558-24-000153-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001653558-24-000141",
+          "form": "8-K",
+          "filed_date": "2024-11-07",
+          "items": [
+            "2.02",
+            "7.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20241107.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355824000141/0001653558-24-000141-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": false
+        },
+        {
+          "accession": "0001653558-24-000104",
+          "form": "8-K",
+          "filed_date": "2024-08-08",
+          "items": [
+            "2.02",
+            "7.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20240808.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355824000104/0001653558-24-000104-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": false
+        },
+        {
+          "accession": "0001653558-24-000073",
+          "form": "8-K",
+          "filed_date": "2024-05-21",
+          "items": [
+            "1.01",
+            "1.02",
+            "2.03",
+            "9.01"
+          ],
+          "primary_document": "prth-20240516.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355824000073/0001653558-24-000073-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001653558-24-000067",
+          "form": "8-K",
+          "filed_date": "2024-05-09",
+          "items": [
+            "2.02",
+            "7.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20240509.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355824000067/0001653558-24-000067-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": false
+        },
+        {
+          "accession": "0001653558-24-000036",
+          "form": "8-K",
+          "filed_date": "2024-03-12",
+          "items": [
+            "2.02",
+            "7.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20240312.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355824000036/0001653558-24-000036-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": false
+        },
+        {
+          "accession": "0001653558-24-000027",
+          "form": "8-K",
+          "filed_date": "2024-02-23",
+          "items": [
+            "8.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20240223.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355824000027/0001653558-24-000027-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001653558-23-000138",
+          "form": "8-K",
+          "filed_date": "2023-11-09",
+          "items": [
+            "2.02",
+            "7.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20231109.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355823000138/0001653558-23-000138-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": false
+        },
+        {
+          "accession": "0001653558-23-000123",
+          "form": "8-K",
+          "filed_date": "2023-10-05",
+          "items": [
+            "1.01",
+            "2.03",
+            "9.01"
+          ],
+          "primary_document": "prth-20231002.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355823000123/0001653558-23-000123-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        },
+        {
+          "accession": "0001653558-23-000097",
+          "form": "8-K",
+          "filed_date": "2023-08-10",
+          "items": [
+            "2.02",
+            "7.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20230810.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355823000097/0001653558-23-000097-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": false
+        },
+        {
+          "accession": "0001653558-23-000087",
+          "form": "8-K",
+          "filed_date": "2023-08-01",
+          "items": [
+            "1.01",
+            "2.01",
+            "2.03",
+            "8.01",
+            "9.01"
+          ],
+          "primary_document": "prth-20230728.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355823000087/0001653558-23-000087-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": true,
+          "extract": true
+        },
+        {
+          "accession": "0001653558-23-000078",
+          "form": "8-K",
+          "filed_date": "2023-07-03",
+          "items": [
+            "1.01",
+            "2.03",
+            "9.01"
+          ],
+          "primary_document": "prth-20230630.htm",
+          "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355823000078/0001653558-23-000078-index.htm",
+          "is_amendment": false,
+          "is_new": false,
+          "first_seen_at": "2026-12-14T11:23:16Z",
+          "completion": false,
+          "extract": true
+        }
+      ],
+      "seen": [
+        "0001104659-25-003618",
+        "0001104659-25-004465",
+        "0001144204-18-011053",
+        "0001144204-18-011054",
+        "0001213900-26-101651",
+        "0001213900-26-101653",
+        "0001213900-26-114372",
+        "0001213900-26-114469",
+        "0001213900-26-126443",
+        "0001213900-26-126455",
+        "0001213900-26-128438",
+        "0001213900-26-128465",
+        "0001354457-19-000179",
+        "0001615774-16-007233",
+        "0001615774-16-007346",
+        "0001615774-16-007697",
+        "0001615774-18-000179",
+        "0001615774-18-001577",
+        "0001615774-18-001578",
+        "0001615774-18-001873",
+        "0001615774-18-001874",
+        "0001615774-18-002639",
+        "0001615774-18-002640",
+        "0001615774-18-002735",
+        "0001615774-18-002802",
+        "0001615774-18-002803",
+        "0001615774-18-003151",
+        "0001615774-18-003152",
+        "0001615774-18-004024",
+        "0001615774-18-004025",
+        "0001615774-18-004164",
+        "0001615774-18-004165",
+        "0001615774-18-004369",
+        "0001615774-18-005518",
+        "0001615774-18-005519",
+        "0001615774-18-005682",
+        "0001615774-18-005683",
+        "0001615774-18-006226",
+        "0001615774-18-007231",
+        "0001615774-18-007248",
+        "0001615774-18-008100",
+        "0001615774-18-008888",
+        "0001615774-18-012432",
+        "0001615774-18-013693",
+        "0001615774-18-013696",
+        "0001615774-18-014967",
+        "0001615774-18-014981",
+        "0001615774-18-014994",
+        "0001615774-19-000803",
+        "0001615774-19-003618",
+        "0001615774-19-004789",
+        "0001628280-25-043526",
+        "0001653558-20-000010",
+        "0001653558-20-000032",
+        "0001653558-20-000090",
+        "0001653558-20-000148",
+        "0001653558-20-000167",
+        "0001653558-20-000184",
+        "0001653558-21-000004",
+        "0001653558-21-000031",
+        "0001653558-21-000033",
+        "0001653558-21-000035",
+        "0001653558-21-000065",
+        "0001653558-21-000068",
+        "0001653558-21-000097",
+        "0001653558-21-000107",
+        "0001653558-21-000114",
+        "0001653558-21-000130",
+        "0001653558-21-000133",
+        "0001653558-21-000141",
+        "0001653558-22-000025",
+        "0001653558-22-000056",
+        "0001653558-22-000063",
+        "0001653558-22-000066",
+        "0001653558-22-000091",
+        "0001653558-22-000101",
+        "0001653558-22-000125",
+        "0001653558-22-000132",
+        "0001653558-23-000028",
+        "0001653558-23-000054",
+        "0001653558-23-000060",
+        "0001653558-23-000078",
+        "0001653558-23-000087",
+        "0001653558-23-000097",
+        "0001653558-23-000123",
+        "0001653558-23-000138",
+        "0001653558-24-000027",
+        "0001653558-24-000036",
+        "0001653558-24-000067",
+        "0001653558-24-000073",
+        "0001653558-24-000104",
+        "0001653558-24-000141",
+        "0001653558-24-000153",
+        "0001653558-25-000029",
+        "0001653558-25-000036",
+        "0001653558-25-000057",
+        "0001653558-25-000069",
+        "0001653558-25-000081",
+        "0001653558-25-000091",
+        "0001653558-25-000099",
+        "0001653558-25-000107",
+        "0001653558-25-000121",
+        "0001653558-25-000128",
+        "0001653558-25-000130",
+        "0001653558-25-000145",
+        "0001653558-26-000063",
+        "0001653558-26-000099",
+        "0001653558-26-000127",
+        "0001653558-26-000134",
+        "0001653558-26-000163"
+      ],
+      "checked_at": "2026-12-14T11:23:16Z",
+      "completion": {
+        "accession": "0001653558-23-000087",
+        "form": "8-K",
+        "filed_date": "2023-08-01",
+        "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000165355823000087/0001653558-23-000087-index.htm"
+      },
+      "latest_new": null
+    }
+  },
+  "extract_queue": []
+}

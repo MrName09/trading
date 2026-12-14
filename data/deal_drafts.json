@@ -1,0 +1,755 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-14T11:23:20Z",
+  "processed": {
+    "0001213900-26-128465": {
+      "status": "ok",
+      "at": "2026-12-14T11:23:17Z"
+    },
+    "0001829126-26-013398": {
+      "status": "ok",
+      "at": "2026-12-14T11:23:17Z"
+    },
+    "0001213900-26-128438": {
+      "status": "ok",
+      "at": "2026-12-14T11:23:17Z"
+    },
+    "0001185185-26-005943": {
+      "status": "ok",
+      "at": "2026-12-14T11:23:19Z"
+    },
+    "0001140361-26-047703": {
+      "status": "ok",
+      "at": "2026-12-14T11:23:20Z"
+    },
+    "0001628280-26-077505": {
+      "status": "ok",
+      "at": "2026-12-14T11:23:20Z"
+    }
+  },
+  "extractor_version": 1,
+  "drafts": [
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "GalaxyEdge Acquisition Corp",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013398/0001829126-26-013398-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "GLED",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013398/0001829126-26-013398-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "GalaxyEdge Acquisition Corp",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013398/0001829126-26-013398-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013398/0001829126-26-013398-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": 10.0,
+        "snippet": "changes. The aggregate merger consideration of 35,000,000 Purchaser Ordinary Shares, valued at $10.00 per share, representing an agreed equity valuation of the Company of $350,000,000, remains",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013398/0001829126-26-013398-index.htm",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "changes. The aggregate merger consideration of 35,000,000 Purchaser Ordinary Shares, valued at $10.00 per share, representing an agreed equity valuation of the Company of $350,000,000, remains",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013398/0001829126-26-013398-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-05-01",
+        "snippet": "As previously disclosed, on May 1, 2026, GalaxyEdge Acquisition Corporation, a Cayman Islands exempted company (“GLED”), entered into an Agreement and Plan of Merger (the “Merger Agreement”)",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013398/0001829126-26-013398-index.htm",
+        "note": "Data semnării acordului; anunțul public poate fi în ziua lucrătoare următoare."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013398/0001829126-26-013398-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013398/0001829126-26-013398-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: încredere mediu – verifică.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Data anunțului: încredere mediu – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "GLED-2026-05",
+        "target_ticker": "GLED",
+        "target_name": "GalaxyEdge Acquisition Corp",
+        "acquirer_name": "GalaxyEdge Acquisition Corp",
+        "offer_price_cash": 10.0,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-05-01",
+        "expected_close_date": null,
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013398/0001829126-26-013398-index.htm",
+        "notes": "Draft automat din 8-K 0001829126-26-013398 – DE VERIFICAT: Prețul ofertei: încredere mediu – verifică.; Tipul contraprestației: încredere mediu – verifică.; Data anunțului: încredere mediu – verifică.; Data de închidere propusă: negăsit – completează manual.; Cumpărătorul: încredere mic – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001829126-26-013398",
+      "form": "8-K",
+      "filed_date": "2026-12-11",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013398/0001829126-26-013398-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2091484/0001829126-26-013398.txt",
+      "origin": "candidate",
+      "cik": 2091484,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-14T11:23:17Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Priority Technology Holdings, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128465/0001213900-26-128465-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "PRTH",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128465/0001213900-26-128465-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128465/0001213900-26-128465-index.htm",
+        "note": "Nu am găsit cumpărătorul."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128465/0001213900-26-128465-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": 8.05,
+        "snippet": "time of the Merger (other than the Excluded Shares) will be converted into the right to receive $8.05 per Share in cash, without interest and less any applicable withholding taxes. Concurrently",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128465/0001213900-26-128465-index.htm",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "time of the Merger (other than the Excluded Shares) will be converted into the right to receive $8.05 per Share in cash, without interest and less any applicable withholding taxes. Concurrently",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128465/0001213900-26-128465-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-09-18",
+        "snippet": "John V. Priore; and (x) AESV CreditCard Consulting, LLC. On September 18, 2026, the Company entered into an Agreement and Plan of Merger (as it may be amended from time to time, the “ Merger",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128465/0001213900-26-128465-index.htm",
+        "note": "Data semnării acordului; anunțul public poate fi în ziua lucrătoare următoare."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128465/0001213900-26-128465-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128465/0001213900-26-128465-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: încredere mediu – verifică.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Data anunțului: încredere mediu – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: negăsit – completează manual."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "PRTH-2026-09",
+        "target_ticker": "PRTH",
+        "target_name": "Priority Technology Holdings, Inc.",
+        "acquirer_name": null,
+        "offer_price_cash": 8.05,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-09-18",
+        "expected_close_date": null,
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128465/0001213900-26-128465-index.htm",
+        "notes": "Draft automat din SC 13E3/A 0001213900-26-128465 – DE VERIFICAT: Prețul ofertei: încredere mediu – verifică.; Tipul contraprestației: încredere mediu – verifică.; Data anunțului: încredere mediu – verifică.; Data de închidere propusă: negăsit – completează manual.; Cumpărătorul: negăsit – completează manual."
+      },
+      "excluded_reason": null,
+      "accession": "0001213900-26-128465",
+      "form": "SC 13E3/A",
+      "filed_date": "2026-12-10",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128465/0001213900-26-128465-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1653558/0001213900-26-128465.txt",
+      "origin": "tracked_deal",
+      "cik": 1653558,
+      "deal_id": "PRTH-2026-09",
+      "is_amendment": true,
+      "truncated": false,
+      "created_at": "2026-12-14T11:23:17Z",
+      "comparison": {
+        "status": "ok",
+        "differences": [],
+        "price": {
+          "manual": 8.05,
+          "extracted": 8.05,
+          "match": true
+        }
+      }
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Priority Technology Holdings, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "PRTH",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "investor group led by Mr. Priore. During",
+        "snippet": "issued a press release announcing the signing of the Merger Agreement with an investor group led by Mr. Priore. During the period described in this section and through the date of this proxy",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": "Searchlight Capital IV, L.P.",
+        "snippet": "by the Merger Agreement; iv Table of Contents • “Equity Financing Source” or “Guarantors” means, collectively, Searchlight Capital IV, L.P., Searchlight Capital IV PV -A , L.P. and Searchlight",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+        "note": "Sursă de finanțare menționată în document."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": "than holders of Excluded Shares, as defined in the accompanying proxy statement) will receive $8.05 in cash for each share of Priority’s common stock, par value $0.001 per share (the “Shares”),",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+        "note": "Valoare nesigură (cel mai probabil $8.05) – lăsată goală. Atenție: range."
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "than holders of Excluded Shares, as defined in the accompanying proxy statement) will receive $8.05 in cash for each share of Priority’s common stock, par value $0.001 per share (the “Shares”),",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2025-11-10",
+        "snippet": "(the prior trading day), the Company’s closing share price was $4.87. On November 10, 2025, the Company issued a press release to announce that it had formed a special committee of independent and",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [
+        {
+          "snippet": "special meeting (such meeting, including any adjournments or postponements thereof, the “Special Meeting”) of the stockholders of Priority Technology Holdings, Inc., which we refer to as the Company o",
+          "confidence": "mare",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+          "note": null,
+          "type": "shareholder_meeting",
+          "label": "Adunarea acționarilor",
+          "date": "2027-01-13"
+        },
+        {
+          "snippet": "the Majority Stockholder; • “Nasdaq” means the Nasdaq Global Select Market; • “Outside Date” means December 18, 2027; v Table of Contents • “Parent” means WD Capital Partners Parent Inc., a",
+          "confidence": "mare",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+          "note": null,
+          "type": "outside_date",
+          "label": "Data limită din contract (outside date)",
+          "date": "2027-12-18"
+        }
+      ],
+      "flags": [
+        "range"
+      ],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Documentul conține un interval de preț (ex. „$6.00 – $6.15”) – de obicei o propunere, nu oferta finală.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mediu – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "PRTH-2025-11",
+        "target_ticker": "PRTH",
+        "target_name": "Priority Technology Holdings, Inc.",
+        "acquirer_name": "investor group led by Mr. Priore. During (finanțare: Searchlight Capital IV, L.P.)",
+        "offer_price_cash": null,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2025-11-10",
+        "expected_close_date": null,
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+        "notes": "Draft automat din DEFM14A 0001213900-26-128438 – DE VERIFICAT: Documentul conține un interval de preț (ex. „$6.00 – $6.15”) – de obicei o propunere, nu oferta finală.; Prețul ofertei: negăsit – completează manual.; Tipul contraprestației: încredere mediu – verifică.; Data de închidere propusă: negăsit – completează manual.; Cumpărătorul: încredere mediu – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001213900-26-128438",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-10",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1653558/0001213900-26-128438.txt",
+      "origin": "candidate",
+      "cik": 1653558,
+      "deal_id": "PRTH-2026-09",
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-14T11:23:17Z",
+      "comparison": {
+        "status": "ok",
+        "differences": []
+      }
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Blueport Acquisition Ltd",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526005943/0001185185-26-005943-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "BPAC",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526005943/0001185185-26-005943-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "BPAC",
+        "snippet": "BPAC, NeoCryo Inc, a Cayman Islands exempted company and wholly-owned subsidiary of BPAC (the “Purchaser”), NeoCryo Merger Sub Ltd, a Cayman Islands exempted company and wholly-owned subsidiary",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526005943/0001185185-26-005943-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": "Blueport Acquisition Corporation",
+        "snippet": "incorporated in the United Arab Emirates wholly owned by SingAuto BVI. “Sponsor” means Blueport Acquisition Corporation, a Nevada corporation. “UAE” means the United Arab Emirates. “Units” means",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526005943/0001185185-26-005943-index.htm",
+        "note": "Sursă de finanțare menționată în document."
+      },
+      "offer_price_cash": {
+        "value": 10.4,
+        "snippet": "In the event of a liquidation, BPAC’s public shareholders are expected to receive approximately $10.40 per ordinary share and the BPAC Rights will expire worthless. • If third parties bring claims",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526005943/0001185185-26-005943-index.htm",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "In the event of a liquidation, BPAC’s public shareholders are expected to receive approximately $10.40 per ordinary share and the BPAC Rights will expire worthless. • If third parties bring claims",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526005943/0001185185-26-005943-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-05-01",
+        "snippet": "Condition and Results of Operations of SINGAUTO .” The Merger Agreement On May 1, 2026, BPAC entered into the Merger Agreement with the Purchaser, Merger Sub and SINGAUTO. Pursuant to the Merger",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526005943/0001185185-26-005943-index.htm",
+        "note": "Data semnării acordului; anunțul public poate fi în ziua lucrătoare următoare."
+      },
+      "closing_period": {
+        "value": "first quarter of 2027",
+        "snippet": "and product finalization in December 2026 and sample vehicle trial production in the first quarter of 2027. It currently expects to begin road testing of the V1 vehicle by May 2027 in selected",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526005943/0001185185-26-005943-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-03-31",
+        "snippet": "and product finalization in December 2026 and sample vehicle trial production in the first quarter of 2027. It currently expects to begin road testing of the V1 vehicle by May 2027 in selected",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526005943/0001185185-26-005943-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [],
+      "flags": [
+        "multiple_classes"
+      ],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Există mai multe clase de acțiuni – verifică prețul pentru clasa listată.",
+        "Data anunțului: încredere mediu – verifică.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "BPAC-2026-05",
+        "target_ticker": "BPAC",
+        "target_name": "Blueport Acquisition Ltd",
+        "acquirer_name": "BPAC (finanțare: Blueport Acquisition Corporation)",
+        "offer_price_cash": 10.4,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-05-01",
+        "expected_close_date": "2027-03-31",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526005943/0001185185-26-005943-index.htm",
+        "notes": "Draft automat din DEFM14A 0001185185-26-005943 – DE VERIFICAT: Există mai multe clase de acțiuni – verifică prețul pentru clasa listată.; Data anunțului: încredere mediu – verifică.; Cumpărătorul: încredere mic – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001185185-26-005943",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-10",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526005943/0001185185-26-005943-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2064177/0001185185-26-005943.txt",
+      "origin": "candidate",
+      "cik": 2064177,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-14T11:23:19Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "RXO, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "RXO",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "C.H. Robinson",
+        "snippet": "if the transactions are completed. Q: What are the transactions? A: RXO has agreed to be acquired by C.H. Robinson under the terms of the merger agreement, which is further described in this",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": "Morgan Stanley Senior Funding, Inc.",
+        "snippet": "The fact that C.H. Robinson has obtained committed debt financing for the transactions from Morgan Stanley Senior Funding, Inc., the ability of C.H. Robinson to finance the transactions",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm",
+        "note": "Sursă de finanțare menționată în document."
+      },
+      "offer_price_cash": {
+        "value": 30.25,
+        "snippet": "Based on this price, with respect to the stock consideration and the cash consideration of $30.25 per share, upon completion of the transactions, RXO stockholders that receive the cash",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "mixed",
+        "snippet": "You may elect a different form of merger consideration for each share you own. You may elect to receive (i) solely the standard consideration, (ii) solely the cash consideration, (iii) solely",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm",
+        "note": null
+      },
+      "consideration_label": "mixt",
+      "announced_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm",
+        "note": "Nu am găsit data anunțului."
+      },
+      "closing_period": {
+        "value": "first half of 2027",
+        "snippet": "A: C.H. Robinson and RXO currently expect the transactions to be completed in the first half of 2027, subject to the affirmative vote of the holders of at least a majority of the outstanding",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm",
+        "note": "Documentul menționează mai multe perioade: 2026-12-31, 2027-06-30."
+      },
+      "proposed_close_date": {
+        "value": "2027-06-30",
+        "snippet": "A: C.H. Robinson and RXO currently expect the transactions to be completed in the first half of 2027, subject to the affirmative vote of the holders of at least a majority of the outstanding",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate. Documentul menționează mai multe perioade: 2026-12-31, 2027-06-30."
+      },
+      "milestones": [
+        {
+          "snippet": "Community House Road Charlotte, North Carolina 28277 NOTICE OF SPECIAL MEETING OF STOCKHOLDERS TO BE HELD ON JANUARY 12, 2027 This is a notice that the special meeting of stockholders of RXO,",
+          "confidence": "mare",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm",
+          "note": null,
+          "type": "shareholder_meeting",
+          "label": "Adunarea acționarilor",
+          "date": null
+        },
+        {
+          "snippet": "The DOJ may issue a request for additional information and documentary material (a “Second Request”), which would extend the waiting period until 30 days after the parties have substantially",
+          "confidence": "mic",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm",
+          "note": "Menționat fără dată – poate fi doar un risc descris, nu un fapt.",
+          "type": "second_request",
+          "label": "„Second request” (cerere suplimentară antitrust)",
+          "date": null
+        }
+      ],
+      "flags": [
+        "election"
+      ],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Acționarii pot alege între cash și acțiuni (posibil cu proporționare).",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Data anunțului: negăsit – completează manual.",
+        "Data de închidere propusă: încredere mic – verifică.",
+        "Cumpărătorul: încredere mediu – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație mixt – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001140361-26-047703",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-10",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1929561/0001140361-26-047703.txt",
+      "origin": "candidate",
+      "cik": 1929561,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-14T11:23:20Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "ADT Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026077505/0001628280-26-077505-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "ADT",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026077505/0001628280-26-077505-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "ADT Inc.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026077505/0001628280-26-077505-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026077505/0001628280-26-077505-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026077505/0001628280-26-077505-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026077505/0001628280-26-077505-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026077505/0001628280-26-077505-index.htm",
+        "note": "Nu am găsit data anunțului."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026077505/0001628280-26-077505-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026077505/0001628280-26-077505-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [
+        {
+          "snippet": null,
+          "confidence": "mare",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026077505/0001628280-26-077505-index.htm",
+          "note": "Încheiere anticipată (early termination).",
+          "type": "hsr_expiry",
+          "label": "Expirarea perioadei de așteptare HSR",
+          "date": "2026-12-03"
+        }
+      ],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data anunțului: negăsit – completează manual.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001628280-26-077505",
+      "form": "8-K",
+      "filed_date": "2026-12-04",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026077505/0001628280-26-077505-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1703056/0001628280-26-077505.txt",
+      "origin": "candidate",
+      "cik": 1703056,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-14T11:23:20Z"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-14T11:23:24Z",
+  "deals": {
+    "PRTH-2026-09": {
+      "ticker": "PRTH",
+      "target_name": "Priority Technology Holdings, Inc.",
+      "aliases": [
+        "priority technology"
+      ],
+      "items": [
+        {
+          "id": "https://finnhub.io/api/news?id=363cc531318fe23e9ffa76ba8af0e87b6c99625f5f9ff28e8e6d440c0b4c9fac",
+          "title": "Columbus Blue Jackets Tap Priority Commerce for Ticket Payments and Treasury Services",
+          "source": "finnhub:Yahoo",
+          "published": "2026-12-08T15:00:00Z",
+          "url": "https://finnhub.io/api/news?id=363cc531318fe23e9ffa76ba8af0e87b6c99625f5f9ff28e8e6d440c0b4c9fac",
+          "summary": "ALPHARETTA, Ga., December 08, 2026--Priority Commerce today announced a multiyear partnership with the NHL’s Columbus Blue Jackets to process ticket payments, help the team identify opportunities to lower processing costs, and provide treasury services.",
+          "match_score": 3,
+          "match_reasons": [
+            "Finnhub (știri pe companie)"
+          ],
+          "risk_tags": []
+        }
+      ],
+      "risk_summary": {
+        "categories": {},
+        "highest": null
+      }
+    }
+  },
+  "finnhub_last": {
+    "PRTH": "2026-12-14T11:23:24Z"
+  }
+}

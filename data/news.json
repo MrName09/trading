@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T11:13:47Z",
+  "generated_at": "2026-12-14T11:23:24Z",
   "feeds": {
     "businesswire-all": "ok (5)",
     "prnewswire-ma": "ok (20)",
@@ -11,6 +11,73 @@
   },
   "items": [
     {
+      "title": "Meddelelse nr. 25/2026: Finanskalender 2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420528/0/da/meddelelse-nr-25-2026-finanskalender-2027.html",
+      "published": "2026-12-14T11:21:00Z",
+      "summary": "Sidste frist for aktionærernes rettidige fremsættelse af forslag til behandling på selskabets ordinære generalforsamling d. 29. april 2027 er d. 18. marts 2027.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "09f658dc20b35a66",
+      "fetched_at": "2026-12-14T11:23:24Z",
+      "risk_tags": []
+    },
+    {
+      "title": "AleAnna, Inc. Announces Inclusion in the Russell 2000® and Russell 3000® Indexes",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420526/0/en/aleanna-inc-announces-inclusion-in-the-russell-2000-and-russell-3000-indexes.html",
+      "published": "2026-12-14T11:20:00Z",
+      "summary": "DALLAS, Dec. 14, 2026 (GLOBE NEWSWIRE) -- AleAnna, Inc. (\"AleAnna\" or \"the Company\") (NASDAQ: ANNA) today announced that it has been added to the small-cap Russell 2000® Index and the broad-market Russell 3000® Index as part of the December 2026 semi-annual reconstitution of the Russell US Indexes, effective following the close of the U.S. equity markets on December 11, 2026, with the newly reconstituted indexes in effect as of the opening of the U.S. equity markets on December 14, 2026.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ANNA"
+      ],
+      "id": "8a1a14420a630f85",
+      "fetched_at": "2026-12-14T11:23:24Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Kohlbrand & Allen Dentistry in Rockledge, Florida Launches New Website",
+      "url": "https://www.prnewswire.com/news-releases/kohlbrand--allen-dentistry-in-rockledge-florida-launches-new-website-302964662.html",
+      "published": "2026-12-14T11:17:00Z",
+      "summary": "The Rockledge dental practice, led by uncle-nephew team Ronald Kohlbrand, DDS and Jeffrey Allen, DMD, launches a redesigned website highlighting more than 30 years of care and advanced 3D printing technology in Brevard County. ROCKLEDGE, Fla., Dec. 14, 2026 /PRNewswire/ -- Kohlbrand &...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a2d67b926f7559bb",
+      "fetched_at": "2026-12-14T11:23:24Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LandGate's November Interconnection Review: CAISO Cluster 16 Drives a 110 GW Net Surge in Tracked Queue Capacity",
+      "url": "https://www.prnewswire.com/news-releases/landgates-november-interconnection-review-caiso-cluster-16-drives-a-110-gw-net-surge-in-tracked-queue-capacity-302966548.html",
+      "published": "2026-12-14T11:16:00Z",
+      "summary": "BOSTON, Dec. 14, 2026 /PRNewswire/ -- LandGate, a Wood Mackenzie business, released its November 2026 Interconnection Queue Review, a month-in-review of interconnection queue activity across the utilities and grid operators it tracks. The report documents what entered, exited, advanced,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "665cbdd2e0808a07",
+      "fetched_at": "2026-12-14T11:23:24Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Global M&A on track for $5.6 trillion in 2026 as first wave of AI deals arrives--Bain & Company",
+      "url": "https://www.prnewswire.com/news-releases/global-ma-on-track-for-5-6-trillion-in-2026-as-first-wave-of-ai-deals-arrivesbain--company-302964894.html",
+      "published": "2026-12-14T11:15:00Z",
+      "summary": "Bain forecasts M&A deal value will rise 16% from 2025, making it one of the highest years on record Two-thirds of deals were for scope rather than scale, the highest rate Bain has observed, as companies bought new markets, products, or technology AI-related deals represented 14% of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1cc092a162406fee",
+      "fetched_at": "2026-12-14T11:23:24Z",
+      "risk_tags": []
+    },
+    {
       "title": "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 07 au 11 décembre 2026",
       "url": "https://www.globenewswire.com/news-release/2026/12/14/3420522/0/fr/fleury-michon-d%C3%A9claration-des-op%C3%A9rations-de-rachat-d-actions-du-07-au-11-d%C3%A9cembre-2026.html",
       "published": "2026-12-14T11:09:00Z",
@@ -20,7 +87,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "70aca3b7c444c62f",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "T1 Submits Section 232 Onshoring Plan to Bolster American Solar Supply Chain",
@@ -32,7 +100,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "14eed53bc386e580",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Solidion Technology (NASDAQ: STI) to Acquire Expion Energy's (NASDAQ: XPON) Lithium Iron Phosphate Battery Business in All-Cash Deal",
@@ -49,7 +118,8 @@
         "XPON"
       ],
       "id": "175e4d0e76ddbf0c",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "As Financial Strain Grows for Military Families, Operation Homefront® and CSX Answer the Call",
@@ -61,7 +131,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "195262545ac30f16",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Pappas Study Shows Glut of TIF Districts Make Taxes Soar",
@@ -73,7 +144,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "70a3d80913076173",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "GIGAHEALTH LAUNCHES DATA-DRIVEN LONGEVITY PLATFORM, STARTING WITH LAB-GUIDED TELEHEALTH CARE",
@@ -85,7 +157,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "4d14984c87084013",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Aflac Incorporated Announces Management Changes",
@@ -99,7 +172,8 @@
         "AFL"
       ],
       "id": "fa6e849835ef90c2",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Yuchai Marks 20 Years in Saudi Arabia Market with YCK11 Engine Showcase",
@@ -113,7 +187,8 @@
         "CYD"
       ],
       "id": "eae93c66188cdc34",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Coldstream Advances Its Full Financial Service Model with Expansion of Coldstream Tax & Consulting",
@@ -125,7 +200,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "e4a06ce7375a52f5",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "New National Survey Finds Young Americans Who Join Groups Are More Likely to Vote, Volunteer, Support Democracy, and Embrace National Service",
@@ -137,7 +213,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "039a87bb6c2bdf49",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Ascentix Partners Continues Expansion of Team of Senior Professionals with Addition of Dr. Alex David as Partner",
@@ -149,7 +226,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "01721293de8a62bd",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "DAR GLOBAL ERWÄHNT HAUPTAUFTRÄGER FÜR TRUMP PLAZA JEDDAH",
@@ -161,7 +239,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "9b6e7e5f74336c9b",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Two Full-Time Minimum-Wage Workers Can Afford the Median Rent in Just 1 in 5 Major U.S. Metros: Realtor.com® November Rent Report",
@@ -173,7 +252,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "0c658f8dbc6480fc",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Solidion Technology (NASDAQ: STI) to Acquire Expion Energy’s (NASDAQ: XPON) Lithium Iron Phosphate Battery Business in All-Cash Deal",
@@ -190,7 +270,8 @@
         "XPON"
       ],
       "id": "435b4f62669061dc",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Wallbox Appoints Javier Pujol as New Chief Financial Officer",
@@ -202,7 +283,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "bc05b5343e4bd279",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Global Net Lease Executes 21 Lease Renewals with Truist Bank",
@@ -216,7 +298,8 @@
         "GNL"
       ],
       "id": "2c97e6b779d645a1",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "NuCana Advances NUC-7738 into First-Line Melanoma Development with Planned Opdualag Combination Study",
@@ -228,7 +311,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "bb2ad51b10b74749",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "ISU Chemical Reaches FID on Commercial-Scale Project Deploying KBR’s H2ACT® Ammonia Cracking Technology",
@@ -240,7 +324,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "f4091ee1d2ef17ad",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "RadNet and JVS SoCal Celebrate Successful Completion of the Second Year of ImagingWorks® Medical Imaging Training Program",
@@ -252,7 +337,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "b2185aa2789c0870",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "SRX Global Responds to Stockholder Group's December 10 Press Release",
@@ -264,7 +350,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "81919e24bb2938ae",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Merlin Completes Autonomous Casualty Evacuation Demonstration for U.S. Africa Command",
@@ -276,7 +363,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "3a1ec9a7446be7b1",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Townsquare Receives NYSE Continued Listing Standard Notice",
@@ -290,7 +378,8 @@
         "TSQ"
       ],
       "id": "f76ab3928a6e5e52",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "National Healthcare Properties Completes Sale of Virtually All Remaining OMFs and Provides SHOP Pipeline Update",
@@ -304,7 +393,8 @@
       ],
       "tickers": [],
       "id": "0f9161a76428a53c",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "McEwen Provides El Gallo Mine Construction Update – Expected Completion Q4 2027",
@@ -316,7 +406,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "4c12da1a951f6133",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Man Group PLC : Form 8.3 - Gamma Communications Plc",
@@ -328,7 +419,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "4bf7a895d412344e",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Man Group PLC : Form 8.3 - RHI Magnesita N.V.",
@@ -340,7 +432,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "587f0af2acaaca17",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "ENJOY AI 2026 Global Final Unites Young Innovators from 81 Countries and Regions to Advance STEM & AI Education",
@@ -352,7 +445,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "61d2cadccae46301",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "DAR GLOBAL DÉSIGNE LES PRINCIPAUX ENTREPRENEURS POUR TRUMP PLAZA JEDDAH",
@@ -364,7 +458,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "be5ce4caac113577",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "AL Sydbank A/S share buyback programme: transactions in week 50",
@@ -376,7 +471,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "f1cb9006ce7adcf7",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Aktietilbagekøb i AL Sydbank A/S – transaktioner i uge 50",
@@ -388,7 +484,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "88bcfaf1383ab2af",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Form 8.3 - [ADVANCED MEDICAL SOLUTIONS GROUP PLC - 11 12 2026] - (CGWL)",
@@ -400,7 +497,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "8a9f211d258bd848",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Renk Group AG: Dr. Alexander Sagel, Kauf",
@@ -412,7 +510,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "4fa9fd385de5562e",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Renk Group AG: Dr. Alexander Sagel, Acquisition",
@@ -426,7 +525,8 @@
       ],
       "tickers": [],
       "id": "43a4c33178c097fd",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Transactions in connection with share buy-back program",
@@ -438,7 +538,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "77727a25cb4ea002",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "From Fundamental Science to Global Industrial Impact: Jianguo Mei, Co-Founder of Ambilight, Named 2026 NAI Fellow",
@@ -450,7 +551,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "53a4d60a9310acb9",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Shanghai Electric impulsa soluciones energéticas para centros de datos de IA",
@@ -462,7 +564,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "1ca107e4020a897b",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Holland America Line Brings Back Book Club for 2027 Grand Voyages",
@@ -474,7 +577,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "55e06ff953fa715e",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Give a Gift with a Story: My Plates Inspires Texans to Get Personal This Holiday Season",
@@ -486,7 +590,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "cad79570e7a41719",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "NumbersGame adds Google Workspace and Microsoft 365 email, a client portal and task management for accounting firms",
@@ -498,7 +603,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "29fe64a4a41b92e1",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Global BC Summit 2026 Connects Technology Innovation with the Future of Solar Applications",
@@ -510,7 +616,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "70f7aa14006594b5",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "Shanghai Electric rozwija technologie zasilania centrów danych AI i rozwiązania wspierające modernizację sieci elektroenergetycznych za granicą",
@@ -522,7 +629,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "ce7bedb26dd37264",
-      "fetched_at": "2026-12-14T11:13:47Z"
+      "fetched_at": "2026-12-14T11:13:47Z",
+      "risk_tags": []
     },
     {
       "title": "The Pavel Haas Quartet Receives the 2026 Antonín Dvořák Award, Celebrated at Prague Castle by Philharmonix and Josef Špaček",
@@ -534,7 +642,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "cdcc1156c90a96d7",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "Building Local Roots: LEPAS Works with Middle East Partners to Establish Long-Term Operations",
@@ -546,7 +655,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "9d14ca5f7128704e",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "CybernaX Biotechnologies Licenses ELITE-Core Ionizable Lipids from Its EMBODY Platform to Merck KGaA, Darmstadt, Germany, on a Non-Exclusive Basis",
@@ -558,7 +668,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "81f767f79ecb52e3",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - PROLOGIS INC - Ordinary Shares",
@@ -570,7 +681,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "12fc1c85c59e49c5",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "International Petroleum Corporation Announces Results of Normal Course Issuer Bid",
@@ -582,7 +694,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "611dc93c31a0c972",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "International Petroleum Corporation Announces Results of Normal Course Issuer Bid",
@@ -594,7 +707,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "7e996eac9443e8b4",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "JCDecaux : Déclaration mensuelle d’actions et de droits de vote au 30 novembre 2026",
@@ -606,7 +720,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "a72aa7a3d2487649",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "Keystone Education Group unveils major Educations.com upgrade to help students compare programs, schools and destinations",
@@ -618,7 +733,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "6e53db2ee439e60a",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - BODYCOTE PLC - Ordinary Shares",
@@ -630,7 +746,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "409914b91a31eeca",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "TAT Brings Together International Creative Talents to Explore 10 Routes Across Thailand",
@@ -642,7 +759,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "9b229fc4a45a464a",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "Keystone Education Group unveils major Educations.com upgrade to help students compare programs, schools and destinations",
@@ -654,7 +772,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "543c8f818edac505",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "Shanghai Electric rozvíjí energetická řešení pro datová centra s umělou inteligencí a modernizaci zahraničních rozvodných sítí",
@@ -666,7 +785,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "101bc0f6fd4b8e21",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "Eik fasteignafélag hf.: Útgáfuáætlun 2027",
@@ -678,7 +798,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "5951bb6fa596ab7a",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "Ascletis Announces Initiation of U.S. Phase I Study of ASC30_39 FDC, a Potentially First-in-Class Once-Daily Oral Small Molecule Fixed-Dose Combination of GLP-1R Agonist and Selective Amylin Receptor Agonist, for the Treatment of Obesity",
@@ -690,7 +811,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "7b7a6d1f241539af",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "Form 8.5 (EPT/RI)-Pollen Street Group Limited",
@@ -702,7 +824,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "f80c498a86da16bc",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "Form 8.5 (EPT/RI)-Melrose Industries plc",
@@ -714,7 +837,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "0177ac32272cad5f",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Offentliggørelse af opdateret prospekt for Investeringsforeningen SDG Invest",
@@ -726,7 +850,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "2b69ce4989f9c09a",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "Tuya Smart Awarded a 2026 AWS Partner Award",
@@ -738,7 +863,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "e0177e3eba2cf3b6",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Global Sae-A Group's Sae-A Trading Named to CDP's 2026 Climate Change A-List",
@@ -750,7 +876,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "88c54c65a7939148",
-      "fetched_at": "2026-12-14T09:46:15Z"
+      "fetched_at": "2026-12-14T09:46:15Z",
+      "risk_tags": []
     },
     {
       "title": "Solidion Technology (NASDAQ: STI) to Acquire Expion Energy's (NASDAQ: XPON) Lithium Iron Phosphate Battery Business in All-Cash Deal",
@@ -767,7 +894,8 @@
         "XPON"
       ],
       "id": "54bf7bb320adab54",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Penetron Concrete Waterproofing Provides Durability for Indiana Treatment Plant",
@@ -779,7 +907,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "52df30c2f3a22740",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Lytx Achieves Maximum Innovation Score in Frost & Sullivan's 2026 Video Telematics Frost Radar™",
@@ -791,7 +920,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "8c3b3f8e17b22bda",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Nevada Organic Phosphate Reports Assays for MM26-12 at Murdock Mountain",
@@ -803,7 +933,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "c46cce7d4755172c",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Form 8.5 (EPT/RI)-Gamma Communications Plc",
@@ -815,7 +946,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "41ae43b7686291da",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Danske Bank share buy-back programme: transactions in week 50",
@@ -827,7 +959,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "b56f69e25a2bba4b",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Aktietilbagekøb i Danske Bank: Transaktioner i uge 50",
@@ -839,7 +972,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "eea337fd7197f6e9",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Voltalia SA: Total number of shares and voting rights in the share capital as of November 30, 2026",
@@ -851,7 +985,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "423820e9eebf5250",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Voltalia SA : Nombre total de droits de vote et d’actions composant le capital en date du 30 novembre 2026",
@@ -863,7 +998,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "54570beaa66fb2ed",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Ásar hf. - Reglubundin tilkynning um kaup á eigin bréfum í samræmi við endurkaupaáætlun",
@@ -875,7 +1011,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "8ef8926369543b78",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Form 8.5 (EPT/RI) - Kore Potash Plc AMENDMENT 04/12/2026",
@@ -887,7 +1024,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "58e359235f6a3494",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "TAT Brings Together International Creative Talents to Explore 10 Routes Across Thailand",
@@ -899,7 +1037,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "b9c86a1460680826",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Form 8.5 (EPT/RI) - CAB Payments Holdings Plc",
@@ -911,7 +1050,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "a1b269850bc36b01",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Form 8.5 (EPT/RI) - Pharos Energy Plc",
@@ -923,7 +1063,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "6d4fec131bd0b868",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Real-Time•Tide Watching | From Shenzhen to Miami: Relay and Synergy Between Two Major Countries and Two Key Mechanisms",
@@ -935,7 +1076,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "b95da770f7df501a",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Form 8.5 (EPT/RI)-Advanced Medical Solutions Group Plc",
@@ -947,7 +1089,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "901d399130d8f6cb",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Huawei Stellar AI Autonomous Driving Network Unleashes Productivity in the Agentic Era",
@@ -959,7 +1102,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "a7f82000225cd401",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "REITIR: Framkvæmd endurkaupaáætlunar í viku 50",
@@ -971,7 +1115,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "70c1d1ba2d0f352e",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Baseload power from Minesto's Dragon Technology vital for a low-cost energy transition - New economic insights from energy system analysis",
@@ -983,7 +1128,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "06924884dea4ac00",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Improved Pharma Expands UV/Vis Capabilities for Peptide and Biologics Research",
@@ -997,7 +1143,8 @@
       ],
       "tickers": [],
       "id": "878cc98ad13fb94e",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Baseload power from Minesto's Dragon Technology vital for a low-cost energy transition - New economic insights from energy system analysis",
@@ -1009,7 +1156,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "6a506c687b9a18c9",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Share Buy-back Programme – Transactions Week 50",
@@ -1021,7 +1169,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "b45d5742ec3eff35",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Aktietilbagekøb i SJF Bank A/S – transaktioner i uge 50",
@@ -1033,7 +1182,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "44c9d10fc8bbfe41",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Раскройте масштаб впечатлений: Huawei представила новые продукты, включая HUAWEI Pura X Max, на глобальной презентации",
@@ -1045,7 +1195,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "389dc34a7cc8347c",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Aktietilbagekøb i Djurslands Bank – transaktioner i uge 50",
@@ -1057,7 +1208,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "10995b86897318ab",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Nxera Pharma Announces Closing of Global License Agreement with AbbVie and Receipt of US$100 Million Upfront Payment",
@@ -1069,7 +1221,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "3af46fe362068694",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Festi hf.: Transactions in relation to a share repurchase programme - week 50",
@@ -1081,7 +1234,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "bda07df043e6ec7e",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Festi hf.: Reglubundin tilkynning um kaup á eigin bréfum í samræmi við endurkaupaáætlun - vika 50",
@@ -1093,7 +1247,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "27cf5f524b60077c",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "HiTHIUM redefine el valor de los activos energéticos con una solución integrada de almacenamiento fotovoltaico",
@@ -1105,7 +1260,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "0baaeede6949323a",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "HUAWEI Servis Ayı 2026 Başlıyor",
@@ -1117,7 +1273,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "7b8b2d5a706da73d",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "World's Largest Nuclear Fusion Exhibition Opens in Shenzhen",
@@ -1129,7 +1286,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "14625b36f73663e5",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Widen the Wow: Huawei, küresel lansmanda tanıttığı yeni ürünlerle akıllı cihaz deneyimini bir üst seviyeye taşıyor",
@@ -1141,7 +1299,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "8838d5a451f67ff1",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "DAR GLOBAL APPOINTS MAIN CONTRACTORS FOR TRUMP PLAZA JEDDAH",
@@ -1153,7 +1312,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "59a916723ea6ed83",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "80/2026・Trifork Group: Weekly report on share buyback",
@@ -1165,7 +1325,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "cd164c22fa63413c",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Dal magazzino al trasporto: Rensa sceglie Manhattan la gestione operativa della supply chain della supply chain",
@@ -1179,7 +1340,8 @@
         "MANH"
       ],
       "id": "836eb0a72460dbed",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Del almacén a las ruedas: Rensa elige a Manhattan para unificar la ejecución de su cadena de suministro",
@@ -1193,7 +1355,8 @@
         "MANH"
       ],
       "id": "c49a8d3ec9603478",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "De l’entrepôt à la livraison, Rensa unifie ses opérations logistiques avec Manhattan Associates",
@@ -1207,7 +1370,8 @@
         "MANH"
       ],
       "id": "a70fcc3b69a2cf90",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "From Warehouse to Wheels: Rensa selects Manhattan to Unify Supply Chain Execution",
@@ -1221,7 +1385,8 @@
         "MANH"
       ],
       "id": "07b5a6e8b3d29408",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Vom Lager bis zur Straße: Rensa entscheidet sich für Manhattan, um die Abwicklung der Lieferkette zu vereinheitlichen",
@@ -1233,7 +1398,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "6c55e370cf452065",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "ELF dévoile sa gamme de sachets de nicotine",
@@ -1245,7 +1411,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "3808a6fa47db2c0d",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "ELF presenta su gama de bolsitas de nicotina",
@@ -1257,7 +1424,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "300ac6eec4c51731",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "ELF stellt sein Sortiment an Nikotinbeuteln vor",
@@ -1269,7 +1437,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "4e40dbe02fe704d1",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Share buyback programme – week 50",
@@ -1281,7 +1450,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "3bd6c2706a4b49c0",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Aktietilbagekøbsprogram - uge 50",
@@ -1293,7 +1463,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "5c08af2e321087b3",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "ABO-Group Environment werd geïnformeerd over de voorgenomen gedwongen verkoop van aandelen",
@@ -1305,7 +1476,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "3e0ce997824cca22",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "ABO-Group Environment a été informée de l’intention d’une vente forcée d’actions",
@@ -1317,7 +1489,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "85e6db7855c9b152",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Brésil : TotalEnergies augmente de 34 % à 49 % sa participation dans Casa dos Ventos, numéro 1 de l’éolien au Brésil",
@@ -1331,7 +1504,8 @@
         "TTE"
       ],
       "id": "f23629e96c0f365e",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Baker Hughes Advances Portfolio Transformation with $3.5 Billion Agreement to Sell Subsea & Surface Pressure Systems Business to Expro",
@@ -1348,7 +1522,8 @@
         "XPRO"
       ],
       "id": "175c6c7fe369875c",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "SA Asks: What should SpaceX investors be watching for near term?",
@@ -1360,7 +1535,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "edf7b3eb3f57b61c",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "AstraZeneca nears deal to buy Rhythm Pharmaceuticals for more than $10B: WSJ",
@@ -1372,7 +1548,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "a2a349c00be94b0d",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Key deals this week: Magnum, Imperial Brands, Bristol Myers, Ovintiv, and more",
@@ -1384,7 +1561,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "75c84b4fdd741dbb",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "SA Asks: What should Tesla investors be watching for near term?",
@@ -1396,7 +1574,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "3330102d76dc36b4",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Hogan Lovells Cadwalader a Cahill Gordon & Reindel oznámili zámer zlúčiť sa",
@@ -1408,7 +1587,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "29b74cd4735a1356",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Hogan Lovells Cadwalader und Cahill Gordon & Reindel geben ihre Absicht bekannt, sich zusammenzuschließen",
@@ -1420,7 +1600,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "7152d22608a32fd8",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "First Hawaiian, Inc. and TriCo Bancshares Announce Regulatory Approvals and Expected Closing Date for Acquisition",
@@ -1437,7 +1618,8 @@
         "TCBK"
       ],
       "id": "5cdda71cae28df25",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Hogan Lovells Cadwalader и Cahill Gordon & Reindel объявили о намерении объединиться",
@@ -1449,7 +1631,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "55c7fad01f032be7",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Kaixin to acquire 83.17% of Shizong County Yida Natural Gas",
@@ -1463,7 +1646,8 @@
       ],
       "tickers": [],
       "id": "6f747c5cc553f6d5",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Nexstar Media falls as court extends pause on Tegna deal (update)",
@@ -1475,7 +1659,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "8d5d016eb2a08791",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Kaixin Holdings Announces Acquisition of Shizong County Yida Natural Gas Co., Ltd.",
@@ -1492,7 +1677,8 @@
         "KXIN"
       ],
       "id": "c61847174ff86ceb",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Avere Therapeutics Completes Closing of Merger with NextCure, Inc., and Previously Announced Private Placements Totaling $820 Million",
@@ -1506,7 +1692,8 @@
       ],
       "tickers": [],
       "id": "7e89694339e65f1c",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Lego owner agrees to buy Legoland operator from Blackstone, CPPIB",
@@ -1518,7 +1705,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "f724b907af28c66f",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Bird Completes Acquisition of Kel-Gor",
@@ -1533,7 +1721,15 @@
       ],
       "tickers": [],
       "id": "43146cf5b8e8e213",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
     },
     {
       "title": "From Fiber to Nursing Beds, Five Companies Sign Deals Worth Billions in Three Days",
@@ -1545,7 +1741,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "2775262e61888a01",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Hogan Lovells Cadwalader et Cahill Gordon & Reindel annoncent leur intention de regrouper leurs activités",
@@ -1557,7 +1754,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "947d6aa6a8898c07",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Exchange Traded Concepts to Close and Liquidate DEEP Acquirers Small and Micro Deep Value ETF (NYSE: DEEP)",
@@ -1573,7 +1771,8 @@
         "DEEP"
       ],
       "id": "cc43ff82a177e720",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Scarborough Company Acquired by Jeremy Hans of ETL Fund as Founder Retires After 48 Years",
@@ -1589,7 +1788,8 @@
       ],
       "tickers": [],
       "id": "1c6f3ebf42f2a6a7",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Form 8.3 - DCC Energy plc",
@@ -1601,7 +1801,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "248161d4a8d00afe",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Imperial Brands gains amid report Japan Tobacco may make offer by end of year",
@@ -1613,7 +1814,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "f3cb4758dbae0b11",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Norton Packaging to Merge with M&M Industries",
@@ -1627,7 +1829,8 @@
       ],
       "tickers": [],
       "id": "08d93ed50a6410d3",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "BLP Acquires Long-Term Fully Leased Acquisition in Broward County, FL",
@@ -1642,7 +1845,8 @@
       ],
       "tickers": [],
       "id": "f6ac103b81430589",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Magnum Ice Cream gains on report of takeover interest",
@@ -1654,7 +1858,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "7127dce0b04e6d09",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "WJ Group acquires Stormtec and takes the Stormtec name across Canada",
@@ -1668,7 +1873,8 @@
       ],
       "tickers": [],
       "id": "7361b4a1d3cca280",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Grupo ilao Acquires Seven Leading Insurance Brokers in Mexico, Becoming a Top 10 Broker in the Country",
@@ -1682,7 +1888,8 @@
       ],
       "tickers": [],
       "id": "70177a70b9095d0c",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "ISS Recommends Shareholders Vote “FOR” the Proposed Acquisition of Varonis by Proofpoint",
@@ -1696,7 +1903,15 @@
       ],
       "tickers": [],
       "id": "d921c35317065bc2",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": [
+        {
+          "category": "vote",
+          "label": "Vot acționari",
+          "severity": "medium",
+          "keyword": "Glass Lewis"
+        }
+      ]
     },
     {
       "title": "Sun Pharma Completes Acquisition of Organon, Creating a Top 25 Global Pharmaceutical Company",
@@ -1710,7 +1925,15 @@
       ],
       "tickers": [],
       "id": "35367b32a2fb1b89",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
     },
     {
       "title": "Hogan Lovells Cadwalader y Cahill Gordon & Reindel anuncian su intención de fusionarse",
@@ -1722,7 +1945,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "7f450774250899aa",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Kancelarie Hogan Lovells Cadwalader i Cahill Gordon & Reindel informują o zamiarze połączenia",
@@ -1734,7 +1958,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "117a6c44938d2902",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Agilysys to buy Kappture POS to broaden global sports and entertainment push",
@@ -1746,7 +1971,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "10a7576fa64484ad",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - VESUVIUS PLC - Ordinary Shares",
@@ -1758,7 +1984,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "46656ade0da8264d",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - PROLOGIS INC - Ordinary Shares",
@@ -1770,7 +1997,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "2c3f61acf6ce870f",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - MELROSE INDUSTRIES PLC - Ordinary Shares",
@@ -1782,7 +2010,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "7424a9faf47e3058",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - BODYCOTE PLC - Ordinary Shares",
@@ -1794,7 +2023,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "08bebb635ab76b29",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - Irish Residential Properties REIT plc - Ordinary Shares",
@@ -1806,7 +2036,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "206402d9e587c6a3",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "GenieRx Completes Acquisition of Omnicare",
@@ -1820,7 +2051,15 @@
       ],
       "tickers": [],
       "id": "cf109542e22dc67e",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
     },
     {
       "title": "Pinnacle Medicines seeks Nasdaq listing in all-stock merger with Artiva",
@@ -1834,7 +2073,8 @@
       ],
       "tickers": [],
       "id": "8b3da8ebd54f9f23",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "OceanaGold Closes Acquisition of Ausgold",
@@ -1851,7 +2091,8 @@
         "OGC"
       ],
       "id": "04b1c9e4b0ac7266",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "OceanaGold Closes Acquisition of Ausgold",
@@ -1868,7 +2109,8 @@
         "OGC"
       ],
       "id": "e10507f762c856a2",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Arthur J. Gallagher & Co. buys Robins Row Insurance Holdings",
@@ -1880,7 +2122,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "d6f32a9e7941901e",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Arthur J. Gallagher & Co. Acquires Robins Row Insurance Holdings",
@@ -1895,7 +2138,8 @@
       ],
       "tickers": [],
       "id": "b7c009ef797591ae",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Artiva Biotherapeutics and Pinnacle Medicines Announce Merger Agreement to Advance a Pipeline of Oral Macrocyclic Peptide Medicines for Chronic Diseases",
@@ -1909,7 +2153,8 @@
       ],
       "tickers": [],
       "id": "5feefe6bb121c247",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Man Group PLC : Form 8.3 - RHI Magnesita N.V.",
@@ -1921,7 +2166,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "24cac0abd112691f",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Man Group PLC : Form 8.3 - Vesuvius Plc",
@@ -1933,7 +2179,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "d5ca599edca5f340",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Strawberry Fields REIT Announces Acquisition of Skilled Nursing Facility in Indiana",
@@ -1947,7 +2194,8 @@
       ],
       "tickers": [],
       "id": "c67bc2170c21172b",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Hogan Lovells Cadwalader a Cahill Gordon & Reindel oznamují záměr spojit se",
@@ -1959,7 +2207,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "18cac472b3afc372",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Organigram acquisition of Aurora Cannabis backed by ISS, Glass Lewis",
@@ -1973,7 +2222,15 @@
       ],
       "tickers": [],
       "id": "8d311e699d704b10",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": [
+        {
+          "category": "vote",
+          "label": "Vot acționari",
+          "severity": "medium",
+          "keyword": "Glass Lewis"
+        }
+      ]
     },
     {
       "title": "Global-E to acquire UK-based cross-border logistics provider Starlinks Global for £52.7M",
@@ -1987,7 +2244,8 @@
       ],
       "tickers": [],
       "id": "1b8ed8c4ac9837db",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "FS Specialty Lending Fund to merge into FS Credit Opportunities in NAV-for-NAV deal",
@@ -1999,7 +2257,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "32ff98005a826e08",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Future Standard Announces Proposed Merger of FS Credit Opportunities Corp. and FS Specialty Lending Fund",
@@ -2013,7 +2272,8 @@
       ],
       "tickers": [],
       "id": "2b1513dca7cc1c78",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Intermex pares decline as judge grants TRO in Western Union case (update)",
@@ -2025,7 +2285,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "cec037de6d5e7d06",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Vanda Pharmaceuticals jumps after hostile bid from Bausch Health (update)",
@@ -2037,7 +2298,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "c2e82e7bcbf0cdfa",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Lionsgate Studios climbs on report of merger talks with Mediawan",
@@ -2051,7 +2313,8 @@
       ],
       "tickers": [],
       "id": "37172d1e865b1c04",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Moody's downgrades Brighthouse's debt rating after Aquarian deal termination",
@@ -2063,7 +2326,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "d847dad30bc6595b",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Bristol Myers to buy Halia Therapeutics for $1.8B cash",
@@ -2075,7 +2339,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "cfdf87ed4732277c",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Navigator Gas, Milaha propose 50/50 ammonia shipping joint venture",
@@ -2087,7 +2352,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "2f32828a521d39d9",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Bristol Myers Squibb reportedly close to $2B acquisition of blood cancer biotech",
@@ -2101,7 +2367,8 @@
       ],
       "tickers": [],
       "id": "7d91ad3ad81b666d",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Cohu expands thermal portfolio by acquiring Oasis Materials",
@@ -2113,7 +2380,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "66617ec46c7316cb",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Viking Therapeutics gains amid AbbVie takeover speculation",
@@ -2125,7 +2393,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "624bed93961fab7e",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Nu Skin surges after Sandlot-led group agrees to acquire for $320M",
@@ -2139,7 +2408,8 @@
       ],
       "tickers": [],
       "id": "9d2eec1681f44cc3",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "HUB Cyber Security to change name to Republic Strategic Metals after acquiring Brazilian Transition Metals; shares soar",
@@ -2151,7 +2421,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "6abf9aba57f8dd83",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "D-Wave buying Davidson seen as 'opportunistic,' 'modest positive,' Wedbush says",
@@ -2163,7 +2434,8 @@
       "ma_keywords": [],
       "tickers": [],
       "id": "c612f9ca6fb7b6e3",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Nscale calls off $1.65B Anyscale buyout as financing pressures mount",
@@ -2177,7 +2449,8 @@
       ],
       "tickers": [],
       "id": "82344d9f77f4e2ba",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "FG Communities expands into Tennessee with 78-homesite acquisition",
@@ -2191,7 +2464,8 @@
       ],
       "tickers": [],
       "id": "4e9b1985bfa688c6",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     },
     {
       "title": "Ares Management acquires 2.5% stake in Copenhagen Infrastructure Partners, launches energy infrastructure partnership",
@@ -2205,7 +2479,8 @@
       ],
       "tickers": [],
       "id": "ad4fdbf742b8bd72",
-      "fetched_at": "2026-12-14T09:05:51Z"
+      "fetched_at": "2026-12-14T09:05:51Z",
+      "risk_tags": []
     }
   ]
 }
