@@ -13,5 +13,19 @@
   "status": "active",
   "filing_url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
   "notes": "Management buyout; necesita votul majoritatii minoritarilor"
-}]
+}
+{
+  "id": "RXO-2026-10",
+      "target_ticker": "RXO",
+      "target_name": "RXO, Inc.",
+      "acquirer_name": "C.H. Robinson Worldwide, Inc.",
+      "offer_price_cash": 30.25,
+      "expected_dividends": 0,
+      "downside_price": 23.38,
+      "announced_date": "2026-10-04",
+      "expected_close_date": "2027-06-30",
+      "status": "active",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm",
+      "notes": "Contraprestatie mixta cu proration ($17.25 cash + 0.0856 CHRW sau $30.25 cash); vot actionari pe 12 ian 2027; finantare Morgan Stanley Senior Funding"
+  }]
 }
