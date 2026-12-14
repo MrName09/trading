@@ -1,5 +1,86 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T21:01:05Z",
-  "prices": {}
+  "generated_at": "2026-12-14T09:05:48Z",
+  "prices": {
+    "AAPL": {
+      "ticker": "AAPL",
+      "price": 338.65,
+      "source": "finnhub",
+      "quote_time": "2026-12-11T21:00:00Z",
+      "fetched_at": "2026-12-14T09:05:39Z",
+      "cross_check": null
+    },
+    "CSCO": {
+      "ticker": "CSCO",
+      "price": 117.58,
+      "source": "finnhub",
+      "quote_time": "2026-12-11T21:00:00Z",
+      "fetched_at": "2026-12-14T09:05:43Z",
+      "cross_check": null
+    },
+    "DIS": {
+      "ticker": "DIS",
+      "price": 131.7,
+      "source": "finnhub",
+      "quote_time": "2026-12-11T21:00:00Z",
+      "fetched_at": "2026-12-14T09:05:42Z",
+      "cross_check": null
+    },
+    "INTC": {
+      "ticker": "INTC",
+      "price": 54.65,
+      "source": "finnhub",
+      "quote_time": "2026-12-11T21:00:00Z",
+      "fetched_at": "2026-12-14T09:05:43Z",
+      "cross_check": null
+    },
+    "JNJ": {
+      "ticker": "JNJ",
+      "price": 258.48,
+      "source": "finnhub",
+      "quote_time": "2026-12-11T21:00:00Z",
+      "fetched_at": "2026-12-14T09:05:40Z",
+      "cross_check": null
+    },
+    "KO": {
+      "ticker": "KO",
+      "price": 94.18,
+      "source": "finnhub",
+      "quote_time": "2026-12-11T21:00:00Z",
+      "fetched_at": "2026-12-14T09:05:40Z",
+      "cross_check": null
+    },
+    "MSFT": {
+      "ticker": "MSFT",
+      "price": 439.91,
+      "source": "finnhub",
+      "quote_time": "2026-12-11T21:00:00Z",
+      "fetched_at": "2026-12-14T09:05:39Z",
+      "cross_check": null
+    },
+    "PEP": {
+      "ticker": "PEP",
+      "price": 133.97,
+      "source": "finnhub",
+      "quote_time": "2026-12-11T21:00:00Z",
+      "fetched_at": "2026-12-14T09:05:41Z",
+      "cross_check": null
+    },
+    "PFE": {
+      "ticker": "PFE",
+      "price": 27.82,
+      "source": "finnhub",
+      "quote_time": "2026-12-11T21:00:00Z",
+      "fetched_at": "2026-12-14T09:05:42Z",
+      "cross_check": null
+    },
+    "XOM": {
+      "ticker": "XOM",
+      "price": 152.54,
+      "source": "finnhub",
+      "quote_time": "2026-12-11T21:00:00Z",
+      "fetched_at": "2026-12-14T09:05:41Z",
+      "cross_check": null
+    }
+  }
 }

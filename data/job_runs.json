@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T08:55:40Z",
+  "generated_at": "2026-12-14T09:05:53Z",
   "runs": [
     {
       "job": "prices",
@@ -24,6 +24,96 @@
       "message": "Alerte noi: 0",
       "stats": {
         "new_alerts": 0
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "edgar",
+      "started_at": "2026-12-14T09:04:25Z",
+      "finished_at": "2026-12-14T09:05:39Z",
+      "duration_s": 73.75,
+      "status": "ok",
+      "message": "19 candidați noi din 335 filing-uri noi",
+      "stats": {
+        "listed": 335,
+        "new": 335,
+        "fetched": 279,
+        "skipped_items": 166,
+        "candidates_new": 19,
+        "fetch_errors": 0,
+        "index_missing": 6,
+        "requests": 295
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "prices",
+      "started_at": "2026-12-14T09:05:39Z",
+      "finished_at": "2026-12-14T09:05:48Z",
+      "duration_s": 9.64,
+      "status": "ok",
+      "message": "10/10 prețuri",
+      "stats": {
+        "tickers": 10,
+        "providers": [
+          "finnhub",
+          "stooq"
+        ],
+        "quotes": 10,
+        "by_source": {
+          "finnhub": 10
+        },
+        "rows_added": 10
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "news",
+      "started_at": "2026-12-14T09:05:48Z",
+      "finished_at": "2026-12-14T09:05:51Z",
+      "duration_s": 2.6,
+      "status": "ok",
+      "message": "115 știri noi (115 în total)",
+      "stats": {
+        "fetched": 116,
+        "added": 115,
+        "total": 115,
+        "ma_total": 32,
+        "feeds": {
+          "businesswire-all": "ok (5)",
+          "prnewswire-ma": "ok (20)",
+          "prnewswire-all": "ok (20)",
+          "globenewswire-ma": "ok (20)",
+          "globenewswire-public": "ok (20)",
+          "finnhub": "ok (31)"
+        }
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "alerts",
+      "started_at": "2026-12-14T09:05:51Z",
+      "finished_at": "2026-12-14T09:05:53Z",
+      "duration_s": 1.45,
+      "status": "ok",
+      "message": "Alerte noi: 19",
+      "stats": {
+        "new_alerts": 19,
+        "notify": {
+          "issues": [
+            {
+              "number": 1,
+              "action": "created",
+              "kind": "candidates"
+            }
+          ],
+          "ntfy": 0,
+          "warnings": []
+        }
       },
       "warnings": [],
       "errors": []

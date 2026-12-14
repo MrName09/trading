@@ -1,6 +1,1493 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T21:01:05Z",
-  "feeds": {},
-  "items": []
+  "generated_at": "2026-12-14T09:05:51Z",
+  "feeds": {
+    "businesswire-all": "ok (5)",
+    "prnewswire-ma": "ok (20)",
+    "prnewswire-all": "ok (20)",
+    "globenewswire-ma": "ok (20)",
+    "globenewswire-public": "ok (20)",
+    "finnhub": "ok (31)"
+  },
+  "items": [
+    {
+      "title": "Form 8.5 (EPT/RI)-Melrose Industries plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420461/0/en/form-8-5-ept-ri-melrose-industries-plc.html",
+      "published": "2026-12-14T09:05:00Z",
+      "summary": "FORM 8.5 (EPT/RI)",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0177ac32272cad5f",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Tuya Smart Awarded a 2026 AWS Partner Award",
+      "url": "https://www.prnewswire.com/news-releases/tuya-smart-awarded-a-2026-aws-partner-award-302966449.html",
+      "published": "2026-12-14T09:03:00Z",
+      "summary": "Tuya recognized as Design Partner of the Year winner, one of many AWS Partners around the globe that help their customers drive innovation LAS VEGAS, Dec. 14, 2026 /PRNewswire/ -- Tuya Smart (NYSE: TUYA; HKEX: 2391), a global AI cloud platform service provider, is excited to announce it...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e0177e3eba2cf3b6",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Solidion Technology (NASDAQ: STI) to Acquire Expion Energy's (NASDAQ: XPON) Lithium Iron Phosphate Battery Business in All-Cash Deal",
+      "url": "https://www.prnewswire.com/news-releases/solidion-technology-nasdaq-sti-to-acquire-expion-energys-nasdaq-xpon-lithium-iron-phosphate-battery-business-in-all-cash-deal-302966300.html",
+      "published": "2026-12-14T09:00:00Z",
+      "summary": "The Transaction Adds an Established Commercial Battery Business to Solidion's Platform and Supports Expion Energy's Strategic Focus on the Oil and Gas Sector DALLAS and REDMOND, Ore., Dec. 14, 2026 /PRNewswire/ -- Solidion Technology, Inc. (NASDAQ: STI) (\"Solidion Technology\" or...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "STI",
+        "XPON"
+      ],
+      "id": "54bf7bb320adab54",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Penetron Concrete Waterproofing Provides Durability for Indiana Treatment Plant",
+      "url": "https://www.prnewswire.com/news-releases/penetron-concrete-waterproofing-provides-durability-for-indiana-treatment-plant-302964961.html",
+      "published": "2026-12-14T09:00:00Z",
+      "summary": "Completion of the upgrade of the Crown Point wastewater treatment plant in Portage, Indiana, scheduled for December 2027, marks the conclusion of a comprehensive $100 million modernization of the city's sewage system, including construction of a new wastewater treatment plant. PENETRON...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "52df30c2f3a22740",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Lytx Achieves Maximum Innovation Score in Frost & Sullivan's 2026 Video Telematics Frost Radar™",
+      "url": "https://www.prnewswire.com/news-releases/lytx-achieves-maximum-innovation-score-in-frost--sullivans-2026-video-telematics-frost-radar-302964802.html",
+      "published": "2026-12-14T09:00:00Z",
+      "summary": "Proprietary AI capabilities, extensive driving data assets and an expanding fleet intelligence ecosystem underpin Lytx's strong innovation and growth positioning. LONDON, Dec. 14, 2026 /PRNewswire/ -- Frost & Sullivan has positioned Lytx as a Visionary Leader in its latest Frost Radar™:...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8c3b3f8e17b22bda",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Nevada Organic Phosphate Reports Assays for MM26-12 at Murdock Mountain",
+      "url": "https://www.prnewswire.com/news-releases/nevada-organic-phosphate-reports-assays-for-mm26-12-at-murdock-mountain-302966175.html",
+      "published": "2026-12-14T09:00:00Z",
+      "summary": "VANCOUVER, BC, Dec. 14, 2026 /PRNewswire/ -- Nevada Organic Phosphate Inc. (\"NOP\" or the \"Company\") (CSE: NOP) (OTCQB: NOPFF) (FSE: ZV8), a B.C. based leader in organic sedimentary phosphate exploration, is pleased to announce that drill hole MM26-12 intersected 12.34% P2O5 over 4.11...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c46cce7d4755172c",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Form 8.5 (EPT/RI)-Gamma Communications Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420460/0/en/form-8-5-ept-ri-gamma-communications-plc.html",
+      "published": "2026-12-14T09:00:00Z",
+      "summary": "FORM 8.5 (EPT/RI)",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "41ae43b7686291da",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Danske Bank share buy-back programme: transactions in week 50",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420458/0/en/danske-bank-share-buy-back-programme-transactions-in-week-50.html",
+      "published": "2026-12-14T09:00:00Z",
+      "summary": "Danske Bank share buy-back programme: transactions in week 50",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b56f69e25a2bba4b",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Aktietilbagekøb i Danske Bank: Transaktioner i uge 50",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420458/0/da/aktietilbagek%C3%B8b-i-danske-bank-transaktioner-i-uge-50.html",
+      "published": "2026-12-14T09:00:00Z",
+      "summary": "Aktietilbagekøb i Danske Bank: Transaktioner i uge 50",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "eea337fd7197f6e9",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Voltalia SA: Total number of shares and voting rights in the share capital as of November 30, 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420459/0/en/voltalia-sa-total-number-of-shares-and-voting-rights-in-the-share-capital-as-of-november-30-2026.html",
+      "published": "2026-12-14T09:00:00Z",
+      "summary": "Total number of shares and voting rights in the share capital as of November 30, 2026 (Articles L. 233-8 (II) of the French Commercial Code and 223-16 of the General Regulations of the French Financial Markets Authority)",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "423820e9eebf5250",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Voltalia SA : Nombre total de droits de vote et d’actions composant le capital en date du 30 novembre 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420459/0/fr/voltalia-sa-nombre-total-de-droits-de-vote-et-d-actions-composant-le-capital-en-date-du-30-novembre-2026.html",
+      "published": "2026-12-14T09:00:00Z",
+      "summary": "Nombre total de droits de vote et d’actions composant le capital en date du 30 novembre 2026 (Art. L. 233-8 (II) du Code de Commerce et Art. 223-16 du Règlement Général de l’AMF)",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "54570beaa66fb2ed",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Ásar hf. - Reglubundin tilkynning um kaup á eigin bréfum í samræmi við endurkaupaáætlun",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420454/0/is/%C3%A1sar-hf-reglubundin-tilkynning-um-kaup-%C3%A1-eigin-br%C3%A9fum-%C3%AD-samr%C3%A6mi-vi%C3%B0-endurkaupa%C3%A1%C3%A6tlun.html",
+      "published": "2026-12-14T08:58:00Z",
+      "summary": "Í 50. viku 2026 keyptu Ásar hf. 5.500.000 eigin hluti að kaupverði 73.675.000 kr. skv. sundurliðun hér á eftir:",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8ef8926369543b78",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Form 8.5 (EPT/RI) - Kore Potash Plc AMENDMENT 04/12/2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420453/0/en/form-8-5-ept-ri-kore-potash-plc-amendment-04-12-2026.html",
+      "published": "2026-12-14T08:56:00Z",
+      "summary": "FORM 8.5 (EPT/RI)",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "58e359235f6a3494",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "TAT Brings Together International Creative Talents to Explore 10 Routes Across Thailand",
+      "url": "https://www.prnewswire.com/news-releases/tat-brings-together-international-creative-talents-to-explore-10-routes-across-thailand-302966446.html",
+      "published": "2026-12-14T08:53:00Z",
+      "summary": "Film tourism initiative draws on the creative industries to attract new travelers. BANGKOK, Dec. 14, 2026 /PRNewswire/ -- The Tourism Authority of Thailand (TAT), through its Amazing Location: From Scene to Scenic campaign, brought 26 Thai and international celebrities and creative...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b9c86a1460680826",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Form 8.5 (EPT/RI) - CAB Payments Holdings Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420452/0/en/form-8-5-ept-ri-cab-payments-holdings-plc.html",
+      "published": "2026-12-14T08:52:00Z",
+      "summary": "FORM 8.5 (EPT/RI)",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a1b269850bc36b01",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Form 8.5 (EPT/RI) - Pharos Energy Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420451/0/en/form-8-5-ept-ri-pharos-energy-plc.html",
+      "published": "2026-12-14T08:49:00Z",
+      "summary": "PUBLIC DEALING DISCLOSURE BY AN EXEMPT PRINCIPAL TRADER WITH RECOGNISED INTERMEDIARY STATUS DEALING IN A CLIENT-SERVING CAPACITY Rule 8.5 of the Takeover Code (the “Code”",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6d4fec131bd0b868",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Real-Time•Tide Watching | From Shenzhen to Miami: Relay and Synergy Between Two Major Countries and Two Key Mechanisms",
+      "url": "https://www.prnewswire.com/news-releases/real-timetide-watching--from-shenzhen-to-miami-relay-and-synergy-between-two-major-countries-and-two-key-mechanisms-302966441.html",
+      "published": "2026-12-14T08:47:00Z",
+      "summary": "BEIJING, Dec. 14, 2026 /PRNewswire/ -- A report from Haiwainet.cn Tides are surging across the Pacific. As the reverberations of the APEC Shenzhen Meeting continue to echo around the world, the G20 Miami Summit is about to convene on the other side of the ocean, and the world awaits...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b95da770f7df501a",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Form 8.5 (EPT/RI)-Advanced Medical Solutions Group Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420450/0/en/form-8-5-ept-ri-advanced-medical-solutions-group-plc.html",
+      "published": "2026-12-14T08:45:00Z",
+      "summary": "FORM 8.5 (EPT/RI)",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "901d399130d8f6cb",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Huawei Stellar AI Autonomous Driving Network Unleashes Productivity in the Agentic Era",
+      "url": "https://www.prnewswire.com/news-releases/huawei-stellar-ai-autonomous-driving-network-unleashes-productivity-in-the-agentic-era-302966440.html",
+      "published": "2026-12-14T08:44:00Z",
+      "summary": "DUBAI, UAE, Dec. 14, 2026 /PRNewswire/ -- During the Smart Campus Forum held at GITEX GLOBAL 2026, Wang Hui, President of the NCE Data Communication Domain of Huawei's Data Communication Product Line, delivered a keynote speech on the Stellar AI Autonomous Driving Network Solution. He...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a7f82000225cd401",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "REITIR: Framkvæmd endurkaupaáætlunar í viku 50",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420449/0/is/reitir-framkv%C3%A6md-endurkaupa%C3%A1%C3%A6tlunar-%C3%AD-viku-50.html",
+      "published": "2026-12-14T08:43:00Z",
+      "summary": "Stjórn Reita hf. samþykkti nýja endurkaupaáætlun félagsins þann 2. nóvember 2026 sbr. tilkynningu í Kauphöll þann dag. Var henni hrint í framkvæmd þann 3. nóvember 2026. Endurkaupaáætlunin er framkvæmd í samræmi við ákvæði hlutafélagalaga nr. 2/1995, 5. gr. reglugerðar Evrópuþingsins og ráðsins (ESB) um markaðssvik nr. 596/2014, sem og framselda reglugerð framkvæmdastjórnarinnar 2016/1052, samanber lög um aðgerðir gegn markaðssvikum nr. 60/2021.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "70c1d1ba2d0f352e",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Baseload power from Minesto's Dragon Technology vital for a low-cost energy transition - New economic insights from energy system analysis",
+      "url": "https://www.prnewswire.com/news-releases/baseload-power-from-minestos-dragon-technology-vital-for-a-low-cost-energy-transition--new-economic-insights-from-energy-system-analysis-302966436.html",
+      "published": "2026-12-14T08:40:00Z",
+      "summary": "GOTHENBURG, Sweden, Dec. 14, 2026 /PRNewswire/ -- A Power System Optimisation study of the Faroe Islands, conducted by Minesto, shows that the lowest-cost renewable energy build-out relies on 50% electricity production from Dragon Farms (Minesto tidal energy arrays) installed at...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "06924884dea4ac00",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Improved Pharma Expands UV/Vis Capabilities for Peptide and Biologics Research",
+      "url": "https://www.prnewswire.com/news-releases/improved-pharma-expands-uvvis-capabilities-for-peptide-and-biologics-research-302964949.html",
+      "published": "2026-12-14T08:37:00Z",
+      "summary": "Expanded UV-Vis capabilities support the direct analysis and characterization of peptide therapeutics and other biologics, often without the need for sample dilution. WEST LAFAYETTE, Ind., Dec. 14, 2026 /PRNewswire/ -- Improved Pharma is pleased to announce the acquisition of an Agilent...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "878cc98ad13fb94e",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Baseload power from Minesto's Dragon Technology vital for a low-cost energy transition - New economic insights from energy system analysis",
+      "url": "https://www.prnewswire.com/news-releases/baseload-power-from-minestos-dragon-technology-vital-for-a-low-cost-energy-transition--new-economic-insights-from-energy-system-analysis-302966434.html",
+      "published": "2026-12-14T08:36:00Z",
+      "summary": "GOTHENBURG, Sweden, Dec. 14, 2026 /PRNewswire/ -- A Power System Optimisation study of the Faroe Islands, conducted by Minesto, shows that the lowest-cost renewable energy build-out relies on 50% electricity production from Dragon Farms (Minesto tidal energy arrays) installed at...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6a506c687b9a18c9",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Share Buy-back Programme – Transactions Week 50",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420448/0/en/share-buy-back-programme-transactions-week-50.html",
+      "published": "2026-12-14T08:33:00Z",
+      "summary": "On 12 May 2026, Gabriel Holding A/S initiated a share buy-back programme. The buy-back runs from 12 May 2026 up to and including 16 March 2027. During this period, Gabriel Holding A/S may repurchase up to 94,500 shares corresponding to 5% of the share capital.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b45d5742ec3eff35",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Aktietilbagekøb i SJF Bank A/S – transaktioner i uge 50",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420447/0/da/aktietilbagek%C3%B8b-i-sjf-bank-a-s-transaktioner-i-uge-50.html",
+      "published": "2026-12-14T08:32:00Z",
+      "summary": "Selskabsmeddelelse nr. 54/2026 Holbæk, den 14. december 2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "44c9d10fc8bbfe41",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Раскройте масштаб впечатлений: Huawei представила новые продукты, включая HUAWEI Pura X Max, на глобальной презентации",
+      "url": "https://www.prnewswire.com/news-releases/---huawei-----huawei-pura-x-max----302966430.html",
+      "published": "2026-12-14T08:31:00Z",
+      "summary": "СТАМБУЛ, 14 декабря 2026 г. /PRNewswire/ -- Компания Huawei провела мероприятие, посвященное запуску новых продуктов. Презентация под девизом «Раскройте масштаб впечатлений», состоявшаяся в Стамбуле (Турция), открыла миру восемь новых продуктов, которые появятся на глобальном рынке. Среди...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "389dc34a7cc8347c",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Aktietilbagekøb i Djurslands Bank – transaktioner i uge 50",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420445/0/da/aktietilbagek%C3%B8b-i-djurslands-bank-transaktioner-i-uge-50.html",
+      "published": "2026-12-14T08:31:00Z",
+      "summary": "Fondsbørsmeddelelse 68/2026 Djurslands Bank offentliggjorde den 1. september 2026 et aktietilbagekøbsprogram på 45 mio. kr., dog med maksimalt 47.400 aktier. Aktietilbagekøbsprogrammet startede den 1. september 2026 og vil være afsluttet senest den 31. august 2027.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "10995b86897318ab",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Nxera Pharma Announces Closing of Global License Agreement with AbbVie and Receipt of US$100 Million Upfront Payment",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420446/0/en/nxera-pharma-announces-closing-of-global-license-agreement-with-abbvie-and-receipt-of-us-100-million-upfront-payment.html",
+      "published": "2026-12-14T08:31:00Z",
+      "summary": "Tokyo, Japan and Cambridge, UK, 14 December 2026 – Nxera Pharma Co., Ltd. (\"Nxera\" or the \"Company\"; TSE: 4565) announces an update on the exclusive global license agreement (the \"Agreement\") between its subsidiary, Nxera Pharma UK Limited, and AbbVie Inc. (\"AbbVie\"). The Agreement covers Nxera's EP4 agonist program, including NXE0033744, and was announced on 4 November 2026. With all conditions to closing satisfied, the transaction closed on 3 December 2026.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3af46fe362068694",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Festi hf.: Transactions in relation to a share repurchase programme - week 50",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420444/0/en/festi-hf-transactions-in-relation-to-a-share-repurchase-programme-week-50.html",
+      "published": "2026-12-14T08:30:00Z",
+      "summary": "In week 50 2026, Festi purchased a total of 290,000 own shares for 94,400,000 ISK, as follows:",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bda07df043e6ec7e",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Festi hf.: Reglubundin tilkynning um kaup á eigin bréfum í samræmi við endurkaupaáætlun - vika 50",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420444/0/is/festi-hf-reglubundin-tilkynning-um-kaup-%C3%A1-eigin-br%C3%A9fum-%C3%AD-samr%C3%A6mi-vi%C3%B0-endurkaupa%C3%A1%C3%A6tlun-vika-50.html",
+      "published": "2026-12-14T08:30:00Z",
+      "summary": "Í 50. viku 2026 keypti Festi alls 290.000 eigin hluti fyrir 94.400.000 kr. eins og hér segir:",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "27cf5f524b60077c",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "HiTHIUM redefine el valor de los activos energéticos con una solución integrada de almacenamiento fotovoltaico",
+      "url": "https://www.prnewswire.com/news-releases/hithium-redefine-el-valor-de-los-activos-energeticos-con-una-solucion-integrada-de-almacenamiento-fotovoltaico-302966429.html",
+      "published": "2026-12-14T08:27:00Z",
+      "summary": "- HiTHIUM redefine el valor de los activos energéticos con una solución integrada de almacenamiento fotovoltaico y LDES a gran escala en el cuarto Eco-Day SHENZHEN, China, 14 de diciembre de 2026 /PRNewswire/ -- HiTHIUM, empresa líder mundial en tecnología de almacenamiento de energía,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0baaeede6949323a",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "HUAWEI Servis Ayı 2026 Başlıyor",
+      "url": "https://www.prnewswire.com/news-releases/huawei-servis-ay-2026-balyor-302966422.html",
+      "published": "2026-12-14T08:21:00Z",
+      "summary": "Her zaman yanınızda, güvenebileceğiniz özenle İSTANBUL, 14 Aralık 2026 /PRNewswire/ -- HUAWEI Servis Ayı 2026, 10 Aralık 2026 ile 10 Ocak 2027 tarihleri arasında, beş büyük bölgedeki 60 ülke ve bölgedeki tüketicileri özenle tanıştırıyor. HUAWEI, \"Her Zaman Yanınızda\" teması altında,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7b8b2d5a706da73d",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "World's Largest Nuclear Fusion Exhibition Opens in Shenzhen",
+      "url": "https://www.prnewswire.com/news-releases/worlds-largest-nuclear-fusion-exhibition-opens-in-shenzhen-302966418.html",
+      "published": "2026-12-14T08:18:00Z",
+      "summary": "SHENZHEN, China, Dec. 14, 2026 /PRNewswire/ -- A report from Nengyuanjie. The World's Largest Nuclear Fusion Exhibition The world's largest nuclear energy event, the 2026 5th China Nuclear Energy High-Quality Development Conference and the Shenzhen International Nuclear Energy Industry...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "14625b36f73663e5",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Widen the Wow: Huawei, küresel lansmanda tanıttığı yeni ürünlerle akıllı cihaz deneyimini bir üst seviyeye taşıyor",
+      "url": "https://www.prnewswire.com/news-releases/widen-the-wow-huawei-kuresel-lansmanda-tantt-yeni-urunlerle-akll-cihaz-deneyimini-bir-ust-seviyeye-tayor-302966419.html",
+      "published": "2026-12-14T08:18:00Z",
+      "summary": "İSTANBUL, 14 Aralık 2026 /PRNewswire/ -- Huawei, 10 Aralık'ta İstanbul'da \"Widen the Wow\" sloganıyla düzenlediği küresel lansmanda sekiz yeni ürününü tanıttı. Tanıtılan ürünler arasında sektörün ilk çift geniş ekranlı katlanabilir akıllı telefonu HUAWEI Pura X Max ve Huawei'nin bugüne...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8838d5a451f67ff1",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "DAR GLOBAL APPOINTS MAIN CONTRACTORS FOR TRUMP PLAZA JEDDAH",
+      "url": "https://www.prnewswire.com/news-releases/dar-global-appoints-main-contractors-for-trump-plaza-jeddah-302966417.html",
+      "published": "2026-12-14T08:14:00Z",
+      "summary": "62 nationalities have already invested in Trump Plaza Jeddah JEDDAH, Saudi Arabia, Dec. 14, 2026 /PRNewswire/ -- After the award of the infrastructure works, which started in May 2026, Dar Global, the London-listed international luxury real estate developer, has announced the award of the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "59a916723ea6ed83",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "80/2026・Trifork Group: Weekly report on share buyback",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420442/0/en/80-2026-trifork-group-weekly-report-on-share-buyback.html",
+      "published": "2026-12-14T08:04:00Z",
+      "summary": "Schindellegi, Switzerland – 14 December 2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cd164c22fa63413c",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Dal magazzino al trasporto: Rensa sceglie Manhattan la gestione operativa della supply chain della supply chain",
+      "url": "http://www.businesswire.com/news/home/20261214517555/it/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T08:00:00Z",
+      "summary": "UTRECHT--(BUSINESS WIRE)--Manhattan Associates, Inc. (NASDAQ: MANH), leader globale nelle soluzioni native di supply chain commerce potenziate da intelligenza artificiale, ha annunciato oggi che Rensa, grossista tecnico olandese, ha scelto le soluzioni di Manhattan Associates per l’esecuzione della supply chain, con l’obiettivo di unire le attività di magazzino e trasporto su un’unica piattaforma cloud-native. Fondata nel 1953 come grossista regionale, Rensa è cresciuta fino a diventare Rensa F",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "MANH"
+      ],
+      "id": "836eb0a72460dbed",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Del almacén a las ruedas: Rensa elige a Manhattan para unificar la ejecución de su cadena de suministro",
+      "url": "http://www.businesswire.com/news/home/20261214820228/es/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T08:00:00Z",
+      "summary": "BARCELONA--(BUSINESS WIRE)--Manhattan Associates, Inc. (NASDAQ: MANH), proveedor global de soluciones para la cadena de suministro y el comercio omnicanal, ha anunciado hoy que el mayorista técnico neerlandés Rensa ha elegido sus soluciones de ejecución de la cadena de suministro para integrar sus operaciones de almacén y transporte en una única plataforma nativa en la nube. Fundada en 1953 como mayorista regional, Rensa ha evolucionado hasta convertirse en Rensa Family, un grupo internacional",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "MANH"
+      ],
+      "id": "c49a8d3ec9603478",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "De l’entrepôt à la livraison, Rensa unifie ses opérations logistiques avec Manhattan Associates",
+      "url": "http://www.businesswire.com/news/home/20261214942195/fr/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T08:00:00Z",
+      "summary": "PARIS--(BUSINESS WIRE)--Manhattan Associates (NASDAQ: MANH) annonce aujourd'hui que Rensa, grossiste technique néerlandais, a choisi ses solutions de gestion de la chaîne logistique pour unifier ses opérations d’entreposage et de transport au sein d’une plateforme unique cloud native. Fondée en 1953 comme grossiste régional, Rensa est devenue Rensa Family, un groupe familial international spécialisé dans la distribution en gros et les services destinés aux professionnels du chauffage, de la cli",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "MANH"
+      ],
+      "id": "a70fcc3b69a2cf90",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "From Warehouse to Wheels: Rensa selects Manhattan to Unify Supply Chain Execution",
+      "url": "http://www.businesswire.com/news/home/20261214194509/en/From-Warehouse-to-Wheels-Rensa-selects-Manhattan-to-Unify-Supply-Chain-Execution/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T08:00:00Z",
+      "summary": "LONDON--(BUSINESS WIRE)--Manhattan Associates, Inc. (NASDAQ: MANH), a global provider of supply chain and omnichannel commerce solutions, today announced that Dutch technical wholesaler Rensa has selected Manhattan’s supply chain execution solutions to bring its warehouse and transport operations together on a single cloud-native platform. Founded in 1953 as a regional wholesaler, Rensa has grown into Rensa Family, an international family-owned group of wholesale and service companies in the pr",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "MANH"
+      ],
+      "id": "07b5a6e8b3d29408",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Vom Lager bis zur Straße: Rensa entscheidet sich für Manhattan, um die Abwicklung der Lieferkette zu vereinheitlichen",
+      "url": "http://www.businesswire.com/news/home/20261214730439/de/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T08:00:00Z",
+      "summary": "DÜSSELDORF--(BUSINESS WIRE)--Manhattan Associates, globaler Anbieter von Lösungen für die Lieferkette und den Omnichannel-Handel, gab heute bekannt, dass der niederländische Fachgroßhändler Rensa sich für die Supply-Chain-Execution-Lösungen von Manhattan entschieden hat, um seine Lager- und Transportabläufe auf einer einzigen cloud-nativen Plattform zusammenzuführen. Rensa wurde 1953 als regionaler Großhändler gegründet und hat sich seitdem zur „Rensa Family“ entwickelt. Die internationale, fam",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6c55e370cf452065",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "ELF dévoile sa gamme de sachets de nicotine",
+      "url": "https://www.prnewswire.com/news-releases/elf-devoile-sa-gamme-de-sachets-de-nicotine-302964930.html",
+      "published": "2026-12-14T08:00:00Z",
+      "summary": "Le fournisseur de solutions de distribution de nicotine Une gamme de produits très variée, qui se traduit par un large éventail de saveurs et de concentrations en nicotine LONDRES, 14 décembre 2026 /PRNewswire/ -- ELF, fournisseur de solutions de diffusion de nicotine, présente pour la...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3808a6fa47db2c0d",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "ELF presenta su gama de bolsitas de nicotina",
+      "url": "https://www.prnewswire.com/news-releases/elf-presenta-su-gama-de-bolsitas-de-nicotina-302966057.html",
+      "published": "2026-12-14T08:00:00Z",
+      "summary": "Proveedor de soluciones para el suministro de nicotina Una amplia oferta de productos, reflejada en una gran variedad de sabores y niveles de concentración de nicotina LONDRES, 14 de diciembre de 2026 /PRNewswire/ -- ELF, proveedor de soluciones para el suministro de nicotina, presenta...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "300ac6eec4c51731",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "ELF stellt sein Sortiment an Nikotinbeuteln vor",
+      "url": "https://www.prnewswire.com/news-releases/elf-stellt-sein-sortiment-an-nikotinbeuteln-vor-302964807.html",
+      "published": "2026-12-14T08:00:00Z",
+      "summary": "Der Anbieter von Nikotinabgabesystemen Ein umfangreiches Produktangebot, das sich in einer großen Auswahl an Geschmacksrichtungen und Nikotinstärken widerspiegelt LONDON, 14. Dezember 2026 /PRNewswire/ -- DDer Anbieter von Nikotinabgabesystemen ELF stellt erstmals sein Produktportfolio...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4e40dbe02fe704d1",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Share buyback programme – week 50",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420438/0/en/share-buyback-programme-week-50.html",
+      "published": "2026-12-14T07:58:00Z",
+      "summary": "Nasdaq Copenhagen Euronext Dublin London Stock Exchange Danish Financial Supervisory Authority Other stakeholders",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3bd6c2706a4b49c0",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Aktietilbagekøbsprogram - uge 50",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420438/0/da/aktietilbagek%C3%B8bsprogram-uge-50.html",
+      "published": "2026-12-14T07:58:00Z",
+      "summary": "Nasdaq Copenhagen Euronext Dublin London Stock Exchange Finanstilsynet Øvrige interessenter",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5c08af2e321087b3",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "ABO-Group Environment werd geïnformeerd over de voorgenomen gedwongen verkoop van aandelen",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420436/0/nl/abo-group-environment-werd-ge%C3%AFnformeerd-over-de-voorgenomen-gedwongen-verkoop-van-aandelen.html",
+      "published": "2026-12-14T07:55:00Z",
+      "summary": "Gent, 14 december 2026, 08:30 – Persbericht / Gereglementeerde informatie - voorwetenschap",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3e0ce997824cca22",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "ABO-Group Environment a été informée de l’intention d’une vente forcée d’actions",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420436/0/fr/abo-group-environment-a-%C3%A9t%C3%A9-inform%C3%A9e-de-l-intention-d-une-vente-forc%C3%A9e-d-actions.html",
+      "published": "2026-12-14T07:55:00Z",
+      "summary": "Gand, le 14 décembre 2026, 08:30 - Communiqué de presse / Information réglementée - information privilégiée",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "85e6db7855c9b152",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Brésil : TotalEnergies augmente de 34 % à 49 % sa participation dans Casa dos Ventos, numéro 1 de l’éolien au Brésil",
+      "url": "http://www.businesswire.com/news/home/20261213735851/fr/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-14T07:16:00Z",
+      "summary": "PARIS--(BUSINESS WIRE)--Dans le cadre de son partenariat avec FIP Salus, TotalEnergies (Paris:TTE) (LSE:TTE) (NYSE:TTE) annonce avoir exercé son option d’achat de 15 % dans Casa dos Ventos, portant ainsi sa part de capital de 34 % à 49 %. Les 51 % restants sont détenus par FIP Salus, un véhicule d’investissement appartenant à Mário Araripe, fondateur de Casa dos Ventos. Dans le cadre de cette opération, TotalEnergies apporte à Casa dos Ventos son portefeuille de 300 MW d’actifs renouvelables en",
+      "source": "finnhub:BusinessWire",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "TTE"
+      ],
+      "id": "f23629e96c0f365e",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Baker Hughes Advances Portfolio Transformation with $3.5 Billion Agreement to Sell Subsea & Surface Pressure Systems Business to Expro",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420393/0/en/baker-hughes-advances-portfolio-transformation-with-3-5-billion-agreement-to-sell-subsea-surface-pressure-systems-business-to-expro.html",
+      "published": "2026-12-14T00:30:00Z",
+      "summary": "HOUSTON and LONDON, Dec. 13, 2026 (GLOBE NEWSWIRE) -- Baker Hughes Company (NASDAQ: BKR) (“Baker Hughes” or the “Company”), an energy technology company, today announced that it has entered into a definitive agreement to sell its Subsea & Surface Pressure Systems (“SSPS”) business to Expro (NYSE: XPRO) (“Expro”), a leading global energy services provider, in a transaction valued at approximately $3.5 billion, representing approximately 7x SSPS’s 2026 expected EBITDA. SSPS comprises subsea production systems and services, as well as flexible pipe systems.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "definitive agreement"
+      ],
+      "tickers": [
+        "BKR",
+        "XPRO"
+      ],
+      "id": "175c6c7fe369875c",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "SA Asks: What should SpaceX investors be watching for near term?",
+      "url": "https://seekingalpha.com/news/4681947-sa-asks-what-should-spacex-investors-be-watching-for-near-term?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-13T21:08:09Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "edf7b3eb3f57b61c",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "AstraZeneca nears deal to buy Rhythm Pharmaceuticals for more than $10B: WSJ",
+      "url": "https://seekingalpha.com/news/4681951-astrazeneca-nears-deal-to-buy-rhythm-pharmaceuticals-for-more-than-10b-wsj?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-13T21:07:04Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a2a349c00be94b0d",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Key deals this week: Magnum, Imperial Brands, Bristol Myers, Ovintiv, and more",
+      "url": "https://seekingalpha.com/news/4681935-key-deals-this-week-magnum-imperial-brands-bristol-myers-ovintiv-and-more?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-13T17:42:37Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "75c84b4fdd741dbb",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "SA Asks: What should Tesla investors be watching for near term?",
+      "url": "https://seekingalpha.com/news/4681915-sa-asks-what-should-tesla-investors-be-watching-for-near-term?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-12T19:48:43Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3330102d76dc36b4",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Hogan Lovells Cadwalader a Cahill Gordon & Reindel oznámili zámer zlúčiť sa",
+      "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-a-cahill-gordon--reindel-oznamili-zamer-zlui-sa-302965985.html",
+      "published": "2026-12-12T04:17:00Z",
+      "summary": "Spojenie nadviaže na prelomovú fúziu Hogan Lovells s Cadwalader, ktoré bude ponúkať komplexné finančné služby a vytvorí špičkovú globálnu právnickú kanceláriu s bezkonkurenčnou silou v kľúčových ekonomikách krajín G20. NEW YORK, 12. decembra 2026 /PRNewswire/ -- Kancelárie Hogan Lovells...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "29b74cd4735a1356",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Hogan Lovells Cadwalader und Cahill Gordon & Reindel geben ihre Absicht bekannt, sich zusammenzuschließen",
+      "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-und-cahill-gordon--reindel-geben-ihre-absicht-bekannt-sich-zusammenzuschlieWen-302965983.html",
+      "published": "2026-12-12T04:14:00Z",
+      "summary": "Der Zusammenschluss baut auf der wegweisenden Fusion von Hogan Lovells Cadwalader auf, bietet umfassende Finanzdienstleistungen und schafft eine weltweit führende Anwaltskanzlei mit beispielloser Stärke in den wichtigsten G20-Volkswirtschaften. NEW YORK, 12. Dezember 2026 /PRNewswire/ --...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7152d22608a32fd8",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "First Hawaiian, Inc. and TriCo Bancshares Announce Regulatory Approvals and Expected Closing Date for Acquisition",
+      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420287/0/en/first-hawaiian-inc-and-trico-bancshares-announce-regulatory-approvals-and-expected-closing-date-for-acquisition.html",
+      "published": "2026-12-12T00:45:00Z",
+      "summary": "HONOLULU and CHICO, Calif., Dec. 11, 2026 (GLOBE NEWSWIRE) -- First Hawaiian, Inc. (NASDAQ: FHB) (“First Hawaiian”), parent company of First Hawaiian Bank, and TriCo Bancshares (NASDAQ: TCBK) (“TriCo”), parent company of Tri Counties Bank, today jointly announced that they have received all required regulatory approvals for First Hawaiian’s acquisition of TriCo in an all-stock transaction previously announced on July 13, 2026.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "FHB",
+        "TCBK"
+      ],
+      "id": "5cdda71cae28df25",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Hogan Lovells Cadwalader и Cahill Gordon & Reindel объявили о намерении объединиться",
+      "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader--cahill-gordon--reindel-----302964934.html",
+      "published": "2026-12-11T23:27:00Z",
+      "summary": "В основе объединенной компании будет лежать знаковая экспертиза Hogan Lovells Cadwalader, предлагающей комплексные финансовые услуги. В результате объединения будет создана ведущая международная юридическая фирма беспрецедентной силы в ключевых странах G20. НЬЮ-ЙОРК, 12 декабря 2026 г....",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "55c7fad01f032be7",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Kaixin to acquire 83.17% of Shizong County Yida Natural Gas",
+      "url": "https://seekingalpha.com/news/4681856-kaixin-to-acquire-8317-of-shizong-county-yida-natural-gas?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-11T21:24:01Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "6f747c5cc553f6d5",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Nexstar Media falls as court extends pause on Tegna deal (update)",
+      "url": "https://seekingalpha.com/news/4681825-nexstar-media-falls-as-court-extends-paause-on-tegna-deal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-11T21:13:25Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8d5d016eb2a08791",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Kaixin Holdings Announces Acquisition of Shizong County Yida Natural Gas Co., Ltd.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3420246/0/en/kaixin-holdings-announces-acquisition-of-shizong-county-yida-natural-gas-co-ltd.html",
+      "published": "2026-12-11T21:01:00Z",
+      "summary": "BEIJING, Dec. 11, 2026 (GLOBE NEWSWIRE) -- Kaixin Holdings (“Kaixin” or the “Company”) (NASDAQ: KXIN) today announced the acquisition of Shizong County Yida Natural Gas Co., Ltd. On Dec 11, the Company entered into a share purchase agreement, pursuant to which Jet Sound Hong Kong Company Limited, a wholly owned subsidiary of the Company acquires 83.17% of the equity of Shizong County Yida Natural Gas Co., Ltd. (the “Target Company”), a company registered in Qujing, China, engaged in the distribution and sale of natural gas, with a strong market presence and promising future development prospec",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [
+        "KXIN"
+      ],
+      "id": "c61847174ff86ceb",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Avere Therapeutics Completes Closing of Merger with NextCure, Inc., and Previously Announced Private Placements Totaling $820 Million",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3420222/0/en/avere-therapeutics-completes-closing-of-merger-with-nextcure-inc-and-previously-announced-private-placements-totaling-820-million.html",
+      "published": "2026-12-11T19:05:00Z",
+      "summary": "Lead asset AVR-001 is an oral, once-weekly IL-23 receptor antagonist",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "7e89694339e65f1c",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Lego owner agrees to buy Legoland operator from Blackstone, CPPIB",
+      "url": "https://seekingalpha.com/news/4681785-lego-owner-agrees-to-buy-legoland-operator-from-blackstone-cppib?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-11T18:14:06Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f724b907af28c66f",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Bird Completes Acquisition of Kel-Gor",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3420200/0/en/bird-completes-acquisition-of-kel-gor.html",
+      "published": "2026-12-11T18:06:00Z",
+      "summary": "MISSISSAUGA, Ontario, Dec. 11, 2026 (GLOBE NEWSWIRE) -- Bird Construction Inc. (TSX: BDT) (“Bird” or “the Company”) is pleased to announce that the previously announced transaction to acquire Kel-Gor Limited and certain of its affiliates (collectively, “Kel-Gor”) has been successfully completed.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "43146cf5b8e8e213",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "From Fiber to Nursing Beds, Five Companies Sign Deals Worth Billions in Three Days",
+      "url": "https://www.prnewswire.com/news-releases/from-fiber-to-nursing-beds-five-companies-sign-deals-worth-billions-in-three-days-302964762.html",
+      "published": "2026-12-11T17:54:00Z",
+      "summary": "NEW YORK, Dec. 11, 2026 /PRNewswire/ -- Fly on Wall Street News Commentary - Dealmakers did not wait for the year to wind down. Between Monday and Wednesday, buyers signed agreements touching home internet, wireless spectrum, data center cooling, quantum computing for defense, skilled...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2775262e61888a01",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Hogan Lovells Cadwalader et Cahill Gordon & Reindel annoncent leur intention de regrouper leurs activités",
+      "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-et-cahill-gordon--reindel-annoncent-leur-intention-de-regrouper-leurs-activites-302964715.html",
+      "published": "2026-12-11T16:29:00Z",
+      "summary": "Ce regroupement s'appuiera sur le regroupement historique de Hogan Lovells Cadwalader, offrant des services financiers de bout en bout et créant un cabinet d'avocats mondial de premier plan, doté d'une force inégalée dans les principales économies du G20. NEW YORK, 11 décembre 2026...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "947d6aa6a8898c07",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Exchange Traded Concepts to Close and Liquidate DEEP Acquirers Small and Micro Deep Value ETF (NYSE: DEEP)",
+      "url": "https://www.prnewswire.com/news-releases/exchange-traded-concepts-to-close-and-liquidate-deep-acquirers-small-and-micro-deep-value-etf-nyse-deep-302964705.html",
+      "published": "2026-12-11T16:21:00Z",
+      "summary": "OKLAHOMA CITY, Dec. 11, 2026 /PRNewswire/ -- The Board of Trustees of ETF Series Solutions has approved a proposal by Exchange Traded Concepts, LLC, the investment adviser to the Acquirers Small and Micro Deep Value ETF (the \"Fund\"), to close and liquidate the Fund on or about December...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "DEEP"
+      ],
+      "id": "cc43ff82a177e720",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Scarborough Company Acquired by Jeremy Hans of ETL Fund as Founder Retires After 48 Years",
+      "url": "https://www.prnewswire.com/news-releases/scarborough-company-acquired-by-jeremy-hans-of-etl-fund-as-founder-retires-after-48-years-302964635.html",
+      "published": "2026-12-11T15:15:00Z",
+      "summary": "The company serves Western wear, military, industrial, and automotive manufacturers in the U.S. and Mexico; Viking Mergers & Acquisitions advised the sellers ADDISON, Texas, Dec. 11, 2026 /PRNewswire/ -- Scarborough Company, Inc., a Dallas-area supplier of fabric labels, tags, and patches...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "1c6f3ebf42f2a6a7",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Form 8.3 - DCC Energy plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3420043/0/en/form-8-3-dcc-energy-plc.html",
+      "published": "2026-12-11T15:15:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "248161d4a8d00afe",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Imperial Brands gains amid report Japan Tobacco may make offer by end of year",
+      "url": "https://seekingalpha.com/news/4681662-imperial-brands-gains-amid-report-japan-tobacco-may-make-offer-by-end-of-year?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-11T14:44:37Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f3cb4758dbae0b11",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Norton Packaging to Merge with M&M Industries",
+      "url": "https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html",
+      "published": "2026-12-11T14:30:00Z",
+      "summary": "Merger will create a North American rigid plastic packaging platform with a broader product offering, expanded geographic footprint and enhanced capabilities to serve a more diversified customer base M&M founding family to retain a minority ownership interest in the combined business LOS...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "08d93ed50a6410d3",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "BLP Acquires Long-Term Fully Leased Acquisition in Broward County, FL",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419948/0/en/blp-acquires-long-term-fully-leased-acquisition-in-broward-county-fl.html",
+      "published": "2026-12-11T14:13:00Z",
+      "summary": "BLP expands its South Florida footprint with a fully occupied, 249,700-square-foot warehouse offering 19,000 amps of power.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "f6ac103b81430589",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Magnum Ice Cream gains on report of takeover interest",
+      "url": "https://seekingalpha.com/news/4681608-magnum-ice-cream-gains-on-report-of-takeover-interest?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-11T14:01:17Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7127dce0b04e6d09",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "WJ Group acquires Stormtec and takes the Stormtec name across Canada",
+      "url": "https://www.prnewswire.com/news-releases/wj-group-acquires-stormtec-and-takes-the-stormtec-name-across-canada-302964092.html",
+      "published": "2026-12-11T14:00:00Z",
+      "summary": "WJ Canada becomes Stormtec Water Management, doubling its fleet and adding water treatment and bypass pumping at national scale VANCOUVER, BC and CALGARY, AB and TORONTO, Dec. 11, 2026 /PRNewswire/ -- WJ Group, the international groundwater engineering company, has completed its...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "7361b4a1d3cca280",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Grupo ilao Acquires Seven Leading Insurance Brokers in Mexico, Becoming a Top 10 Broker in the Country",
+      "url": "https://www.prnewswire.com/news-releases/grupo-ilao-acquires-seven-leading-insurance-brokers-in-mexico-becoming-a-top-10-broker-in-the-country-302963982.html",
+      "published": "2026-12-11T14:00:00Z",
+      "summary": "Former Marsh McLennan Latin America CEO Ricardo Brockmann joins as President of the Mexican business MEXICO CITY, Dec. 11, 2026 /PRNewswire/ -- Chariot & Castle Seguros, a leading property and casualty insurance brokerage operating in Latin America as Grupo ilao, today announced it has...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "70177a70b9095d0c",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "ISS Recommends Shareholders Vote “FOR” the Proposed Acquisition of Varonis by Proofpoint",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419929/33473/en/iss-recommends-shareholders-vote-for-the-proposed-acquisition-of-varonis-by-proofpoint.html",
+      "published": "2026-12-11T14:00:00Z",
+      "summary": "Joins Glass Lewis in Endorsing the Transaction",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "d921c35317065bc2",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Sun Pharma Completes Acquisition of Organon, Creating a Top 25 Global Pharmaceutical Company",
+      "url": "https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html",
+      "published": "2026-12-11T13:57:00Z",
+      "summary": "Sun Pharma now serves more patients across 150 countries, addressing diverse healthcare needs as a partner of choice to patients, HCPs, consumers The company's top three position in women's health and strong global leadership in dermatology create new avenues for growth Pre-eminent...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "35367b32a2fb1b89",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Hogan Lovells Cadwalader y Cahill Gordon & Reindel anuncian su intención de fusionarse",
+      "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-y-cahill-gordon--reindel-anuncian-su-intencion-de-fusionarse-302964563.html",
+      "published": "2026-12-11T13:22:00Z",
+      "summary": "Esta fusión consolidará la histórica unión de Hogan Lovells Cadwalader, ofreciendo servicios financieros integrales y creando un bufete de abogados líder a nivel mundial con una presencia sin precedentes en las principales economías del G20 NUEVA YORK, 11 de diciembre de 2026 /PRNewswire/...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7f450774250899aa",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Kancelarie Hogan Lovells Cadwalader i Cahill Gordon & Reindel informują o zamiarze połączenia",
+      "url": "https://www.prnewswire.com/news-releases/kancelarie-hogan-lovells-cadwalader-i-cahill-gordon--reindel-informuj-o-zamiarze-poczenia-302964560.html",
+      "published": "2026-12-11T13:20:00Z",
+      "summary": "Planowane połączenie będzie kontynuacją przełomowej fuzji Hogan Lovells i Cadwalader. Nowa kancelaria będzie obsługę prawną w sprawach związanych z finansowaniem. Dzięki większej skali działalności i silnej pozycji na kluczowych rynkach G20 podmiot znajdzie się w gronie czołowych...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "117a6c44938d2902",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Agilysys to buy Kappture POS to broaden global sports and entertainment push",
+      "url": "https://seekingalpha.com/news/4681534-agilysys-to-buy-kappture-pos-to-broaden-global-sports-and-entertainment-push?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-11T13:13:56Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "10a7576fa64484ad",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - VESUVIUS PLC - Ordinary Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419891/0/en/dimensional-fund-advisors-ltd-form-8-3-vesuvius-plc-ordinary-shares.html",
+      "published": "2026-12-11T13:13:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "46656ade0da8264d",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - PROLOGIS INC - Ordinary Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419890/0/en/dimensional-fund-advisors-ltd-form-8-3-prologis-inc-ordinary-shares.html",
+      "published": "2026-12-11T13:12:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2c3f61acf6ce870f",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - MELROSE INDUSTRIES PLC - Ordinary Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419889/0/en/dimensional-fund-advisors-ltd-form-8-3-melrose-industries-plc-ordinary-shares.html",
+      "published": "2026-12-11T13:11:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7424a9faf47e3058",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - BODYCOTE PLC - Ordinary Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419888/0/en/dimensional-fund-advisors-ltd-form-8-3-bodycote-plc-ordinary-shares.html",
+      "published": "2026-12-11T13:10:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "08bebb635ab76b29",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - Irish Residential Properties REIT plc - Ordinary Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419887/0/en/dimensional-fund-advisors-ltd-form-8-3-irish-residential-properties-reit-plc-ordinary-shares.html",
+      "published": "2026-12-11T13:08:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "206402d9e587c6a3",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "GenieRx Completes Acquisition of Omnicare",
+      "url": "https://www.prnewswire.com/news-releases/genierx-completes-acquisition-of-omnicare-302964095.html",
+      "published": "2026-12-11T13:00:00Z",
+      "summary": "DANVILLE, Calif., Dec. 11, 2026 /PRNewswire/ -- GenieRx Holdings LLC (\"GenieRx\"), today announced the completion of its acquisition of the assets of CVS Health subsidiary, Omnicare, LLC (\"Omnicare\"). GenieRx is a partnership between private investment firm Milrose Capital LLC and health...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "cf109542e22dc67e",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Pinnacle Medicines seeks Nasdaq listing in all-stock merger with Artiva",
+      "url": "https://seekingalpha.com/news/4681577-artiva-stock-gains-pinnacle-medicines-merger?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-11T12:27:14Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "8b3da8ebd54f9f23",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "OceanaGold Closes Acquisition of Ausgold",
+      "url": "https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-885310828.html",
+      "published": "2026-12-11T12:00:00Z",
+      "summary": "VANCOUVER, BC, Dec. 11, 2026 /CNW/ -- OceanaGold Corporation (TSX: OGC) (NYSE: OGC) (\"OceanaGold\" or the \"Company\") is pleased to announce the closing of the scheme of arrangement under which OceanaGold acquired 100% of Ausgold Limited (\"Ausgold\"), owner of the Katanning Gold Project...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [
+        "OGC"
+      ],
+      "id": "04b1c9e4b0ac7266",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "OceanaGold Closes Acquisition of Ausgold",
+      "url": "https://www.prnewswire.com/news-releases/oceanagold-closes-acquisition-of-ausgold-302964306.html",
+      "published": "2026-12-11T12:00:00Z",
+      "summary": "VANCOUVER, BC, Dec. 11, 2026 /PRNewswire/ -- OceanaGold Corporation (TSX: OGC) (NYSE: OGC) (\"OceanaGold\" or the \"Company\") is pleased to announce the closing of the scheme of arrangement under which OceanaGold acquired 100% of Ausgold Limited (\"Ausgold\"), owner of the Katanning Gold...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [
+        "OGC"
+      ],
+      "id": "e10507f762c856a2",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Arthur J. Gallagher & Co. buys Robins Row Insurance Holdings",
+      "url": "https://seekingalpha.com/news/4681546-arthur-j-gallagher-co-buys-robins-row-insurance-holdings?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-11T11:51:28Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d6f32a9e7941901e",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Arthur J. Gallagher & Co. Acquires Robins Row Insurance Holdings",
+      "url": "https://www.prnewswire.com/news-releases/arthur-j-gallagher--co-acquires-robins-row-insurance-holdings-302962420.html",
+      "published": "2026-12-11T11:45:00Z",
+      "summary": "ROLLING MEADOWS, Ill., Dec. 11, 2026 /PRNewswire/ -- Arthur J. Gallagher & Co. today announced the acquisition of UK-based Robins Row Insurance Holdings (Robins Row). Terms of the transaction were not disclosed. Robins Row, which tracks its roots to 1867, operates in commercial and...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "b7c009ef797591ae",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Artiva Biotherapeutics and Pinnacle Medicines Announce Merger Agreement to Advance a Pipeline of Oral Macrocyclic Peptide Medicines for Chronic Diseases",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419805/0/en/artiva-biotherapeutics-and-pinnacle-medicines-announce-merger-agreement-to-advance-a-pipeline-of-oral-macrocyclic-peptide-medicines-for-chronic-diseases.html",
+      "published": "2026-12-11T11:30:00Z",
+      "summary": "Artiva Biotherapeutics and Pinnacle Medicines Announce Merger Agreement to Advance a Pipeline of Oral Macrocyclic Peptide Medicines for Chronic Diseases",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "5feefe6bb121c247",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - RHI Magnesita N.V.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419802/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html",
+      "published": "2026-12-11T11:09:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "24cac0abd112691f",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - Vesuvius Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419801/0/en/man-group-plc-form-8-3-vesuvius-plc.html",
+      "published": "2026-12-11T11:08:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d5ca599edca5f340",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Strawberry Fields REIT Announces Acquisition of Skilled Nursing Facility in Indiana",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419800/0/en/strawberry-fields-reit-announces-acquisition-of-skilled-nursing-facility-in-indiana.html",
+      "published": "2026-12-11T11:06:00Z",
+      "summary": "SOUTH BEND, Ind., Dec. 11, 2026 (GLOBE NEWSWIRE) -- Strawberry Fields REIT, Inc. (NYSE AMERICAN: STRW) (the “Company”) today announced, it recently completed the acquisition of a 99-bed skilled nursing facility in Angola, Indiana for $15.0 million.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "c67bc2170c21172b",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Hogan Lovells Cadwalader a Cahill Gordon & Reindel oznamují záměr spojit se",
+      "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-a-cahill-gordon--reindel-oznamuji-zamr-spojit-se-302964455.html",
+      "published": "2026-12-11T10:52:00Z",
+      "summary": "Spojení naváže na přelomové sloučení kanceláří Hogan Lovells a Cadwalader, umožní poskytovat komplexní právní služby v oblasti financování a vytvoří přední světovou advokátní kancelář s bezkonkurenčním postavením v klíčových ekonomikách skupiny G20. NEW YORK, 11. prosince 2026...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "18cac472b3afc372",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Organigram acquisition of Aurora Cannabis backed by ISS, Glass Lewis",
+      "url": "https://seekingalpha.com/news/4681456-organigram-acquisition-aurora-cannabis-backed-iss-glass-lewis?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-11T00:37:34Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "8d311e699d704b10",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Global-E to acquire UK-based cross-border logistics provider Starlinks Global for £52.7M",
+      "url": "https://seekingalpha.com/news/4681409-global-e-to-acquire-uk-based-cross-border-logistics-provider-starlinks-global-for-527m?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-10T21:41:30Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "1b8ed8c4ac9837db",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "FS Specialty Lending Fund to merge into FS Credit Opportunities in NAV-for-NAV deal",
+      "url": "https://seekingalpha.com/news/4681386-fs-specialty-lending-fund-to-merge-into-fs-credit-opportunities-in-nav-for-nav-merger?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-10T21:40:55Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "32ff98005a826e08",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Future Standard Announces Proposed Merger of FS Credit Opportunities Corp. and FS Specialty Lending Fund",
+      "url": "https://www.prnewswire.com/news-releases/future-standard-announces-proposed-merger-of-fs-credit-opportunities-corp-and-fs-specialty-lending-fund-302963912.html",
+      "published": "2026-12-10T21:15:00Z",
+      "summary": "Transaction expects to create one of the largest registered closed-end funds focused on private credit1 by market capitalization, seeks to enhance liquidity, diversification and scale for shareholders Combined $4.0 billion of gross assets with portfolio diversified across 123 portfolio...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "2b1513dca7cc1c78",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Intermex pares decline as judge grants TRO in Western Union case (update)",
+      "url": "https://seekingalpha.com/news/4681268-intermex-drops-as-western-union-trial-targeted-for-late-july?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-10T17:29:53Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cec037de6d5e7d06",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Vanda Pharmaceuticals jumps after hostile bid from Bausch Health (update)",
+      "url": "https://seekingalpha.com/news/4681152-vanda-pharmaceuticals-jumps-on-report-of-hostile-bid-from-bausch-health?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-10T16:26:04Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c2e82e7bcbf0cdfa",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Lionsgate Studios climbs on report of merger talks with Mediawan",
+      "url": "https://seekingalpha.com/news/4681278-lionsgate-studios-climbs-on-report-of-merger-talks-with-mediawan?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-10T15:51:59Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "37172d1e865b1c04",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Moody's downgrades Brighthouse's debt rating after Aquarian deal termination",
+      "url": "https://seekingalpha.com/news/4681160-moodys-downgrades-brighthouses-debt-rating-after-aquarian-deal-termination?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-10T13:06:14Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d847dad30bc6595b",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Bristol Myers to buy Halia Therapeutics for $1.8B cash",
+      "url": "https://seekingalpha.com/news/4681124-bristol-myers-to-buy-halia-therapeutics-for-18b-cash?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-10T11:15:03Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cfdf87ed4732277c",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Navigator Gas, Milaha propose 50/50 ammonia shipping joint venture",
+      "url": "https://seekingalpha.com/news/4681113-navigator-gas-milaha-propose-5050-ammonia-shipping-joint-venture?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-10T10:55:57Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2f32828a521d39d9",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Bristol Myers Squibb reportedly close to $2B acquisition of blood cancer biotech",
+      "url": "https://seekingalpha.com/news/4681036-bristol-myers-squibb-reportedly-close-to-2b-acquisition-of-blood-cancer-biotech?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-10T03:34:48Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "7d91ad3ad81b666d",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Cohu expands thermal portfolio by acquiring Oasis Materials",
+      "url": "https://seekingalpha.com/news/4681008-cohu-expands-thermal-portfolio-by-acquiring-oasis-materials?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-09T21:57:03Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "66617ec46c7316cb",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Viking Therapeutics gains amid AbbVie takeover speculation",
+      "url": "https://seekingalpha.com/news/4680915-viking-therapeutics-gains-amid-abbvie-takeover-speculation?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-09T20:15:06Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "624bed93961fab7e",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Nu Skin surges after Sandlot-led group agrees to acquire for $320M",
+      "url": "https://seekingalpha.com/news/4680833-nu-skin-surges-after-sandlot-led-group-agrees-to-acquire-for-320m?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-09T15:28:46Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "9d2eec1681f44cc3",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "HUB Cyber Security to change name to Republic Strategic Metals after acquiring Brazilian Transition Metals; shares soar",
+      "url": "https://seekingalpha.com/news/4680758-hub-cyber-security-to-change-name-to-republic-strategic-metals-after-acquiring-brazilian-transition-metals-shares-soar?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-09T14:41:25Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6abf9aba57f8dd83",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "D-Wave buying Davidson seen as 'opportunistic,' 'modest positive,' Wedbush says",
+      "url": "https://seekingalpha.com/news/4680706-d-wave-buying-davidson-seen-as-opportunistic-modest-positive-wedbush-says?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-09T12:45:07Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c612f9ca6fb7b6e3",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Nscale calls off $1.65B Anyscale buyout as financing pressures mount",
+      "url": "https://seekingalpha.com/news/4680695-nscale-calls-off-165b-anyscale-buyout-as-financing-pressures-mount?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-09T12:01:49Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "buyout"
+      ],
+      "tickers": [],
+      "id": "82344d9f77f4e2ba",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "FG Communities expands into Tennessee with 78-homesite acquisition",
+      "url": "https://seekingalpha.com/news/4680684-fg-communities-expands-into-tennessee-with-78-homesite-acquisition?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-09T11:45:48Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "4e9b1985bfa688c6",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    },
+    {
+      "title": "Ares Management acquires 2.5% stake in Copenhagen Infrastructure Partners, launches energy infrastructure partnership",
+      "url": "https://seekingalpha.com/news/4680685-ares-management-acquires-25-stake-in-copenhagen-infrastructure-partners-launches-energy-infrastructure-partnership?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-09T11:34:00Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "ad4fdbf742b8bd72",
+      "fetched_at": "2026-12-14T09:05:51Z"
+    }
+  ]
 }

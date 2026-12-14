@@ -1,8 +1,389 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T08:55:40Z",
+  "generated_at": "2026-12-14T09:05:51Z",
   "state": {
     "spreads": {}
   },
-  "alerts": []
+  "alerts": [
+    {
+      "id": "492f0cfa9cfb",
+      "key": "candidate:0001829126-26-013399",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: GalaxyEdge Acquisition Corp (GLED)",
+      "message": "425 din 2026-12-11, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "GLED",
+      "link": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013399/0001829126-26-013399-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "52846e49d478",
+      "key": "candidate:0001829126-26-013398",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: GalaxyEdge Acquisition Corp (GLED)",
+      "message": "8-K din 2026-12-11, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "GLED",
+      "link": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013398/0001829126-26-013398-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "9f9e4b2d2bfb",
+      "key": "candidate:0001193125-26-494639",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Fulcrum Therapeutics, Inc. (FULC)",
+      "message": "8-K din 2026-12-11, scor 5; cuvinte: merger agreement, agreement and plan of merger, exchange ratio",
+      "ticker": "FULC",
+      "link": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526494639/0001193125-26-494639-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "9e2d54dafb33",
+      "key": "candidate:0001193125-26-493832",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Artiva Biotherapeutics, Inc. (ARTV)",
+      "message": "425 din 2026-12-11, scor 7; cuvinte: merger agreement, agreement and plan of merger, termination fee, hart-scott-rodino, exchange ratio",
+      "ticker": "ARTV",
+      "link": "https://www.sec.gov/Archives/edgar/data/1817241/000119312526493832/0001193125-26-493832-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "2dae440ae020",
+      "key": "candidate:0001185185-26-005981",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: SINGAUTO Inc.",
+      "message": "425 din 2026-12-11, scor 4; cuvinte: agreement and plan of merger",
+      "ticker": null,
+      "link": "https://www.sec.gov/Archives/edgar/data/2146330/000118518526005981/0001185185-26-005981-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 4,
+      "form": "425"
+    },
+    {
+      "id": "327898aae4b4",
+      "key": "candidate:0001185185-26-005979",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: NeoCryo Inc (NYO)",
+      "message": "425 din 2026-12-11, scor 4; cuvinte: agreement and plan of merger",
+      "ticker": "NYO",
+      "link": "https://www.sec.gov/Archives/edgar/data/2134863/000118518526005979/0001185185-26-005979-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 4,
+      "form": "425"
+    },
+    {
+      "id": "6df9baa6e0cd",
+      "key": "candidate:0001437749-26-039399",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Planet 13 Holdings Inc. (PLNH)",
+      "message": "425 din 2026-12-10, scor 8; cuvinte: merger agreement, agreement and plan of merger, termination fee",
+      "ticker": "PLNH",
+      "link": "https://www.sec.gov/Archives/edgar/data/1813452/000143774926039399/0001437749-26-039399-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 8,
+      "form": "425"
+    },
+    {
+      "id": "8c60a77d2c27",
+      "key": "candidate:0001213900-26-128445",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Burtech Acquisition Corp II (BRKH)",
+      "message": "425 din 2026-12-10, scor 8; cuvinte: merger agreement, agreement and plan of merger, hart-scott-rodino",
+      "ticker": "BRKH",
+      "link": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026128445/0001213900-26-128445-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 8,
+      "form": "425"
+    },
+    {
+      "id": "8479d1398cb6",
+      "key": "candidate:0001213900-26-128438",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Priority Technology Holdings, Inc. (PRTH)",
+      "message": "DEFM14A din 2026-12-10, scor 12; cuvinte: merger agreement, per share in cash, agreement and plan of merger, termination fee",
+      "ticker": "PRTH",
+      "link": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 12,
+      "form": "DEFM14A"
+    },
+    {
+      "id": "df6ffe2669a1",
+      "key": "candidate:0001185185-26-005943",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Blueport Acquisition Ltd (BPAC)",
+      "message": "DEFM14A din 2026-12-10, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "BPAC",
+      "link": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526005943/0001185185-26-005943-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 7,
+      "form": "DEFM14A"
+    },
+    {
+      "id": "eeb66d903bfd",
+      "key": "candidate:0001140361-26-047703",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: RXO, Inc. (RXO)",
+      "message": "DEFM14A din 2026-12-10, scor 11; cuvinte: merger agreement, agreement and plan of merger, in cash, without interest, to be acquired by, hart-scott-rodino, exchange ratio",
+      "ticker": "RXO",
+      "link": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 11,
+      "form": "DEFM14A"
+    },
+    {
+      "id": "5ea60cda09fd",
+      "key": "candidate:0001104659-26-136283",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: FS Specialty Lending Fund (FSSL)",
+      "message": "425 din 2026-12-10, scor 7; cuvinte: merger agreement, agreement and plan of merger, offer to purchase, exchange ratio",
+      "ticker": "FSSL",
+      "link": "https://www.sec.gov/Archives/edgar/data/2065812/000110465926136283/0001104659-26-136283-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "e11f71c64c39",
+      "key": "candidate:0001628280-26-077505",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: ADT Inc. (ADT)",
+      "message": "8-K din 2026-12-04, scor 6; cuvinte: agreement and plan of merger, termination fee, hart-scott-rodino",
+      "ticker": "ADT",
+      "link": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026077505/0001628280-26-077505-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 6,
+      "form": "8-K"
+    },
+    {
+      "id": "3479ca453e3d",
+      "key": "candidate:0001171843-26-007912",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: FIRST MID BANCSHARES, INC. (FMBH)",
+      "message": "S-4 din 2026-12-04, scor 12; cuvinte: merger agreement, tender offer, agreement and plan of merger, in cash, without interest, termination fee, exchange ratio",
+      "ticker": "FMBH",
+      "link": "https://www.sec.gov/Archives/edgar/data/700565/000117184326007912/0001171843-26-007912-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 12,
+      "form": "S-4"
+    },
+    {
+      "id": "3658a528f120",
+      "key": "candidate:0001140361-26-047063",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Cherry Hill Mortgage Investment Corp (CHMI)",
+      "message": "425 din 2026-12-04, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "CHMI",
+      "link": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126047063/0001140361-26-047063-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "9ff697f9d560",
+      "key": "candidate:0001140361-26-047061",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: HANCOCK WHITNEY CORP (HWC)",
+      "message": "S-4 din 2026-12-04, scor 9; cuvinte: merger agreement, tender offer, agreement and plan of merger, termination fee, exchange ratio",
+      "ticker": "HWC",
+      "link": "https://www.sec.gov/Archives/edgar/data/750577/000114036126047061/0001140361-26-047061-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 9,
+      "form": "S-4"
+    },
+    {
+      "id": "d45bd8372683",
+      "key": "candidate:0001140361-26-047052",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: WAFD INC (WAFD)",
+      "message": "8-K din 2026-12-04, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "WAFD",
+      "link": "https://www.sec.gov/Archives/edgar/data/936528/000114036126047052/0001140361-26-047052-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "4bffb2468b45",
+      "key": "candidate:0001104659-26-134818",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: AURORA CANNABIS INC (ACB)",
+      "message": "425 din 2026-12-04, scor 5; cuvinte: tender offer, offer to purchase",
+      "ticker": "ACB",
+      "link": "https://www.sec.gov/Archives/edgar/data/1683541/000110465926134818/0001104659-26-134818-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 5,
+      "form": "425"
+    },
+    {
+      "id": "759809eef723",
+      "key": "candidate:0001104659-26-134815",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Curaleaf Holdings, Inc. (CURLF)",
+      "message": "8-K din 2026-12-04, scor 5; cuvinte: tender offer, offer to purchase",
+      "ticker": "CURLF",
+      "link": "https://www.sec.gov/Archives/edgar/data/1756770/000110465926134815/0001104659-26-134815-index.htm",
+      "created_at": "2026-12-14T09:05:51Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 1
+      },
+      "score": 5,
+      "form": "8-K"
+    }
+  ]
 }

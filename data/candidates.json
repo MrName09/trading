@@ -1,5 +1,565 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T21:01:05Z",
-  "candidates": []
+  "generated_at": "2026-12-14T09:05:39Z",
+  "candidates": [
+    {
+      "accession": "0001829126-26-013399",
+      "form": "425",
+      "filed_date": "2026-12-11",
+      "company_name": "GalaxyEdge Acquisition Corp",
+      "cik": 2091484,
+      "ticker": "GLED",
+      "all_tickers": [
+        "GLED",
+        "GLED-RI",
+        "GLED-UN"
+      ],
+      "filer_name": "GalaxyEdge Acquisition Corp",
+      "filer_cik": 2091484,
+      "filer_ticker": "GLED",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or Section 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 11, 2026 GalaxyEdge Acquisition Corporation (Exact name of registrant as specified in its charter) Cayman Islands 001-43175 001-00000 N/A 00-0000000 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 1185 Avenue of the Americas , Suite 337 New York , NY 10036 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (212) 574-4425 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation to the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of exchange on which registered Units, each consisting of one ordinary share, par value $0.0001, and one right entitling the holder to receive one-fourth (1/4) of one ordinary share GLEDU The New York Stock Exchange Ordinary Shares, $0.0001 par value GLED The New York Stock Exchange Rights to receive one-fourth (1/4) of one ordinary share GLEDR The New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b",
+      "context": "…e Agreement. As previously disclosed, on May 1, 2026, GalaxyEdge Acquisition Corporation, a Cayman Islands exempted company (“GLED”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Rongcheng Group Limited, a Cayman Islands exempted company (the “Company”), GuanJing Inc.,…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013399/0001829126-26-013399-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2091484/0001829126-26-013399.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-14T09:04:43Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001829126-26-013398",
+      "form": "8-K",
+      "filed_date": "2026-12-11",
+      "company_name": "GalaxyEdge Acquisition Corp",
+      "cik": 2091484,
+      "ticker": "GLED",
+      "all_tickers": [
+        "GLED",
+        "GLED-RI",
+        "GLED-UN"
+      ],
+      "filer_name": "GalaxyEdge Acquisition Corp",
+      "filer_cik": 2091484,
+      "filer_ticker": "GLED",
+      "items": [
+        "1.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or Section 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 11, 2026 GalaxyEdge Acquisition Corporation (Exact name of registrant as specified in its charter) Cayman Islands 001-43175 001-00000 N/A 00-0000000 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 1185 Avenue of the Americas , Suite 337 New York , NY 10036 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (212) 574-4425 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation to the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of exchange on which registered Units, each consisting of one ordinary share, par value $0.0001, and one right entitling the holder to receive one-fourth (1/4) of one ordinary share GLEDU The New York Stock Exchange Ordinary Shares, $0.0001 par value GLED The New York Stock Exchange Rights to receive one-fourth (1/4) of one ordinary share GLEDR The New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b",
+      "context": "…e Agreement. As previously disclosed, on May 1, 2026, GalaxyEdge Acquisition Corporation, a Cayman Islands exempted company (“GLED”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Rongcheng Group Limited, a Cayman Islands exempted company (the “Company”), GuanJing Inc.,…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013398/0001829126-26-013398-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2091484/0001829126-26-013398.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-14T09:04:50Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-494639",
+      "form": "8-K",
+      "filed_date": "2026-12-11",
+      "company_name": "Fulcrum Therapeutics, Inc.",
+      "cik": 1680581,
+      "ticker": "FULC",
+      "all_tickers": [
+        "FULC"
+      ],
+      "filer_name": "Fulcrum Therapeutics, Inc.",
+      "filer_cik": 1680581,
+      "filer_ticker": "FULC",
+      "items": [
+        "7.01",
+        "8.01",
+        "9.01"
+      ],
+      "score": 5,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "exchange ratio"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of The Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 11, 2026 Fulcrum Therapeutics, Inc. (Exact name of registrant as specified in its charter) Delaware 001-38978 47-4839948 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 26 Landsdowne Street Cambridge , Massachusetts 02139 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (617) 651-8851 N/A (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.001 per share FULC Nasdaq Global Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ As previously discl",
+      "context": "…) of the Exchange Act. ☐ As previously disclosed, on August 16, 2026, Fulcrum Therapeutics, Inc., a Delaware corporation (“Fulcrum”), entered into an Agreement and Plan of Merger (the “Merger Agreement”), by and among Fulcrum, Fusion Merger Sub I, Inc., a Delaware corporation and a wholly owned subs…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526494639/0001193125-26-494639-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1680581/0001193125-26-494639.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-14T09:04:50Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-493832",
+      "form": "425",
+      "filed_date": "2026-12-11",
+      "company_name": "Artiva Biotherapeutics, Inc.",
+      "cik": 1817241,
+      "ticker": "ARTV",
+      "all_tickers": [
+        "ARTV"
+      ],
+      "filer_name": "Artiva Biotherapeutics, Inc.",
+      "filer_cik": 1817241,
+      "filer_ticker": "ARTV",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee",
+        "hart-scott-rodino",
+        "exchange ratio"
+      ],
+      "snippet": "425 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 10, 2026 Artiva Biotherapeutics, Inc. (Exact name of registrant as specified in its charter) Delaware 001-42179 83-3614316 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 5505 Morehouse Drive, Suite 100 San Diego, California 92121 (Address of principal executive offices) Registrant’s telephone number, including area code: (858) 267-4467 N/A (Former name or former address, if changed since last report.) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☒ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading symbol(s) Name of each exchange on which registered Common Stock, $0.0001 par value per share ARTV Nasdaq Global Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into ",
+      "context": "…aterial Definitive Agreement. Merger Agreement On December 10, 2026, Artiva Biotherapeutics, Inc., a Delaware corporation (“Artiva”), entered into an Agreement and Plan of Merger and Reorganization (the “Merger Agreement”) with Pinnacle Medicines, a Cayman Islands exempted company (“Pinnacle”), and…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1817241/000119312526493832/0001193125-26-493832-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1817241/0001193125-26-493832.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-14T09:04:45Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001185185-26-005981",
+      "form": "425",
+      "filed_date": "2026-12-11",
+      "company_name": "SINGAUTO Inc.",
+      "cik": 2146330,
+      "ticker": null,
+      "all_tickers": [],
+      "filer_name": "Blueport Acquisition Ltd",
+      "filer_cik": 2064177,
+      "filer_ticker": "BPAC",
+      "items": [],
+      "score": 4,
+      "matched_keywords": [
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 Form 8-K Current Report Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 December 11, 2026 Date of Report (Date of earliest event reported) Blueport Acquisition Ltd (Exact name of Registrant as specified in its charter) Cayman Islands 001-42947 N/A (State or other jurisdiction of incorporation) (Commission File Number) (I.R.S. Employer Identification Number) 366 Madison Ave 9th Floor New York, NY 10017 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: (212) 829-8937 N/A (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A Ordinary Shares, par value of $0.0001 per share BPAC The Nasdaq Stock Market LLC Rights, each entitling the holder to receive one-sixth (1/6) of one Class A Ordinary Share BPACR The Nasdaq Stock Market LLC Units, each consisting of one Class A Ordinary Share and one Right to receive one-sixth (1/6) of one Class A Ordinary Share BPACU The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has el",
+      "context": "…ine if sought by Blueport; (iv) the failure to satisfy the conditions to the consummation of the Proposed Transactions, including the approval of the Agreement and Plan of Merger dated May 1, 2026 (as it may be amended, the “Business Combination Agreement”) by the shareholders of Blueport and SingAu…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2146330/000118518526005981/0001185185-26-005981-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2146330/0001185185-26-005981.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-14T09:04:43Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001185185-26-005979",
+      "form": "425",
+      "filed_date": "2026-12-11",
+      "company_name": "NeoCryo Inc",
+      "cik": 2134863,
+      "ticker": "NYO",
+      "all_tickers": [
+        "NYO"
+      ],
+      "filer_name": "Blueport Acquisition Ltd",
+      "filer_cik": 2064177,
+      "filer_ticker": "BPAC",
+      "items": [],
+      "score": 4,
+      "matched_keywords": [
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 Form 8-K Current Report Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 December 11, 2026 Date of Report (Date of earliest event reported) Blueport Acquisition Ltd (Exact name of Registrant as specified in its charter) Cayman Islands 001-42947 N/A (State or other jurisdiction of incorporation) (Commission File Number) (I.R.S. Employer Identification Number) 366 Madison Ave 9th Floor New York, NY 10017 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: (212) 829-8937 N/A (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A Ordinary Shares, par value of $0.0001 per share BPAC The Nasdaq Stock Market LLC Rights, each entitling the holder to receive one-sixth (1/6) of one Class A Ordinary Share BPACR The Nasdaq Stock Market LLC Units, each consisting of one Class A Ordinary Share and one Right to receive one-sixth (1/6) of one Class A Ordinary Share BPACU The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has el",
+      "context": "…ine if sought by Blueport; (iv) the failure to satisfy the conditions to the consummation of the Proposed Transactions, including the approval of the Agreement and Plan of Merger dated May 1, 2026 (as it may be amended, the “Business Combination Agreement”) by the shareholders of Blueport and SingAu…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2134863/000118518526005979/0001185185-26-005979-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2134863/0001185185-26-005979.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-14T09:04:44Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001437749-26-039399",
+      "form": "425",
+      "filed_date": "2026-12-10",
+      "company_name": "Planet 13 Holdings Inc.",
+      "cik": 1813452,
+      "ticker": "PLNH",
+      "all_tickers": [
+        "PLNH"
+      ],
+      "filer_name": "Planet 13 Holdings Inc.",
+      "filer_cik": 1813452,
+      "filer_ticker": "PLNH",
+      "items": [],
+      "score": 8,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee"
+      ],
+      "snippet": "plnh20261209_425.htm UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 10, 2026 PLANET 13 HOLDINGS INC. (Exact name of registrant as specified in its charter) Nevada 000-56374 83-2787199 (State or other jurisdiction of incorporation) (Commission File Number) (I.R.S. Employer Identification Number) 2548 West Desert Inn Road, Suite 100 Las Vegas, Nevada 89109 (Address of principal executive offices) (Zip Code) (702) 815-1313 (Registrant ’ s telephone number, including area code) Not applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: None Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 5.07. Submission of Matters to a Vote of Security Holders. At a special meeting o",
+      "context": "…lders (the “ Special Meeting ”) held on December 10, 2026, the stockholders of Planet 13 Holdings Inc. (“ Planet 13 ”) voted to approve and adopt the Agreement and Plan of Merger, dated as of July 26, 2026, by and among Vireo Growth Inc., a British Columbia corporation (“ Vireo Growth ”), Supernova…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1813452/000143774926039399/0001437749-26-039399-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1813452/0001437749-26-039399.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-14T09:04:46Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-128445",
+      "form": "425",
+      "filed_date": "2026-12-10",
+      "company_name": "Burtech Acquisition Corp II",
+      "cik": 2098707,
+      "ticker": "BRKH",
+      "all_tickers": [
+        "BRKH",
+        "BRKHU",
+        "BRKHW"
+      ],
+      "filer_name": "Burtech Acquisition Corp II",
+      "filer_cik": 2098707,
+      "filer_ticker": "BRKH",
+      "items": [],
+      "score": 8,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "hart-scott-rodino"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 10, 2026 ( December 9, 2026 ) Burtech Acquisition Corp II (Exact name of registrant as specified in its charter) Cayman Islands 001-43311 N/A (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 5601 Arbor Lane Coral Gables , FL 33156 (Address of principal executive offices, including zip code) Registrant’s telephone number, including area code: ( 202 ) 790-8050 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Units, each consisting of one Class A ordinary share and one redeemable warrant BRKHU The Nasdaq Stock Market LLC Class A ordinary shares, par value $0.0001 per share BRKH The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one Class A ordinary share BRKHW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☒ If an eme",
+      "context": "…ement. Merger Agreement On December 9, 2026, Burtech Acquisition Corp II, a Cayman Islands exempted company (“ BRKH ” or “ Parent ”), entered into an agreement and plan of merger, with Lia Invest, LLC, a Florida limited liability company (the “ Company ”), Power Upp Merger Sub LLC, a Florida limited…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026128445/0001213900-26-128445-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2098707/0001213900-26-128445.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-14T09:04:47Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-128438",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-10",
+      "company_name": "Priority Technology Holdings, Inc.",
+      "cik": 1653558,
+      "ticker": "PRTH",
+      "all_tickers": [
+        "PRTH",
+        "PRTHU"
+      ],
+      "filer_name": "Priority Technology Holdings, Inc.",
+      "filer_cik": 1653558,
+      "filer_ticker": "PRTH",
+      "items": [],
+      "score": 12,
+      "matched_keywords": [
+        "merger agreement",
+        "per share in cash",
+        "agreement and plan of merger",
+        "termination fee"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 ____________________ SCHEDULE 14A ____________________ Proxy Statement Pursuant to Section 14(a) of the Securities Exchange Act of 1934 Filed by the Registrant ☒ Filed by a Party other than the Registrant ☐ Check the appropriate box: ☐ Preliminary Proxy Statement ☐ Confidential, for Use of the Commission Only (as permitted by Rule 14a -6 (e)(2)) ☒ Definitive Proxy Statement ☐ Definitive Additional Materials ☐ Soliciting Material Pursuant to §240.14a -12 PRIORITY TECHNOLOGY HOLDINGS, INC. (Name of Registrant as Specified in Its Charter) ______________________________________________________________ (Name of Person(s) Filing Proxy Statement, if Other than the Registrant) Payment of Filing Fee (Check boxes that apply): ☐ No fee required. ☒ Fee paid previously with preliminary materials. ☐ Fee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a -6 (i)(1) and 0 -11 Table of Contents PRIORITY TECHNOLOGY HOLDINGS, INC. 2001 Westside Parkway, Suite 155 Alpharetta, GA 30004 December 10 , 2026 Dear Stockholders: You are cordially invited to attend a special meeting (such meeting, including any adjournments or postponements thereof, the “Special Meeting”) of the stockholders of Priority Technology Holdings, Inc., which we refer to as the Company or Priority, to be held on January 13, 2027, at 11:00 a.m. Eastern Time, virtually at http://www.virtualshareholdermeeting.com/PRTH2027SM . Details regarding the business to be conducted at the Special Meeting are described in the accompanying proxy statement and the accompanying notice of Special Meeting (the “Notice of Special Meeting”). At the Special Meeting, you will be asked to consider and vote upon a proposal to adopt the Agreement and Plan of Merger, dated as of September 18, 2026 (as it may be amended from time to time, the “Merger Agreement”), by and among the Company, WD Capital Partners Parent Inc., a Delaware corporation (“P",
+      "context": "…ly prior to the effective time of the Merger (other than Excluded Shares) will be converted automatically into the right to receive from Parent $8.05 per Share in cash (the “Merger Consideration”), without interest and less any applicable withholding taxes, subject to and in accordance with the term…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1653558/0001213900-26-128438.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-14T09:04:56Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001185185-26-005943",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-10",
+      "company_name": "Blueport Acquisition Ltd",
+      "cik": 2064177,
+      "ticker": "BPAC",
+      "all_tickers": [
+        "BPAC",
+        "BPACR",
+        "BPACU"
+      ],
+      "filer_name": "Blueport Acquisition Ltd",
+      "filer_cik": 2064177,
+      "filer_ticker": "BPAC",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "Table of Contents UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 _____________________________________ SCHEDULE 14A _____________________________________ Proxy Statement Pursuant to Section 14(a) of the Securities Exchange Act of 1934 (Amendment No. ) Filed by the Registrant ☒ Filed by a Party other than the Registrant ☐ Check the appropriate box: ☐ Preliminary Proxy Statement ☐ Confidential, for Use of the Commission Only (as permitted by Rule 14a-6(e)(2)) ☒ Definitive Proxy Statement ☐ Definitive Additional Materials ☐ Soliciting Material Pursuant to Section 240.14a-12 BLUEPORT ACQUISITION LTD (Name of Registrant as Specified In Its Charter) _______________________________________________________ (Name of Person(s) Filing Proxy Statement, if other than the Registrant) Payment of Filing Fee (Check the appropriate box): ☒ No fee required. ☐ Fee paid previously with preliminary materials. ☐ Fee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a6(i)(1) and 0-11. Table of Contents PROXY STATEMENT/PROSPECTUS NeoCryo Inc SINGAUTO Inc. PROXY STATEMENT FOR EXTRAORDINARY GENERAL MEETING OF SHAREHOLDERS OF BLUEPORT ACQUISITION LTD PROSPECTUS FOR UP TO 127,384,750 ORDINARY SHARES AND 5,947,250 RIGHTS TO RECEIVE 991,208 ORDINARY SHARES OF NEOCRYO INC Proxy Statement/Prospectus dated December 8, 2026 and first mailed to shareholders on or about December 10, 2026. The board of directors of Blueport Acquisition Ltd, a Cayman Islands exempted company (“BPAC” or “Parent”), has unanimously approved the agreement and plan of merger, dated as of May 1, 2026 (as may be amended, supplemented or otherwise modified from time to time, the “Merger Agreement”), by and among BPAC, NeoCryo Inc, a Cayman Islands exempted company and wholly-owned subsidiary of BPAC (the “Purchaser”), NeoCryo Merger Sub Ltd, a Cayman Islands exempted company and wholly-owned subsidiary of BPAC (“Merger Sub”), and SINGAUTO Inc., a Cayman Islands exempted company",
+      "context": "…er 10, 2026. The board of directors of Blueport Acquisition Ltd, a Cayman Islands exempted company (“BPAC” or “Parent”), has unanimously approved the agreement and plan of merger, dated as of May 1, 2026 (as may be amended, supplemented or otherwise modified from time to time, the “Merger Agreement”…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526005943/0001185185-26-005943-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2064177/0001185185-26-005943.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-14T09:04:56Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001140361-26-047703",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-10",
+      "company_name": "RXO, Inc.",
+      "cik": 1929561,
+      "ticker": "RXO",
+      "all_tickers": [
+        "RXO"
+      ],
+      "filer_name": "RXO, Inc.",
+      "filer_cik": 1929561,
+      "filer_ticker": "RXO",
+      "items": [],
+      "score": 11,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "to be acquired by",
+        "hart-scott-rodino",
+        "exchange ratio"
+      ],
+      "snippet": "TABLE OF CONTENTS UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE 14A (RULE 14a-101) Information Required in Proxy Statement SCHEDULE 14A INFORMATION Proxy Statement Pursuant to Section 14(a) of the Securities Exchange Act of 1934 Filed by the Registrant ☒ Filed by a party other than the Registrant ☐ Check the appropriate box: ☐ Preliminary Proxy Statement ☐ Confidential, For Use of the Commission Only (as permitted by Rule 14a-6(e)(2)) ☒ Definitive Proxy Statement ☐ Definitive Additional Materials ☐ Soliciting Material under Rule 14a-12 RXO, INC. (Name of Registrant as Specified in its Charter) (Name of person(s) filing proxy statement, if other than the registrant) Payment of Filing Fee (Check the appropriate box): ☒ No fee required. ☐ Fee paid previously with preliminary materials. ☐ Fee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11. TABLE OF CONTENTS MERGER PROPOSED—YOUR VOTE IS VERY IMPORTANT Dear RXO, Inc. Stockholder: On October 4, 2026, RXO, Inc. (referred to as RXO), C.H. Robinson Worldwide, Inc. (referred to as C.H. Robinson), Rover Merger Sub Inc., a direct wholly owned subsidiary of C.H. Robinson (referred to as Merger Sub 1), and Viking Logistics LLC, a direct or indirect wholly owned subsidiary of C.H. Robinson (referred to as NewCo), entered into an Agreement and Plan of Merger that provides for the acquisition of RXO by C.H. Robinson (such agreement, as it may be amended from time to time, is referred to as the merger agreement). Pursuant to the terms of the merger agreement, (i) Merger Sub 1 will merge with and into RXO (referred to as the first merger), with RXO continuing as the surviving corporation in the first merger (referred to as the RXO surviving company) and becoming a wholly owned subsidiary of C.H. Robinson, and (ii) following the first merger, the RXO surviving company will merge with and into NewCo (referred to as the second merger and, together with the",
+      "context": "…to as Merger Sub 1), and Viking Logistics LLC, a direct or indirect wholly owned subsidiary of C.H. Robinson (referred to as NewCo), entered into an Agreement and Plan of Merger that provides for the acquisition of RXO by C.H. Robinson (such agreement, as it may be amended from time to time, is ref…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1929561/0001140361-26-047703.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-14T09:04:56Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-136283",
+      "form": "425",
+      "filed_date": "2026-12-10",
+      "company_name": "FS Specialty Lending Fund",
+      "cik": 2065812,
+      "ticker": "FSSL",
+      "all_tickers": [
+        "FSSL"
+      ],
+      "filer_name": "FS Credit Opportunities Corp.",
+      "filer_cik": 1568194,
+      "filer_ticker": "FSCO",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "offer to purchase",
+        "exchange ratio"
+      ],
+      "snippet": "Filed by FS Credit Opportunities Corp. pursuant to Rule 425 under the Securities Act of 1933 and deemed filed under Rule 14a-12 of the Securities Exchange Act of 1934 Subject Company: FS Specialty Lending Fund Commission File No. 811-24080 On December 10, 2026, FS Credit Opportunities Corp. and FS Specialty Lending Fund (collectively, the \"Funds\") delivered emails to certain shareholders in connection with the proposed merger of the Funds. Copies of the emails are set forth below. 1 Steinhilb, Madison From: Future Standard <futurestandard@mc.futurestandard.com> Sent: Tuesday, December 8, 2026 9:19 AM To: Steinhilb, Madison Subject: [Test]:ANNOUNCEMENT | Merger of FSCO and FSSL VIEW IN BROWSER MERGER OF FS CREDIT OPPORTUNITIES CORP. AND FS SPECIALTY LENDING FUND On December 10, 2026, FS Credit Opportunities Corp. (NYSE: FSCO) and FS Specialty Lending Fund (NYSE: FSSL) (each, a Fund, and together, the Funds) announced that their boards (the Boards) unanimously approved an agreement and plan of merger (the Merger Agreement) under which FSSL will be merged with and into FSCO in a stock-for-stock merger. WHAT ARE THE DETAILS OF THE ANNOUNCED MERGER? – FSCO and FSSL entered into the Merger Agreement to merge FSSL with and into FSCO, which would create one of the largest registered closed-end funds focused on private credit by market capitalization, with gross assets of $4.0 billion.1,2 – We expect the merger to close in the second or third quarter of 2027, subject to FSSL and FSCO shareholder approvals, regulatory approvals and other customary closing conditions. Although we are working toward closing within the targeted time frame, the timing may be subject to change based on a variety of factors. The combined fund will trade under the ticker symbol FSCO on the NYSE. 2 – FSSL will merge with and into FSCO in a stock-for-stock transaction. FSCO will serve as the surviving fund given its longer history as a listed fund and its rated preferred equity, among other considerat",
+      "context": "…) and FS Specialty Lending Fund (NYSE: FSSL) (each, a Fund, and together, the Funds) announced that their boards (the Boards) unanimously approved an agreement and plan of merger (the Merger Agreement) under which FSSL will be merged with and into FSCO in a stock-for-stock merger. WHAT ARE THE DETAI…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2065812/000110465926136283/0001104659-26-136283-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2065812/0001104659-26-136283.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-14T09:04:46Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001628280-26-077505",
+      "form": "8-K",
+      "filed_date": "2026-12-04",
+      "company_name": "ADT Inc.",
+      "cik": 1703056,
+      "ticker": "ADT",
+      "all_tickers": [
+        "ADT"
+      ],
+      "filer_name": "ADT Inc.",
+      "filer_cik": 1703056,
+      "filer_ticker": "ADT",
+      "items": [
+        "8.01"
+      ],
+      "score": 6,
+      "matched_keywords": [
+        "agreement and plan of merger",
+        "termination fee",
+        "hart-scott-rodino"
+      ],
+      "snippet": "adt-20261203 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of The Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 3, 2026 ADT Inc. (Exact name of registrant as specified in its charter) Delaware 001-38352 47-4116383 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 1501 Yamato Road Boca Raton , Florida 33431 (Address of principal executive offices) Registrant’s telephone number, including area code: ( 561 ) 988-3600 (Former name or former address, if changed since last report.) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☒ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.01 per share ADT New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01 Other Events. As previously announced, on October 29, 2026,",
+      "context": "…o Section 13(a) of the Exchange Act. ☐ Item 8.01 Other Events. As previously announced, on October 29, 2026, ADT Inc. (the “Company”) entered into an Agreement and Plan of Merger, with Abode Parent, LLC, a Delaware limited liability company (“Parent”), and Abode Merger Sub, Inc., a Delaware corporat…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026077505/0001628280-26-077505-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1703056/0001628280-26-077505.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-14T09:05:00Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001171843-26-007912",
+      "form": "S-4",
+      "filed_date": "2026-12-04",
+      "company_name": "FIRST MID BANCSHARES, INC.",
+      "cik": 700565,
+      "ticker": "FMBH",
+      "all_tickers": [
+        "FMBH"
+      ],
+      "filer_name": "FIRST MID BANCSHARES, INC.",
+      "filer_cik": 700565,
+      "filer_ticker": "FMBH",
+      "items": [],
+      "score": 12,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "termination fee",
+        "exchange ratio"
+      ],
+      "snippet": "As filed with the Securities and Exchange Commission on December 4, 2026. Registration No. 333- [●] UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 Form S-4 REGISTRATION STATEMENT UNDER THE SECURITIES ACT OF 1933 FIRST MID BANCSHARES, INC. (Exact name of registrant as specified in its charter) Delaware 6021 37-1103704 (State or other jurisdiction of incorporation or organization) (Primary Standard Industrial Classification Code Number) (I.R.S. Employer Identification Number) 1421 Charleston Avenue, Mattoon, Illinois 61938; Telephone: (217) 234-7454 (Address, including zip code, and telephone number, including area code, of registrant’s principal executive offices) Matthew K. Smith President and Chief Executive Officer First Mid Bancshares, Inc. 1421 Charleston Avenue Mattoon, Illinois 61938 Telephone: (217) 258-0415 (Name, address, including zip code, and telephone number, including area code, of agent for service) Copies to: Alexander B. Young, Esq. ArentFox Schiff LLP 233 S. Wacker Drive, Suite 7100 Chicago, Illinois 60606 Telephone: (312) 258-5500 Bruce E. Toppin, III, Esq. Husch Blackwell LLP 111 Congress Avenue, Suite 1400 Austin, Texas 78701 Telephone: (512) 479-1101 Approximate date of commencement of proposed sale of the securities to the public: As soon as practicable after this registration statement becomes effective and all other conditions to the proposed merger described herein have been satisfied or waived. If the securities being registered on this Form are being offered in connection with the formation of a holding company and there is compliance with General Instruction G, check the following box. ☐ If this Form is filed to register additional securities for an offering pursuant to Rule 462(b) under the Securities Act, check the following box and list the Securities Act registration statement number of the earlier effective registration statement for the same offering. ☐ If this Form is a post-effective amendment filed pursu",
+      "context": "…e held on [●], 2027 at [●] a.m., local time at 500 Northwest Plaza Drive, St. Louis, Missouri 63074. At the meeting, you will be asked to approve the Agreement and Plan of Merger, dated October 28, 2026, as it may be amended from time to time (which we refer to as the “merger agreement”), among Ever…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/700565/000117184326007912/0001171843-26-007912-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/700565/0001171843-26-007912.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-14T09:05:38Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001140361-26-047063",
+      "form": "425",
+      "filed_date": "2026-12-04",
+      "company_name": "Cherry Hill Mortgage Investment Corp",
+      "cik": 1571776,
+      "ticker": "CHMI",
+      "all_tickers": [
+        "CHMI",
+        "CHMI-PA",
+        "CHMI-PB"
+      ],
+      "filer_name": "Cherry Hill Mortgage Investment Corp",
+      "filer_cik": 1571776,
+      "filer_ticker": "CHMI",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "Filed by: Cherry Hill Mortgage Investment Corporation Pursuant to Rule 425 under the Securities Act of 1933 and deemed filed pursuant to Rule 14a-6 Under the Securities Exchange Act of 1934 Subject Company: Cherry Hill Mortgage Investment Corporation Commission File No.: 001-36099 Cherry Hill Mortgage Investment Corporation Announces Common Dividend for Fourth Quarter 2026 Dec. 4, 2026 TINTON FALLS, N.J.—(BUSINESS WIRE)—Dec. 4, 2026—Cherry Hill Mortgage Investment Corporation (NYSE: CHMI) (“CHMI” or the “Company”) today announced that the Company’s Board of Directors declared a fourth quarter dividend of $0.10 per share on the Common Stock, payable in cash on the earlier of (i) the close of business on the last business day prior to the closing of the Company’s proposed merger with TPG Mortgage Investment Trust, Inc. (NYSE: MITT) (“MITT”) and (ii) January 29, 2027. The dividend is payable to holders of record of the Company’s common stock as of the close of business on December 15, 2026. The amount of the dividend is subject to proration in accordance with the terms of the merger agreement with MITT if the proposed merger closes during the fourth quarter of 2026. The Company continues to expect that the closing of its proposed merger with MITT will occur by the end of the year, subject to satisfaction of the closing conditions in the merger agreement, including obtaining the required CHMI and MITT stockholder approvals. About Cherry Hill Mortgage Investment Corporation Cherry Hill Mortgage Investment Corporation is a real estate finance company that acquires, invests in and manages residential mortgage assets in the United States. For additional information, visit www.chmireit.com . Additional Information This press release may be deemed to be solicitation material in respect of the proposed merger of CHMI with MITT pursuant to the terms of a definitive agreement and plan of merger. In connection with the proposed merger, MITT filed a registration statement on Form ",
+      "context": "…his press release may be deemed to be solicitation material in respect of the proposed merger of CHMI with MITT pursuant to the terms of a definitive agreement and plan of merger. In connection with the proposed merger, MITT filed a registration statement on Form S-4 that includes a joint proxy stat…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126047063/0001140361-26-047063-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1571776/0001140361-26-047063.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-14T09:04:58Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001140361-26-047061",
+      "form": "S-4",
+      "filed_date": "2026-12-04",
+      "company_name": "HANCOCK WHITNEY CORP",
+      "cik": 750577,
+      "ticker": "HWC",
+      "all_tickers": [
+        "HWC",
+        "HWCPZ"
+      ],
+      "filer_name": "HANCOCK WHITNEY CORP",
+      "filer_cik": 750577,
+      "filer_ticker": "HWC",
+      "items": [],
+      "score": 9,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger",
+        "termination fee",
+        "exchange ratio"
+      ],
+      "snippet": "TABLE OF CONTENTS As filed with the Securities and Exchange Commission on December 4, 2026 Registration No. 333- SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM S-4 REGISTRATION STATEMENT UNDER THE SECURITIES ACT OF 1933 Hancock Whitney Corporation (Exact Name of Registrant as specified in its charter) Mississippi 6022 64-0693170 (State or other jurisdiction of incorporation or organization) (Primary Standard Industrial Classification Code Number) (I.R.S. Employer Identification Number) Hancock Whitney Plaza 2510 14th Street Gulfport, Mississippi 39501 (228) 868-4000 (Address, including zip code, and telephone number, including area code, of Registrant’s principal executive offices) Juanita P. Kuhner, Esq. General Counsel and Corporate Secretary Hancock Whitney Corporation Hancock Whitney Plaza 2510 14 th Street Gulfport, Mississippi 39501 (228) 868-4000 (Name, address, including zip code, and telephone number, including area code, of agent for service) Copies to: Nicholas G. Demmo, Esq. Wachtell, Lipton, Rosen & Katz 51 West 52nd Street New York, New York 10019 (212) 403-1000 Granville Tate, Jr., Esq. Secretary Trustmark Corporation 248 East Capitol Street Jackson, Mississippi 39201 (601) 208-5111 Samantha M. Kirby, Esq. Charlotte May, Esq. Covington & Burling LLP One International Place Suite 1020 Boston, Massachusetts 02110 (617) 603-8800 Approximate date of commencement of proposed sale of the securities to the public: As soon as practicable after this Registration Statement is declared effective and upon completion of the merger described herein. If the securities being registered on this Form are being offered in connection with the formation of a holding company and there is compliance with General Instruction G, check the following box. ☐ If this Form is filed to register additional securities for an offering pursuant to Rule 462(b) under the Securities Act, check the following box and list the Securities Act registration statement number of t",
+      "context": "…ncock Whitney common stock”). The boards of directors of Trustmark and Hancock Whitney have each approved, by the unanimous vote of the directors, an Agreement and Plan of Merger, dated as of November 11, 2026, by and between Hancock Whitney and Trustmark (as amended from time to time, the “merger a…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/750577/000114036126047061/0001140361-26-047061-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/750577/0001140361-26-047061.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-14T09:05:38Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001140361-26-047052",
+      "form": "8-K",
+      "filed_date": "2026-12-04",
+      "company_name": "WAFD INC",
+      "cik": 936528,
+      "ticker": "WAFD",
+      "all_tickers": [
+        "WAFD",
+        "WAFDP"
+      ],
+      "filer_name": "WAFD INC",
+      "filer_cik": 936528,
+      "filer_ticker": "WAFD",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 4, 2026 WAFD, INC. (Exact name of Registrant as specified in its charter) Washington 001-34654 91-1661606 (State or other jurisdiction of incorporation or organization) (Commission File Number) (I.R.S. Employer Identification Number) 425 Pike Street , Seattle , Washington 98101 (Address of principal executive offices) ( 206 ) 624-7930 (Registrant’s telephone number, including area code) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol Name of each exchange on which registered Common Stock, $1.00 par value per share WAFD NASDAQ Stock Market Depositary Shares, Each Representing a 1/40th Interest in a Share of 4.875% Fixed Rate Series A Non-Cumulative Perpetual Preferred Stock WAFDP NASDAQ Stock Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR 230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR 240.12b-2). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to",
+      "context": "…xchange Act. ☐ Item 8.01. Other Events. As previously disclosed, on September 6, 2026, WaFd, Inc., a Washington corporation (“WaFd”), entered into an Agreement and Plan of Merger (as amended from time to time, the “merger agreement”) with EverBank Financial Corp, a Delaware corporation (“EverBank”).…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/936528/000114036126047052/0001140361-26-047052-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/936528/0001140361-26-047052.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-14T09:05:36Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-134818",
+      "form": "425",
+      "filed_date": "2026-12-04",
+      "company_name": "AURORA CANNABIS INC",
+      "cik": 1683541,
+      "ticker": "ACB",
+      "all_tickers": [
+        "ACB"
+      ],
+      "filer_name": "Curaleaf Holdings, Inc.",
+      "filer_cik": 1756770,
+      "filer_ticker": "CURLF",
+      "items": [],
+      "score": 5,
+      "matched_keywords": [
+        "tender offer",
+        "offer to purchase"
+      ],
+      "snippet": "Filed by Curaleaf Holdings, Inc. pursuant to Rule 425 under the Securities Act of 1933 Subject Company: Aurora Cannabis Inc. Commission File No.: 333-298402, 333-299308 and 001-38691 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (date of earliest event reported): December 4, 2026 CURALEAF HOLDINGS, INC. (Exact name of registrant as specified in its charter) British Columbia, Canada (State or other jurisdiction of incorporation or organization) 333-249081 (Commission File Number) 98-1461045 (I.R.S. Employer Identification Number) 250 Harbor Drive, Third Floor, Stamford, Connecticut 06902 (Address of principal executive offices and zip code) (781) 451-0351 (Registrant's telephone number, including area code) (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: x Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ¨ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ¨ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ¨ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: None. Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ¨ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards p",
+      "context": "…nged. Curaleaf has filed the Notice of Extension with the U.S. Securities and Exchange Commission (the “SEC”) as an exhibit to Amendment No. 3 to its Tender Offer Statement on Schedule 14D-1F and to Post-Effective Amendment No. 1 to its registration statement on Form F-80 (File No. 333-299308 ), whi…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1683541/000110465926134818/0001104659-26-134818-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1683541/0001104659-26-134818.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-14T09:04:57Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-134815",
+      "form": "8-K",
+      "filed_date": "2026-12-04",
+      "company_name": "Curaleaf Holdings, Inc.",
+      "cik": 1756770,
+      "ticker": "CURLF",
+      "all_tickers": [
+        "CURLF"
+      ],
+      "filer_name": "Curaleaf Holdings, Inc.",
+      "filer_cik": 1756770,
+      "filer_ticker": "CURLF",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 5,
+      "matched_keywords": [
+        "tender offer",
+        "offer to purchase"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (date of earliest event reported): December 4, 2026 CURALEAF HOLDINGS, INC. (Exact name of registrant as specified in its charter) British Columbia, Canada (State or other jurisdiction of incorporation or organization) 333-249081 (Commission File Number) 98-1461045 (I.R.S. Employer Identification Number) 250 Harbor Drive , Third Floor , Stamford , Connecticut 06902 (Address of principal executive offices and zip code) ( 781 ) 451-0351 (Registrant's telephone number, including area code) (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: x Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ¨ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ¨ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ¨ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: None. Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ¨ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ¨ Item 8.01. Other Events. On December 4, 2026, Curaleaf Holdings, Inc. (“Curaleaf” or the “Offeror”) filed with the Canadi",
+      "context": "…nged. Curaleaf has filed the Notice of Extension with the U.S. Securities and Exchange Commission (the “SEC”) as an exhibit to Amendment No. 3 to its Tender Offer Statement on Schedule 14D-1F and to Post-Effective Amendment No. 1 to its registration statement on Form F-80 (File No. 333-299308 ), whi…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1756770/000110465926134815/0001104659-26-134815-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1756770/0001104659-26-134815.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-14T09:05:10Z",
+      "status": "new"
+    }
+  ]
 }
