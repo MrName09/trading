@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T09:22:18Z",
+  "generated_at": "2026-12-14T09:46:15Z",
   "runs": [
     {
       "job": "prices",
@@ -144,6 +144,86 @@
       "job": "alerts",
       "started_at": "2026-12-14T09:22:18Z",
       "finished_at": "2026-12-14T09:22:18Z",
+      "duration_s": 0.0,
+      "status": "ok",
+      "message": "Alerte noi: 0",
+      "stats": {
+        "new_alerts": 0
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "edgar",
+      "started_at": "2026-12-14T09:45:55Z",
+      "finished_at": "2026-12-14T09:46:11Z",
+      "duration_s": 16.22,
+      "status": "ok",
+      "message": "0 candidați noi din 0 filing-uri noi",
+      "stats": {
+        "listed": 125,
+        "new": 0,
+        "fetched": 0,
+        "skipped_items": 0,
+        "candidates_new": 0,
+        "fetch_errors": 0,
+        "index_missing": 3,
+        "requests": 12
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "prices",
+      "started_at": "2026-12-14T09:46:11Z",
+      "finished_at": "2026-12-14T09:46:12Z",
+      "duration_s": 0.59,
+      "status": "ok",
+      "message": "1/1 prețuri",
+      "stats": {
+        "tickers": 1,
+        "providers": [
+          "alpaca",
+          "finnhub",
+          "stooq"
+        ],
+        "quotes": 1,
+        "by_source": {
+          "alpaca": 1
+        },
+        "rows_added": 1
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "news",
+      "started_at": "2026-12-14T09:46:12Z",
+      "finished_at": "2026-12-14T09:46:15Z",
+      "duration_s": 2.54,
+      "status": "ok",
+      "message": "17 știri noi (132 în total)",
+      "stats": {
+        "fetched": 116,
+        "added": 17,
+        "total": 132,
+        "ma_total": 32,
+        "feeds": {
+          "businesswire-all": "ok (5)",
+          "prnewswire-ma": "ok (20)",
+          "prnewswire-all": "ok (20)",
+          "globenewswire-ma": "ok (20)",
+          "globenewswire-public": "ok (20)",
+          "finnhub": "ok (31)"
+        }
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "alerts",
+      "started_at": "2026-12-14T09:46:15Z",
+      "finished_at": "2026-12-14T09:46:15Z",
       "duration_s": 0.0,
       "status": "ok",
       "message": "Alerte noi: 0",
