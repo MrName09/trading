@@ -1,9 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T11:23:24Z",
+  "generated_at": "2026-12-14T14:11:57Z",
   "state": {
     "spreads": {
-      "PRTH-2026-09": 1.5132
+      "PRTH-2026-09": 1.5132,
+      "RXO-2026-10": 3.3481
     }
   },
   "alerts": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T11:23:24Z",
+  "generated_at": "2026-12-14T14:11:57Z",
   "items": [
     {
       "deal_id": "PRTH-2026-09",
@@ -31,6 +31,19 @@
       "verify": false,
       "snippet": null,
       "url": "https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/0001213900-26-128438-index.htm"
+    },
+    {
+      "deal_id": "RXO-2026-10",
+      "ticker": "RXO",
+      "target_name": "RXO, Inc.",
+      "type": "expected_close",
+      "label": "Închiderea estimată (din deals_manual.json)",
+      "date": "2027-06-30",
+      "source": "manual",
+      "confidence": "manual",
+      "verify": false,
+      "snippet": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm"
     },
     {
       "deal_id": "PRTH-2026-09",

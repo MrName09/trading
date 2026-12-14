@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T14:10:09Z",
+  "generated_at": "2026-12-14T14:11:57Z",
   "runs": [
     {
       "job": "prices",
@@ -577,6 +577,119 @@
       "errors": [
         "ValueError: JSON invalid în /home/runner/work/trading/trading/data/deals_manual.json: Expecting ',' delimiter: line 17 column 1 (char 593)"
       ]
+    },
+    {
+      "job": "deal_filings",
+      "started_at": "2026-12-14T14:11:55Z",
+      "finished_at": "2026-12-14T14:11:56Z",
+      "duration_s": 0.5,
+      "status": "ok",
+      "message": "Filing-uri noi la tranzacțiile urmărite: 0",
+      "stats": {
+        "deals": 2,
+        "new_filings": 0,
+        "queued_for_extraction": 1,
+        "requests": 3
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "drafts",
+      "started_at": "2026-12-14T14:11:56Z",
+      "finished_at": "2026-12-14T14:11:56Z",
+      "duration_s": 0.14,
+      "status": "ok",
+      "message": "Draft-uri noi: 1 (în așteptare: 0)",
+      "stats": {
+        "pending": 1,
+        "processed_now": 1,
+        "drafts_total": 7,
+        "mismatches": 0,
+        "requests": 1
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "prices",
+      "started_at": "2026-12-14T14:11:56Z",
+      "finished_at": "2026-12-14T14:11:57Z",
+      "duration_s": 1.08,
+      "status": "ok",
+      "message": "2/2 prețuri",
+      "stats": {
+        "tickers": 2,
+        "providers": [
+          "alpaca",
+          "finnhub",
+          "stooq"
+        ],
+        "quotes": 2,
+        "by_source": {
+          "alpaca": 2
+        },
+        "rows_added": 1
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "downside",
+      "started_at": "2026-12-14T14:11:57Z",
+      "finished_at": "2026-12-14T14:11:57Z",
+      "duration_s": 0.26,
+      "status": "ok",
+      "message": "Downside automat: 2/2",
+      "stats": {
+        "deals": 2,
+        "ok": 2,
+        "requests": 1
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "deal_news",
+      "started_at": "2026-12-14T14:11:57Z",
+      "finished_at": "2026-12-14T14:11:57Z",
+      "duration_s": 0.15,
+      "status": "ok",
+      "message": "Știri potrivite: 5 pentru 2 tranzacții",
+      "stats": {
+        "deals": 2,
+        "items": 5,
+        "requests": 1
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "calendar",
+      "started_at": "2026-12-14T14:11:57Z",
+      "finished_at": "2026-12-14T14:11:57Z",
+      "duration_s": 0.0,
+      "status": "ok",
+      "message": "Repere: 4 (1 în următoarele 30 de zile)",
+      "stats": {
+        "items": 4,
+        "next_30_days": 1
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "alerts",
+      "started_at": "2026-12-14T14:11:57Z",
+      "finished_at": "2026-12-14T14:11:57Z",
+      "duration_s": 0.0,
+      "status": "ok",
+      "message": "Alerte noi: 0",
+      "stats": {
+        "new_alerts": 0
+      },
+      "warnings": [],
+      "errors": []
     }
   ]
 }

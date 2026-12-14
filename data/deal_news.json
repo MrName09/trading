@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T11:23:24Z",
+  "generated_at": "2026-12-14T14:11:57Z",
   "deals": {
     "PRTH-2026-09": {
       "ticker": "PRTH",
@@ -27,9 +27,74 @@
         "categories": {},
         "highest": null
       }
+    },
+    "RXO-2026-10": {
+      "ticker": "RXO",
+      "target_name": "RXO, Inc.",
+      "aliases": [],
+      "items": [
+        {
+          "id": "https://finnhub.io/api/news?id=97f7349ce5ef905664aba51bf2334c4be3ff3bd2c6564a8a511cca54286bb9e5",
+          "title": "RXO Recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Fourth-Party Logistics",
+          "source": "finnhub:Yahoo",
+          "published": "2026-12-09T13:30:00Z",
+          "url": "https://finnhub.io/api/news?id=97f7349ce5ef905664aba51bf2334c4be3ff3bd2c6564a8a511cca54286bb9e5",
+          "summary": "CHARLOTTE, N.C., December 09, 2026--RXO has been named as a Leader in the 2026 Gartner Magic Quadrant for Fourth-Party Logistics (4PL) for the second consecutive year. The company was recognized for its \"Ability to Execute\" and \"Completeness of Vision.\"",
+          "match_score": 5,
+          "match_reasons": [
+            "ticker în titlu",
+            "Finnhub (știri pe companie)"
+          ],
+          "risk_tags": []
+        },
+        {
+          "id": "https://finnhub.io/api/news?id=7649952719aae195b119c176cfaf5ff08aadca0cc6f6662fc8e9b2699c972acd",
+          "title": "Freight stocks sector analysis: FedEx screens best on value",
+          "source": "finnhub:Yahoo",
+          "published": "2026-12-07T21:31:51Z",
+          "url": "https://finnhub.io/api/news?id=7649952719aae195b119c176cfaf5ff08aadca0cc6f6662fc8e9b2699c972acd",
+          "summary": "Investing.com -- Freight is a supply-led recovery, not a demand boom. Trucking executives keep making the same point.",
+          "match_score": 3,
+          "match_reasons": [
+            "Finnhub (știri pe companie)"
+          ],
+          "risk_tags": []
+        },
+        {
+          "id": "https://finnhub.io/api/news?id=d1e69b34f1ba309e3bc5797a1d2e65def6a9a0e36609ab09119ef6eb4661b920",
+          "title": "The Trucks, Planes and Brokers Behind Your Online Orders: $90,000 Across These 3 Freight Stocks Pays More Than $1,300 a Year",
+          "source": "finnhub:Yahoo",
+          "published": "2026-12-04T13:46:06Z",
+          "url": "https://finnhub.io/api/news?id=d1e69b34f1ba309e3bc5797a1d2e65def6a9a0e36609ab09119ef6eb4661b920",
+          "summary": "Every holiday package rides on planes, trucks and brokered capacity, and three dividend payers profit at different links in that chain. One carries a payout near 43% of earnings, another just rewrote its dividend after a spin-off. Which one belongs in your income plan?",
+          "match_score": 3,
+          "match_reasons": [
+            "Finnhub (știri pe companie)"
+          ],
+          "risk_tags": []
+        },
+        {
+          "id": "https://finnhub.io/api/news?id=1400be384f5a5f9d35ab52861b14b85466f234e159c6ccee235ce6606c2d02b4",
+          "title": "Expeditors International (EXPD) Up 4.9% Since Last Earnings Report: Can It Continue?",
+          "source": "finnhub:Yahoo",
+          "published": "2026-12-03T15:30:12Z",
+          "url": "https://finnhub.io/api/news?id=1400be384f5a5f9d35ab52861b14b85466f234e159c6ccee235ce6606c2d02b4",
+          "summary": "Expeditors International (EXPD) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+          "match_score": 3,
+          "match_reasons": [
+            "Finnhub (știri pe companie)"
+          ],
+          "risk_tags": []
+        }
+      ],
+      "risk_summary": {
+        "categories": {},
+        "highest": null
+      }
     }
   },
   "finnhub_last": {
-    "PRTH": "2026-12-14T11:23:24Z"
+    "PRTH": "2026-12-14T11:23:24Z",
+    "RXO": "2026-12-14T14:11:57Z"
   }
 }

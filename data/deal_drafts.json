@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T11:23:20Z",
+  "generated_at": "2026-12-14T14:11:56Z",
   "processed": {
     "0001213900-26-128465": {
       "status": "ok",
@@ -25,6 +25,10 @@
     "0001628280-26-077505": {
       "status": "ok",
       "at": "2026-12-14T11:23:20Z"
+    },
+    "0001140361-26-047052": {
+      "status": "ok",
+      "at": "2026-12-14T14:11:56Z"
     }
   },
   "extractor_version": 1,
@@ -750,6 +754,106 @@
       "is_amendment": false,
       "truncated": false,
       "created_at": "2026-12-14T11:23:20Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "WAFD INC",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/936528/000114036126047052/0001140361-26-047052-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "WAFD",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/936528/000114036126047052/0001140361-26-047052-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Warburg Pincus",
+        "snippet": "a follow-on common stock offering of Miami International Holdings, Inc., which is an affiliate of Warburg Pincus , for which services KBW (including a KBW broker-dealer affiliate) received",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/936528/000114036126047052/0001140361-26-047052-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/936528/000114036126047052/0001140361-26-047052-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/936528/000114036126047052/0001140361-26-047052-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/936528/000114036126047052/0001140361-26-047052-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/936528/000114036126047052/0001140361-26-047052-index.htm",
+        "note": "Nu am găsit data anunțului."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/936528/000114036126047052/0001140361-26-047052-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/936528/000114036126047052/0001140361-26-047052-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data anunțului: negăsit – completează manual.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001140361-26-047052",
+      "form": "8-K",
+      "filed_date": "2026-12-04",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/936528/000114036126047052/0001140361-26-047052-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/936528/0001140361-26-047052.txt",
+      "origin": "candidate",
+      "cik": 936528,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-14T14:11:56Z"
     }
   ]
 }
