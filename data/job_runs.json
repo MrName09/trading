@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T09:05:53Z",
+  "generated_at": "2026-12-14T09:22:18Z",
   "runs": [
     {
       "job": "prices",
@@ -114,6 +114,41 @@
           "ntfy": 0,
           "warnings": []
         }
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "prices",
+      "started_at": "2026-12-14T09:22:17Z",
+      "finished_at": "2026-12-14T09:22:18Z",
+      "duration_s": 1.02,
+      "status": "ok",
+      "message": "1/1 prețuri",
+      "stats": {
+        "tickers": 1,
+        "providers": [
+          "finnhub",
+          "stooq"
+        ],
+        "quotes": 1,
+        "by_source": {
+          "finnhub": 1
+        },
+        "rows_added": 1
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "alerts",
+      "started_at": "2026-12-14T09:22:18Z",
+      "finished_at": "2026-12-14T09:22:18Z",
+      "duration_s": 0.0,
+      "status": "ok",
+      "message": "Alerte noi: 0",
+      "stats": {
+        "new_alerts": 0
       },
       "warnings": [],
       "errors": []
