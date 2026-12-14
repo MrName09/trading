@@ -1,5 +1,32 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T21:01:05Z",
-  "runs": []
+  "generated_at": "2026-12-14T08:55:40Z",
+  "runs": [
+    {
+      "job": "prices",
+      "started_at": "2026-12-14T08:55:40Z",
+      "finished_at": "2026-12-14T08:55:40Z",
+      "duration_s": 0.0,
+      "status": "ok",
+      "message": "Nicio tranzacție activă – nimic de actualizat",
+      "stats": {
+        "tickers": 0
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "alerts",
+      "started_at": "2026-12-14T08:55:40Z",
+      "finished_at": "2026-12-14T08:55:40Z",
+      "duration_s": 0.0,
+      "status": "ok",
+      "message": "Alerte noi: 0",
+      "stats": {
+        "new_alerts": 0
+      },
+      "warnings": [],
+      "errors": []
+    }
+  ]
 }
