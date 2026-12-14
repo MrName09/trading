@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T11:23:24Z",
+  "generated_at": "2026-12-14T14:10:09Z",
   "runs": [
     {
       "job": "prices",
@@ -486,6 +486,97 @@
       },
       "warnings": [],
       "errors": []
+    },
+    {
+      "job": "deal_filings",
+      "started_at": "2026-12-14T14:10:09Z",
+      "finished_at": "2026-12-14T14:10:09Z",
+      "duration_s": 0.0,
+      "status": "error",
+      "message": "ValueError: JSON invalid în /home/runner/work/trading/trading/data/deals_manual.json: Expecting ',' delimiter: line 17 column 1 (char 593)",
+      "stats": {},
+      "warnings": [],
+      "errors": [
+        "ValueError: JSON invalid în /home/runner/work/trading/trading/data/deals_manual.json: Expecting ',' delimiter: line 17 column 1 (char 593)"
+      ]
+    },
+    {
+      "job": "drafts",
+      "started_at": "2026-12-14T14:10:09Z",
+      "finished_at": "2026-12-14T14:10:09Z",
+      "duration_s": 0.0,
+      "status": "error",
+      "message": "ValueError: JSON invalid în /home/runner/work/trading/trading/data/deals_manual.json: Expecting ',' delimiter: line 17 column 1 (char 593)",
+      "stats": {},
+      "warnings": [],
+      "errors": [
+        "ValueError: JSON invalid în /home/runner/work/trading/trading/data/deals_manual.json: Expecting ',' delimiter: line 17 column 1 (char 593)"
+      ]
+    },
+    {
+      "job": "prices",
+      "started_at": "2026-12-14T14:10:09Z",
+      "finished_at": "2026-12-14T14:10:09Z",
+      "duration_s": 0.0,
+      "status": "error",
+      "message": "ValueError: JSON invalid în /home/runner/work/trading/trading/data/deals_manual.json: Expecting ',' delimiter: line 17 column 1 (char 593)",
+      "stats": {},
+      "warnings": [],
+      "errors": [
+        "ValueError: JSON invalid în /home/runner/work/trading/trading/data/deals_manual.json: Expecting ',' delimiter: line 17 column 1 (char 593)"
+      ]
+    },
+    {
+      "job": "downside",
+      "started_at": "2026-12-14T14:10:09Z",
+      "finished_at": "2026-12-14T14:10:09Z",
+      "duration_s": 0.0,
+      "status": "error",
+      "message": "ValueError: JSON invalid în /home/runner/work/trading/trading/data/deals_manual.json: Expecting ',' delimiter: line 17 column 1 (char 593)",
+      "stats": {},
+      "warnings": [],
+      "errors": [
+        "ValueError: JSON invalid în /home/runner/work/trading/trading/data/deals_manual.json: Expecting ',' delimiter: line 17 column 1 (char 593)"
+      ]
+    },
+    {
+      "job": "deal_news",
+      "started_at": "2026-12-14T14:10:09Z",
+      "finished_at": "2026-12-14T14:10:09Z",
+      "duration_s": 0.0,
+      "status": "error",
+      "message": "ValueError: JSON invalid în /home/runner/work/trading/trading/data/deals_manual.json: Expecting ',' delimiter: line 17 column 1 (char 593)",
+      "stats": {},
+      "warnings": [],
+      "errors": [
+        "ValueError: JSON invalid în /home/runner/work/trading/trading/data/deals_manual.json: Expecting ',' delimiter: line 17 column 1 (char 593)"
+      ]
+    },
+    {
+      "job": "calendar",
+      "started_at": "2026-12-14T14:10:09Z",
+      "finished_at": "2026-12-14T14:10:09Z",
+      "duration_s": 0.0,
+      "status": "error",
+      "message": "ValueError: JSON invalid în /home/runner/work/trading/trading/data/deals_manual.json: Expecting ',' delimiter: line 17 column 1 (char 593)",
+      "stats": {},
+      "warnings": [],
+      "errors": [
+        "ValueError: JSON invalid în /home/runner/work/trading/trading/data/deals_manual.json: Expecting ',' delimiter: line 17 column 1 (char 593)"
+      ]
+    },
+    {
+      "job": "alerts",
+      "started_at": "2026-12-14T14:10:09Z",
+      "finished_at": "2026-12-14T14:10:09Z",
+      "duration_s": 0.0,
+      "status": "error",
+      "message": "ValueError: JSON invalid în /home/runner/work/trading/trading/data/deals_manual.json: Expecting ',' delimiter: line 17 column 1 (char 593)",
+      "stats": {},
+      "warnings": [],
+      "errors": [
+        "ValueError: JSON invalid în /home/runner/work/trading/trading/data/deals_manual.json: Expecting ',' delimiter: line 17 column 1 (char 593)"
+      ]
     }
   ]
 }
