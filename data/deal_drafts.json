@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T14:11:56Z",
+  "generated_at": "2026-12-15T10:45:56Z",
   "processed": {
     "0001213900-26-128465": {
       "status": "ok",
@@ -29,10 +29,683 @@
     "0001140361-26-047052": {
       "status": "ok",
       "at": "2026-12-14T14:11:56Z"
+    },
+    "0001437749-26-039567": {
+      "status": "ok",
+      "at": "2026-12-15T10:45:53Z"
+    },
+    "0001193125-26-496229": {
+      "status": "ok",
+      "at": "2026-12-15T10:45:53Z"
+    },
+    "0001193125-26-496167": {
+      "status": "ok",
+      "at": "2026-12-15T10:45:53Z"
+    },
+    "0001193125-26-495955": {
+      "status": "ok",
+      "at": "2026-12-15T10:45:56Z"
+    },
+    "0001193125-26-495910": {
+      "status": "ok",
+      "at": "2026-12-15T10:45:56Z"
+    },
+    "0001193125-26-495266": {
+      "status": "ok",
+      "at": "2026-12-15T10:45:56Z"
     }
   },
   "extractor_version": 1,
   "drafts": [
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Atlanticus Holdings Corp",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1464343/000143774926039567/0001437749-26-039567-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "ATLC",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1464343/000143774926039567/0001437749-26-039567-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Atlanticus Holdings Corp",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1464343/000143774926039567/0001437749-26-039567-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1464343/000143774926039567/0001437749-26-039567-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1464343/000143774926039567/0001437749-26-039567-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "stock",
+        "snippet": "Bank will become a wholly owned bank subsidiary of Atlanticus. The purchase price in the all-stock transaction will be equal to Axiom's aggregate book value as of the month-end immediately",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1464343/000143774926039567/0001437749-26-039567-index.htm",
+        "note": null
+      },
+      "consideration_label": "acțiuni",
+      "announced_date": {
+        "value": "2026-12-14",
+        "snippet": "Atlanticus files with the SEC. Item 7.01 Regulation FD Disclosure. On December 14, 2026, Atlanticus issued a press release announcing the execution of the Merger Agreement. A copy of the press",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1464343/000143774926039567/0001437749-26-039567-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1464343/000143774926039567/0001437749-26-039567-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1464343/000143774926039567/0001437749-26-039567-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [
+        {
+          "snippet": "either party can terminate the Merger Agreement in the event the Merger has not been consummated by December 31, 2027, provided that the parties can mutually agree to extend that date.",
+          "confidence": "mediu",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1464343/000143774926039567/0001437749-26-039567-index.htm",
+          "note": null,
+          "type": "outside_date",
+          "label": "Data limită din contract (outside date)",
+          "date": "2027-12-31"
+        }
+      ],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație acțiuni – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001437749-26-039567",
+      "form": "8-K",
+      "filed_date": "2026-12-14",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1464343/000143774926039567/0001437749-26-039567-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1464343/0001437749-26-039567.txt",
+      "origin": "candidate",
+      "cik": 1464343,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-15T10:45:53Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/0001193125-26-496229-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "SPWH",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/0001193125-26-496229-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Summit Purchaser Sub, Inc.",
+        "snippet": "offer materials that Great Outdoors Group, LLC (“Great Outdoors Group”) and Summit Purchaser Sub, Inc. (“Purchaser”) will file with the Securities and Exchange Commission (the “SEC”). The tender",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/0001193125-26-496229-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/0001193125-26-496229-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": 3.05,
+        "snippet": "stock (the “ Company Stock ”), par value $0.01 per share (the “ Shares ”), for consideration of $3.05 per Share (the “ Offer Price ”) in cash, without interest and subject to any applicable",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/0001193125-26-496229-index.htm",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "stock (the “ Company Stock ”), par value $0.01 per share (the “ Shares ”), for consideration of $3.05 per Share (the “ Offer Price ”) in cash, without interest and subject to any applicable",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/0001193125-26-496229-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-12-14",
+        "snippet": "”). Item 7.01 Regulation FD Disclosure. Joint Press Release On December 14, 2026, the Company and Parent issued a joint press release announcing their entry into the Merger Agreement as described",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/0001193125-26-496229-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": "early 2027",
+        "snippet": "of the transactions contemplated by the Merger Agreement. Closing is anticipated to occur in early 2027, subject to the satisfaction or waiver of customary closing conditions. Company Awards . At",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/0001193125-26-496229-index.htm",
+        "note": "Perioadă vagă („early/mid/late”) – am ales sfârșitul ei."
+      },
+      "proposed_close_date": {
+        "value": "2027-06-30",
+        "snippet": "of the transactions contemplated by the Merger Agreement. Closing is anticipated to occur in early 2027, subject to the satisfaction or waiver of customary closing conditions. Company Awards . At",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/0001193125-26-496229-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate. Perioadă vagă („early/mid/late”) – am ales sfârșitul ei."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Data de închidere propusă: încredere mediu – verifică.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "SPWH-2026-12",
+        "target_ticker": "SPWH",
+        "target_name": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
+        "acquirer_name": "Summit Purchaser Sub, Inc.",
+        "offer_price_cash": 3.05,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-12-14",
+        "expected_close_date": "2027-06-30",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/0001193125-26-496229-index.htm",
+        "notes": "Draft automat din 8-K 0001193125-26-496229 – DE VERIFICAT: Data de închidere propusă: încredere mediu – verifică.; Cumpărătorul: încredere mic – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001193125-26-496229",
+      "form": "8-K",
+      "filed_date": "2026-12-14",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/0001193125-26-496229-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1132105/0001193125-26-496229.txt",
+      "origin": "candidate",
+      "cik": 1132105,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-15T10:45:53Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "SEACOR Marine Holdings Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526496167/0001193125-26-496167-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "SMHI",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526496167/0001193125-26-496167-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Parent. A",
+        "snippet": "Sub”), pursuant to which, subject to the terms and conditions thereof, the Company will be acquired by Parent. A copy of the press release is furnished as Exhibit 99.1 hereto and is incorporated",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526496167/0001193125-26-496167-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526496167/0001193125-26-496167-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": 9.5,
+        "snippet": "Marine to Be Acquired by Britoil in All-Cash Transaction SEACOR Marine stockholders to receive $9.50 per share in cash, representing a 23% premium to SEACOR Marine’s unaffected stock price",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526496167/0001193125-26-496167-index.htm",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "Marine to Be Acquired by Britoil in All-Cash Transaction SEACOR Marine stockholders to receive $9.50 per share in cash, representing a 23% premium to SEACOR Marine’s unaffected stock price",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526496167/0001193125-26-496167-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-12-14",
+        "snippet": "Marine’s stockholders Combination brings together complementary offshore fleets and geographic operations HOUSTON, December 14, 2026 – SEACOR Marine Holdings Inc. (NYSE: SMHI) (“SEACOR Marine”), a",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526496167/0001193125-26-496167-index.htm",
+        "note": "Data din antetul comunicatului de presă."
+      },
+      "closing_period": {
+        "value": "first half of 2027",
+        "snippet": "overseen by SEACOR Marine’s Board of Directors Transaction expected to close in the first half of 2027, subject to customary closing conditions, including regulatory approvals and approval by",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526496167/0001193125-26-496167-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-06-30",
+        "snippet": "overseen by SEACOR Marine’s Board of Directors Transaction expected to close in the first half of 2027, subject to customary closing conditions, including regulatory approvals and approval by",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526496167/0001193125-26-496167-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Cumpărătorul: încredere mediu – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "SMHI-2026-12",
+        "target_ticker": "SMHI",
+        "target_name": "SEACOR Marine Holdings Inc.",
+        "acquirer_name": "Parent. A",
+        "offer_price_cash": 9.5,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-12-14",
+        "expected_close_date": "2027-06-30",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526496167/0001193125-26-496167-index.htm",
+        "notes": "Draft automat din 8-K 0001193125-26-496167 – DE VERIFICAT: Cumpărătorul: încredere mediu – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001193125-26-496167",
+      "form": "8-K",
+      "filed_date": "2026-12-14",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526496167/0001193125-26-496167-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1690334/0001193125-26-496167.txt",
+      "origin": "candidate",
+      "cik": 1690334,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-15T10:45:53Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Capital Bancorp Inc",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526495955/0001193125-26-495955-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "CBNK",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526495955/0001193125-26-495955-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Capital",
+        "snippet": "on the proposal to adjourn. As of December 4, 2026, directors, executive officers and affiliates of Capital beneficially owned an aggregate of 5,400,287 Capital common shares, an amount equal to",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526495955/0001193125-26-495955-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": "Capital’s",
+        "snippet": "of community banking, trust and investment services, insurance and specialty financing will be complemented by Capital’s commercial banking franchise in the Washington, D.C. and Baltimore markets,",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526495955/0001193125-26-495955-index.htm",
+        "note": "Sursă de finanțare menționată în document."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526495955/0001193125-26-495955-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "stock",
+        "snippet": "common stock will be converted into the right to receive 1.11 Peoples common shares (the “Exchange Ratio”). We refer to the 1.11 Peoples common shares into which each share of Capital common stock",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526495955/0001193125-26-495955-index.htm",
+        "note": null
+      },
+      "consideration_label": "acțiuni",
+      "announced_date": {
+        "value": "2026-09-29",
+        "snippet": "of Capital common stock (a “Capital shareholder”). On September 29, 2026, Peoples and Capital entered into an Agreement and Plan of Merger (the “Merger Agreement”), which provides for the",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526495955/0001193125-26-495955-index.htm",
+        "note": "Data semnării acordului; anunțul public poate fi în ziua lucrătoare următoare."
+      },
+      "closing_period": {
+        "value": "first half of 2027",
+        "snippet": "to complete the Merger as quickly as possible. We expect to complete the Merger in the first half of 2027, assuming shareholder approvals and all applicable governmental approvals have been",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526495955/0001193125-26-495955-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-06-30",
+        "snippet": "to complete the Merger as quickly as possible. We expect to complete the Merger in the first half of 2027, assuming shareholder approvals and all applicable governmental approvals have been",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526495955/0001193125-26-495955-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [
+        {
+          "snippet": "in writing, either party may terminate the Merger Agreement if the Merger has not been consummated by September 29, 2027. The Merger will become effective at the time at which the certificate of",
+          "confidence": "mediu",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526495955/0001193125-26-495955-index.htm",
+          "note": null,
+          "type": "outside_date",
+          "label": "Data limită din contract (outside date)",
+          "date": "2027-09-29"
+        }
+      ],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Data anunțului: încredere mediu – verifică.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație acțiuni – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001193125-26-495955",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-14",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526495955/0001193125-26-495955-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1419536/0001193125-26-495955.txt",
+      "origin": "candidate",
+      "cik": 1419536,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-15T10:45:56Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "CIVISTA BANCSHARES, INC.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/944745/000119312526495910/0001193125-26-495910-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "CIVB",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/944745/000119312526495910/0001193125-26-495910-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "CIVISTA BANCSHARES, INC.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/944745/000119312526495910/0001193125-26-495910-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/944745/000119312526495910/0001193125-26-495910-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/944745/000119312526495910/0001193125-26-495910-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": null,
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/944745/000119312526495910/0001193125-26-495910-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-12-14",
+        "snippet": "should not be placed on such statements. Item 8.01 Other Events On December 14, 2026, Civista and Farmers issued a joint press release announcing their entry into the Merger Agreement. A copy of",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/944745/000119312526495910/0001193125-26-495910-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": "second quarter of 2027",
+        "snippet": "as set forth in the Merger Agreement. The transaction is expected to close in the second quarter of 2027, subject to the required approval of the Farmers shareholders, receipt of all required",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/944745/000119312526495910/0001193125-26-495910-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-06-30",
+        "snippet": "as set forth in the Merger Agreement. The transaction is expected to close in the second quarter of 2027, subject to the required approval of the Farmers shareholders, receipt of all required",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/944745/000119312526495910/0001193125-26-495910-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "CIVB-2026-12",
+        "target_ticker": "CIVB",
+        "target_name": "CIVISTA BANCSHARES, INC.",
+        "acquirer_name": "CIVISTA BANCSHARES, INC.",
+        "offer_price_cash": null,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-12-14",
+        "expected_close_date": "2027-06-30",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/944745/000119312526495910/0001193125-26-495910-index.htm",
+        "notes": "Draft automat din 8-K 0001193125-26-495910 – DE VERIFICAT: Prețul ofertei: negăsit – completează manual.; Tipul contraprestației: încredere mediu – verifică.; Cumpărătorul: încredere mic – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001193125-26-495910",
+      "form": "8-K",
+      "filed_date": "2026-12-14",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/944745/000119312526495910/0001193125-26-495910-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/944745/0001193125-26-495910.txt",
+      "origin": "candidate",
+      "cik": 944745,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-15T10:45:56Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "ONE STOP SYSTEMS, INC.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526495266/0001193125-26-495266-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "OSS",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526495266/0001193125-26-495266-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "ONE STOP SYSTEMS, INC.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526495266/0001193125-26-495266-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526495266/0001193125-26-495266-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526495266/0001193125-26-495266-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526495266/0001193125-26-495266-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": "2026-12-14",
+        "snippet": "by reference in this Item 3.02. Item 7.01 Regulation FD Disclosure On December 14, 2026, the Company issued a press release announcing the acquisition of Novi, a copy of which is furnished as",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526495266/0001193125-26-495266-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526495266/0001193125-26-495266-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526495266/0001193125-26-495266-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001193125-26-495266",
+      "form": "8-K",
+      "filed_date": "2026-12-14",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526495266/0001193125-26-495266-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1394056/0001193125-26-495266.txt",
+      "origin": "candidate",
+      "cik": 1394056,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-15T10:45:56Z"
+    },
     {
       "extractor_version": 1,
       "target_name": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T14:11:57Z",
+  "generated_at": "2026-12-15T10:46:01Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,442 @@
     }
   },
   "alerts": [
+    {
+      "id": "0a018c94a131",
+      "key": "candidate:0001437749-26-039567",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Atlanticus Holdings Corp (ATLC)",
+      "message": "8-K din 2026-12-14, scor 8; cuvinte: merger agreement, agreement and plan of merger, termination fee",
+      "ticker": "ATLC",
+      "link": "https://www.sec.gov/Archives/edgar/data/1464343/000143774926039567/0001437749-26-039567-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "8-K"
+    },
+    {
+      "id": "698f36ec7998",
+      "key": "candidate:0001213900-26-129329",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: EQT Corp (EQT)",
+      "message": "S-4 din 2026-12-14, scor 9; cuvinte: merger agreement, tender offer, agreement and plan of merger, termination fee, exchange ratio",
+      "ticker": "EQT",
+      "link": "https://www.sec.gov/Archives/edgar/data/33213/000121390026129329/0001213900-26-129329-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2,
+        "ntfy": true
+      },
+      "score": 9,
+      "form": "S-4"
+    },
+    {
+      "id": "c597776184a8",
+      "key": "candidate:0001193125-26-496229",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: SPORTSMAN'S WAREHOUSE HOLDINGS, INC. (SPWH)",
+      "message": "8-K din 2026-12-14, scor 16; cuvinte: merger agreement, tender offer, agreement and plan of merger, in cash, without interest, offer to purchase, termination fee",
+      "ticker": "SPWH",
+      "link": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/0001193125-26-496229-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2,
+        "ntfy": true
+      },
+      "score": 16,
+      "form": "8-K"
+    },
+    {
+      "id": "2e814d9cd622",
+      "key": "candidate:0001193125-26-496167",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: SEACOR Marine Holdings Inc. (SMHI)",
+      "message": "8-K din 2026-12-14, scor 8; cuvinte: merger agreement, agreement and plan of merger, termination fee",
+      "ticker": "SMHI",
+      "link": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526496167/0001193125-26-496167-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "8-K"
+    },
+    {
+      "id": "f4a724b41250",
+      "key": "candidate:0001193125-26-495955",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Capital Bancorp Inc (CBNK)",
+      "message": "DEFM14A din 2026-12-14, scor 6; cuvinte: merger agreement, agreement and plan of merger, termination fee, exchange ratio",
+      "ticker": "CBNK",
+      "link": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526495955/0001193125-26-495955-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2,
+        "ntfy": true
+      },
+      "score": 6,
+      "form": "DEFM14A"
+    },
+    {
+      "id": "8cad148a2508",
+      "key": "candidate:0001193125-26-495932",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Werewolf Therapeutics, Inc. (HOWL)",
+      "message": "425 din 2026-12-14, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "HOWL",
+      "link": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526495932/0001193125-26-495932-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "89a02511081c",
+      "key": "candidate:0001193125-26-495910",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: CIVISTA BANCSHARES, INC. (CIVB)",
+      "message": "8-K din 2026-12-14, scor 11; cuvinte: merger agreement, agreement and plan of merger, all-cash transaction, termination fee",
+      "ticker": "CIVB",
+      "link": "https://www.sec.gov/Archives/edgar/data/944745/000119312526495910/0001193125-26-495910-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2,
+        "ntfy": true
+      },
+      "score": 11,
+      "form": "8-K"
+    },
+    {
+      "id": "d87defcff73e",
+      "key": "candidate:0001193125-26-495906",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: North Haven Private Income Fund LLC",
+      "message": "8-K din 2026-12-14, scor 5; cuvinte: merger agreement, agreement and plan of merger, exchange ratio",
+      "ticker": null,
+      "link": "https://www.sec.gov/Archives/edgar/data/1851322/000119312526495906/0001193125-26-495906-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "e7cf4a5f2332",
+      "key": "candidate:0001193125-26-495266",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: ONE STOP SYSTEMS, INC. (OSS)",
+      "message": "8-K din 2026-12-14, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "OSS",
+      "link": "https://www.sec.gov/Archives/edgar/data/1394056/000119312526495266/0001193125-26-495266-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "5e8771ce3955",
+      "key": "candidate:0001140361-26-048043",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Maplebear Inc. (CART)",
+      "message": "425 din 2026-12-14, scor 9; cuvinte: merger agreement, agreement and plan of merger, termination fee, hart-scott-rodino",
+      "ticker": "CART",
+      "link": "https://www.sec.gov/Archives/edgar/data/1579091/000114036126048043/0001140361-26-048043-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2,
+        "ntfy": true
+      },
+      "score": 9,
+      "form": "425"
+    },
+    {
+      "id": "6edd87a77509",
+      "key": "candidate:0001140361-26-048033",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: TRUSTMARK CORP (TRMK)",
+      "message": "DEFM14A din 2026-12-14, scor 6; cuvinte: merger agreement, agreement and plan of merger, termination fee, exchange ratio",
+      "ticker": "TRMK",
+      "link": "https://www.sec.gov/Archives/edgar/data/36146/000114036126048033/0001140361-26-048033-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2
+      },
+      "score": 6,
+      "form": "DEFM14A"
+    },
+    {
+      "id": "4af11e0b93cb",
+      "key": "candidate:0001140361-26-048031",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: DoorDash, Inc. (DASH)",
+      "message": "S-4 din 2026-12-14, scor 12; cuvinte: merger agreement, tender offer, agreement and plan of merger, in cash, without interest, termination fee, exchange ratio",
+      "ticker": "DASH",
+      "link": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126048031/0001140361-26-048031-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2
+      },
+      "score": 12,
+      "form": "S-4"
+    },
+    {
+      "id": "f6a4a4d6d70f",
+      "key": "candidate:0001140361-26-047921",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: INSMED Inc (INSM)",
+      "message": "PREM14A din 2026-12-14, scor 12; cuvinte: merger agreement, agreement and plan of merger, in cash, without interest, termination fee, hart-scott-rodino",
+      "ticker": "INSM",
+      "link": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126047921/0001140361-26-047921-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2
+      },
+      "score": 12,
+      "form": "PREM14A"
+    },
+    {
+      "id": "8f5011b1d4c4",
+      "key": "candidate:0001140361-26-047915",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Bark, Inc. (BARK)",
+      "message": "8-K din 2026-12-14, scor 8; cuvinte: tender offer, in cash, without interest, offer to purchase",
+      "ticker": "BARK",
+      "link": "https://www.sec.gov/Archives/edgar/data/1819574/000114036126047915/0001140361-26-047915-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2
+      },
+      "score": 8,
+      "form": "8-K"
+    },
+    {
+      "id": "65b7bf732b56",
+      "key": "candidate:0001104659-26-137021",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Expro Ltd (XPRO)",
+      "message": "8-K din 2026-12-14, scor 5; cuvinte: in cash, without interest, termination fee, hart-scott-rodino",
+      "ticker": "XPRO",
+      "link": "https://www.sec.gov/Archives/edgar/data/2126198/000110465926137021/0001104659-26-137021-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "24d395359031",
+      "key": "candidate:0001104659-26-136993",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: FIRST CAPITAL INC (FCAP)",
+      "message": "425 din 2026-12-14, scor 4; cuvinte: agreement and plan of merger",
+      "ticker": "FCAP",
+      "link": "https://www.sec.gov/Archives/edgar/data/1070296/000110465926136993/0001104659-26-136993-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2
+      },
+      "score": 4,
+      "form": "425"
+    },
+    {
+      "id": "1c0ba90c9aad",
+      "key": "candidate:0001104659-26-136974",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Vireo Growth Inc. (VREOF)",
+      "message": "8-K din 2026-12-14, scor 5; cuvinte: merger agreement, agreement and plan of merger, exchange ratio",
+      "ticker": "VREOF",
+      "link": "https://www.sec.gov/Archives/edgar/data/1771706/000110465926136974/0001104659-26-136974-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "909eb85c699a",
+      "key": "candidate:0001213900-26-128612",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Onconetix, Inc. (ONCO)",
+      "message": "8-K din 2026-12-11, scor 5; cuvinte: tender offer, offer to purchase",
+      "ticker": "ONCO",
+      "link": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026128612/0001213900-26-128612-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "5e241cd2d4b8",
+      "key": "candidate:0001193125-26-493831",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Artiva Biotherapeutics, Inc. (ARTV)",
+      "message": "8-K din 2026-12-11, scor 7; cuvinte: merger agreement, agreement and plan of merger, termination fee, hart-scott-rodino, exchange ratio",
+      "ticker": "ARTV",
+      "link": "https://www.sec.gov/Archives/edgar/data/1817241/000119312526493831/0001193125-26-493831-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "4118685c3667",
+      "key": "candidate:0001193125-26-493784",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: ODYSSEY MARINE EXPLORATION INC (AOMC)",
+      "message": "8-K din 2026-12-11, scor 5; cuvinte: merger agreement, agreement and plan of merger, exchange ratio",
+      "ticker": "AOMC",
+      "link": "https://www.sec.gov/Archives/edgar/data/798528/000119312526493784/0001193125-26-493784-index.htm",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "5a9aee959335",
+      "key": "news:14af0a8de048fd15",
+      "type": "news",
+      "severity": "info",
+      "title": "Știre despre CIVB",
+      "message": "Civista Bancshares, Inc. and Farmers Financial Corporation Announce Agreement for Civista to Acquire The Farmers Bank of Milton",
+      "ticker": "CIVB",
+      "link": "https://www.prnewswire.com/news-releases/civista-bancshares-inc-and-farmers-financial-corporation-announce-agreement-for-civista-to-acquire-the-farmers-bank-of-milton-302966650.html",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [],
+      "notified": {}
+    },
+    {
+      "id": "82764fa0d7a3",
+      "key": "news:175c6c7fe369875c",
+      "type": "news",
+      "severity": "info",
+      "title": "Știre despre XPRO",
+      "message": "Baker Hughes Advances Portfolio Transformation with $3.5 Billion Agreement to Sell Subsea & Surface Pressure Systems Business to Expro",
+      "ticker": "XPRO",
+      "link": "https://www.globenewswire.com/news-release/2026/12/14/3420393/0/en/baker-hughes-advances-portfolio-transformation-with-3-5-billion-agreement-to-sell-subsea-surface-pressure-systems-business-to-expro.html",
+      "created_at": "2026-12-15T10:46:01Z",
+      "notify": [],
+      "notified": {}
+    },
     {
       "id": "2d8bf13acba4",
       "key": "candidate:0001477932-26-007530",

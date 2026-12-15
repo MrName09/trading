@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T14:11:55Z",
+  "generated_at": "2026-12-15T10:45:53Z",
   "deals": {
     "PRTH-2026-09": {
       "ticker": "PRTH",
@@ -770,7 +770,7 @@
         "0001653558-26-000134",
         "0001653558-26-000163"
       ],
-      "checked_at": "2026-12-14T14:11:55Z",
+      "checked_at": "2026-12-15T10:45:53Z",
       "completion": {
         "accession": "0001653558-23-000087",
         "form": "8-K",
@@ -1409,13 +1409,8 @@
         "0001929561-26-000033",
         "0001929561-26-000041"
       ],
-      "checked_at": "2026-12-14T14:11:55Z",
-      "completion": {
-        "accession": "0000950142-24-002381",
-        "form": "8-K",
-        "filed_date": "2024-09-16",
-        "url_index": "https://www.sec.gov/Archives/edgar/data/1929561/000095014224002381/0000950142-24-002381-index.htm"
-      },
+      "checked_at": "2026-12-15T10:45:53Z",
+      "completion": null,
       "latest_new": null
     }
   },

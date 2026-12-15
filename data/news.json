@@ -1,15 +1,1973 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T11:23:24Z",
+  "generated_at": "2026-12-15T10:46:00Z",
   "feeds": {
-    "businesswire-all": "ok (5)",
+    "businesswire-all": "ok (49)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
     "globenewswire-public": "ok (20)",
-    "finnhub": "ok (31)"
+    "finnhub": "ok (33)"
   },
   "items": [
+    {
+      "title": "Gulbrandsen launches ACCUBAR hyperbranched polyalphaolefins",
+      "url": "https://www.prnewswire.com/news-releases/gulbrandsen-launches-accubar-hyperbranched-polyalphaolefins-302967547.html",
+      "published": "2026-12-15T10:35:00Z",
+      "summary": "Three grades for candles, coatings and inks open the next phase of Gulbrandsen's global functional polymers expansion. ORANGEBURG, S.C., Dec. 15, 2026 /PRNewswire/ -- Gulbrandsen today announced the commercial launch of ACCUBAR, a family of hyperbranched polyalphaolefin additives for...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b228db48359978a8",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Siili Solutions Oyj päätti henkilöstön osakesäästöohjelman uudesta säästökaudesta ja siihen liittyvästä optio-ohjelmasta",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421371/0/fi/siili-solutions-oyj-p%C3%A4%C3%A4tti-henkil%C3%B6st%C3%B6n-osakes%C3%A4%C3%A4st%C3%B6ohjelman-uudesta-s%C3%A4%C3%A4st%C3%B6kaudesta-ja-siihen-liittyv%C3%A4st%C3%A4-optio-ohjelmasta.html",
+      "published": "2026-12-15T10:30:00Z",
+      "summary": "Siili Solutions Oyj päätti henkilöstön osakesäästöohjelman uudesta säästökaudesta ja siihen liittyvästä optio-ohjelmasta",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e13541bd9b37a822",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Siili Solutions Plc resolved on a new plan period of the employee share savings plan and on a related stock option plan",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421371/0/en/siili-solutions-plc-resolved-on-a-new-plan-period-of-the-employee-share-savings-plan-and-on-a-related-stock-option-plan.html",
+      "published": "2026-12-15T10:30:00Z",
+      "summary": "Siili Solutions Plc resolved on a new plan period of the employee share savings plan and on a related stock option plan",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2b37c19693706e69",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Transactions in relation to share buyback program",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421370/0/en/transactions-in-relation-to-share-buyback-program.html",
+      "published": "2026-12-15T10:28:00Z",
+      "summary": "On December 1, 2026, GN Store Nord A/S (“GN”) initiated a new share buyback program (see company announcement on December 1, 2026), in accordance with the authorization granted to the Board of Directors at the annual general meeting on March 11, 2026. The share buyback program is implemented in accordance with article 5 of regulation (EU) no. 596/2014 of April 16, 2014 on market abuse (the “Market Abuse Regulation”) and delegated regulation (EU) no. 2016/1052 of March 8, 2016 (collectively the “Safe Harbor Rules”).",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fa90df3789409ae9",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "WuKong Education Named to the 2027 GSV 150 for the Second Time",
+      "url": "https://www.prnewswire.com/news-releases/wukong-education-named-to-the-2027-gsv-150-for-the-second-time-302967695.html",
+      "published": "2026-12-15T10:25:00Z",
+      "summary": "A global K-12 online learning platform, recognized among the world's most transformational growth companies in learning and workforce skills MOUNTAIN VIEW, Calif., Dec. 15, 2026 /PRNewswire/ -- WuKong Education, a fast-growing global online learning platform, has been named to the 2027...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6499e8e8266d7f4a",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Bybit's WSOT 2026 Draws a Record 550,000 Participants as Stocks, Gold, and AI Join the Competition",
+      "url": "https://www.prnewswire.com/news-releases/bybits-wsot-2026-draws-a-record-550-000-participants-as-stocks-gold-and-ai-join-the-competition-302967694.html",
+      "published": "2026-12-15T10:23:00Z",
+      "summary": "ABU DHABI, UAE, Dec. 15, 2026 /PRNewswire/ -- Bybit, the New Financial Platform trusted by more than 90 million users worldwide, has wrapped up the World Series of Trading (WSOT) 2026 with a record field of 550,000 participants. Traders formed 1,500 squads and generated $111.6 billion in...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "159777a7ed09e70a",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - [ADVANCED MEDICAL SOLUTIONS GROUP PLC - 14 12 2026] - (CGWL)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421368/0/en/form-8-3-advanced-medical-solutions-group-plc-14-12-2026-cgwl.html",
+      "published": "2026-12-15T10:18:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "af423b201d743b43",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Společnost CHiQ představuje chytré domácí spotřebiče na Světovém poháru FIS v alpském lyžování ve Val d'Isère",
+      "url": "https://www.prnewswire.com/news-releases/spolenost-chiq-pedstavuje-chytre-domaci-spotebie-na-svtovem-poharu-fis-v-alpskem-lyovani-ve-val-disere-302967684.html",
+      "published": "2026-12-15T10:05:00Z",
+      "summary": "VAL D'ISÈRE, Francie, 15. prosince 2026 /PRNewswire/ -- Jako oficiální datový partner Mezinárodní lyžařské a snowboardové federace (FIS) přivezla společnost CHiQ svou řadu chytrých domácích spotřebičů do francouzských Alp na Světový pohár FIS v alpském lyžování 2026–27 ve Val d'Isère,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2f5d4c4b81d4be03",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Beyond Battery Life: Why Reliable Energy Infrastructure Is Critical to Scaling Robotics",
+      "url": "https://www.prnewswire.com/news-releases/beyond-battery-life-why-reliable-energy-infrastructure-is-critical-to-scaling-robotics-302967596.html",
+      "published": "2026-12-15T10:00:00Z",
+      "summary": "As robots become increasingly integrated into daily operations, SINBON highlights the importance of reliable energy replenishment systems in sustaining productivity and enabling automation at scale. TAIPEI, Dec 15, 2026 /PRNewswire/ -- As humanoid robots and autonomous mobile robots...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9b500a43cd67ac56",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Johnson Controls thermal technology to help power one of Europe's largest aquathermal heat pump projects",
+      "url": "https://www.prnewswire.com/news-releases/johnson-controls-thermal-technology-to-help-power-one-of-europes-largest-aquathermal-heat-pump-projects-302966958.html",
+      "published": "2026-12-15T10:00:00Z",
+      "summary": "YORK heat pumps will provide up to 67MW of heating capacity for RWE and Ennatuurlijk's project for the Amernet, supporting reliable, lower-carbon heat for 51,000 Dutch homes and more than 350 businesses A 15-year service agreement combines advanced thermal technology, engineering and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e3166ffb0d7d808a",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Gamehaus Holdings Inc. Announces Unaudited Financial Results for the First Quarter of Fiscal 2027 Ended September 30, 2026",
+      "url": "https://www.prnewswire.com/news-releases/gamehaus-holdings-inc-announces-unaudited-financial-results-for-the-first-quarter-of-fiscal-2027-ended-september-30-2026-302967622.html",
+      "published": "2026-12-15T10:00:00Z",
+      "summary": "SHANGHAI, Dec. 15, 2026 /PRNewswire/ -- Gamehaus Holdings Inc. (\"Gamehaus\" or the \"Company\") (Nasdaq: GMHS), a technology-driven digital entertainment company focused on mobile games publishing and AI-native content platforms, today announced its unaudited financial results for the first...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "GMHS"
+      ],
+      "id": "1d2893aca59a09a8",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Beyond Battery Life: Why Reliable Energy Infrastructure Is Critical to Scaling Robotics",
+      "url": "https://www.prnewswire.com/news-releases/beyond-battery-life-why-reliable-energy-infrastructure-is-critical-to-scaling-robotics-302967621.html",
+      "published": "2026-12-15T10:00:00Z",
+      "summary": "As robots become increasingly integrated into daily operations, SINBON highlights the importance of reliable energy replenishment systems in sustaining productivity and enabling automation at scale. TAIPEI, Dec 15, 2026 /PRNewswire/ -- As humanoid robots and autonomous mobile robots...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7c3bd82e038a797d",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FITUR 2027 puts tourism technology in the spotlight with a record edition of Travel Technology",
+      "url": "https://www.prnewswire.com/news-releases/fitur-2027-puts-tourism-technology-in-the-spotlight-with-a-record-edition-of-travel-technology-302963716.html",
+      "published": "2026-12-15T10:00:00Z",
+      "summary": "Travel Technology, FITUR TechY and FITUR Know-How & Export will bring together the latest innovations in tourism at the Knowledge Hub MADRID, Dec. 15, 2026 /PRNewswire/ -- AI, data analytics, automation and digital services are changing how travelers, businesses and destinations operate....",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2c3118a04139021a",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Phemex Marks 7th Anniversary with Post-Quantum Security Preparations",
+      "url": "https://www.prnewswire.com/news-releases/phemex-marks-7th-anniversary-with-post-quantum-security-preparations-302967245.html",
+      "published": "2026-12-15T10:00:00Z",
+      "summary": "APIA, Samoa, Dec. 15, 2026 /PRNewswire/ -- Phemex, a user-first crypto exchange, is advancing post-quantum security preparations as it marks its seventh anniversary under the theme \"Intelligence For You\". Its latest steps include API migration preparations, wallet-exposure reduction, and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "44f5138553f12256",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "H&MV Engineering Named Official Supporter of the 2027 Ryder Cup",
+      "url": "https://www.prnewswire.com/news-releases/hmv-engineering-named-official-supporter-of-the-2027-ryder-cup-302966846.html",
+      "published": "2026-12-15T10:00:00Z",
+      "summary": "Irish-headquartered high-voltage engineering group joins the centenary Ryder Cup at Adare Manor LIMERICK, Ireland, Dec. 15, 2026 /PRNewswire/ -- H&MV Engineering (\"H&MV\"), a global specialist in high-voltage engineering and critical power infrastructure announced that it is an Official...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5a4b75800d02c1b3",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DPC Dash - Domino's Pizza China Wins Employees' Choice Distinction at Marsh's 2026 Star Employers Awards for Fifth Consecutive Year",
+      "url": "https://www.prnewswire.com/news-releases/dpc-dash---dominos-pizza-china-wins-employees-choice-distinction-at-marshs-2026-star-employers-awards-for-fifth-consecutive-year-302967639.html",
+      "published": "2026-12-15T10:00:00Z",
+      "summary": "HONG KONG, Dec. 15, 2026 /PRNewswire/ -- DPC Dash – Domino's Pizza China (\"DPC Dash\" or the \"Company\") (1405.HK), Domino's Pizza's exclusive master franchisee in the Chinese Mainland, the Hong Kong Special Administrative Region of China, and the Macau Special Administrative Region of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "50466e781813174c",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Oracle Introduces Oracle Cloud Universal Credits to Help Customers Accelerate AI Adoption",
+      "url": "https://www.prnewswire.com/news-releases/oracle-introduces-oracle-cloud-universal-credits-to-help-customers-accelerate-ai-adoption-302966985.html",
+      "published": "2026-12-15T10:00:00Z",
+      "summary": "Customers gain more choice across eligible Oracle AI and cloud services with one purchasing contract and pricing agreed up front AUSTIN, Texas, Dec. 15, 2026 /PRNewswire/ -- Oracle has introduced Oracle Cloud Universal Credits, a new purchasing model across its AI and cloud portfolio to...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "866a3cb0f3cb8d71",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "H&MV Engineering Named Official Supporter of the 2027 Ryder Cup",
+      "url": "https://www.prnewswire.com/news-releases/hmv-engineering-named-official-supporter-of-the-2027-ryder-cup-302966820.html",
+      "published": "2026-12-15T10:00:00Z",
+      "summary": "Irish-headquartered high-voltage engineering group joins the centenary Ryder Cup at Adare Manor LIMERICK, Ireland, Dec. 15, 2026 /PRNewswire/ -- H&MV Engineering (\"H&MV\"), a global specialist in high-voltage engineering and critical power infrastructure announced that it is an Official...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f60fd59c5ad0a535",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hallvard Granheim to step down as EVP Markets at Statkraft",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421365/0/en/hallvard-granheim-to-step-down-as-evp-markets-at-statkraft.html",
+      "published": "2026-12-15T10:00:00Z",
+      "summary": "(Oslo, 15 December 2026) – Hallvard Granheim has decided to step down as Executive Vice President (EVP) Markets. Henrik Sætness will take over as interim EVP Markets on 1 January 2027 while the process to appoint a permanent successor is underway. Hallvard Granheim has been a member of Statkraft's Group management since 2012, first as CFO and EVP, and for the past ten years as EVP for the business area Markets. Under his leadership, Markets has developed into a leading international organisation within energy management, trading and origination, creating significant financial value for Statkra",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5c609a6c0a5c0910",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hallvard Granheim slutter som konserndirektør for Marked i Statkraft",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421365/0/no/hallvard-granheim-slutter-som-konserndirekt%C3%B8r-for-marked-i-statkraft.html",
+      "published": "2026-12-15T10:00:00Z",
+      "summary": "(Oslo, 15. desember 2026) – Hallvard Granheim har besluttet å gå av som konserndirektør for Marked i Statkraft. Henrik Sætness vil fungere i stillingen fra 1. januar 2027, inntil en etterfølger er på plass. Hallvard Granheim har sittet i konsernledelsen i Statkraft siden 2012, først som konserndirektør for finans (CFO) og de siste ti årene som konserndirektør for forretningsområdet Marked. Under hans ledelse har Marked utviklet seg til å bli en ledende internasjonal aktør innen energidisponering, energihandel og utvikling av markedsløsninger. Markedsaktivitetene har skapt betydelige finansiell",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "95aa214ebaf7fcf6",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.5 (EPT/RI) - Pharos Energy Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421363/0/en/form-8-5-ept-ri-pharos-energy-plc.html",
+      "published": "2026-12-15T09:59:00Z",
+      "summary": "PUBLIC DEALING DISCLOSURE BY AN EXEMPT PRINCIPAL TRADER WITH RECOGNISED INTERMEDIARY STATUS DEALING IN A CLIENT-SERVING CAPACITY Rule 8.5 of the Takeover Code (the “Code”",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3ad61474614578b3",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.5 (EPT/RI) - Kore Potash Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421362/0/en/form-8-5-ept-ri-kore-potash-plc.html",
+      "published": "2026-12-15T09:56:00Z",
+      "summary": "FORM 8.5 (EPT/RI)",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2217f53a382d2b1a",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CHiQ демонстрирует умную бытовую технику на Кубке мира FIS по горнолыжному спорту в Валь-д'Изере",
+      "url": "https://www.prnewswire.com/news-releases/chiq--------fis-------302967664.html",
+      "published": "2026-12-15T09:53:00Z",
+      "summary": "ВАЛЬ-Д'ИЗЕР, Франция, 15 декабря 2026 г. /PRNewswire/ -- Компания CHiQ, являющаяся официальным информационным партнером Международной федерации лыжного спорта и сноуборда International Ski and Snowboard Federation (FIS), привезла свою линейку умных домов во французские Альпы во время...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5d7f397e7554d903",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.5 (EPT/RI) - CAB Payments Holdings Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421359/0/en/form-8-5-ept-ri-cab-payments-holdings-plc.html",
+      "published": "2026-12-15T09:52:00Z",
+      "summary": "FORM 8.5 (EPT/RI)",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "151521252c74dd17",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - PROLOGIS INC - Ordinary Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421360/0/en/dimensional-fund-advisors-ltd-form-8-3-prologis-inc-ordinary-shares.html",
+      "published": "2026-12-15T09:52:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "01324781533223fa",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - MELROSE INDUSTRIES PLC - Ordinary Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421357/0/en/dimensional-fund-advisors-ltd-form-8-3-melrose-industries-plc-ordinary-shares.html",
+      "published": "2026-12-15T09:46:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d4c71bda7b47d3ff",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "atNorth, the University of Southern Denmark, Søren Jensen Engineering and Solar to explore whether surplus heat from data centers can help capture CO₂ from the atmosphere.",
+      "url": "https://www.prnewswire.com/news-releases/atnorth-the-university-of-southern-denmark-soren-jensen-engineering-and-solar-to-explore-whether-surplus-heat-from-data-centers-can-help-capture-co-from-the-atmosphere-302967660.html",
+      "published": "2026-12-15T09:44:00Z",
+      "summary": "The collaboration focuses on atNorth's upcoming data center near Ølgod in Varde Municipality and builds on the company's existing initiatives to use surplus heat for district heating and local food production. COPENHAGEN, Denmark, Dec. 15, 2026 /PRNewswire/ -- atNorth, a leading Nordic...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5cfa9636b395fc2d",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - BODYCOTE PLC - Ordinary Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421356/0/en/dimensional-fund-advisors-ltd-form-8-3-bodycote-plc-ordinary-shares.html",
+      "published": "2026-12-15T09:43:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "153451d141f9bab6",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Trust & Will Earns Record 30 Awards and Honors in 2026, Its Most-Awarded Year Ever",
+      "url": "https://www.prnewswire.com/news-releases/trust--will-earns-record-30-awards-and-honors-in-2026-its-most-awarded-year-ever-302967212.html",
+      "published": "2026-12-15T09:33:00Z",
+      "summary": "Recognition spans AI innovation, enterprise partnerships, thought leadership, and growth across consumer, fintech, banking, and wealth management SAN DIEGO, Dec. 15, 2026 /PRNewswire/ -- Trust & Will, the leader in online estate planning, today announced it earned a record 30 awards,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "57002b03e3c8340b",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Bao'an: Where Maritime Heritage Meets Future Innovation in the Greater Bay Area",
+      "url": "https://www.prnewswire.com/news-releases/baoan-where-maritime-heritage-meets-future-innovation-in-the-greater-bay-area-302967642.html",
+      "published": "2026-12-15T09:31:00Z",
+      "summary": "SHENZHEN, China, Dec. 15, 2026 /PRNewswire/ -- This is a news report from Shenzhen Bao'an Media Convergence: Situated in northwestern Shenzhen, Bao'an covers a land area of 391 square kilometers, accounting for 19.7% of the city's total, and occupies a core location in the Guangdong-Hong...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a57bb2bcee3add8e",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Dubai attracts and nurtures 16 unicorns with a combined valuation of US$ 66.6 billion",
+      "url": "https://www.prnewswire.com/news-releases/dubai-attracts-and-nurtures-16-unicorns-with-a-combined-valuation-of-us-66-6-billion-302967646.html",
+      "published": "2026-12-15T09:31:00Z",
+      "summary": "DUBAI, United Arab Emirates, December 15, 2026 /PRNewswire/ -- Dubai Chamber of Digital Economy, one of the three chambers operating under the umbrella of Dubai Chambers, has launched the new edition of its 'Dubai Startup Guide' to empower entrepreneurs to establish and grow their...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6ddd46e40b669647",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "atNorth, the University of Southern Denmark, Søren Jensen Engineering and Solar to explore whether surplus heat from data centers can help capture CO₂ from the atmosphere.",
+      "url": "https://www.prnewswire.com/news-releases/atnorth-the-university-of-southern-denmark-soren-jensen-engineering-and-solar-to-explore-whether-surplus-heat-from-data-centers-can-help-capture-co-from-the-atmosphere-302967645.html",
+      "published": "2026-12-15T09:31:00Z",
+      "summary": "The collaboration focuses on atNorth's upcoming data center near Ølgod in Varde Municipality and builds on the company's existing initiatives to use surplus heat for district heating and local food production. COPENHAGEN, Denmark, Dec. 15, 2026 /PRNewswire/ -- atNorth, a leading Nordic...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "583fc16f95feac15",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Correction: Finanskalender for 2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421354/0/da/correction-finanskalender-for-2027.html",
+      "published": "2026-12-15T09:31:00Z",
+      "summary": "Selskabsmeddelelse nr. 22 - 2026 til Nasdaq Copenhagen",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e2228fd79c57693e",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Webuy Signs Agreement to Acquire 49% Stake in Malaysia’s Hongly Group",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421352/0/en/webuy-signs-agreement-to-acquire-49-stake-in-malaysia-s-hongly-group.html",
+      "published": "2026-12-15T09:30:00Z",
+      "summary": "Webuy signs agreement to acquire 49% of Malaysia’s Hongly Group, pairing its customer network with Webuy’s AI Agents to bring travel offerings to the Malay",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "b73030f4b009d487",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.5 (EPT/RI)-Pollen Street Group Limited",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421351/0/en/form-8-5-ept-ri-pollen-street-group-limited.html",
+      "published": "2026-12-15T09:17:00Z",
+      "summary": "FORM 8.5 (EPT/RI)",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "72af7e9dfb232512",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "RESULT OF RIKSBANK CERTIFICATE SALE",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421350/0/en/result-of-riksbank-certificate-sale.html",
+      "published": "2026-12-15T09:15:00Z",
+      "summary": "",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c3e02b5b530ae6b6",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Financial Calendar 2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421349/0/en/financial-calendar-2027.html",
+      "published": "2026-12-15T09:12:00Z",
+      "summary": "INVESTOR NEWS 15 December 2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ffbaab41de8fee58",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Finanskalender 2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421349/0/da/finanskalender-2027.html",
+      "published": "2026-12-15T09:12:00Z",
+      "summary": "INVESTORNYHED 15. december 2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1fb13e16f2507ce2",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DSV, 1186 - SHARE BUYBACK IN DSV A/S",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421348/0/en/dsv-1186-share-buyback-in-dsv-a-s.html",
+      "published": "2026-12-15T09:09:00Z",
+      "summary": "Company Announcement No. 1186 On 21 October 2026, we initiated a share buyback programme, as described in Company Announcement No. 1174. According to the programme, the company will in the period from 21 October 2026 until 1 February 2027 purchase own shares up to a maximum value of DKK 1,500 million, and no more than 2,600,000 shares, corresponding to 1.09% of the share capital at commencement of the programme. The programme has been implemented in accordance with Regulation No. 596/2014 of the European Parliament and Council of 16 April 2014 (“MAR”) and the Commission Delegated Regulation (E",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2f925c415f5904b0",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.5 (EPT/RI)-Melrose Industries plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421347/0/en/form-8-5-ept-ri-melrose-industries-plc.html",
+      "published": "2026-12-15T09:08:00Z",
+      "summary": "FORM 8.5 (EPT/RI)",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5b234fa2e217d692",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "PHX Energy Services Corp. Announces Quarterly Dividend",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421346/0/en/phx-energy-services-corp-announces-quarterly-dividend.html",
+      "published": "2026-12-15T09:06:00Z",
+      "summary": "CALGARY, Alberta, Dec. 15, 2026 (GLOBE NEWSWIRE) -- PHX Energy Services Corp. (\"PHX Energy\" or the \"Corporation\") is pleased to announce that its Board of Directors has declared a quarterly cash dividend of $0.20 per common share designated as an “eligible dividend” within the meaning of subsection 89(1) of the Income Tax Act (Canada), payable on January 15, 2027, to shareholders of record at the close of business on December 31, 2026.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "31f9a27dad6eec7e",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "InterDigital Engineers Tapped With New ETSI Leadership Roles Shaping 6G Architecture and Capabilities",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421338/24691/en/interdigital-engineers-tapped-with-new-etsi-leadership-roles-shaping-6g-architecture-and-capabilities.html",
+      "published": "2026-12-15T09:00:00Z",
+      "summary": "InterDigital's Sebastian Robitzsch to Chair the ETSI CES WG and Philippe Sartori named Vice Chair of ETSI's ISG SEM",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d8ce07c86d03384a",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Umnia Bank partners with Atos and Backbase to accelerate its digital transformation and modernize its customer experience",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421341/0/en/umnia-bank-partners-with-atos-and-backbase-to-accelerate-its-digital-transformation-and-modernize-its-customer-experience.html",
+      "published": "2026-12-15T09:00:00Z",
+      "summary": "Umnia Bank partners with Atos and Backbase to accelerate its digital transformation and modernize its customer experience",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f53b02b2531e91c0",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DFDS APPOINTS NEW HEAD OF IR",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421342/0/en/dfds-appoints-new-head-of-ir.html",
+      "published": "2026-12-15T09:00:00Z",
+      "summary": "Ahead of the launch of a new strategy period, DFDS has decided to appoint Adam Fuglsang as new Head of Investor Relations. Adam will join DFDS on 4 January 2027.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "003ba06fc6d0105b",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DFDS APPOINTS NEW HEAD OF IR",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421344/0/en/dfds-appoints-new-head-of-ir.html",
+      "published": "2026-12-15T09:00:00Z",
+      "summary": "Ahead of the launch of a new strategy period, DFDS has decided to appoint Adam Fuglsang as new Head of Investor Relations. Adam will join DFDS on 4 January 2027.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2812c54b87844e1c",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DFDS UDNÆVNER NY CHEF FOR INVESTOR RELATIONS",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421344/0/da/dfds-udn%C3%A6vner-ny-chef-for-investor-relations.html",
+      "published": "2026-12-15T09:00:00Z",
+      "summary": "Forud for initieringen af en ny strategiperiode har DFDS besluttet at udnævne Adam Fuglsang som ny chef for Investor Relations. Adam tiltræder DFDS 4. januar 2027.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "31541da415824930",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Virtune Announces Approximately SEK 1 Billion Institutional Investment in Virtune Bitcoin Prime ETP",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421345/0/en/virtune-announces-approximately-sek-1-billion-institutional-investment-in-virtune-bitcoin-prime-etp.html",
+      "published": "2026-12-15T09:00:00Z",
+      "summary": "Stockholm, 15 December 2026 - Virtune AB (publ) today announces its intention to carry out a private placement of approximately SEK 1 billion to an institutional investor in Virtune Bitcoin Prime ETP (ISIN: SE0027598038). The investment will be executed in kind, whereby the investor transfers Bitcoin directly to the product's designated collateral accounts with Virtune's custodians. Virtune will subsequently issue the corresponding number of securities based on the product's applicable Coin Entitlement, which will be delivered to the investor's securities account through Virtune's issuing agen",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7b19f2127e6ccd8a",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "State Street eyes potential deals involving UBS’s U.S. businesses - report",
+      "url": "https://seekingalpha.com/news/4682418-state-street-eyes-potential-deals-involving-ubss-us-businesses--report?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-15T08:10:39Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1e4d7ecf42155dd9",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cloudflare anuncia un acuerdo por más de 8600 millones de dólares con una de las principales empresas de inteligencia artificial",
+      "url": "http://www.businesswire.com/news/home/20261208009527/es/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T08:00:00Z",
+      "summary": "SAN FRANCISCO--(BUSINESS WIRE)--Cloudflare, Inc. (NYSE: NET), empresa líder en servicios de conectividad en la nube, anunció hoy la firma de un acuerdo de siete años por más de 8600 millones de dólares con una de las principales empresas de inteligencia artificial (IA) de Estados Unidos. El acuerdo incluye un contrato por 7900 millones de dólares para proporcionar infraestructura de computación basada en CPU y una ampliación del compromiso del cliente mediante un acuerdo de fondos preasignados",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NET"
+      ],
+      "id": "78890d1fd03726c0",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cloudflare gibt Vereinbarung im Wert von über 8,6 Milliarden US-Dollar mit führendem KI-Unternehmen bekannt",
+      "url": "http://www.businesswire.com/news/home/20261208498387/de/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T08:00:00Z",
+      "summary": "SAN FRANCISCO--(BUSINESS WIRE)--Cloudflare, Inc. (NYSE: NET), das führende Cloud-Unternehmen für Konnektivität, gab heute bekannt, dass es eine siebenjährige Vereinbarung im Wert von mehr als 8,6 Milliarden US-Dollar mit einem führenden US-amerikanischen KI-Unternehmen abgeschlossen hat. Der Vertrag umfasst einen Auftrag über 7,9 Milliarden US-Dollar für CPU-Recheninfrastruktur sowie eine Erweiterung des Kundenvertrags durch eine Pool-of-Funds-Vereinbarung über Cloud-Dienste im Wert von mehr al",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NET"
+      ],
+      "id": "a1d09c5f80d1e696",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cloudflare anuncia Cloudflare Everywhere, que lleva su plataforma a los centros de datos y las nubes privadas de los clientes",
+      "url": "http://www.businesswire.com/news/home/20261214111201/es/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T08:00:00Z",
+      "summary": "SAN FRANCISCO--(BUSINESS WIRE)--Cloudflare, Inc. (NYSE: NET), la empresa líder en conectividad en la nube anunció el día de hoy Cloudflare Everywhere, una nueva oferta que, por primera vez, ampliará la plataforma de Cloudflare más allá de su propia red global. Las empresas podrán ejecutar los componentes básicos de la plataforma de Cloudflare en una nube privada o en un centro de datos local. El anuncio se produce en un momento en que el tráfico de agentes crece con rapidez en toda la web. Los",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NET"
+      ],
+      "id": "aadef4651825279d",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cloudflare kündigt Cloudflare Everywhere an und bringt damit seine Plattform in die eigenen Rechenzentren und privaten Clouds seiner Kunden",
+      "url": "http://www.businesswire.com/news/home/20261214932923/de/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T08:00:00Z",
+      "summary": "SAN FRANCISCO--(BUSINESS WIRE)--Cloudflare, Inc. (NYSE: NET), das führende Connectivity-Cloud-Unternehmen, hat heute Cloudflare Everywhere vorgestellt, ein neues Angebot, das die Cloudflare-Plattform erstmals über das eigene globale Netzwerk hinaus erweitert. Unternehmen werden die Bausteine der Cloudflare-Plattform in einer privaten Cloud oder in einem lokalen Rechenzentrum betreiben können. Die Ankündigung erfolgt zu einem Zeitpunkt, an dem der Datenverkehr durch Agenten im gesamten Internet",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NET"
+      ],
+      "id": "567fd557001e0d63",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IQM Selected to Lead GBP 14 Million Quantum Computing Consortium as Part of UK Government’s ProQure Program, Announces Plans to Open a New R&D Hub in Edinburgh to Support the Project",
+      "url": "http://www.businesswire.com/news/home/20261215936689/en/IQM-Selected-to-Lead-GBP-14-Million-Quantum-Computing-Consortium-as-Part-of-UK-Government%E2%80%99s-ProQure-Program-Announces-Plans-to-Open-a-New-RD-Hub-in-Edinburgh-to-Support-the-Project/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T08:00:00Z",
+      "summary": "LONDON & EDINBURGH, UK--(BUSINESS WIRE)---- $IQMX #ProQure--IQM selected to lead GBP 14M UK ProQure quantum consortium and plans new Edinburgh R&D hub focused on quantum error correction.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "80e0b0f7fb2ae1fb",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Performance Brokerage Services Advises on the Sale of O'Steen Chrysler Dodge Jeep Ram in Nashville, Georgia, from O'Steen Automotive Group to Paul Thigpen Automotive Group",
+      "url": "https://www.prnewswire.com/news-releases/performance-brokerage-services-advises-on-the-sale-of-osteen-chrysler-dodge-jeep-ram-in-nashville-georgia-from-osteen-automotive-group-to-paul-thigpen-automotive-group-302967260.html",
+      "published": "2026-12-15T08:00:00Z",
+      "summary": "Performance Brokerage Services, the leader in dealership buy-sell activity, announces the sale of O'Steen Chrysler Dodge Jeep Ram in Nashville, Georgia, from O'Steen Automotive Group to Paul Thigpen Automotive Group. IRVINE, Calif., Dec. 15, 2026 /PRNewswire/ -- Performance Brokerage...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "65bec3868c329cfa",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LegalZoom acquires Nav Technologies for $52.5M in cash; reaffirms 2026 outlook",
+      "url": "https://seekingalpha.com/news/4682404-legalzoom-acquires-nav-technologies-for-525m-in-cash-reaffirms-2026-outlook?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-15T07:35:40Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "2ed61f9dff237ca2",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hurricane Electric Expands Global Network in Manila With New Point of Presence at PLDT VITRO Makati 2",
+      "url": "http://www.businesswire.com/news/home/20261214465749/en/Hurricane-Electric-Expands-Global-Network-in-Manila-With-New-Point-of-Presence-at-PLDT-VITRO-Makati-2/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T07:30:00Z",
+      "summary": "MANILA, Philippines--(BUSINESS WIRE)--Hurricane Electric, the world’s largest IPv6-native Internet backbone, announced today that it has established a new Point of Presence (PoP) at PLDT VITRO Makati 2. The new PoP is located at 222 Nicanor Garcia St., Makati, Metro Manila 1209, Philippines.Located in the Makati Central Business District, VITRO Makati 2 provides colocation infrastructure for enterprises across Metro Manila and a point of connection for global hyperscalers. The carrier-neutral fa",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c90517636fa540b0",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421308/0/en/astrazeneca-to-acquire-rhythm-pharmaceuticals-expanding-its-rare-disease-platform-to-rare-obesity.html",
+      "published": "2026-12-15T07:00:00Z",
+      "summary": "AstraZeneca will pay approximately $10.1 billion in upfront cash and a contingent value right (CVR) entitling holders to a potential payment of approximately $1.1 billion",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "d819fd787e74c1a7",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Extension of PUSU Deadline",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421313/0/en/extension-of-pusu-deadline.html",
+      "published": "2026-12-15T07:00:00Z",
+      "summary": "NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION IN WHOLE OR IN PART IN, INTO OR FROM ANY JURISDICTION WHERE TO DO SO WOULD CONSTITUTE A VIOLATION OF THE RELEVANT LAWS OR REGULATIONS OF THAT JURISDICTION.",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c9bdda111ec1a201",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Brightspeed Takes Action to Strengthen Financial Foundation and Secures Commitment for $2.5 Billion in New Financing to Fund Operations and Advance Fiber Build",
+      "url": "http://www.businesswire.com/news/home/20261214514087/en/Brightspeed-Takes-Action-to-Strengthen-Financial-Foundation-and-Secures-Commitment-for-2.5-Billion-in-New-Financing-to-Fund-Operations-and-Advance-Fiber-Build/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T06:22:00Z",
+      "summary": "CHARLOTTE, N.C.--(BUSINESS WIRE)--Brightspeed (or the “Company”), one of the nation's largest fiber broadband builders and service providers, today announced that it filed chapter 11 cases in the United States Bankruptcy Court for the Southern District of Texas (the “Court”) and entered into a Restructuring Support Agreement (“RSA”) with holders of 83% of its existing first lien first out secured debt (the “First Out Ad Hoc Group”). The RSA includes a commitment for the First Out Ad Hoc Group t",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "63a1619319ed8404",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "技嘉科技詮釋 AI 落地全貌: 整合運算架構、部署專業與前瞻 AI 運算體驗一次到位",
+      "url": "http://www.businesswire.com/news/home/20261208225731/zh-HK/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T06:05:00Z",
+      "summary": "台北--(BUSINESS WIRE)-- #CES27--(美國商業資訊)-- 全球高效能運算領導品牌技嘉科技 GIGABYTE 將於 CES 2027展示如何從 AI Factory 的場域規劃與硬體建置，到支援大規模推論資料中心運作的軟體架構，透過基礎設施的整合式規劃及部署專業加速 AI 運算落地，並用 AI 邊緣、地端以及主權運算的產品技術，展現 AI 已經逐步走向實際應用，在不同的產業領域逐步成形，發揮出嶄新的商用價值。 【從整合式基礎設施到 AI Factory 部署】 隨著 AI 從模型開發走向大規模推論與多元應用，產業對運算基礎設施的需求也持續改變。AI 系統不僅需要更高的運算效能，也必須在電力、散熱、網路、資料存取與系統管理之間取得協同，才能將運算能力有效部署並持續運作。對企業而言，如何將 AI 基礎設施整合為可部署、可管理且能因應不同工作負載的運算環境，正成為推動 AI 落地的重要課題。 打造 AI Factory 的挑戰，已不只是增加 GPU 或提升單一系統效能，而是如何讓運算、網路、電力、散熱、軟體與場域設施相互協同。技嘉以今年於土城剛落成的 GAIFA (GIGABYTE AI",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a8f7c66252a2b1b2",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "GIGABYTE demonstra como a IA ganha forma por meio de infraestrutura integrada, experiência em implementação e novas experiências de computação voltadas para IA",
+      "url": "http://www.businesswire.com/news/home/20261208582384/pt/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T05:35:00Z",
+      "summary": "TAIPEI--(BUSINESS WIRE)--Na CES 2027, a GIGABYTE demonstrará como a infraestrutura integrada e a experiência em implementação aceleram a adoção de IA — desde o planejamento de AI Factories e a implementação de hardware até softwares voltados para inferência em larga escala. A abordagem de ponta a ponta da GIGABYTE também estende a IA para aplicações práticas na borda (edge), em ambientes locais (on-premises) e em cenários de computação soberana. Da infraestrutura integrada à implementação de AI",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cada325b113efb1d",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "GIGABYTE muestra cómo la IA cobra forma a través de una infraestructura integrada, pericia en implementación y experiencias emergentes de computación mediante IA",
+      "url": "http://www.businesswire.com/news/home/20261208595552/es/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T05:35:00Z",
+      "summary": "TAIPÉI--(BUSINESS WIRE)--GIGABYTE expondrá en CES 2027 cómo la infraestructura integrada y la experiencia en implementación aceleran la adopción de la IA, desde la planificación de fábricas de IA y el despliegue de hardware hasta el software para la inferencia a gran escala. El enfoque integral de GIGABYTE extiende, además, la IA a aplicaciones prácticas en el perímetro, entornos locales y computación soberana. Desde la infraestructura integrada hasta la implementación de fábricas de IA A medid",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e0380d6b2920f784",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "GIGABYTE Shows How AI Takes Shape Through Integrated Infrastructure, Deployment Expertise, and Emerging AI Computing Experiences",
+      "url": "http://www.businesswire.com/news/home/20261208685203/en/GIGABYTE-Shows-How-AI-Takes-Shape-Through-Integrated-Infrastructure-Deployment-Expertise-and-Emerging-AI-Computing-Experiences/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T05:35:00Z",
+      "summary": "TAIPEI--(BUSINESS WIRE)-- #CES27--GIGABYTE will showcase at CES 2027 how integrated infrastructure and deployment expertise accelerate AI adoption, from AI Factory planning and hardware deployment to software for large-scale inference. GIGABYTE’s end-to-end approach also extends AI into practical edge, on-premises, and sovereign computing applications. From Integrated Infrastructure to AI Factory Deployment As AI advances to large-scale inference, infrastructure must coordinate facility, compute, networ",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "45cd95e57a86e718",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "GIGABYTE montre comment l’IA prend forme grâce à une infrastructure intégrée, à une expertise en matière de déploiement et à de nouvelles expériences informatiques basées sur l’IA",
+      "url": "http://www.businesswire.com/news/home/20261208905393/fr/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T05:35:00Z",
+      "summary": "TAIPEI--(BUSINESS WIRE)--Au CES 2027, GIGABYTE démontrera comment une infrastructure intégrée et une expertise en matière de déploiement accélèrent l’adoption de l’IA, depuis la planification de l'usine d'IA et le déploiement matériel jusqu’aux logiciels destinés à l’inférence à grande échelle. L’approche de bout en bout de GIGABYTE étend également l’IA à des applications pratiques de calcul en périphérie, sur site et souveraines. De l’infrastructure intégrée au déploiement d’une usine d'IA À m",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ffbf9ff974691db3",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "GIGABYTE借力集成基础设施、部署专长与前沿AI计算体验，展现AI落地新形态",
+      "url": "http://www.businesswire.com/news/home/20261208908663/zh-CN/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T05:35:00Z",
+      "summary": "台北--(BUSINESS WIRE)--(美国商业资讯)-- GIGABYTE将在CES 2027上重点展示其集成基础设施与专业部署能力如何加速AI落地——覆盖从AI工厂规划、硬件部署到大规模推理软件的完整链条。此外，GIGABYTE的端到端解决方案还将AI进一步延伸至实用的边缘计算、本地部署及主权计算应用场景。 从集成基础设施到AI工厂部署 随着AI向大规模推理演进，底层基础设施必须实现设施、计算、网络、供电、散热、数据访问及运维管理的高效协同。GIGABYTE将首次展出其AI工厂/数据中心概念验证方案——GAIFA（GIGABYTE AI工厂加速器），全面展示从服务器、机柜到数据中心基础设施的端到端整合能力。通过将GAIFA与GPM、GAIP以及融合GIGABYTE数字孪生技术（GDT）的NVIDIA DSX™相结合，该方案实现了“现实—仿真—现实”闭环工作流，可在实际部署前对功耗、散热状况及场地配置进行精准仿真。这有助于提前评估设计方案、降低部署风险，并为不同工作负载和场地打造灵活适配的AI工厂蓝图。 构建面向可扩展AI的数据中心基础设施 GIGABYTE将展出一系列面向高密度",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f49e9037a55b6e26",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "GIGABYTE zeigt, wie integrierte Infrastruktur, Deployment-Expertise und neue KI-Computing-Erlebnisse der KI Gestalt verleihen",
+      "url": "http://www.businesswire.com/news/home/20261208920212/de/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T05:35:00Z",
+      "summary": "TAIPEH--(BUSINESS WIRE)--GIGABYTE zeigt auf der CES 2027 wie integrierte Infrastruktur und Deployment-Expertise die Einführung von KI beschleunigen, von der Planung von AI-Factories und Hardware-Bereitstellung bis hin zu Software für Inferenz in großem Maßstab. Der ganzheitliche Ansatz von GIGABYTE dehnt KI zudem auf praxisnahe Edge-, On-Premises- und Sovereign-Computing-Anwendungen aus. Von integrierter Infrastruktur bis zu AI-Factory-Deployment Mit dem Fortschreiten der KI zur Inferenz in gro",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "107fc7800340a4dd",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Samenvatting: GIGABYTE demonstreert hoe AI vorm krijgt via geïntegreerde infrastructuur, implementatie-expertise en opkomende AI-computingervaringen",
+      "url": "http://www.businesswire.com/news/home/20261208201073/nl/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T05:35:00Z",
+      "summary": "TAIPEI--(BUSINESS WIRE)--GIGABYTE zal tijdens CES 2027 demonstreren hoe geïntegreerde infrastructuur en implementatie-expertise de adoptie van AI versnellen, van de planning van AI Factories en hardware-implementatie tot software voor grootschalige inferentie. GIGABYTE’s end-to-end-benadering breidt AI ook uit naar praktische edge-, on-premises- en soevereine computingtoepassingen. Van geïntegreerde infrastructuur tot implementatie van AI Factories Nu AI overstapt naar grootschalige inferentie,",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7c1405168d80b744",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "تستعرض GIGABYTE كيف يتجسد الذكاء الاصطناعي عبر بنية تحتية متكاملة وخبرة في النشر وتجارب ناشئة في حوسبة الذكاء الاصطناعي",
+      "url": "http://www.businesswire.com/news/home/20261208231529/ar/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T05:35:00Z",
+      "summary": "تايبيه--(BUSINESS WIRE)--ستستعرض GIGABYTE في CES 2027 كيف تسرّع البنية التحتية المتكاملة والخبرة في النشر اعتماد الذكاء الاصطناعي، من تخطيط مصنع الذكاء الاصطناعي ونشر الأجهزة إلى البرمجيات اللازمة للاستدلال واسع النطاق. كما يوسّع نهج GIGABYTE الشامل تطبيقات الذكاء الاصطناعي إلى مجالات عملية في الحوسبة الطرفية والمحلية والسيادية.يتناول هذا البيان الصحفي الوسائط المتعددة. يمكنك الاطلاع على البيان كاملاً هنا: https://www.businesswire.com/news/home/20261208231529/ar/تستعرض GIGABYTE كيف يتجسد الذكاء",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3a09ce8f538696f4",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Riassunto: GIGABYTE mostra in che modo l'IA prende forma tramite infrastrutture integrate, competenze di distribuzione ed esperienze emergenti di calcolo IA",
+      "url": "http://www.businesswire.com/news/home/20261208182642/it/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T05:35:00Z",
+      "summary": "TAIPEI--(BUSINESS WIRE)--GIGABYTE esporrà al CES 2027 in che modo l'infrastruttura integrata e le competenze di distribuzione possono accelerare l'adozione dell'IA dalla pianificazione di AI Factory e la distribuzione di hardware al software per l'inferenza su larga scala. La strategia end-to-end di GIGABYTE estende l'IA anche alle applicazioni pratiche di elaborazione edge, on-premises e sovrana. Dall'infrastruttura integrata alla distribuzione dell'AI Factory Con l'avanzamento dell'IA verso l",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1d56f05b4d9ed182",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "GIGABYTE、統合インフラ、導入の専門知識、新たなAIコンピューティング体験を通じてAIが形になる姿を披露",
+      "url": "http://www.businesswire.com/news/home/20261208374052/ja/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T05:35:00Z",
+      "summary": "台北--(BUSINESS WIRE)--（ビジネスワイヤ） -- GIGABYTEはCES 2027において、AIファクトリーの計画やハードウェアの導入から大規模推論向けのソフトウェアに至るまで、統合インフラと導入の専門知識がいかにAIの普及を加速させるかを紹介します。GIGABYTEのエンドツーエンドのアプローチは、AIをエッジ、オンプレミス、ソブリンコンピューティングといった実用的な用途にも広げます。 統合インフラからAIファクトリーの展開まで AIが大規模推論へと進化するなか、インフラには施設、コンピューティング、ネットワーク、電力、冷却、データアクセス、管理を連携させることが求められます。GIGABYTEは、同社初のAIファクトリー／データセンターであるGAIFA（GIGABYTE AI Factory Accelerator）を概念実証として紹介し、サーバーやラックからデータセンターインフラに至るまでのエンドツーエンドの能力を実証します。GAIFAは、GPM、GAIP、NVIDIA DSX™ with GIGABYTE Digital Twin（GDT）と組み合わせること",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "76f148da4b7c37bf",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SoftBank Corp. Unveils “AI INNOVENDOR” Brand Concept for Global Expansion",
+      "url": "http://www.businesswire.com/news/home/20261214016126/en/SoftBank-Corp.-Unveils-%E2%80%9CAI-INNOVENDOR%E2%80%9D-Brand-Concept-for-Global-Expansion/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T05:15:00Z",
+      "summary": "TOKYO--(BUSINESS WIRE)--SoftBank Corp.'s “AI INNOVENDOR” brand concept for global expansion and information on CEO keynote at MWC27 Barcelona.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e11718a2d66583d2",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "استحواذ HRTG على EIG",
+      "url": "http://www.businesswire.com/news/home/20261213959568/ar/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-15T01:47:00Z",
+      "summary": "واشنطن--(BUSINESS WIRE)--أعلنت اليوم شركة EIG، الاستثمارية المؤسسية الرائدة في قطاعي الطاقة والبنية التحتية على مستوى العالم، عن إبرام اتفاقية نهائية للاستحواذ عليها من جانب HRTG Partners (\"HRTG\")، وهي شراكة استثمارية خاصة مكرسة لتنمية رأس المال على المدى الطويل.عقب إتمام الصفقة، ستواصل EIG العمل ككيان مستقل تحت مظلة علامتها التجارية EIG، مع احتفاظها بالسيطرة على أنشطة الأعمال والاستثمار اليومية، وفقًا لترتيبات الحوكمة المتفق عليها. وستواصل فرق القيادة والاستثمار والعمليات في EIG إدارة أعمال الش",
+      "source": "finnhub:BusinessWire",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "884a1281b4a15729",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FPT and ExperienceFlow Launch Global AI-Native Transformation CoE",
+      "url": "http://www.businesswire.com/news/home/20261214340547/en/FPT-and-ExperienceFlow-Launch-Global-AI-Native-Transformation-CoE/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T01:00:00Z",
+      "summary": "HANOI, Vietnam & SAN FRANCISCO--(BUSINESS WIRE)-- #AI--The CoE will be powered by ExperienceFlow’s DATS, combining its technology with FPT’s global consulting, industry expertise and delivery capabilities.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9ddf1bbab6cb3fcf",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Sportsman's Warehouse jumps after Great American Outdoors agrees to buy",
+      "url": "https://seekingalpha.com/news/4682391-sportsmans-warehouse-jumps-after-great-american-outdoors-agrees-to-buy?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-14T23:44:59Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "36f62ae251676f88",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LegalZoom Acquires Nav to Bring Business Credit and Funding Readiness to Small Businesses",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3421230/0/en/legalzoom-acquires-nav-to-bring-business-credit-and-funding-readiness-to-small-businesses.html",
+      "published": "2026-12-14T22:37:00Z",
+      "summary": "Acquisition adds Nav's business credit tools and financing options to LegalZoom's platform, building an operating system for small businesses that brings legal, compliance and financial health together Acquisition adds Nav's business credit tools and financing options to LegalZoom's platform, building an operating system for small businesses that brings legal, compliance and financial health together",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "c755f2d46517c7bd",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "GreenPointe celebrates groundbreaking at Treasure Cay",
+      "url": "https://www.prnewswire.com/news-releases/greenpointe-celebrates-groundbreaking-at-treasure-cay-302967039.html",
+      "published": "2026-12-14T22:21:00Z",
+      "summary": "Bahamian leaders join GreenPointe in marking a new chapter of restoration, renewal and economic opportunity for North Abaco ABACO, Bahamas, Dec. 14, 2026 /PRNewswire/ -- Joined by Bahamian government officials, community leaders and representatives of Treasure Cay homeowners'...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3c663674ce8ee2a0",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Trump Media & Technology Group Shareholders Approve the Proposed Merger with TAE Technologies",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3421223/0/en/trump-media-technology-group-shareholders-approve-the-proposed-merger-with-tae-technologies.html",
+      "published": "2026-12-14T22:10:00Z",
+      "summary": "Trump Media & Technology Group Shareholders Approve the Proposed Merger with TAE Technologies",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "ca0abcccfc5cc099",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Seacor Marine to be bought by Britoil in take-private deal for $9.50/share",
+      "url": "https://seekingalpha.com/news/4682375-seacor-marine-to-be-bought-by-britoil-in-take-private-deal-for-950share?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-14T21:54:35Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d56b733798b45e34",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Sportsman’s Warehouse to Unite with Great American Outdoors Group to Better Serve Sportsmen and Women",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3421209/30783/en/sportsman-s-warehouse-to-unite-with-great-american-outdoors-group-to-better-serve-sportsmen-and-women.html",
+      "published": "2026-12-14T21:50:00Z",
+      "summary": "Union of Outdoor Brands to Further Strengthen Commitment to Customers and Conservation",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a247405eefce0720",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Yatra to Sell Controlling Stake to ixigo",
+      "url": "https://www.prnewswire.com/news-releases/yatra-to-sell-controlling-stake-to-ixigo-302967010.html",
+      "published": "2026-12-14T21:29:00Z",
+      "summary": "The deal will bring together Yatra's corporate clients along with ixigo's AI products reimagining the corporate travel experience GURUGRAM, India, Dec. 14, 2026 /PRNewswire/ -- Yatra Online, Inc. (the \"Company\") (NASDAQ: YTRA), India's largest corporate travel services provider and one of...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "YTRA"
+      ],
+      "id": "984843bab637ac09",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cloudflare Announces Cloudflare Everywhere, Bringing Its Platform to Customers' Own Data Centers and Private Clouds",
+      "url": "http://www.businesswire.com/news/home/20261214013208/en/Cloudflare-Announces-Cloudflare-Everywhere-Bringing-Its-Platform-to-Customers-Own-Data-Centers-and-Private-Clouds/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T21:17:00Z",
+      "summary": "SAN FRANCISCO--(BUSINESS WIRE)--Companies will be able to run the building blocks of Cloudflare's platform in a private cloud or an on-premises data center.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6f3691f90dd57d81",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company",
+      "url": "http://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-8.6-Billion-Agreement-with-Leading-AI-Company/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T21:15:00Z",
+      "summary": "SAN FRANCISCO--(BUSINESS WIRE)--Cloudflare announced a seven-year agreement for more than $8.6 billion with one of the leading U.S.-based AI companies.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5290572a59ccffb6",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SEACOR Marine to Be Acquired by Britoil in All-Cash Transaction",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3421197/0/en/seacor-marine-to-be-acquired-by-britoil-in-all-cash-transaction.html",
+      "published": "2026-12-14T21:15:00Z",
+      "summary": "SEACOR Marine stockholders to receive $ 9.50 per share in cash, representing a 23% premium to SEACOR Marine’s unaffected stock price",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "to be acquired",
+        "per share in cash"
+      ],
+      "tickers": [],
+      "id": "bcd151324b4b62bc",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Slate Medicines Announces Closing of Merger with Fulcrum Therapeutics and Previously Announced Concurrent $245 Million Private Placement Financing",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3421183/0/en/slate-medicines-announces-closing-of-merger-with-fulcrum-therapeutics-and-previously-announced-concurrent-245-million-private-placement-financing.html",
+      "published": "2026-12-14T21:05:00Z",
+      "summary": "Slate is a clinical-stage biotechnology company advancing a portfolio of potentially differentiated therapeutics that may expand treatment options for people with migraine",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "6d250e49118fee20",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Verdantix Names Avetta a Leader in its Green Quadrant: Contractor Management Software (2027) Report",
+      "url": "http://www.businesswire.com/news/home/20261214368282/en/Verdantix-Names-Avetta-a-Leader-in-its-Green-Quadrant-Contractor-Management-Software-2027-Report/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T20:47:00Z",
+      "summary": "LEHI, Utah & HOUSTON--(BUSINESS WIRE)--Avetta®, a pioneer in intelligent work readiness across global supply chains, today announced its position as a Leader in the Verdantix Green Quadrant: Contractor Management Software (2027) report. The independent analysis benchmarks 17 of the most prominent contractor management software providers, distinguishing Avetta as one of just four Leaders that offer the most comprehensive capabilities. By highlighting the network scale and client-contractor colla",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1ecd3e4c1f56043f",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Pinnacle Mergers & Acquisitions Facilitates Sale of Oregon's Largest Volume Buick/GMC and Kia Dealerships",
+      "url": "https://www.prnewswire.com/news-releases/pinnacle-mergers--acquisitions-facilitates-sale-of-oregons-largest-volume-buickgmc-and-kia-dealerships-302966961.html",
+      "published": "2026-12-14T20:25:00Z",
+      "summary": "The Koehnke family's Power Auto Group has sold Power Buick GMC of Salem and Power Kia to Gee Automotive Companies Pinnacle Mergers & Acquisitions represented the seller in the transaction, marking its third completed transaction with the Koehnke family SOUTHLAKE, Texas, Dec. 14, 2026...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "7b394744be631741",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Blue Paladin Adds Business Automation Services to Help Clients Streamline Operations",
+      "url": "http://www.businesswire.com/news/home/20261214832394/en/Blue-Paladin-Adds-Business-Automation-Services-to-Help-Clients-Streamline-Operations/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T20:22:00Z",
+      "summary": "LAS VEGAS--(BUSINESS WIRE)-- #Cybersecurity--Blue Paladin, a managed IT and cybersecurity provider based in Las Vegas and serving clients nationwide, has expanded its services to include business automation, helping clients replace repetitive manual processes with automated workflows across their operations. The offering extends Blue Paladin’s managed IT relationship beyond support and security into the day-to-day efficiency of how its clients work.Many businesses lose hours to routine tasks that run the same wa",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b8039a9e8eca09bf",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Unlikely Collaborators Acquires SIY Global Expanding Perception Box Leadership Development",
+      "url": "https://www.prnewswire.com/news-releases/unlikely-collaborators-acquires-siy-global-expanding-perception-box-leadership-development-302966946.html",
+      "published": "2026-12-14T19:53:00Z",
+      "summary": "The acquisition builds on a partnership that began in 2022 and brought the Perception Box framework into SIY Global's Intuitive Leadership course LOS ANGELES, Dec. 14, 2026 /PRNewswire/ -- Unlikely Collaborators, the nonprofit organization founded by Elizabeth R. Koch, today announced...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "6bec2dd3c2b827ea",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Beyond Menu Selects Gett to Bring Its 14,000+ Restaurants Into the Agentic Commerce Era",
+      "url": "http://www.businesswire.com/news/home/20261214807283/en/Beyond-Menu-Selects-Gett-to-Bring-Its-14000-Restaurants-Into-the-Agentic-Commerce-Era/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T19:50:00Z",
+      "summary": "WEEHAWKEN, N.J.--(BUSINESS WIRE)-- #agenticcommerce--Gett (Gett Technologies, Inc.), the direct-to-merchant ordering network, today announced that Beyond Menu, the first-party online ordering platform and marketing engine for independent restaurants, has selected Gett to take its first-party online ordering omnichannel and connect it to emerging agentic commerce protocols, making Beyond Menu AI-ready. Through Gett's First Party Everywhere (FPE) network, Beyond Menu's 14,000+ U.S. restaurants become orderable on AI",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "32952d50538fe9f2",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Solidion Technology (NASDAQ: STI) übernimmt das Lithium-Eisenphosphat-Batteriegeschäft von Expion Energy (NASDAQ: XPON) im Rahmen einer reinen Bartransaktion",
+      "url": "https://www.prnewswire.com/news-releases/solidion-technology-nasdaq-sti-ubernimmt-das-lithium-eisenphosphat-batteriegeschaft-von-expion-energy-nasdaq-xpon-im-rahmen-einer-reinen-bartransaktion-302966929.html",
+      "published": "2026-12-14T19:35:00Z",
+      "summary": "Durch die Transaktion wird die Plattform von Solidion um ein etabliertes kommerzielles Batteriegeschäft erweitert und die strategische Ausrichtung von Expion Energy auf den Öl- und Gassektor gestärkt DALLAS und REDMOND (Oregon), 14. Dezember 2026 /PRNewswire/ -- Solidion Technology, Inc....",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "STI",
+        "XPON"
+      ],
+      "id": "6fac9e8c500d35ec",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Riassunto: Datavault AI intenta una causa contro Biconomy Exchange Ltd. cercando il recupero di circa 837 Bitcoin",
+      "url": "http://www.businesswire.com/news/home/20261214377168/it/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T19:24:00Z",
+      "summary": "PHILADELPHIA--(BUSINESS WIRE)--Datavault AI Inc. (“Datavault” o la “Società”) (OTC: DVLT), oggi ha annunciato di aver intentato una causa federale contro Biconomy Exchange Ltd. (“Biconomy”) presso il Tribunale distrettuale degli Stati Uniti per il Distretto del Colorado, chiedendo il recupero di circa 837 Bitcoin (“BTC”), del valore approssimativo di 50-60 milioni di dollari, oltre ai danni, al provvedimento ingiuntivo e ad altri rimedi disponibili ai sensi delle normative applicabili. La BTC è",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8577f0772f7ff137",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Datavault AI entra com ação judicial contra a Biconomy Exchange Ltd., buscando recuperação de cerca de 837 Bitcoins",
+      "url": "http://www.businesswire.com/news/home/20261214783204/pt/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T19:24:00Z",
+      "summary": "PHILADELPHIA--(BUSINESS WIRE)--A Datavault AI Inc. (\"Datavault\" ou a \"Empresa\") (OTC: DVLT), anunciou hoje que entrou com uma ação judicial federal contra a Biconomy Exchange Ltd. (\"Biconomy\") perante o Tribunal Federal dos Estados Unidos para o Distrito do Colorado, buscando a recuperação de aproximadamente 837 Bitcoins (\"BTC\"), avaliadas em aproximadamente $50 milhões a $60 milhões, bem como indenizações por danos, medidas inibitórias e outras medidas judiciais previstas na legislação aplicáv",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5ccac985ab32e38e",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Samenvatting: Datavault AI spant rechtszaak aan tegen Biconomy Exchange Ltd. met als doel het terugvorderen van circa 837 Bitcoin",
+      "url": "http://www.businesswire.com/news/home/20261214543089/nl/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T19:23:00Z",
+      "summary": "PHILADELPHIA--(BUSINESS WIRE)--Datavault AI Inc. ('Datavault' of het 'bedrijf') (OTC: DVLT) heeft vandaag bekendgemaakt dat het een federale rechtszaak heeft aangespannen tegen Biconomy Exchange Ltd. ('Biconomy') bij de United States District Court for the District of Colorado. Datavault eist de teruggave van ongeveer 837 Bitcoin ('BTC'), met een waarde van naar schatting 50 tot $ 60 miljoen dollar, en verzoekt daarnaast om schadevergoeding, een rechterlijk verbod en andere rechtsmiddelen die o",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6d1c57b2fffd35ae",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Datavault AI起訴Biconomy Exchange Ltd.，尋求追回約837枚比特幣",
+      "url": "http://www.businesswire.com/news/home/20261214561770/zh-HK/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T19:17:00Z",
+      "summary": "費城--(BUSINESS WIRE)--(美國商業資訊)-- Datavault AI Inc.（簡稱「Datavault」或「公司」）(OTC: DVLT)今日宣布，已在美國科羅拉多州聯邦地區法院對Biconomy Exchange Ltd. (“Biconomy”)提起聯邦訴訟，尋求追回價值大約為5000萬至6000萬美元的約837枚比特幣(BTC)，以及根據適用法律可獲得的損害賠償、禁制救濟和其他補救措施。 這批比特幣是Scilex Holding Company (Nasdaq: SCLX)對本公司普通股進行股權投資時存入。 公司的起訴書指稱，Biconomy在未提供解釋、未指明任何法規或遵循上之疑慮、也未要求提供額外文件或驗證的情況下，限制了Datavault交易、移轉或提領其比特幣持有部位的能力。在實施這些限制之前，Datavault AI曾透過Biconomy的平台成功完成過多次比特幣提領。當Datavault AI隨後試圖出售或移轉約800枚比特幣時，儘管據稱Biconomy自身的平台記錄顯示其可用餘額約為837枚比特幣，估計市場價值在5000萬至6000萬美元之間，",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "SCLX"
+      ],
+      "id": "9de03f0541359fae",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Datavault AI、約837ビットコインの返還を求めBiconomy Exchange Ltd.を提訴",
+      "url": "http://www.businesswire.com/news/home/20261214837234/ja/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T19:17:00Z",
+      "summary": "米国フィラデルフィア--(BUSINESS WIRE)--（ビジネスワイヤ） -- Datavault AI Inc.（以下「Datavault」または「同社」）（OTC：DVLT）は本日、Biconomy Exchange Ltd.（以下「Biconomy」）を相手取り、米国コロラド州連邦地方裁判所に連邦訴訟を提起したことを発表しました。同社は、約5,000万～6,000万ドル相当の約837ビットコイン（以下「BTC」）の返還に加え、損害賠償、差止命令による救済、および適用法に基づくその他の救済を求めています。 このBTCは、Scilex Holding Company（Nasdaq：SCLX）による同社普通株式への出資に関連して預け入れられたものです。 同社の訴状によると、Biconomyは、理由の説明や規制・コンプライアンス上の懸念の指摘、追加書類や確認の要求を一切行うことなく、Datavaultが保有するビットコインの取引、送金、引き出しを制限しました。こうした制限が課される以前、Datavault AIはBiconomyのプラットフォームを通じて複数回のビットコインの引き出",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ccbbea01577bb55c",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Datavault AI起诉Biconomy Exchange Ltd.，寻求追回约837枚比特币",
+      "url": "http://www.businesswire.com/news/home/20261214171616/zh-CN/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T19:16:00Z",
+      "summary": "费城--(BUSINESS WIRE)--(美国商业资讯)-- Datavault AI Inc.（简称“Datavault”或“公司”）(OTC: DVLT)今日宣布，已在美国科罗拉多州联邦地区法院对Biconomy Exchange Ltd. (“Biconomy”)提起联邦诉讼，寻求追回约837枚比特币(“BTC”)，价值约5000万至6000万美元，以及根据适用法律可获得的损害赔偿、禁令救济和其他补救措施。 这批比特币是Scilex Holding Company (Nasdaq: SCLX)对本公司普通股进行股权投资时存入。 公司的起诉书指称，Biconomy在未提供解释、未指明任何监管或合规问题、也未要求提供额外文件或验证的情况下，限制了Datavault交易、转移或提取其比特币持仓的能力。在实施这些限制之前，Datavault AI曾通过Biconomy的平台成功完成过多次比特币提取。当Datavault AI随后试图出售或转移约800枚比特币时，尽管据称Biconomy自身的平台记录显示其可用余额约为837枚比特币，估计市场价值在5000万至6000万美元之间，但公司未",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "SCLX"
+      ],
+      "id": "d401f15cf69dd1ee",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Datavault AI presentó una demanda contra Biconomy Exchange Ltd. para recuperar alrededor de 837 Bitcoin",
+      "url": "http://www.businesswire.com/news/home/20261214052983/es/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T19:11:00Z",
+      "summary": "FILADELFIA--(BUSINESS WIRE)--Datavault AI Inc. (\"Datavault\" o la \"Compañía\") (OTC: DVLT), anunció hoy que presentó una demanda federal contra Biconomy Exchange Ltd. (\"Biconomy\") ante el Tribunal de Distrito de los Estados Unidos para el Distrito de Colorado. La Compañía busca recuperar aproximadamente 837 Bitcoin (\"BTC\"), con un valor estimado de entre 50 y 60 millones de dólares. También reclama daños, medidas cautelares y otras reparaciones previstas por la ley aplicable. Scilex Holding Compa",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "75276d281378626a",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Datavault AI intente une action en justice contre Biconomy Exchange Ltd. afin de récupérer environ 837 bitcoins",
+      "url": "http://www.businesswire.com/news/home/20261214869758/fr/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T19:11:00Z",
+      "summary": "PHILADELPHIE--(BUSINESS WIRE)--Datavault AI Inc. (« Datavault » ou la « société ») (OTC : DVLT) a annoncé aujourd’hui avoir intenté une action en justice au niveau fédéral contre Biconomy Exchange Ltd. (« Biconomy ») devant le tribunal fédéral de première instance du district du Colorado, afin de réclamer le recouvrement d’environ 837 bitcoins (« BTC »), d’une valeur estimée entre 50 et 60 millions de dollars, ainsi que des dommages-intérêts, des mesures injonctives et d’autres recours prévus p",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "70c4aad06d124aa2",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Datavault AI reicht Klage gegen Biconomy Exchange Ltd. ein und fordert die Rückerstattung von rund 837 Bitcoin",
+      "url": "http://www.businesswire.com/news/home/20261214927927/de/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T19:10:00Z",
+      "summary": "PHILADELPHIA--(BUSINESS WIRE)--Datavault AI Inc. („Datavault“ oder das „Unternehmen“) (OTC: DVLT) gab heute bekannt, dass es beim US-Bezirksgericht für den Bezirk Colorado eine Klage gegen Biconomy Exchange Ltd. („Biconomy“) eingereicht hat, um die Rückgabe von rund 837 Bitcoin („BTC“) im Wert von etwa 50 bis 60 Millionen US-Dollar sowie Schadenersatz, Unterlassungsansprüche und sonstige nach geltendem Recht verfügbare Rechtsbehelfe zu erwirken. Die BTC wurden im Zusammenhang mit einer Kapitalb",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "69693247c6cbe330",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "شركة Datavault AI ترفع دعوى قضائية ضد Biconomy Exchange Ltd.‎ للمطالبة باسترداد نحو 837 عملة بيتكوين",
+      "url": "http://www.businesswire.com/news/home/20261214597688/ar/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T19:07:00Z",
+      "summary": "فيلادلفيا--(BUSINESS WIRE)--أعلنت اليوم شركة Datavault AI Inc.‎ (\"Datavault\" أو \"الشركة\") (سوق التداول خارج البورصة: DVLT) أنها رفعت دعوى قضائية اتحادية ضد شركة Biconomy Exchange Ltd. (\"Biconomy\") أمام المحكمة الجزئية الأمريكية لمقاطعة كولورادو، للمطالبة باسترداد نحو 837 عملة بيتكوين، تُقدّر قيمتها بنحو 50 مليونًا إلى 60 مليون دولار أمريكي، فضلاً عن التعويضات والأوامر القضائية وغيرها من سبل الانتصاف المتاحة بموجب القانون المعمول به.أُودعت عملات البيتكوين في إطار استثمار شركة Scilex Holding Compa",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7a37ec0d5deedfef",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Aidentified Launches Claude Connector, Capping a Year of Strong Growth and New Partnerships",
+      "url": "http://www.businesswire.com/news/home/20261214186876/en/Aidentified-Launches-Claude-Connector-Capping-a-Year-of-Strong-Growth-and-New-Partnerships/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T18:09:00Z",
+      "summary": "BOSTON--(BUSINESS WIRE)--Claude via Aidentified can find advisors' right-fit prospects, see who in their network can introduce them, and build outreach lists in one convo.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7d88617a40741aa7",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LoRa Alliance to Highlight the Expanding Role of LoRaWAN in Physical AI at CES 2027",
+      "url": "http://www.businesswire.com/news/home/20261214102195/en/LoRa-Alliance-to-Highlight-the-Expanding-Role-of-LoRaWAN-in-Physical-AI-at-CES-2027/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T18:09:00Z",
+      "summary": "FREMONT, Calif.--(BUSINESS WIRE)-- #IoT--The LoRa Alliance: What: The LoRa Alliance® will highlight the role of LoRaWAN® in Physical AI and low earth orbit (LEO) satellite networks, as it continues to showcase the latest innovations and applications at CES 2027. From monitoring industrial equipment to tracking wildlife in remote African parks, LoRaWAN supports a diverse range of IoT applications. A combination of low-power and long-range sensor-connectivity enables sensors using LEO satellites to oper",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "89ee5d10120d55fa",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Wareham Development Sees Growing Demand Among Ventures Rooted in AI Safety and the Acceleration of Research",
+      "url": "http://www.businesswire.com/news/home/20261214727641/en/Wareham-Development-Sees-Growing-Demand-Among-Ventures-Rooted-in-AI-Safety-and-the-Acceleration-of-Research/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T18:06:00Z",
+      "summary": "BERKELEY & EMERYVILLE, Calif.--(BUSINESS WIRE)-- #AI--In spite of a challenging market nationwide for office and lab space, San Rafael, CA-based Wareham Development filled almost 200,000 square feet of space throughout its Bay Area research campuses in the first nine months of this year.This positive leasing activity includes transactions with a broad range of lab and office users. However, Wareham reports one new trend has emerged in research environments in the East Bay: a growing number of enterpri",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c10e933cfeb118c5",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form Technologies to Acquire Castingpar Group, Expanding Global Aerospace & Defense Investment Casting Capabilities",
+      "url": "https://www.prnewswire.com/news-releases/form-technologies-to-acquire-castingpar-group-expanding-global-aerospace--defense-investment-casting-capabilities-302966786.html",
+      "published": "2026-12-14T18:00:00Z",
+      "summary": "Acquisition will expand its European manufacturing footprint and strengthen its presence in aerospace and defense CHARLOTTE, N.C., Dec. 14, 2026 /PRNewswire/ -- Form Technologies announced the signing of an agreement to acquire Castingpar Group, a European manufacturer of titanium and...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "09d6229d7c57773c",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "MOD Shareholders: Amparo Law Firm PLLC Is Investigating Whether Modexus Solutions's $267.35-Per-Share Sale to Samsung Electronics Co. Delivers the Best Value for Shareholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3421086/0/en/mod-shareholders-amparo-law-firm-pllc-is-investigating-whether-modexus-solutions-s-267-35-per-share-sale-to-samsung-electronics-co-delivers-the-best-value-for-shareholders.html",
+      "published": "2026-12-14T17:39:00Z",
+      "summary": "Amparo Law Firm PLLC, through its Amparo Investor Rights practice, is investigating whether $267.35 per share is the best price Modexus Solutions, Inc. (NYSE: MOD) shareholders could obtain, whether the board ran a sale process designed to get it, and whether shareholders may have claims for...",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "MOD"
+      ],
+      "id": "ccf39346c537329d",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "Viking Therapeutics gains again amid AbbVie takeover speculation",
+      "url": "https://seekingalpha.com/news/4682255-viking-therapeutics-gains-again-amid-abbvie-takeover-speculation?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-14T17:25:20Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a197ae61c79087ef",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Solidion Technology (NASDAQ: STI) neemt lithium-ijzerfosfaatbatterijactiviteiten van Expion Energy (NASDAQ: XPON) over in een volledig in contanten betaalde transactie",
+      "url": "https://www.prnewswire.com/news-releases/solidion-technology-nasdaq-sti-neemt-lithium-ijzerfosfaatbatterijactiviteiten-van-expion-energy-nasdaq-xpon-over-in-een-volledig-in-contanten-betaalde-transactie-302966825.html",
+      "published": "2026-12-14T17:24:00Z",
+      "summary": "De transactie voegt een gevestigde commerciële batterijactiviteit toe aan het platform van Solidion en ondersteunt de strategische focus van Expion Energy op de olie- en gassector DALLAS en REDMOND, Oregon, 14 december 2026 /PRNewswire/ -- Solidion Technology, Inc. (NASDAQ: STI)...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "STI",
+        "XPON"
+      ],
+      "id": "7be2f285d18ee32a",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Vireo Growth Inc. Completes Acquisition of Planet 13 Holdings Inc.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3421068/0/en/vireo-growth-inc-completes-acquisition-of-planet-13-holdings-inc.html",
+      "published": "2026-12-14T17:02:00Z",
+      "summary": "Transaction adds iconic Las Vegas superstore, establishes Vireo as Florida’s second-largest cannabis retailer by dispensary count, and expands its presence into Illinois Transaction adds iconic Las Vegas superstore, establishes Vireo as Florida’s second-largest cannabis retailer by dispensary count, and expands its presence into Illinois",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "af83f4563b944aaf",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Aceable Begins Next Chapter in Growth Story Following Acquisition by Mill Point Capital",
+      "url": "https://www.prnewswire.com/news-releases/aceable-begins-next-chapter-in-growth-story-following-acquisition-by-mill-point-capital-302966720.html",
+      "published": "2026-12-14T17:00:00Z",
+      "summary": "Educating more than 20 million students since inception, Aceable eyes accelerated growth under new ownership; Founder Blake Garrett continues as CEO as the company deepens and expands from its Austin roots AUSTIN, Texas, Dec. 14, 2026 /PRNewswire/ -- Aceable, the digital education...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "8cb8bdaf17cf587b",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Edgewater Capital Partners Announces Partnership with Cobalt Enterprises",
+      "url": "https://www.prnewswire.com/news-releases/edgewater-capital-partners-announces-partnership-with-cobalt-enterprises-302966795.html",
+      "published": "2026-12-14T16:42:00Z",
+      "summary": "CLEVELAND, Dec. 14, 2026 /PRNewswire/ -- Edgewater Capital Partners, a Cleveland, Ohio-based private equity firm, acquired Cobalt Enterprises, a vertically integrated manufacturer of complex precision-machined components and assemblies serving the defense, commercial aerospace, and space...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "08c6528e73c06449",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Vireo Growth Inc. Completes Acquisition of Planet 13 Holdings Inc.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3421032/0/en/vireo-growth-inc-completes-acquisition-of-planet-13-holdings-inc.html",
+      "published": "2026-12-14T16:38:00Z",
+      "summary": "Vireo completes acquisition of Planet 13 - adds iconic Las Vegas superstore, establishes Vireo as Florida’s 2nd largest cannabis retailer, expands into IL",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "af1a554a4f822bc4",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Most Large Organizations Lack Cybersecurity Maturity to Keep Pace with AI Threats, According to New Accenture Research",
+      "url": "http://www.businesswire.com/news/home/20261211697582/en/Most-Large-Organizations-Lack-Cybersecurity-Maturity-to-Keep-Pace-with-AI-Threats-According-to-New-Accenture-Research/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T16:20:00Z",
+      "summary": "NEW YORK--(BUSINESS WIRE)--Most large organizations lack cybersecurity maturity to keep pace with AI threats, says Accenture.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "24bd2574f34e238c",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Keysight Powers TÜV NORD-Accredited NG-eCall Test Environment at KATECH",
+      "url": "http://www.businesswire.com/news/home/20261214144754/en/Keysight-Powers-T%C3%9CV-NORD-Accredited-NG-eCall-Test-Environment-at-KATECH/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T16:00:00Z",
+      "summary": "SANTA ROSA, Calif.--(BUSINESS WIRE)--Keysight test solutions were used to establish the Next Generation eCall testing environment at the Korea Automotive Technology Institute (KATECH).",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "add9d2528b3b948c",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "PicoJool Names Ajit Barve Vice President of Engineering",
+      "url": "http://www.businesswire.com/news/home/20261214604216/en/PicoJool-Names-Ajit-Barve-Vice-President-of-Engineering/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T16:00:00Z",
+      "summary": "PALO ALTO, Calif.--(BUSINESS WIRE)--PicoJool, a developer of VCSEL-based optical connectivity for AI infrastructure, announced that Ajit Barve has joined the company as vice president of engineering. Barve will lead all engineering, with a focus on the company’s core VCSEL technology and design.Barve’s work spans VCSEL research, design and product development, beginning at the University of California, Santa Barbara, and continuing through roles at JDSU, Lumentum and Meta. At Lumentum, he was ch",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "33d3febe7b4f33b7",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SAKAR INTERNATIONAL EXPANDS GLOBAL BRAND PORTFOLIO WITH ACQUISITION OF HOMEDICS, HOUSE OF MARLEY, MOTORDAYZ, REVAMP AND MORE!",
+      "url": "https://www.prnewswire.com/news-releases/sakar-international-expands-global-brand-portfolio-with-acquisition-of-homedics-house-of-marley-motordayz-revamp-and-more-302966741.html",
+      "published": "2026-12-14T15:47:00Z",
+      "summary": "Strategic acquisition accelerates Sakar's global expansion and sets the stage for an ambitious future as the company approaches its 50th anniversary in 2027 EDISON, N.J., Dec. 14, 2026 /PRNewswire/ -- Sakar International, a leading global consumer electronics, wheeled goods and lifestyle...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "db78fbc432c5df93",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Data Chimp Labs and EcomIndustries Merge to Form KanziOS, a Governed Healthcare Operations Platform",
+      "url": "https://www.prnewswire.com/news-releases/data-chimp-labs-and-ecomindustries-merge-to-form-kanzios-a-governed-healthcare-operations-platform-302966735.html",
+      "published": "2026-12-14T15:42:00Z",
+      "summary": "The combined company brings a healthcare data practice and a forward-deployed engineering team behind KanziOS — a governed healthcare AI platform that spans revenue cycle management, clinical operations, and multi-site coordination on one reconciled data foundation. OMAHA, Neb., Dec. 14,...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9d5087d39deed872",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "BGL Announces the Acquisition of Middleby Outdoor by Turnspire Capital Partners",
+      "url": "https://www.prnewswire.com/news-releases/bgl-announces-the-acquisition-of-middleby-outdoor-by-turnspire-capital-partners-302966703.html",
+      "published": "2026-12-14T15:23:00Z",
+      "summary": "The merger creates a year-round consumer living business featuring premium indoor and outdoor brands CHICAGO, Dec. 14, 2026 /PRNewswire/ -- Brown Gibbons Lang & Company (BGL), a leading independent investment bank and financial advisory firm, is pleased to announce the acquisition of...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "fc0f9056bf3792f6",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NTT DOCOMO BUSINESS Named a Leader in the IDC MarketScape: Japan Enterprise Private 5G Solutions 2026 Vendor Assessment",
+      "url": "http://www.businesswire.com/news/home/20261211561974/en/NTT-DOCOMO-BUSINESS-Named-a-Leader-in-the-IDC-MarketScape-Japan-Enterprise-Private-5G-Solutions-2026-Vendor-Assessment/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T15:00:00Z",
+      "summary": "TOKYO--(BUSINESS WIRE)--NTT DOCOMO BUSINESS, Inc. (formerly NTT Communications Corporation) has been positioned in the Leaders category in the IDC MarketScape: Japan Enterprise Private 5G Solutions 2026 Vendor Assessment report (IDC #JPJ54131226, November 2026). NTT DOCOMO BUSINESS was recognized for its comprehensive private 5G portfolio, comprising 5G Wide®, 5G Network Slicing, and Local 5G Type D. The report highlighted the company’s simplification of deployment and ongoing operations throug",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b7ffddf6419572da",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Xfinity and Comcast Business High-Speed Internet Now Available to More Than 1,100 Homes and Businesses in Bay County, Florida",
+      "url": "http://www.businesswire.com/news/home/20261214431498/en/Xfinity-and-Comcast-Business-High-Speed-Internet-Now-Available-to-More-Than-1100-Homes-and-Businesses-in-Bay-County-Florida/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T15:00:00Z",
+      "summary": "BAY COUNTY, Fla.--(BUSINESS WIRE)--Comcast expands Xfinity and Comcast Business services in Bay County, making high-speed Internet available to 1,100 locations.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "60e365303d8fb065",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CFRA to Acquire Ned Davis Research",
+      "url": "https://www.prnewswire.com/news-releases/cfra-to-acquire-ned-davis-research-302966643.html",
+      "published": "2026-12-14T15:00:00Z",
+      "summary": "Combination brings together top-down macro and quantitative research with fundamental, fund, policy and forensic research for institutional and wealth management clients NEW YORK, Dec. 14, 2026 /PRNewswire/ -- CFRA, a leading independent provider of investment research, data and...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "393ff29eb31f55ae",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Applerouth Education and Summit Educational Group Unite to Set a New Standard for Personalized Learning",
+      "url": "https://www.prnewswire.com/news-releases/applerouth-education-and-summit-educational-group-unite-to-set-a-new-standard-for-personalized-learning-302966083.html",
+      "published": "2026-12-14T14:30:00Z",
+      "summary": "With more than 60 years of combined experience, two respected leaders in tutoring and test preparation have joined as Applerouth Education, bringing together national resources, local expertise, and a shared commitment to exceptional student experiences. SACRAMENTO, Calif., Dec. 14, 2026...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5b5dcae6550c82ec",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NeOnc CEO Acquires Final Shares from Pre-IPO Seller as NEO212 Advances Toward a Potential FDA Pathway",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420821/0/en/neonc-ceo-acquires-final-shares-from-pre-ipo-seller-as-neo212-advances-toward-a-potential-fda-pathway.html",
+      "published": "2026-12-14T14:30:00Z",
+      "summary": "NeOnc’s (NASDAQ: NTHI) CEO acquired remaining shares held by a pre-IPO shareholder, creating additional short squeeze pressure",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "NTHI"
+      ],
+      "id": "dbc4be25b1a58e81",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "J.F. Lehman & Company Completes Acquisition of BNL Industries",
+      "url": "https://www.prnewswire.com/news-releases/jf-lehman--company-completes-acquisition-of-bnl-industries-302965977.html",
+      "published": "2026-12-14T14:15:00Z",
+      "summary": "NEW YORK, Dec. 14, 2026 /PRNewswire/ -- J.F. Lehman & Company (\"JFLCO\"), a leading alternative asset manager focused exclusively on the aerospace, defense, government, maritime, environmental and infrastructure sectors, is pleased to announce that an investment affiliate of JFL Equity...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "17ba97cb34c3c08d",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Civista Bancshares, Inc. and Farmers Financial Corporation Announce Agreement for Civista to Acquire The Farmers Bank of Milton",
+      "url": "https://www.prnewswire.com/news-releases/civista-bancshares-inc-and-farmers-financial-corporation-announce-agreement-for-civista-to-acquire-the-farmers-bank-of-milton-302966650.html",
+      "published": "2026-12-14T14:15:00Z",
+      "summary": "SANDUSKY, Ohio and MILTON, Ky., Dec. 14, 2026 /PRNewswire/ -- Sandusky, Ohio based Civista Bancshares, Inc. (\"Civista\") (NASDAQ: CIVB) and Farmers Financial Corporation (\"Farmers\") today announced the signing of a definitive agreement and plan of merger (the \"Merger Agreement\") pursuant...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "acquire",
+        "definitive agreement"
+      ],
+      "tickers": [
+        "CIVB"
+      ],
+      "id": "14af0a8de048fd15",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "J.F. Lehman & Company Completes Acquisition of BNL Industries",
+      "url": "https://www.prnewswire.com/news-releases/jf-lehman--company-completes-acquisition-of-bnl-industries-302964944.html",
+      "published": "2026-12-14T14:15:00Z",
+      "summary": "NEW YORK, Dec. 14, 2026 /PRNewswire/ -- J.F. Lehman & Company (\"JFLCO\"), a leading alternative asset manager focused exclusively on the aerospace, defense, government, maritime, environmental and infrastructure sectors, is pleased to announce that an investment affiliate of JFL Equity...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "4b8065585325f3c4",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "DataSpring acquires Baton Health, uniting the nation's largest clinician dataset with continuous primary-source verification",
+      "url": "https://www.prnewswire.com/news-releases/dataspring-acquires-baton-health-uniting-the-nations-largest-clinician-dataset-with-continuous-primary-source-verification-302966066.html",
+      "published": "2026-12-14T14:14:00Z",
+      "summary": "The acquisition adds automation and continuous monitoring to DataSpring's primary-source verification, making clinician credentialing and data management faster, more accurate and less costly. WASHINGTON, Dec. 14, 2026 /PRNewswire/ -- DataSpring, powered by CAQH, today announced it has...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "e4a6046ba2d3e6e4",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "HEICO's Electronic Technologies Group acquires Parker Medical",
+      "url": "https://seekingalpha.com/news/4682135-heicos-electronic-technologies-group-acquires-parker-medical?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-14T14:02:17Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "f2032cb3f9e0ae28",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "HK Power Expands Pennsylvania Footprint with Acquisition of 27 MWdc Net Energy Metering Solar Portfolio from Prospect14",
+      "url": "https://www.prnewswire.com/news-releases/hk-power-expands-pennsylvania-footprint-with-acquisition-of-27-mwdc-net-energy-metering-solar-portfolio-from-prospect14-302966644.html",
+      "published": "2026-12-14T14:00:00Z",
+      "summary": "Transaction signals renewed investor confidence in Pennsylvania net energy metering following resolution of recent utility rate cases BROOKLYN, N.Y., Dec. 14, 2026 /PRNewswire/ -- HK Power, a distributed solar and storage developer backed by Apricus Generation, today announced it has...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "3a1f9bb507c96b58",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "PayRewards Teams Up With FrequentFan to Turn Business Bills Into Courtside Seats, Suites and VIP Experiences",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420735/0/en/payrewards-teams-up-with-frequentfan-to-turn-business-bills-into-courtside-seats-suites-and-vip-experiences.html",
+      "published": "2026-12-14T14:00:00Z",
+      "summary": "PayRewards, the rewards-first business payments platform, today announced a partnership with FrequentFan, the live sports membership that gives every fan a personal booking agent in their pocket. FrequentFan is the first partner in the PayRewards points transfer network outside of air travel. PayRewards, the rewards-first business payments platform, today announced a partnership with FrequentFan, the live sports membership that gives every fan a personal booking agent in their pocket. FrequentFan is the first partner in the PayRewards points transfer network outside of air travel.",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bdd4b7b91b4734ff",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hapag-Lloyd revises offer for ZIM Integrated Shipping",
+      "url": "https://seekingalpha.com/news/4682086-hapag-lloyd-revises-offer-for-zim-integrated-shipping?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-14T13:35:39Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6cdeefe0402f50c9",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CoreWeave Closes $4.3 Billion Investment-Grade Financing Facility, Further Capitalizing on the Strength of its Contracted Customer Demand",
+      "url": "http://www.businesswire.com/news/home/20261214713654/en/CoreWeave-Closes-4.3-Billion-Investment-Grade-Financing-Facility-Further-Capitalizing-on-the-Strength-of-its-Contracted-Customer-Demand/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T13:30:00Z",
+      "summary": "LIVINGSTON, N.J.--(BUSINESS WIRE)--CoreWeave, Inc. (Nasdaq: CRWV), The Essential Cloud for AI®, today announced it has closed a $4.3 billion investment-grade rated delayed draw term loan facility (“DDTL 4.5 Facility”). The new financing carries an implied yield of 7.4%1 and supports CoreWeave’s continued expansion of AI infrastructure at scale while further lowering its weighted average cost of debt which was 7.9% at the end of Q3 2026, down from 12.2%2 at CoreWeave’s IPO in March 2025. The DDT",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CRWV"
+      ],
+      "id": "9bbea223c8108bcb",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Ameresco and Klickitat Valley Health to Host Ribbon Cutting to Celebrate Completion of Solar Carport and Ground Source Heat Pump Projects",
+      "url": "http://www.businesswire.com/news/home/20261207049912/en/Ameresco-and-Klickitat-Valley-Health-to-Host-Ribbon-Cutting-to-Celebrate-Completion-of-Solar-Carport-and-Ground-Source-Heat-Pump-Projects/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T13:30:00Z",
+      "summary": "--(BUSINESS WIRE)--Ameresco, Inc., (NYSE: AMRC) WHAT: Ameresco, Inc., (NYSE: AMRC), a leading energy infrastructure company delivering integrated solutions to create reliable power and modernize infrastructure, and Klickitat Valley Health (KVH) will host a ribbon cutting ceremony to celebrate the completion of the solar carport and ground source heat pump (GSHP) projects at the KVH hospital campus in Goldendale, Washington. Located in rural Klickitat County, the project maximizes utilization of",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "AMRC"
+      ],
+      "id": "a19a19aca01ace5e",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "One Stop Systems buys Novi Space for $32M",
+      "url": "https://seekingalpha.com/news/4682077-one-stop-systems-buys-novi-space-for-32m?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-14T13:06:57Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f69dac65042ceb9e",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Driivz and SaiFlow Partner to Bring Built-In Cybersecurity to EV Charging Networks",
+      "url": "http://www.businesswire.com/news/home/20261214905074/en/Driivz-and-SaiFlow-Partner-to-Bring-Built-In-Cybersecurity-to-EV-Charging-Networks/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T13:00:00Z",
+      "summary": "RALEIGH, N.C.--(BUSINESS WIRE)--Driivz, a Vontier (NYSE: VNT) company and leading global software supplier to electric vehicle (EV) charging operators and service providers, today announced a strategic partnership with SaiFlow, the AI-native energy-aware cybersecurity company, to help EV charging providers and battery energy storage system (BESS) operators maximize uptime and revenue. By bringing SaiFlow’s continuous threat monitoring, anomaly detection and cyber investigation capabilities to t",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "VNT"
+      ],
+      "id": "c33211c154b8b681",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "Brighthouse Financial stock jumps after restarting sale process",
+      "url": "https://seekingalpha.com/news/4682082-brighthouse-financial-stock-jumps-after-restarting-sale-process?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-14T12:58:47Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3b78bc4273f2787b",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cox Enterprises' Bending Spoons investment valued at $1.1B",
+      "url": "https://seekingalpha.com/news/4682066-cox-enterprises-bending-spoons-investment-valued-at-11b?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-14T12:44:38Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f418861b3cac07dd",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TAT Technologies to acquire TurbineAero's APU MRO business for $264M",
+      "url": "https://seekingalpha.com/news/4682073-tat-technologies-to-acquire-turbineaeros-apu-mro-business-for-264m?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-14T12:40:40Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "ecb85fa94c2b0877",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "BT Blocks Nearly 50x More Scam Calls with Hiya, Protecting Customers Across the UK",
+      "url": "http://www.businesswire.com/news/home/20261214265443/en/BT-Blocks-Nearly-50x-More-Scam-Calls-with-Hiya-Protecting-Customers-Across-the-UK/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T12:30:00Z",
+      "summary": "SEATTLE--(BUSINESS WIRE)-- #AI--Hiya, a global leader in AI-native voice security, today announced that BT has upgraded scam defenses across its EE and BT services, moving from labeling suspected scam calls to automatically blocking calls identified as fraudulent by Hiya before the phone rings. The upgrade to the EE Scam Guard and BT Mobile Scam Threat Protect has seen around 185,000 scam calls blocked a day on average, up from about 3,800, delivering a nearly 50x increase powered by Hiya.The move for",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0bfe0667e8b23e8f",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Datavault AI Files Lawsuit Against Biconomy Exchange Ltd. Seeking Recovery of Approximately 837 Bitcoin",
+      "url": "http://www.businesswire.com/news/home/20261214841908/en/Datavault-AI-Files-Lawsuit-Against-Biconomy-Exchange-Ltd.-Seeking-Recovery-of-Approximately-837-Bitcoin/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T12:25:00Z",
+      "summary": "PHILADELPHIA--(BUSINESS WIRE)--Datavault AI Inc. (“Datavault” or the “Company”) (OTC: DVLT), today announced that it has filed a federal lawsuit against Biconomy Exchange Ltd. (“Biconomy”) in the United States District Court for the District of Colorado, seeking the recovery of approximately 837 Bitcoin (“BTC”), valued at approximately $50 million to $60 million, as well as damages, injunctive relief and other remedies available under applicable law. The BTC was deposited in connection with an",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f288c35619da02fc",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IonQ Ranks No. 67 on 2026 Deloitte Technology Fast 500™, Growing Revenue More Than 1,000% in 3 Years",
+      "url": "http://www.businesswire.com/news/home/20261214788975/en/IonQ-Ranks-No.-67-on-2026-Deloitte-Technology-Fast-500%E2%84%A2-Growing-Revenue-More-Than-1000-in-3-Years/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-14T12:05:00Z",
+      "summary": "COLLEGE PARK, Md.--(BUSINESS WIRE)--IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, today announced it ranked No. 67 on the 2026 Deloitte Technology Fast 500™, a ranking of the 500 fastest-growing tech companies in North America, now in its 32nd year. Deloitte ranked IonQ based on revenue growth of 1,068% from 2022 to 2025.“By delivering on our technical roadmap, we have built the world’s leading quantum platform that integrates quantum computing, networking, sens",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "IONQ"
+      ],
+      "id": "e70654cb7117b23a",
+      "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
     {
       "title": "Meddelelse nr. 25/2026: Finanskalender 2027",
       "url": "https://www.globenewswire.com/news-release/2026/12/14/3420528/0/da/meddelelse-nr-25-2026-finanskalender-2027.html",
