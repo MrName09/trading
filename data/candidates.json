@@ -1,7 +1,72 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T10:45:53Z",
+  "generated_at": "2026-12-15T15:22:42Z",
   "candidates": [
+    {
+      "accession": "0001286139-26-000039",
+      "form": "8-K",
+      "filed_date": "2026-12-15",
+      "company_name": "LEGALZOOM.COM, INC.",
+      "cik": 1286139,
+      "ticker": "LZ",
+      "all_tickers": [
+        "LZ"
+      ],
+      "filer_name": "LEGALZOOM.COM, INC.",
+      "filer_cik": 1286139,
+      "filer_ticker": "LZ",
+      "items": [
+        "1.01",
+        "7.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "lz-20261214 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 ____________________ FORM 8-K ____________________ CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 14, 2026 ____________________ LegalZoom.com, Inc. (Exact name of Registrant as Specified in Its Charter) ____________________ Delaware 001-35618 95-4752856 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 954 Villa Street , Mountain View , California 94041 (Address of Principal Executive Offices) (Zip Code) Registrant’s Telephone Number, Including Area Code: ( 323 ) 962-8600 Not Applicable (Former Name or Former Address, if Changed Since Last Report) ____________________ Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instructions A.2. below): ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.001 per share LZ The Nasdaq Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended",
+      "context": "…1.01 Entry Into A Material Definitive Agreement. On December 14, 2026 , LegalZoom.com, Inc., a Delaware corporation (the “Company”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) by and among the Company, Nebula Merger Sub, Inc., a Delaware corporation and a wholly owned sub…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1286139/000128613926000039/0001286139-26-000039-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1286139/0001286139-26-000039.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-15T15:22:41Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-137100",
+      "form": "8-K",
+      "filed_date": "2026-12-15",
+      "company_name": "RHYTHM PHARMACEUTICALS, INC.",
+      "cik": 1649904,
+      "ticker": "RYTM",
+      "all_tickers": [
+        "RYTM"
+      ],
+      "filer_name": "RHYTHM PHARMACEUTICALS, INC.",
+      "filer_cik": 1649904,
+      "filer_ticker": "RYTM",
+      "items": [
+        "1.01",
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee",
+        "hart-scott-rodino",
+        "exchange ratio"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of report (Date of earliest event reported): December 14, 2026 RHYTHM PHARMACEUTICALS, INC. (Exact name of registrant as specified in its charter) Delaware 001-38223 46-2159271 (State or other jurisdiction of incorporation or organization) (Commission File Number) (I.R.S. Employer Identification No.) 222 Berkeley Street , 12th Floor Boston , MA 02116 (Address of principal executive offices) (Zip Code) ( 857 ) 264-4280 (Registrant’s telephone number, include area code) N/A (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ¨ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) x Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ¨ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ¨ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.001 par value per share RYTM The Nasdaq Stock Market LLC (Nasdaq Global Market) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ¨ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a",
+      "context": "…evised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ¨ Item 1.01 Entry Into a Material Definitive Agreement. Agreement and Plan of Merger On December 14, 2026, Rhythm Pharmaceuticals, Inc., a Delaware corporation (the “Company” or “Rhythm”), entered into an A…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/0001104659-26-137100-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1649904/0001104659-26-137100.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-15T15:22:39Z",
+      "status": "new"
+    },
     {
       "accession": "0001477932-26-007530",
       "form": "8-K",
@@ -527,6 +592,36 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/2126198/0001104659-26-137021.txt",
       "source": "current-feed",
       "found_at": "2026-12-15T10:45:00Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-136996",
+      "form": "SC TO-C",
+      "filed_date": "2026-12-14",
+      "company_name": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
+      "cik": 1132105,
+      "ticker": "SPWH",
+      "all_tickers": [
+        "SPWH"
+      ],
+      "filer_name": "Great Outdoors Group, LLC",
+      "filer_cik": 2167201,
+      "filer_ticker": null,
+      "items": [],
+      "score": 13,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger",
+        "offer to purchase",
+        "termination fee"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 SCHEDULE TO Tender Offer Statement Pursuant to Section 14(d)(1) or 13(e)(1) of the Securities Exchange Act of 1934 SPORTSMAN’S WAREHOUSE HOLDINGS, INC. (Name of Subject Company) Summit Purchaser Sub, Inc. and GREAT OUTDOORS GROUP, LLC (Name of Filing Persons (Offerors)) COMMON STOCK, PAR VALUE $0.01 PER SHARE (Title of Class of Securities) 84920Y106 (CUSIP Number of Class of Securities) Colby Irving General Counsel Great Outdoors Group, LLC 2500 East Kearney St. Springfield, Missouri 65898 (417) 873-5000 (Name, address and telephone number of person authorized to receive notices and communications on behalf of filing persons) with copies to: Keith M. Townsend Robert J. Leclerc King & Spalding LLP 1180 Peachtree St NE Atlanta, Georgia 30309 (404) 572-4600 x Check the box if the filing relates solely to preliminary communications made before the commencement of a tender offer. Check the appropriate boxes below to designate any transactions to which the statement relates: x third-party tender offer subject to Rule 14d-1. ¨ issuer tender offer subject to Rule 13e-4. ¨ going-private transaction subject to Rule 13e-3. ¨ amendment to Schedule 13D under Rule 13d-2. Check the following box if the filing is a final amendment reporting the results of the tender offer: ¨ If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: ¨ Rule 13e-4(i) (Cross-Border Issuer Tender Offer) ¨ Rule 14d-1(d) (Cross-Border Third-Party Tender Offer) This filing relates solely to pre-commencement communications made before the commencement of a planned tender offer (the “ Offer ”) by Summit Purchaser Sub, Inc., a Delaware corporation (“ Purchaser ”), a wholly owned subsidiary of Great Outdoors Group, LLC, a Delaware limited liability company (“ Great Outdoors Group ”), for all of the outstanding shares of common stock, par value $0.01 per share, of Sportsman’s Warehouse Ho",
+      "context": "…share, of Sportsman’s Warehouse Holdings, Inc., a Delaware corporation (“ Sportsman’s Warehouse ”, and such shares, the “ Shares ”), pursuant to the Agreement and Plan of Merger, dated as of December 14, 2026 (the “ Merger Agreement ”), by and among Sportsman’s Warehouse, Great Outdoors Group and P…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1132105/000110465926136996/0001104659-26-136996-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1132105/0001104659-26-136996.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-15T15:22:42Z",
       "status": "new"
     },
     {

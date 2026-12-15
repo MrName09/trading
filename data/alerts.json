@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T10:46:01Z",
+  "generated_at": "2026-12-15T15:22:49Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,69 @@
     }
   },
   "alerts": [
+    {
+      "id": "aa62926e8d17",
+      "key": "candidate:0001286139-26-000039",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: LEGALZOOM.COM, INC. (LZ)",
+      "message": "8-K din 2026-12-15, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "LZ",
+      "link": "https://www.sec.gov/Archives/edgar/data/1286139/000128613926000039/0001286139-26-000039-index.htm",
+      "created_at": "2026-12-15T15:22:49Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "55c091a5f74c",
+      "key": "candidate:0001104659-26-137100",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: RHYTHM PHARMACEUTICALS, INC. (RYTM)",
+      "message": "8-K din 2026-12-15, scor 7; cuvinte: merger agreement, agreement and plan of merger, termination fee, hart-scott-rodino, exchange ratio",
+      "ticker": "RYTM",
+      "link": "https://www.sec.gov/Archives/edgar/data/1649904/000110465926137100/0001104659-26-137100-index.htm",
+      "created_at": "2026-12-15T15:22:49Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "f55dca29a454",
+      "key": "candidate:0001104659-26-136996",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: SPORTSMAN'S WAREHOUSE HOLDINGS, INC. (SPWH)",
+      "message": "SC TO-C din 2026-12-14, scor 13; cuvinte: merger agreement, tender offer, agreement and plan of merger, offer to purchase, termination fee",
+      "ticker": "SPWH",
+      "link": "https://www.sec.gov/Archives/edgar/data/1132105/000110465926136996/0001104659-26-136996-index.htm",
+      "created_at": "2026-12-15T15:22:49Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 2,
+        "ntfy": true
+      },
+      "score": 13,
+      "form": "SC TO-C"
+    },
     {
       "id": "0a018c94a131",
       "key": "candidate:0001437749-26-039567",

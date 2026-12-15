@@ -1,15 +1,1458 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T10:46:00Z",
+  "generated_at": "2026-12-15T15:22:49Z",
   "feeds": {
-    "businesswire-all": "ok (49)",
+    "businesswire-all": "ok (67)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
     "globenewswire-public": "ok (20)",
-    "finnhub": "ok (33)"
+    "finnhub": "ok (32)"
   },
   "items": [
+    {
+      "title": "Sadness This Season? National Holiday Grief Helpline Available Through VITAS® Healthcare",
+      "url": "https://www.prnewswire.com/news-releases/sadness-this-season-national-holiday-grief-helpline-available-through-vitas-healthcare-302968011.html",
+      "published": "2026-12-15T15:22:00Z",
+      "summary": "MIRAMAR, Fla., Dec. 15, 2026 /PRNewswire/ -- Holidays can intensify grief for millions of Americans, turning a season of celebration into one of quiet loss. To support those navigating loss, VITAS will host a free, confidential Holiday Grief Helpline on Sunday, Dec. 20, offering...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bf98f7c3dd2fbccc",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "HelloNation Explains Third-Party Claim Options Beyond Workers' Compensation With Insights From Syracuse Personal Injury Attorney Joe Stanley",
+      "url": "https://www.prnewswire.com/news-releases/hellonation-explains-third-party-claim-options-beyond-workers-compensation-with-insights-from-syracuse-personal-injury-attorney-joe-stanley-302950109.html",
+      "published": "2026-12-15T15:22:00Z",
+      "summary": "The article outlines how injured workers may pursue additional compensation after a workplace injury involving outside parties. SYRACUSE, N.Y., Dec. 15, 2026 /PRNewswire/ -- What options exist when a workplace injury involves someone other than an employee? A HelloNation article explores...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "31909e539b59d55b",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "RAD Technology Medical Systems Delivers Modular Radiotherapy Center for University of Texas Medical Branch",
+      "url": "https://www.prnewswire.com/news-releases/rad-technology-medical-systems-delivers-modular-radiotherapy-center-for-university-of-texas-medical-branch-302967874.html",
+      "published": "2026-12-15T15:22:00Z",
+      "summary": "Relocated and Expanded RAD Center Demonstrates the Speed, Flexibility and Sustainability of Modular Healthcare Construction AVENTURA, Fla., Dec. 15, 2026 /PRNewswire/ -- RAD Technology Medical Systems (RAD), a provider of innovative Modular Medical Facilities, announces the completion of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d1641b045ca70f25",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Honeyfund Releases 2027 Wedding & Honeymoon Trends Report, Revealing Shifting Travel Trends, Spending Priorities and Evolving Wedding Traditions",
+      "url": "https://www.prnewswire.com/news-releases/honeyfund-releases-2027-wedding--honeymoon-trends-report-revealing-shifting-travel-trends-spending-priorities-and-evolving-wedding-traditions-302968007.html",
+      "published": "2026-12-15T15:21:00Z",
+      "summary": "New Research Reveals Domestic Honeymoons Are on the Rise, 70% of Guests Are Comfortable With Couples Asking for Cash, Honeymoons Are the Top Wedding Splurge, and More Than One in Three Couples Use AI to Plan CLEARWATER, Fla., Dec. 15, 2026 /PRNewswire/ -- Honeyfund, the leading honeymoon...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d4d21e9a4b1b0db2",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Rhein Laser Unveils CELIORA Gamma 40, a New Generation of Five-Zone Personalized Red Light Therapy Beds",
+      "url": "https://www.prnewswire.com/news-releases/rhein-laser-unveils-celiora-gamma-40-a-new-generation-of-five-zone-personalized-red-light-therapy-beds-302967640.html",
+      "published": "2026-12-15T15:17:00Z",
+      "summary": "Five Wavelengths. Five Zones. Infinite Possibilities. MIAMI, Dec. 15, 2026 /PRNewswire/ -- Rhein Laser, a global developer and manufacturer of professional laser and photobiomodulation technologies, today announced the launch of CELIORA Gamma 40, a new-generation full-body red light...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8d5fe7365cb2616e",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Consumer Identity and Access Management (CIAM) Market worth $25.06 billion by 2031 - Report by MarketsandMarkets™",
+      "url": "https://www.prnewswire.com/news-releases/consumer-identity-and-access-management-ciam-market-worth-25-06-billion-by-2031--report-by-marketsandmarkets-302967572.html",
+      "published": "2026-12-15T15:15:00Z",
+      "summary": "DELRAY BEACH, Fla., Dec. 15, 2026 /PRNewswire/ -- According to MarketsandMarkets™, the Consumer Identity and Access Management (CIAM) Market is projected to grow from USD 15.94 billion in 2026 to USD 25.06 billion by 2031, at a CAGR of 9.5% during the forecast period. Browse 350 market...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9490ea9a3656ebb0",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Alscan Names Security Veteran Jeff Wasden Chief Revenue Officer",
+      "url": "https://www.prnewswire.com/news-releases/alscan-names-security-veteran-jeff-wasden-chief-revenue-officer-302966152.html",
+      "published": "2026-12-15T15:15:00Z",
+      "summary": "Two-decade industry leader to drive Alscan's expansion across the Southeast ATLANTA, Dec. 15, 2026 /PRNewswire/ -- Alscan, a leading integrated security solutions provider, has named Jeff Wasden chief revenue officer. Wasden will lead the company's growth into new markets from Georgia and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e65bfb04a28e7c8c",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Propow Energy Achieves the World's Highest Power Output in Golf Cart Lithium Batteries with 400A Continuous and 800A Peak Discharge, Surpassing 200,000 Units in Cumulative Exports",
+      "url": "https://www.prnewswire.com/news-releases/propow-energy-achieves-the-worlds-highest-power-output-in-golf-cart-lithium-batteries-with-400a-continuous-and-800a-peak-discharge-surpassing-200-000-units-in-cumulative-exports-302964595.html",
+      "published": "2026-12-15T15:15:00Z",
+      "summary": "Leveraging its proprietary AI-driven adaptive BMS algorithms, industry-leading high-power discharge technology, ultra-low-temperature (-30°C) charging and discharging cell technology jointly developed with EVE Energy, large-scale global commercial deployment, and long-term partnerships...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7710b63af937f7ca",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "/C O R R E C T I O N - The Inner Circle/",
+      "url": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-crystal-risotti-as-a-pinnacle-professional-of-the-year-302959323.html",
+      "published": "2026-12-15T15:14:00Z",
+      "summary": "In the news release, The Inner Circle acknowledges Crystal Risotti as a Pinnacle Professional of The Year, issued 07-Dec-2026 by The Inner Circle over PR Newswire, we are advised by the company that changes have been made. The complete, corrected release follows: The Inner Circle...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "dfac4b45dd67385a",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "600 kV MULTIPLIER POWER SUPPLY DELIVERS 100 Kw WITH 1% VOLTAGE ACCURACY",
+      "url": "https://www.prnewswire.com/news-releases/600-kv-multiplier-power-supply-delivers-100-kw-with-1-voltage-accuracy-302967574.html",
+      "published": "2026-12-15T15:13:00Z",
+      "summary": "BEDFORD, Mass., Dec. 15, 2026 /PRNewswire/ -- Diversified Technologies, Inc. (DTI) has designed and built a new 600 kV DC 150 mA Multiplier Power Supply (MPS) for Brookhaven National Laboratory that provides a combination of very high voltage and reasonably high power. The DTI 600 kV...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e3f98d2d44480ff4",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Notice to Public Water Systems: Final Fairness Hearing Scheduled for Four Proposed PFAS Settlements Totaling More Than $149 Million",
+      "url": "https://www.prnewswire.com/news-releases/notice-to-public-water-systems-final-fairness-hearing-scheduled-for-four-proposed-pfas-settlements-totaling-more-than-149-million-302967001.html",
+      "published": "2026-12-15T15:12:00Z",
+      "summary": "COSTA MESA, Calif., Dec. 15, 2026 /PRNewswire/ -- The following statement is being issued by Simpluris, Inc., Court-appointed Notice Administrator for the Public Water System (\"PWS\") Settlements with four Settling Defendants in the Aqueous Film-Forming Foams (AFFF) Products Liability...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c86d19c687c64ff8",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ABCmouse Teams Up with Blippi to Spark Curiosity and a Love of Learning",
+      "url": "https://www.prnewswire.com/news-releases/abcmouse-teams-up-with-blippi-to-spark-curiosity-and-a-love-of-learning-302967164.html",
+      "published": "2026-12-15T15:11:00Z",
+      "summary": "Blippi's curiosity meets ABCmouse's trusted, award-winning curriculum, with games featuring Blippi and Meekah, and Blippi Play Park coming in 2027 LOS ANGELES, Dec. 15, 2026 /PRNewswire/ -- Age of Learning, the company behind ABCmouse®, the most downloaded kids' education app trusted by...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1522ca7d06bf6f56",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Fifth Down leads secondary transaction valuing SentiLink at $1 billion",
+      "url": "https://www.prnewswire.com/news-releases/fifth-down-leads-secondary-transaction-valuing-sentilink-at-1-billion-302968026.html",
+      "published": "2026-12-15T15:11:00Z",
+      "summary": "SentiLink now solves fraud and evaluates risk for more than 500 institutions and has raised no additional capital since its 2021 Series B. SAN FRANCISCO, Dec. 15, 2026 /PRNewswire/ -- SentiLink, the leading provider of innovative identity, fraud, and risk solutions, today announced a...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9c06b40a7295ea74",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Zoomlion's Z01 Humanoid Robots and RobotOps Platform to Power RoboCup Asia-Pacific Changsha Invitational 2026",
+      "url": "https://www.prnewswire.com/news-releases/zoomlions-z01-humanoid-robots-and-robotops-platform-to-power-robocup-asia-pacific-changsha-invitational-2026-302968025.html",
+      "published": "2026-12-15T15:10:00Z",
+      "summary": "CHANGSHA, China, Dec. 15, 2026 /PRNewswire/ -- Zoomlion Heavy Industry Science & Technology Co., Ltd. (\"Zoomlion\" or \"the Company\") will provide customized versions of its Z01 humanoid robot and proprietary embodied intelligence operating system, RobotOps, as the common hardware and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e39acd159dcac2b9",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Immunic, Inc. (IMUX) Securities Investigation Notice - Levi & Korsinsky",
+      "url": "https://www.prnewswire.com/news-releases/immunic-inc-imux-securities-investigation-notice---levi--korsinsky-302967565.html",
+      "published": "2026-12-15T15:09:00Z",
+      "summary": "Levi & Korsinsky is investigating potential securities law violations at Immunic, Inc. after both pivotal Phase 3 ENSURE trials of its lead candidate, vidofludimus calcium, missed their primary endpoint in relapsing multiple sclerosis. NEW YORK, Dec. 15, 2026 /PRNewswire/ -- Immunic, Inc....",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "001519747b0797fe",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "Knight Therapeutics encourages women to discuss menopausal symptoms with their healthcare provider",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421833/0/en/knight-therapeutics-encourages-women-to-discuss-menopausal-symptoms-with-their-healthcare-provider.html",
+      "published": "2026-12-15T15:09:00Z",
+      "summary": "- Up to 77% of postmenopausal women may experience genitourinary syndrome of menopause, a chronic condition that can affect vaginal and urinary health. i",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d1c115df2a10f4b0",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Thérapeutique Knight encourage les femmes à discuter de leurs symptômes de la ménopause avec leur professionnel de la santé",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421833/0/fr/th%C3%A9rapeutique-knight-encourage-les-femmes-%C3%A0-discuter-de-leurs-sympt%C3%B4mes-de-la-m%C3%A9nopause-avec-leur-professionnel-de-la-sant%C3%A9.html",
+      "published": "2026-12-15T15:09:00Z",
+      "summary": "- Jusqu’à 77 % des femmes ménopausées pourraient présenter un syndrome génito-urinaire de la ménopause, une affection chronique qui peut avoir des répercussions sur la santé vaginale et urinaire. i",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a0c772f23df3ad7e",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Electronic Drives and Controls Earns Third CSIA Recertification, Marking Four Consecutive Successful Audits",
+      "url": "https://www.prnewswire.com/news-releases/electronic-drives-and-controls-earns-third-csia-recertification-marking-four-consecutive-successful-audits-302967569.html",
+      "published": "2026-12-15T15:08:00Z",
+      "summary": "EDC successfully completes its fourth consecutive certification audit, meeting a higher scoring threshold and reaffirming its commitment to sound business practices across its industrial automation, control system integration, and field service operations. PARSIPPANY-TROY HILLS, N.J., Dec....",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "85c37b3fe552f786",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "MDA Space completes acquisition of Collecte Localisation Satellites (\"CLS\")",
+      "url": "https://www.prnewswire.com/news-releases/mda-space-completes-acquisition-of-collecte-localisation-satellites-cls-302968022.html",
+      "published": "2026-12-15T15:07:00Z",
+      "summary": "Creates one of the largest space-based Geointelligence businesses in the world Expands MDA Space global footprint with addition of 40 sites in 19 countries Vertically integrates upstream satellites and near-real-time data services with downstream AI-driven analytics Expected to accelerate...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "6788b6f7d587658a",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "MFour Launches \"Instant Answers\" for Enterprise Survey & Behavior Data",
+      "url": "https://www.prnewswire.com/news-releases/mfour-launches-instant-answers-for-enterprise-survey--behavior-data-302967553.html",
+      "published": "2026-12-15T15:07:00Z",
+      "summary": "Enterprise survey data is one of the most challenging datasets to operationalize instant insights with AI due to gigabytes of depth and multi-dimensional layers. Traditional approaches don't scale—until now. IRVINE, Calif., Dec. 15, 2026 /PRNewswire/ -- MFour Data Research, provider of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "67031056dd1a5da7",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Academy Recognizes Former Senior Health Fellow Cori Uccello With Inaugural Professional Impact Award Established in Her Name",
+      "url": "https://www.prnewswire.com/news-releases/academy-recognizes-former-senior-health-fellow-cori-uccello-with-inaugural-professional-impact-award-established-in-her-name-302968020.html",
+      "published": "2026-12-15T15:06:00Z",
+      "summary": "WASHINGTON, Dec. 15, 2026 /PRNewswire/ -- 2026 American Academy of Actuaries President Tricia Matson, MAAA, FSA, presented Cori Uccello, MAAA, FSA, FCA, MPP, former Academy senior health fellow, with the inaugural Cori E. Uccello Professional Impact Award at the Academy's Leadership...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1dbfb436418d3229",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Global Ordnance Holdings Acquires AG3 Labs, Bringing Attritable American Drone Manufacturing In-House",
+      "url": "https://www.prnewswire.com/news-releases/global-ordnance-holdings-acquires-ag3-labs-bringing-attritable-american-drone-manufacturing-in-house-302968009.html",
+      "published": "2026-12-15T15:05:00Z",
+      "summary": "Acquisition adds U.S.-built attritable aircraft, swarm software, and mesh networking as the Pentagon moves to buy more than 200,000 small drones by 2027 TAMPA, Fla., Dec. 15, 2026 /PRNewswire/ -- Global Ordnance Holdings, a U.S.-owned defense manufacturer and systems integrator for...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "5309e5b6769ad9c0",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SEW BRANDED Recognized by Graphis Advertising Awards for its Kindness is Cool PSA",
+      "url": "https://www.prnewswire.com/news-releases/sew-branded-recognized-by-graphis-advertising-awards-for-its-kindness-is-cool-psa-302967969.html",
+      "published": "2026-12-15T15:05:00Z",
+      "summary": "NEW YORK, Dec. 15, 2026 /PRNewswire/ -- SEW BRANDED, a New York based brand marketing consultancy, has been recognized by the Graphis Advertising Awards 2027 within the Public Services video category for its Kindness is Cool® PSA. The PSA was created for the Luisa Diaz Foundation and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cce9e71bdffb9d4c",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "My Salon Suite Drives Franchise Growth Through 21 Independent Salon Acquisitions and Conversions Throughout 2026",
+      "url": "https://www.prnewswire.com/news-releases/my-salon-suite-drives-franchise-growth-through-21-independent-salon-acquisitions-and-conversions-throughout-2026-302967528.html",
+      "published": "2026-12-15T15:03:00Z",
+      "summary": "Leading salon suite franchise highlights alternative pathways to business ownership as new and existing franchisees expand through strategic acquisitions CARROLLTON, Texas, Dec. 15, 2026 /PRNewswire/ -- My Salon Suite, a salon suite franchise focused on providing beauty, health and...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "e83dd8d57d59eb0b",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Standard Premium Forecasts Key Trends Shaping Premium Finance in 2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421819/0/en/standard-premium-forecasts-key-trends-shaping-premium-finance-in-2027.html",
+      "published": "2026-12-15T15:02:00Z",
+      "summary": "Standard Premium Forecasts Key Trends Shaping Premium Finance in 2027",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f83b4f90f3f6f83f",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Firecrawl Partners with Hirebase to Bring Over 8 Million Live Job Listings to AI Agents",
+      "url": "http://www.businesswire.com/news/home/20261215093754/en/Firecrawl-Partners-with-Hirebase-to-Bring-Over-8-Million-Live-Job-Listings-to-AI-Agents/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T15:00:00Z",
+      "summary": "SAN FRANCISCO--(BUSINESS WIRE)--Firecrawl, the company that gives AI agents access to the world’s knowledge through a single API, today announced a partnership with Hirebase to make over 8.2 million live job listings from nearly 1.2 million companies available through Alexandria, Firecrawl's library of data providers. Job seekers can now search open roles inside the AI tools they already use and apply directly on employers' career sites.Job seekers often encounter duplicate or expired listings w",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "56a672f9bdb4a016",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "T3 Services Group Expands to the Puget Sound with Acquisition of Harts Plumbers, Electricians, & HVAC Technicians",
+      "url": "https://www.prnewswire.com/news-releases/t3-services-group-expands-to-the-puget-sound-with-acquisition-of-harts-plumbers-electricians--hvac-technicians-302967521.html",
+      "published": "2026-12-15T15:00:00Z",
+      "summary": "One of the Pacific Northwest's most trusted home services companies becomes T3's ninth partner across eight states AUSTIN, Texas, Dec. 15, 2026 /PRNewswire/ -- T3 Services Group, a leading group of residential HVAC, plumbing, electrical and drain service companies, announced the...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "4e409f5075a5aaff",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Intelligrated and Trew Establish Global Headquarters in Mason, Ohio",
+      "url": "https://www.prnewswire.com/news-releases/intelligrated-and-trew-establish-global-headquarters-in-mason-ohio-302967882.html",
+      "published": "2026-12-15T15:00:00Z",
+      "summary": "New headquarters builds on the companies' Southwest Ohio roots and supports 226 additional jobs Intelligrated and Trew will establish their global headquarters at the Innovation Way campus in Mason, Ohio. The headquarters project will bring 226 additional jobs to Mason and is supported by...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "27a3ad2a87f5deca",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SEDA Expands Its Energy and Commodities and Risk Management Practices with the Addition of Jake Dunn",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421813/0/en/seda-expands-its-energy-and-commodities-and-risk-management-practices-with-the-addition-of-jake-dunn.html",
+      "published": "2026-12-15T15:00:00Z",
+      "summary": "SEDA Experts LLC, a leading expert witness firm providing world-class financial expert witness services, announced today that Jake Dunn joined the firm as Managing Director. SEDA Experts LLC, a leading expert witness firm providing world-class financial expert witness services, announced today that Jake Dunn joined the firm as Managing Director.",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "01f508d8bc7c9814",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "OSB GROUP PLC - Director/PDMR Shareholding",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421816/0/en/osb-group-plc-director-pdmr-shareholding.html",
+      "published": "2026-12-15T15:00:00Z",
+      "summary": "15 December 2026 LEI: 213800ZBKL9BHSL2K459",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "064c758bc21940a1",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Allied Announces December 2026 Distribution",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421786/0/en/allied-announces-december-2026-distribution.html",
+      "published": "2026-12-15T15:00:00Z",
+      "summary": "TORONTO, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Allied Properties REIT (“Allied”) (TSX:AP.UN) announced today that the Trustees of Allied have declared a distribution of $0.006 per unit for the month of December 2026, representing $0.072 per unit on an annualized basis. The distribution will be payable on January 15, 2027, to unitholders of record as at December 31, 2026.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a2be5ad12e0cf332",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "POWELL MAX LIMITED ANNOUNCES 1-FOR-4 SHARE CONSOLIDATION EFFECTIVE December 17, 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421799/0/en/powell-max-limited-announces-1-for-4-share-consolidation-effective-december-17-2026.html",
+      "published": "2026-12-15T15:00:00Z",
+      "summary": "Class A Ordinary Shares to Begin Trading on a Split-Adjusted Basis on the Nasdaq Capital Market Under the Symbol “PMAX”",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c1805cec5a50c2a8",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ION to air inaugural Scripps Sports Women’s Basketball Showcase Dec. 16",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421814/0/en/ion-to-air-inaugural-scripps-sports-women-s-basketball-showcase-dec-16.html",
+      "published": "2026-12-15T15:00:00Z",
+      "summary": "ION will serve as the exclusive national television home of the inaugural Scripps Sports Women’s Basketball Showcase Dec. 16.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f8b3a6f4aa448a83",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Acme United Corporation Board Approves Cash Dividend",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421777/0/en/acme-united-corporation-board-approves-cash-dividend.html",
+      "published": "2026-12-15T14:54:00Z",
+      "summary": "SHELTON, Conn., Dec. 15, 2026 (GLOBE NEWSWIRE) -- The Board of Directors of Acme United Corporation (NYSE American: ACU) declared a cash dividend of 16 cents per share on its outstanding common stock. The dividend is payable on January 26, 2027, to stockholders of record on the close of business on January 5, 2027.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ACU"
+      ],
+      "id": "33123d20686de7b7",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "RWGI Launches ProphetMetals.com and Provides Shareholder Update",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421753/0/en/rwgi-launches-prophetmetals-com-and-provides-shareholder-update.html",
+      "published": "2026-12-15T14:40:00Z",
+      "summary": "RWGI Launches ProphetMetals.com and Provides Shareholder Update",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "71b07a0695ab5088",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Touchplan Launches AI-Powered Plan Assistant for Voice-Enabled Ticket Creation",
+      "url": "http://www.businesswire.com/news/home/20261215971509/en/Touchplan-Launches-AI-Powered-Plan-Assistant-for-Voice-Enabled-Ticket-Creation/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T14:39:00Z",
+      "summary": "BOSTON--(BUSINESS WIRE)--MOCA Systems, Inc. (MOCA) today announced the availability of Plan Assistant, a new AI feature in Touchplan, its collaborative construction planning and scheduling platform. Plan Assistant lets project teams and trade partners create tickets using natural language voice commands, so they can spend less time manually filling out ticket forms in the field.With voice entry, a team member describes the work in their own words. Plan Assistant then uses this information to fil",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9e7d000c0e30cf0d",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "MDA Space completes acquisition of Collecte Localisation Satellites (\"CLS\")",
+      "url": "https://www.prnewswire.com/news-releases/mda-space-completes-acquisition-of-collecte-localisation-satellites-cls-302967977.html",
+      "published": "2026-12-15T14:37:00Z",
+      "summary": "Creates one of the largest space-based Geointelligence businesses in the world Expands MDA Space global footprint with addition of 40 sites in 19 countries Vertically integrates upstream satellites and near-real-time data services with downstream AI-driven analytics Expected to accelerate...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "777a93ed08fe2387",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Hula Earth Selects Soracom to Scale IoT Biodiversity Monitoring Worldwide",
+      "url": "http://www.businesswire.com/news/home/20261215777172/en/Hula-Earth-Selects-Soracom-to-Scale-IoT-Biodiversity-Monitoring-Worldwide/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T14:35:00Z",
+      "summary": "SEATTLE & MUNICH--(BUSINESS WIRE)-- #InvestorRelations--Soracom, Inc. (TSE: 147A), a cloud-native IoT platform providing connectivity, cloud integration, and AI services for the Internet of Things, today announced that Hula Earth, the Munich-based company building the data layer for biodiversity, has selected Soracom to connect its Hula BioT acoustic sensors. Hula Earth will leverage Soracom’s cellular and satellite connectivity to support reliable data collection and transmission as the company expands globally fr",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8647c3b23dde2e39",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "New LoRaWAN® Specification Lets IoT Fleets Switch Networks Without Touching a Single Device",
+      "url": "http://www.businesswire.com/news/home/20261215442566/en/New-LoRaWAN%C2%AE-Specification-Lets-IoT-Fleets-Switch-Networks-Without-Touching-a-Single-Device/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T14:30:00Z",
+      "summary": "FREMONT, Calif.--(BUSINESS WIRE)-- #IoT--The LoRa Alliance®, the open, non-profit organization defining, evolving and promoting the LoRaWAN® standard, today announced the publication of new technical specifications for device moves. The specifications define a common file format for exporting end-device session state, enabling device owners to migrate their fleet of end-devices from one LoRaWAN network to another without touching or impacting them at all. “A device owner should be able to change netwo",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fcf761856da8b132",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Mediacom Communications Names Robyn Parks Senior Vice President and Head of Growth",
+      "url": "http://www.businesswire.com/news/home/20261215213139/en/Mediacom-Communications-Names-Robyn-Parks-Senior-Vice-President-and-Head-of-Growth/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T14:30:00Z",
+      "summary": "MEDIACOM PARK, N.Y.--(BUSINESS WIRE)--Mediacom Communications today announced the appointment of Robyn Parks as Senior Vice President and Head of Growth. In this role, Parks will lead the company's residential sales and marketing organizations, bringing them together under a unified go-to-market strategy. The residential organization will focus on reinvigorating the brand and go-to-market, increasing customer access through channel expansion, and ensuring that customer offerings make us fit to",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e75ebf4fde990b0e",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Atos and BlueCrest renew strategic managed services partnership to advance cloud operations and digital workplace services",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421731/0/en/atos-and-bluecrest-renew-strategic-managed-services-partnership-to-advance-cloud-operations-and-digital-workplace-services.html",
+      "published": "2026-12-15T14:30:00Z",
+      "summary": "Atos and BlueCrest renew strategic managed services partnership to advance cloud operations and digital workplace services",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1d09ead166eeb232",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Atos et BlueCrest renouvellent leur partenariat stratégique de services managés pour des opérations cloud et des services d’environnement de travail numérique avancés",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421731/0/fr/atos-et-bluecrest-renouvellent-leur-partenariat-strat%C3%A9gique-de-services-manag%C3%A9s-pour-des-op%C3%A9rations-cloud-et-des-services-d-environnement-de-travail-num%C3%A9rique-avanc%C3%A9s.html",
+      "published": "2026-12-15T14:30:00Z",
+      "summary": "Atos et BlueCrest renouvellent leur partenariat stratégique de services managés pour des opérations cloud et des services d’environnement de travail numéri",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5bd26a186029614d",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "MannKind and The Diabetes Link Champion Young Adults Living with Diabetes Through 2026-27 Al Mann Centennial Scholarship",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421735/29517/en/mannkind-and-the-diabetes-link-champion-young-adults-living-with-diabetes-through-2026-27-al-mann-centennial-scholarship.html",
+      "published": "2026-12-15T14:30:00Z",
+      "summary": "MannKind and The Diabetes Link Champion Young Adults Living with Diabetes Through 2026-27 Al Mann Centennial Scholarship",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e334f3c1217fccbd",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "The CEO Is Buying, Regulators Are Engaged, and NeOnc Has a Bigger Story to Tell",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421736/0/en/the-ceo-is-buying-regulators-are-engaged-and-neonc-has-a-bigger-story-to-tell.html",
+      "published": "2026-12-15T14:30:00Z",
+      "summary": "NeOnc’s (NASDAQ: NTHI) CEO is accumulating shares and its two experimental therapies are moving toward additional clinical development",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NTHI"
+      ],
+      "id": "9646311c86b39dfe",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Kraig Labs Could Give Next Year’s Stockings and Sweaters a Genetic Upgrade",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421738/0/en/kraig-labs-could-give-next-year-s-stockings-and-sweaters-a-genetic-upgrade.html",
+      "published": "2026-12-15T14:30:00Z",
+      "summary": "Kraig Labs (OTCQB: KBLB) announced shipment of its first commercial recombinant spider silk yarn order to a globally recognized performance sports brand.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cfeb98a318479902",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Polar Power and T3 Defense Join Forces to Target U.S. Department of War FORTRESS Energy Resilience Opportunity",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421724/0/en/polar-power-and-t3-defense-join-forces-to-target-u-s-department-of-war-fortress-energy-resilience-opportunity.html",
+      "published": "2026-12-15T14:26:00Z",
+      "summary": "Companies align to jointly pursue a potential multi-installation market, pairing T3 Defense's sales and contracting with Polar Power's U.S. manufacturing Companies align to jointly pursue a potential multi-installation market, pairing T3 Defense's sales and contracting with Polar Power's U.S. manufacturing",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "79cc8a97d2e8f077",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Syntiant Introduces NDP130 Neural Decision Processor for Always-On Audio AI in Battery-Constrained Devices",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421721/0/en/syntiant-introduces-ndp130-neural-decision-processor-for-always-on-audio-ai-in-battery-constrained-devices.html",
+      "published": "2026-12-15T14:25:00Z",
+      "summary": "Syntiant introduces NDP130, a low-power audio AI processor combining neural inference, advanced DSP and ultra-low-latency processing.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "268cbf0220aca904",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TJC Acquires Majority Stake in OTR Solutions from Summit Partners",
+      "url": "https://www.prnewswire.com/news-releases/tjc-acquires-majority-stake-in-otr-solutions-from-summit-partners-302967901.html",
+      "published": "2026-12-15T14:15:00Z",
+      "summary": "TJC investment reflects OTR's strong track record of growth and significant opportunity ahead for its freight technology, finance, and payments platform ROSWELL, Ga., Dec. 15, 2026 /PRNewswire/ -- OTR Solutions (\"OTR\"), a leading financial technology and services platform built for the...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "165611ed2e427f7c",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - Irish Residential Properties REIT plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421702/0/en/form-8-3-irish-residential-properties-reit-plc.html",
+      "published": "2026-12-15T14:15:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "99c2e75076c352a4",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Allarity Therapeutics Consolidates Clinical Leadership to Advance Phase 2 Stenoparib Trial Execution",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421700/0/en/allarity-therapeutics-consolidates-clinical-leadership-to-advance-phase-2-stenoparib-trial-execution.html",
+      "published": "2026-12-15T14:15:00Z",
+      "summary": "TARPON SPRINGS, Fla., December 15, 2026 – Allarity Therapeutics, Inc. (“Allarity” or the “Company”) (NASDAQ: ALLR), a clinical-stage pharmaceutical development company focused on personalized cancer treatments, today announced a strategic leadership transition designed to align its corporate structure with its shift toward clinical trial execution and data maturity.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ALLR"
+      ],
+      "id": "970d5debab5a7b83",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - DCC Energy plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421689/0/en/form-8-3-dcc-energy-plc.html",
+      "published": "2026-12-15T14:10:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ae388f22e212eacf",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Europe Snacks Acquires TBM Snacks",
+      "url": "http://www.businesswire.com/news/home/20261215054942/en/Europe-Snacks-Acquires-TBM-Snacks/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-15T14:06:00Z",
+      "summary": "PARIS--(BUSINESS WIRE)--Europe Snacks (the “Group”), a portfolio company of One Rock Capital Partners, LLC (“One Rock”) and manufacturer of savory snacks for private label and global brand owners, today announced the closing of its acquisition of TBM Snacks (“TBM”), a family-owned Polish manufacturer of savory snacks. The addition of TBM marks the Group’s entry into the Polish snack market and provides a platform for further expansion across Central and Eastern Europe. Founded in 1992 and headq",
+      "source": "finnhub:BusinessWire",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "299f8c5ad61996b0",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Carefull Partners with Candescent to Bring Financial Safety and Family Banking Directly into the Intelligent Banking Platform",
+      "url": "http://www.businesswire.com/news/home/20261215843884/en/Carefull-Partners-with-Candescent-to-Bring-Financial-Safety-and-Family-Banking-Directly-into-the-Intelligent-Banking-Platform/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T14:05:00Z",
+      "summary": "NEW YORK--(BUSINESS WIRE)--Carefull, the financial safety platform for older adults and their next-generation families, today announced a partnership with Candescent, a market leader in Intelligent Banking for banks and credit unions, to bring proactive financial safety and family banking directly into its Intelligent Banking platform. With older adults holding nearly two-thirds of U.S. bank deposits, and over 50 million next-generation family members battling scams and money mistakes, Carefull",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bfe7c401944b5836",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Conifex provides operational and liquidity update",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421675/0/en/conifex-provides-operational-and-liquidity-update.html",
+      "published": "2026-12-15T14:05:00Z",
+      "summary": "VANCOUVER, British Columbia, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Conifex Timber Inc. (\"Conifex\") (TSX: CFF) announced today that it has temporarily curtailed operations at its Mackenzie sawmill to preserve liquidity while it pursues financing and related accommodations from its existing lenders.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c834bf706043ed04",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Liftoff's GameRefinery Launches Creative Intelligence to Close the Gap Between User Motivations and Ad Strategy",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421676/0/en/liftoff-s-gamerefinery-launches-creative-intelligence-to-close-the-gap-between-user-motivations-and-ad-strategy.html",
+      "published": "2026-12-15T14:05:00Z",
+      "summary": "New feature uses proprietary motivational data and GenAI to help UA teams improve performance, increase stickiness, and grow overall lifetime value",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "59d340e37a3b2fda",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Voyager Search Closes 2026 With Continued Work Across U.S. Defense and Intelligence",
+      "url": "http://www.businesswire.com/news/home/20261215159177/en/Voyager-Search-Closes-2026-With-Continued-Work-Across-U.S.-Defense-and-Intelligence/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T14:04:00Z",
+      "summary": "TYSONS CORNER, Va.--(BUSINESS WIRE)--The National Geospatial-Intelligence Agency (NGA) and the U.S. Army use the Voyager Platform to find, understand, and govern mission data across disparate and disconnected systems. Voyager indexes and enriches metadata so analysts and operators can see what data exists, where it came from, and how current it is, while access policies govern what they can discover. That same context lays the foundation for AI workflows that can draw on relevant, authorized mi",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "25016534099a0e72",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Værdipapirfonden Lokalinvest - Foreløbige udlodninger for 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421673/0/da/v%C3%A6rdipapirfonden-lokalinvest-forel%C3%B8bige-udlodninger-for-2026.html",
+      "published": "2026-12-15T14:04:00Z",
+      "summary": "Værdipapirfonden Lokalinvest – Foreløbige udlodninger for 2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "93bf73bc104fd8af",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Clearfield Expands FiberFlex® 3000 Active Cabinet Capacity with New High-Density Fiber Expansion Module",
+      "url": "http://www.businesswire.com/news/home/20261215569103/en/Clearfield-Expands-FiberFlex%C2%AE-3000-Active-Cabinet-Capacity-with-New-High-Density-Fiber-Expansion-Module/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T14:00:00Z",
+      "summary": "MINNEAPOLIS--(BUSINESS WIRE)--Clearfield, Inc. (NASDAQ: CLFD), a leader in fiber connectivity solutions for telecom, data center, and network infrastructure environments, today announced a new high-density fiber expansion option for its FiberFlex® 3000 active cabinet platform. The Fiber Expansion Module enables network operators to support up to 1,152 fiber distribution ports while ensuring complete craft separation and eliminating the need to add the footprint of a second full cabinet.As networ",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CLFD"
+      ],
+      "id": "3c8c7969adccd724",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Everforth Achieves AWS AI Services Competency",
+      "url": "http://www.businesswire.com/news/home/20261215587949/en/Everforth-Achieves-AWS-AI-Services-Competency/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T14:00:00Z",
+      "summary": "RICHMOND, Va.--(BUSINESS WIRE)---- $efor #AI--Everforth, Inc. (NYSE: EFOR), a leading technology and digital engineering company, today announced that it has achieved the Amazon Web Services (AWS) AI Services Competency. This prestigious designation recognizes AWS Partners with demonstrated technical expertise and proven success delivering generative AI solutions that meet the highest standards of security, reliability, and operational excellence.As an AWS AI Services Competency Partner, Everforth helps devel",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "EFOR"
+      ],
+      "id": "1235b2cc947db20b",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "VEIR Launches U.S. Superconducting Power Cable Manufacturing Center for Data Centers Ahead of 2027 Commercial Deployments",
+      "url": "http://www.businesswire.com/news/home/20261215602793/en/VEIR-Launches-U.S.-Superconducting-Power-Cable-Manufacturing-Center-for-Data-Centers-Ahead-of-2027-Commercial-Deployments/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T14:00:00Z",
+      "summary": "WOBURN, Mass.--(BUSINESS WIRE)-- #AIInfrastructure--VEIR announces new superconducting cable manufacturing line in Woburn, Massachusetts, supporting commercial-scale production for data centers.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "56a756695326abcd",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Stonebranch Named a Leader in the IDC MarketScape: Worldwide Managed File Transfer Software 2026–2027 Vendor Assessment",
+      "url": "http://www.businesswire.com/news/home/20261215629143/en/Stonebranch-Named-a-Leader-in-the-IDC-MarketScape-Worldwide-Managed-File-Transfer-Software-2026%E2%80%932027-Vendor-Assessment/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T14:00:00Z",
+      "summary": "ALPHARETTA, Ga.--(BUSINESS WIRE)--Stonebranch helps enterprises modernize managed file transfer and orchestrate secure, reliable data delivery across hybrid IT environments.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ca82b9f5fad036b4",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "U.S. Firms Seek AI-Assisted Managed Network Operations",
+      "url": "http://www.businesswire.com/news/home/20261215873431/en/U.S.-Firms-Seek-AI-Assisted-Managed-Network-Operations/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T14:00:00Z",
+      "summary": "STAMFORD, Conn.--(BUSINESS WIRE)---- $III #AI--U.S. enterprises are turning to AI-assisted network operations to manage increasingly complex infrastructure with a more proactive approach, ISG says.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "82ea54784ec8d794",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Samsara Frontline Cup Goes Global in 2027",
+      "url": "http://www.businesswire.com/news/home/20261215712925/en/Samsara-Frontline-Cup-Goes-Global-in-2027/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T14:00:00Z",
+      "summary": "SAN FRANCISCO--(BUSINESS WIRE)--Samsara Inc. (“Samsara”) (NYSE: IOT), the pioneer of the Connected Operations® Platform, today announced the global expansion of the Samsara Frontline Cup, a competition that uses real-world driving data to find and recognize top drivers in the frontline workforce. Following its successful U.S. debut in 2026, the Samsara Frontline Cup will feature four month-long competitions next year in the U.S., Canada, Mexico, and the U.K., with the first competition kicking o",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "IOT"
+      ],
+      "id": "ce19963650849c7f",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Arrow Electronics announces global agreement with Google Cloud to support broader AI adoption",
+      "url": "http://www.businesswire.com/news/home/20261215800250/en/Arrow-Electronics-announces-global-agreement-with-Google-Cloud-to-support-broader-AI-adoption/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T14:00:00Z",
+      "summary": "CENTENNIAL, Colo.--(BUSINESS WIRE)--Arrow Electronics announces a global collaboration with Google Cloud to accelerate AI adoption for small-to-medium-sized businesses.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f1a42b76a44a340c",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Backblaze Q3 Drive Stats: 96% of New Drives Are 20TB+, Moving the Storage Challenge From Hardware to Software",
+      "url": "http://www.businesswire.com/news/home/20261215041321/en/Backblaze-Q3-Drive-Stats-96-of-New-Drives-Are-20TB-Moving-the-Storage-Challenge-From-Hardware-to-Software/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T14:00:00Z",
+      "summary": "SAN FRANCISCO--(BUSINESS WIRE)--Backblaze, Inc. (Nasdaq: BLZE), the capacity tier for AI, today published its Q3 2026 Drive Stats report. Of the 17,320 drives Backblaze deployed in the quarter, 96% (16,607) were 20TB or larger. The report tracks 369,682 data drives across Backblaze's data centers. The quarterly annualized failure rate (AFR) was 1.30%. Key findings Growth is concentrated at the top end. Drives of 20TB or larger now make up 30.84% of the fleet by count and 41.41% of its roughly 6",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BLZE"
+      ],
+      "id": "db0f8b74ccb27aff",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Comtech Receives Extension for Joint Cyber Analysis Course Contract Supporting U.S. Cyber Mission",
+      "url": "http://www.businesswire.com/news/home/20261214202550/en/Comtech-Receives-Extension-for-Joint-Cyber-Analysis-Course-Contract-Supporting-U.S.-Cyber-Mission/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T14:00:00Z",
+      "summary": "CHANDLER, Ariz.--(BUSINESS WIRE)---- $CMTL #5G--December 15, 2026-- Comtech Telecommunications Corp. (NASDAQ: CMTL) (\"Comtech\" or the \"Company\"), a global communications technology leader, today announced it has received an extension of its contract supporting the Joint Cyber Analysis Course (JCAC), a foundational Department of Defense (DoD) cyber training program. The award, received during the Company's first quarter of fiscal year 2027, has a value of approximately $42 million and extends Comtech's support",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CMTL"
+      ],
+      "id": "cb562e57f37233a1",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Opti9 Accelerates Private Cloud Expansion with Carbon60 Acquisition and VMware Pinnacle Partner Designation",
+      "url": "https://www.prnewswire.com/news-releases/opti9-accelerates-private-cloud-expansion-with-carbon60-acquisition-and-vmware-pinnacle-partner-designation-302967770.html",
+      "published": "2026-12-15T14:00:00Z",
+      "summary": "Acquisition expands Opti9's Canadian private cloud footprint, providing coast-to-coast coverage for customers with stringent data residency, security and compliance requirements OTTAWA, ON, Dec. 15, 2026 /PRNewswire/ -- Opti9, a leading North American hybrid cloud, data protection,...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "bd52b9e00e87ab8e",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "/C O R R E C T I O N - Stormtec Water Management, part of WJ Group/",
+      "url": "https://www.prnewswire.com/news-releases/wj-group-acquires-stormtec-and-takes-the-stormtec-name-across-canada-302967097.html",
+      "published": "2026-12-15T14:00:00Z",
+      "summary": "In the news release, WJ Group acquires Stormtec and takes the Stormtec name across Canada, issued 11-Dec-2026 by Stormtec Water Management, part of WJ Group over PR Newswire, we are advised by the company that the paragraph referring to Tony Tomory has been updated. The complete,...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "1437fa548f27add0",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Gannet BioChem Expands Catalog and Large-Scale Manufacturing Capabilities to Support the Full Drug Development Lifecycle",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421622/0/en/gannet-biochem-expands-catalog-and-large-scale-manufacturing-capabilities-to-support-the-full-drug-development-lifecycle.html",
+      "published": "2026-12-15T14:00:00Z",
+      "summary": "Gannet BioChem invests in expanded catalog and large-scale manufacturing capabilities to support customers throughout the full drug development lifecycle.",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6c7d1ddb8e05bbe3",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Greenland Mines Signs Letter of Intent with HS Orka, Iceland’s Largest Privately Held Power Company, to Evaluate Renewable Energy for Processing and Its North Atlantic Critical Metals Corridor",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421635/0/en/greenland-mines-signs-letter-of-intent-with-hs-orka-iceland-s-largest-privately-held-power-company-to-evaluate-renewable-energy-for-processing-and-its-north-atlantic-critical-metal.html",
+      "published": "2026-12-15T14:00:00Z",
+      "summary": "The companies will assess an indicative 20–50 MW of renewable power, together with geothermal heat and other resource streams, as Greenland Mines advances its North Atlantic Critical Metals Corridor The companies will assess an indicative 20–50 MW of renewable power, together with geothermal heat and other resource streams, as Greenland Mines advances its North Atlantic Critical Metals Corridor",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7cae42bf2d6e0dec",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Stasis Drilling Solutions Expands MPD Portfolio, Capabilities, and Footprint in the Permian Basin",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421648/0/en/stasis-drilling-solutions-expands-mpd-portfolio-capabilities-and-footprint-in-the-permian-basin.html",
+      "published": "2026-12-15T14:00:00Z",
+      "summary": "Stasis Drilling Solutions announced the acquisition of the Managed Pressure Drilling (MPD) business of ADS Services in the Permian Basin.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "b26f5c273ae3440a",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tampa Bay Area Real Estate Media Company Febre Frameworks Acquired by RK Equity",
+      "url": "https://www.prnewswire.com/news-releases/tampa-bay-area-real-estate-media-company-febre-frameworks-acquired-by-rk-equity-302967021.html",
+      "published": "2026-12-15T13:45:00Z",
+      "summary": "Viking Mergers & Acquisitions Advises on the Transaction Marking the Next Chapter for Founders Manny and Sean Febre and for Febre Frameworks TAMPA, Fla., Dec. 15, 2026 /PRNewswire/ -- Febre Frameworks, LLC, a Tampa-based real estate photography, video, and 3D tour company, has been...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "86a2a3b5b235a6cf",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tradewinds Universal Adds Cybersecurity to Its Bold Energy Strategy with Completed AIO Acquisition",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421589/0/en/tradewinds-universal-adds-cybersecurity-to-its-bold-energy-strategy-with-completed-aio-acquisition.html",
+      "published": "2026-12-15T13:45:00Z",
+      "summary": "NEW YORK, NY, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Tradewinds Universal, Inc. (Tradewinds) (OTCID: TRWD) has completed its acquisition of All-In-One Solutions (AIO), adding a dedicated cybersecurity business to its energy initiatives and positioning the company at the intersection of two fast-moving markets: independent power and digital protection.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "97e797e4e61506dc",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completed its acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Vonage Brings Richer and More Dynamic Customer Engagement to Intelligent Workspace",
+      "url": "http://www.businesswire.com/news/home/20261215414900/en/Vonage-Brings-Richer-and-More-Dynamic-Customer-Engagement-to-Intelligent-Workspace/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T13:30:00Z",
+      "summary": "PLANO, Texas--(BUSINESS WIRE)--Vonage, part of Ericsson (NASDAQ: ERIC), today announced new Rich Communication Services (RCS) and video engagement capabilities within Vonage Contact Center (VCC) Intelligent Workspace, giving businesses more interactive, visual, and personal ways to connect with customers. From branded outbound messaging and customer-initiated RCS conversations to live video assistance, the new capabilities go well beyond conventional text and voice, while integrating natively i",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ERIC"
+      ],
+      "id": "170a146e0b892ae2",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Breachsense Finds Dark Web Monitoring That Only Checks Email Addresses Misses 76% of Stolen VPN and Remote Access Passwords",
+      "url": "http://www.businesswire.com/news/home/20261215095109/en/Breachsense-Finds-Dark-Web-Monitoring-That-Only-Checks-Email-Addresses-Misses-76-of-Stolen-VPN-and-Remote-Access-Passwords/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T13:20:00Z",
+      "summary": "BEACHWOOD, Ohio--(BUSINESS WIRE)--Breachsense, a dark web monitoring API, found that 76.3% of the company VPN and remote access passwords in the stealer logs it indexed in November 2026 were saved with a username such as jsmith, not an email address. The finding is from the Breachsense November 2026 Infostealer Report.In November, Breachsense indexed stealer logs from 302,431 computers infected with infostealer malware. Of those computers, 6,800 (2.2%) had a saved password for a company's remote",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "287c47dc0eed0daa",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TURBO ENERGY SHAREHOLDERS APPROVE ACQUISITION TO EXPAND ITS INTEGRATED SOLAR, STORAGE AND ENERGY MANAGEMENT PLATFORM",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421548/0/en/turbo-energy-shareholders-approve-acquisition-to-expand-its-integrated-solar-storage-and-energy-management-platform.html",
+      "published": "2026-12-15T13:15:00Z",
+      "summary": "VALENCIA, Spain, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Turbo Energy, S.A. (Nasdaq: TURB) (“Turbo Energy” or the “Company”), an energy technology company focused on battery storage and intelligent energy management, today announced that its shareholders approved all proposals put to a vote at its Extraordinary General Meeting held on December 14, 2026 in Valencia, including the acquisition of IM2 Energía Solar (“IM2”) and Greentech Solutions (“Greentech”) from Umbrella Global Energy (“Umbrella”), the Company’s majority shareholder.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "TURB"
+      ],
+      "id": "2319ac7cc07e380e",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "shareholders approved"
+        }
+      ]
+    },
+    {
+      "title": "Genesis Automation Healthcare Acquires Jump Technologies to Track Every Hospital Supply From the Loading Dock to the Patient",
+      "url": "https://www.prnewswire.com/news-releases/genesis-automation-healthcare-acquires-jump-technologies-to-track-every-hospital-supply-from-the-loading-dock-to-the-patient-302966784.html",
+      "published": "2026-12-15T13:10:00Z",
+      "summary": "InnerTrack chain-of-custody receiving and JumpStock point-of-use replenishment join the Genesis Clinical Lifecycle Management Platform, which now supports more than 500 healthcare facilities across the U.S., U.K. and Ireland ST. PETERSBURG, Fla., Dec. 15, 2026 /PRNewswire/ -- Genesis...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "7bb8e5f1583ab61a",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NetJets Now Operating Private Aviation’s Largest Satellite Wi-Fi-Equipped Fleet",
+      "url": "http://www.businesswire.com/news/home/20261215848192/en/NetJets-Now-Operating-Private-Aviation%E2%80%99s-Largest-Satellite-Wi-Fi-Equipped-Fleet/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T13:05:00Z",
+      "summary": "COLUMBUS, Ohio--(BUSINESS WIRE)--NetJets®, the global leader in private aviation, announced that it has equipped more than 500 of its aircraft with high-speed internet. With this milestone, NetJets is offering connectivity at a scale unmatched in private aviation, as the size of NetJets’ satellite Wi-Fi-equipped fleet is greater than the entire fleet size of any other operator. The investment reflects the company’s dedication to continually advancing the onboard experience, enabling customers,",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "89bd1cc206c7316c",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "yoummday acquires Limitless Technology Group to accelerate the international growth of its customer service platform",
+      "url": "https://www.prnewswire.com/news-releases/yoummday-acquires-limitless-technology-group-to-accelerate-the-international-growth-of-its-customer-service-platform-302967644.html",
+      "published": "2026-12-15T13:05:00Z",
+      "summary": "MUNICH and LONDON, Dec. 15, 2026 /PRNewswire/ -- yoummday has acquired Limitless Technology Group (\"Limitless\"), strengthening its position as a leading provider of flexible, technology-enabled CX outsourcing. Since 2016, both companies have challenged the traditional call center model,...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "edc186f767bcafb6",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Osceola Capital-Backed Fortify Restoration Acquires North Star Contractors",
+      "url": "https://www.prnewswire.com/news-releases/osceola-capital-backed-fortify-restoration-acquires-north-star-contractors-302967188.html",
+      "published": "2026-12-15T13:05:00Z",
+      "summary": "Acquisition Strengthens Fortify's South Florida Presence and Expands Its Structural Restoration and Building Envelope Capabilities MIAMI, Dec. 15, 2026 /PRNewswire/ -- Fortify Restoration, a portfolio company of Osceola Capital, today announced the acquisition of North Star Contractors, a...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "6bc65252ff217d7a",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FG Communities Completes Acquisition of Two Communities in the Charlotte Region",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421535/0/en/fg-communities-completes-acquisition-of-two-communities-in-the-charlotte-region.html",
+      "published": "2026-12-15T13:05:00Z",
+      "summary": "Mount Holly and Maiden acquisitions add two communities within commuting distance of Charlotte Mount Holly and Maiden acquisitions add two communities within commuting distance of Charlotte",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "3e2fa044684d197b",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "87% of Banking Teams Say Autonomous Testing Is Key to Keeping Pace With AI Code, SmartBear Survey Finds",
+      "url": "http://www.businesswire.com/news/home/20261215709785/en/87-of-Banking-Teams-Say-Autonomous-Testing-Is-Key-to-Keeping-Pace-With-AI-Code-SmartBear-Survey-Finds/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T13:01:00Z",
+      "summary": "SOMERVILLE, Mass.--(BUSINESS WIRE)--SmartBear, helping teams build, test, and ship quality software at AI speed and scale, today announced new survey results showing that 87% of banking and financial services teams say autonomous testing would help them keep pace with AI-generated code, as AI’s speed takes a toll on quality. More than half (55%) have experienced quality issues from AI code development outrunning testing in the past year, and 46% have shipped AI-generated code that later failed",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2fd9b91dce222e4d",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CoLab’s AI-Powered Product Development Platform Selected by CAE to Advance Hardware Engineering",
+      "url": "http://www.businesswire.com/news/home/20261215270987/en/CoLab%E2%80%99s-AI-Powered-Product-Development-Platform-Selected-by-CAE-to-Advance-Hardware-Engineering/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T13:00:00Z",
+      "summary": "ST. JOHN’S, Newfoundland and Labrador--(BUSINESS WIRE)--CoLab’s platform will help CAE accelerate engineering processes, strengthen knowledge sharing, and lay the groundwork for AI-enabled engineering.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a5dabed899748446",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "New Inovalon Research Reveals Understaffing as a Top Patient Safety Threat in Hospitals and Post-Acute Care",
+      "url": "http://www.businesswire.com/news/home/20261215602151/en/New-Inovalon-Research-Reveals-Understaffing-as-a-Top-Patient-Safety-Threat-in-Hospitals-and-Post-Acute-Care/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T13:00:00Z",
+      "summary": "BOWIE, Md.--(BUSINESS WIRE)--Inovalon's national survey of clinical leaders links workforce instability to patient safety risks in hospitals and post-acute care.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "748b1eef4f147505",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Farmers National Company Acquires Heng Farm Management",
+      "url": "https://www.prnewswire.com/news-releases/farmers-national-company-acquires-heng-farm-management-302966927.html",
+      "published": "2026-12-15T13:00:00Z",
+      "summary": "OMAHA, Neb., Dec. 15, 2026 /PRNewswire/ -- Farmers National Company (FNC), the nation's leading landowner services company, announced the acquisition of Heng Farm Management of York, Nebraska, adding nearly 10,000 acres of high-quality farmland in eastern Nebraska to its management...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "cff5fc29f4a79aaa",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Virtusa Acquires Boutique Insurtech Yovant to Accelerate AI Native Transformations in Property & Casualty Insurance",
+      "url": "https://www.prnewswire.com/news-releases/virtusa-acquires-boutique-insurtech-yovant-to-accelerate-ai-native-transformations-in-property--casualty-insurance-302966507.html",
+      "published": "2026-12-15T13:00:00Z",
+      "summary": "The acquisition brings specialized expertise to optimize enterprise software implementations and accelerate digital & AI transformation for P&C insurance customers SOUTHBOROUGH, Mass., Dec. 15, 2026 /PRNewswire/ -- Virtusa, a global AI native engineering services company, today announced...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "877767109c347fee",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NUS Shareholders: Amparo Law Firm PLLC Is Investigating Whether Nu Skin Enterprises's $5.30-Per-Share Sale to Sandlot Partners NS Parent Delivers the Best Value for Shareholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421488/0/en/nus-shareholders-amparo-law-firm-pllc-is-investigating-whether-nu-skin-enterprises-s-5-30-per-share-sale-to-sandlot-partners-ns-parent-delivers-the-best-value-for-shareholders.html",
+      "published": "2026-12-15T13:00:00Z",
+      "summary": "Amparo Law Firm PLLC, through its Amparo Investor Rights practice, is investigating whether $5.30 per share is the best price Nu Skin Enterprises, Inc. (NYSE: NUS) shareholders could obtain, whether the board ran a sale process designed to get it, and whether shareholders may have claims for...",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NUS"
+      ],
+      "id": "cee432f9c569e259",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "Post Road Management adds 296 apartments in Wichita with Maple Ridge and Meadowlark acquisitions",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421473/0/en/post-road-management-adds-296-apartments-in-wichita-with-maple-ridge-and-meadowlark-acquisitions.html",
+      "published": "2026-12-15T12:59:00Z",
+      "summary": "Two acquisitions continue PRM expansion in Wichita with plans for further investment in both communities Two acquisitions continue PRM expansion in Wichita with plans for further investment in both communities",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "620cfdca79422252",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Vital Medtech welcomes CJ Medical to the group following acquisition by Fannin UK, a Vital Medtech company",
+      "url": "https://www.prnewswire.com/news-releases/vital-medtech-welcomes-cj-medical-to-the-group-following-acquisition-by-fannin-uk-a-vital-medtech-company-302967812.html",
+      "published": "2026-12-15T12:53:00Z",
+      "summary": "Acquisition strengthens Vital Medtech's UK presence and expands its specialist capabilities in endourology MEASHAM, England, Dec. 15, 2026 /PRNewswire/ -- Vital Medtech, a European medical technology group focused on minimally invasive procedures, is delighted to welcome CJ Medical, a...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "291f1b0576ab7bc3",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SKF divests Automotive Seals business as part of the industrial focus",
+      "url": "https://www.prnewswire.com/news-releases/skf-divests-automotive-seals-business-as-part-of-the-industrial-focus-302967807.html",
+      "published": "2026-12-15T12:52:00Z",
+      "summary": "GOTHENBURG, Sweden, Dec. 15, 2026 /PRNewswire/ -- In line with the Group's strategic direction to become a focused industrial company, SKF has signed an agreement to divest its wholly owned Automotive Seals business, which is a part of SKF and its Specialized Industrial Solutions (SIS)...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "602095f535972046",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Vital Medtech welcomes CJ Medical to the group following acquisition by Fannin UK, a Vital Medtech company",
+      "url": "https://www.prnewswire.com/news-releases/vital-medtech-welcomes-cj-medical-to-the-group-following-acquisition-by-fannin-uk-a-vital-medtech-company-302967800.html",
+      "published": "2026-12-15T12:48:00Z",
+      "summary": "Acquisition strengthens Vital Medtech's UK presence and expands its specialist capabilities in endourology MEASHAM, England, Dec. 15, 2026 /PRNewswire/ -- Vital Medtech, a European medical technology group focused on minimally invasive procedures, is delighted to welcome CJ Medical, a...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "6d3bc912c6804baa",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SKF divests Automotive Seals business as part of the industrial focus",
+      "url": "https://www.prnewswire.com/news-releases/skf-divests-automotive-seals-business-as-part-of-the-industrial-focus-302967798.html",
+      "published": "2026-12-15T12:45:00Z",
+      "summary": "GOTHENBURG, Sweden, Dec. 15, 2026 /PRNewswire/ -- In line with the Group's strategic direction to become a focused industrial company, SKF has signed an agreement to divest its wholly owned Automotive Seals business, which is a part of SKF and its Specialized Industrial Solutions (SIS)...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9ea00f8553d21ebf",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - Gresham House Energy Storage Fund Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421466/0/en/form-8-3-gresham-house-energy-storage-fund-plc.html",
+      "published": "2026-12-15T12:43:00Z",
+      "summary": "8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1df76b31455c7f85",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Raymond James Selects LTM to Accelerate Technology Transformation",
+      "url": "http://www.businesswire.com/news/home/20261214979209/en/Raymond-James-Selects-LTM-to-Accelerate-Technology-Transformation/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T12:30:00Z",
+      "summary": "MUMBAI, India--(BUSINESS WIRE)---- $LTM #AI--LTM today announced an expansion of its strategic partnership with Raymond James to advance its technology transformation journey.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0a066780df185f15",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Kourtney Kardashian Barker's Lemme to Be Acquired by The Quality Group",
+      "url": "https://www.prnewswire.com/news-releases/kourtney-kardashian-barkers-lemme-to-be-acquired-by-the-quality-group-302967773.html",
+      "published": "2026-12-15T12:23:00Z",
+      "summary": "This acquisition brings together one of the fastest-growing U.S. wellness brands with the European leader in the better-for-you category NEW YORK, Dec. 15, 2026 /PRNewswire/ -- The Quality Group (TQG), one of Europe's leading and fastest-growing consumer brand platforms, today announced...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition",
+        "to be acquired"
+      ],
+      "tickers": [],
+      "id": "e2642f4a2a5d5a9d",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NationsBenefits and Ridley's Family Markets Expand Benefit Access for Rural Communities",
+      "url": "http://www.businesswire.com/news/home/20261215838306/en/NationsBenefits-and-Ridleys-Family-Markets-Expand-Benefit-Access-for-Rural-Communities/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T12:00:00Z",
+      "summary": "PLANTATION, Fla.--(BUSINESS WIRE)-- #NationsBenefits--NationsBenefits®, the leading healthcare fintech and benefit outcomes company, today announced a new network integration with Ridley’s Family Markets, a family-owned grocer serving communities across Colorado, Idaho, Montana, Nevada, Utah, and Wyoming. This retail network expansion makes it easier for eligible health plan members to shop for nutritious groceries, over-the-counter (OTC) wellness items, and essential health goods, and for health plans to know ben",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6840849365f7a37b",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FG Communities Holdings Provides Update on Its Investment in FG Communities, Inc. Following the Acquisition of Two Charlotte-Area Communities",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421422/0/en/fg-communities-holdings-provides-update-on-its-investment-in-fg-communities-inc-following-the-acquisition-of-two-charlotte-area-communities.html",
+      "published": "2026-12-15T12:00:00Z",
+      "summary": "CHARLOTTE, N.C., Dec. 15, 2026 (GLOBE NEWSWIRE) -- FG Communities Holdings Inc. (Nasdaq: FGC, FGCPP) (the “Company”) today provided an update on its investment in FG Communities, Inc., a privately held real estate company (“FGCI”). The Company invested $10.0 million in FGCI common stock in September 2026. At September 30, 2026, that investment represented approximately 8.2% of FGCI’s outstanding common stock. Mount Holly and Maiden acquisitions add two fully occupied communities to the portfolio of FG Communities, Inc. in the greater Charlotte region.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "bc23c2d1db4940d3",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "N-able Recognized for Excellence in Leadership, Human Resources and Culture",
+      "url": "http://www.businesswire.com/news/home/20261215621025/en/N-able-Recognized-for-Excellence-in-Leadership-Human-Resources-and-Culture/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T11:00:00Z",
+      "summary": "BURLINGTON, Mass.--(BUSINESS WIRE)--N-able, Inc. (NYSE: NABL), a global cybersecurity company delivering business resilience, today announced five new industry awards recognizing excellence in leadership, human resources and workplace culture.N-able Chief People Officer Kathleen Pai was recognized in the 2026 Stevie Awards for Women in Business, Bronze, in the Achievement in Human Resources category. Her winning nomination, Putting People at the Center of Everything We Do, recognizes her commitm",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NABL"
+      ],
+      "id": "a95b82964464e855",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Velocity1 Named Verkada Diamond Partner Again for FY 2027",
+      "url": "http://www.businesswire.com/news/home/20261215836138/en/Velocity1-Named-Verkada-Diamond-Partner-Again-for-FY-2027/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T11:00:00Z",
+      "summary": "NASHVILLE, Tenn.--(BUSINESS WIRE)--Velocity1, an RJ Young company, has been named a Verkada Diamond Partner for fiscal year 2027. Diamond is the highest tier in Verkada's partner program, and only a small group of partners reach it. Velocity1 first earned Diamond status for FY 2026, not long after joining Verkada's partner network. Plenty of partners spend years working their way up the tiers. Velocity1 got there fast, and earned it again this year. \"Velocity1 has grown fast as a brand, and our",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0e75189ff88e3670",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - RHI Magnesita N.V.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421374/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html",
+      "published": "2026-12-15T10:57:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b5038061578bb183",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - Vesuvius Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421373/0/en/man-group-plc-form-8-3-vesuvius-plc.html",
+      "published": "2026-12-15T10:55:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "84f8af40577347f7",
+      "fetched_at": "2026-12-15T15:22:49Z",
+      "risk_tags": []
+    },
     {
       "title": "Gulbrandsen launches ACCUBAR hyperbranched polyalphaolefins",
       "url": "https://www.prnewswire.com/news-releases/gulbrandsen-launches-accubar-hyperbranched-polyalphaolefins-302967547.html",
@@ -270,6 +1713,19 @@
       "tickers": [],
       "id": "95aa214ebaf7fcf6",
       "fetched_at": "2026-12-15T10:46:00Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Webuy to take 49% stake in Malaysia’s Hongly Group",
+      "url": "https://seekingalpha.com/news/4682464-webuy-to-take-49-stake-in-malaysias-hongly-group?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-15T09:59:03Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f62f6f05b7a7961b",
+      "fetched_at": "2026-12-15T15:22:49Z",
       "risk_tags": []
     },
     {
