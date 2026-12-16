@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T09:29:28Z",
+  "generated_at": "2026-12-16T09:38:31Z",
   "feeds": {
     "businesswire-all": "ok (59)",
     "prnewswire-ma": "ok (20)",
@@ -10,6 +10,32 @@
     "finnhub": "ok (28)"
   },
   "items": [
+    {
+      "title": "Sinopec veröffentlicht Energieprognose auf dem jährlichen Forum in Peking und rechnet mit einem möglichen Höchststand der Ölnachfrage noch vor 2030",
+      "url": "https://www.prnewswire.com/news-releases/sinopec-veroffentlicht-energieprognose-auf-dem-jahrlichen-forum-in-peking-und-rechnet-mit-einem-moglichen-hochststand-der-olnachfrage-noch-vor-2030-302969104.html",
+      "published": "2026-12-16T09:35:00Z",
+      "summary": "PEKING, 16. Dezember 2026 /PRNewswire/ -- Die weltweite Ölnachfrage könnte bereits vor 2030 ihren Höchststand erreichen, während der gesamte Primärenergieverbrauch voraussichtlich um das Jahr 2040 seinen Höchststand erreichen wird. Dies geht aus einem neuen Energieausblick hervor, den die...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6b98742e065d0b8c",
+      "fetched_at": "2026-12-16T09:38:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.5 (EPT/RI) - CAB Payments Holdings Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422386/0/en/form-8-5-ept-ri-cab-payments-holdings-plc.html",
+      "published": "2026-12-16T09:34:00Z",
+      "summary": "FORM 8.5 (EPT/RI)",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1aff4b9dc90eb259",
+      "fetched_at": "2026-12-16T09:38:30Z",
+      "risk_tags": []
+    },
     {
       "title": "La Cumbre Mundial del Deporte reunirá en Dubái a líderes del deporte internacional para definir el futuro del sector",
       "url": "https://www.prnewswire.com/news-releases/la-cumbre-mundial-del-deporte-reunira-en-dubai-a-lideres-del-deporte-internacional-para-definir-el-futuro-del-sector-302969094.html",
