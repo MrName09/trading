@@ -1,7 +1,70 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T15:48:08Z",
+  "generated_at": "2026-12-16T06:27:30Z",
   "candidates": [
+    {
+      "accession": "0001753926-26-002424",
+      "form": "8-K",
+      "filed_date": "2026-12-15",
+      "company_name": "Rocket Lab Corp",
+      "cik": 1819994,
+      "ticker": "RKLB",
+      "all_tickers": [
+        "RKLB"
+      ],
+      "filer_name": "Rocket Lab Corp",
+      "filer_cik": 1819994,
+      "filer_ticker": "RKLB",
+      "items": [
+        "7.01",
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 15, 2026 ROCKET LAB CORPORATION (Exact name of Registrant as Specified in Its Charter) Delaware 001-39560 39-2182599 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 3881 McGowen Street Long Beach , California 90808 (Address of Principal Executive Offices) (Zip Code) Registrant’s Telephone Number, Including Area Code: 714 465-5737 Not Applicable (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share RKLB Nasdaq Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 7.01 Reg",
+      "context": "…Current Report on Form 8-K filed by the Company with the Securities and Exchange Commission (the “SEC”) on June 29, 2026, the Company entered into an Agreement and Plan of Merger, dated as of June 28, 2026 (the “Merger Agreement”), with Iridium, Ion Merger Sub I, Inc. and Ion Merger Sub II, LLC, pur…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/0001753926-26-002424-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1819994/0001753926-26-002424.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T06:27:11Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001538263-26-000128",
+      "form": "8-K",
+      "filed_date": "2026-12-15",
+      "company_name": "HomeTrust Bancshares, Inc.",
+      "cik": 1538263,
+      "ticker": "HTB",
+      "all_tickers": [
+        "HTB"
+      ],
+      "filer_name": "HomeTrust Bancshares, Inc.",
+      "filer_cik": 1538263,
+      "filer_ticker": "HTB",
+      "items": [
+        "5.02",
+        "5.07",
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "htbi-20261214 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 14, 2026 HOMETRUST BANCSHARES, INC. (Exact name of registrant as specified in its charter) Maryland 001-35593 45-5055422 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 10 Woodfin Street , Asheville , North Carolina 28801 (Address of principal executive offices) (Zip Code) Registrant's telephone number, including area code: (828) 259-3939 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities Registered Pursuant to Section 12(b) of the Act: Title of each class Trading Symbol Name of each exchange on which registered Common Stock, par value $0.01 per share HTB The New York Stock Exchange LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange A",
+      "context": "…ation (“Blue Ridge Bank”), to be followed immediately by the merger (the “Second-Step Merger”) of Blue Ridge with and into HomeTrust, pursuant to the Agreement and Plan of Merger, dated as of August 16, 2026 (the “Merger Agreement”), by and among HomeTrust, Blue Ridge and Merger Sub. Mr. Reynolds wi…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1538263/000153826326000128/0001538263-26-000128-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1538263/0001538263-26-000128.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T06:27:11Z",
+      "status": "new"
+    },
     {
       "accession": "0001286139-26-000039",
       "form": "8-K",
@@ -31,6 +94,185 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1286139/0001286139-26-000039.txt",
       "source": "current-feed",
       "found_at": "2026-12-15T15:22:41Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-129730",
+      "form": "8-K",
+      "filed_date": "2026-12-15",
+      "company_name": "VARONIS SYSTEMS INC",
+      "cik": 1361113,
+      "ticker": "VRNS",
+      "all_tickers": [
+        "VRNS"
+      ],
+      "filer_name": "VARONIS SYSTEMS INC",
+      "filer_cik": 1361113,
+      "filer_ticker": "VRNS",
+      "items": [
+        "8.01"
+      ],
+      "score": 8,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 15, 2026 VARONIS SYSTEMS, INC. (Exact name of registrant as specified in its charter) Delaware 001-36324 57-1222280 (State or Other Jurisdiction of Incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 801 Brickell Avenue Miami , Florida 33131 (Address of Principal Executive Offices) (Zip Code) ( 877 ) 292-8767 (Registrant’s telephone number, including area code) N/A (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.001 per share VRNS The NASDAQ Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01. Other Events. Int",
+      "context": "…ory Note As previously disclosed, on October 15, 2026, Varonis Systems, Inc., a Delaware corporation (the “ Company ” or “ Varonis ”) entered into an Agreement and Plan of Merger (the “ Merger Agreement ”) with Proofpoint, Inc., a Delaware corporation (“ Proofpoint ” or “ Parent ”), and Vail Merger…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1361113/000121390026129730/0001213900-26-129730-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1361113/0001213900-26-129730.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T06:27:12Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-129720",
+      "form": "8-K",
+      "filed_date": "2026-12-15",
+      "company_name": "AIR INDUSTRIES GROUP",
+      "cik": 1009891,
+      "ticker": "AIRI",
+      "all_tickers": [
+        "AIRI"
+      ],
+      "filer_name": "AIR INDUSTRIES GROUP",
+      "filer_cik": 1009891,
+      "filer_ticker": "AIRI",
+      "items": [
+        "8.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (date of earliest event reported): December 7, 2026 AIR INDUSTRIES GROUP (Exact Name of Registrant as Specified in its Charter) Nevada 001-35927 80-0948413 (State or Other Jurisdiction of Incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 1460 Fifth Avenue , Bay Shore , New York 11706 (Address of Principal Executive Offices) (Zip Code) ( 631 ) 968-5000 (Registrant’s Telephone Number, Including Area Code) Not Applicable (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☒ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.001 AIRI NYSE American Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01 Regulation FD Disclosure On De",
+      "context": "…Group, Michael Taglich, Does I-X, Roe Corporations IX - XX, Case No. A-26-963421-B arising out of the termination by Air of the Amended and Restated Agreement and Plan of Merger dated July 2, 2026, between Air and Tenax, as amended. The Complaint seeks, among other things, unspecified monetary dama…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1009891/000121390026129720/0001213900-26-129720-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1009891/0001213900-26-129720.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T06:27:12Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-497628",
+      "form": "8-K",
+      "filed_date": "2026-12-15",
+      "company_name": "DANA Inc",
+      "cik": 26780,
+      "ticker": "DAN",
+      "all_tickers": [
+        "DAN"
+      ],
+      "filer_name": "DANA Inc",
+      "filer_cik": 26780,
+      "filer_ticker": "DAN",
+      "items": [
+        "1.01",
+        "2.03",
+        "8.01",
+        "9.01"
+      ],
+      "score": 9,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "offer to purchase"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 15, 2026 Dana Incorporated (Exact name of registrant as specified in its charter) Delaware 1-1063 26-1531856 (State or other jurisdiction of incorporation or organization) (Commission File Number) (I.R.S. Employer Identification Number) 3939 Technology Drive , Maumee , Ohio 43537 (Address of principal executive offices, including Zip Code) (419) 887-3000 (Registrant’s telephone number, including area code) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading symbol(s) Name of each exchange on which registered Common Stock, $0.01 par value DAN New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01. Entry into a Material Definitive Agreement. On December 15, 2026, Dana Inc",
+      "context": "…that the Notes will be senior unsecured obligations of the Issuer. From and after the consummation of the mergers (the “Mergers”) contemplated by the Agreement and Plan of Merger, dated as of June 10, 2026 (as amended, the “Merger Agreement”), by and among the Issuer, Eaton Corporation plc, Eaton Co…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/26780/000119312526497628/0001193125-26-497628-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/26780/0001193125-26-497628.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T06:27:08Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-497623",
+      "form": "8-K",
+      "filed_date": "2026-12-15",
+      "company_name": "BLUE RIDGE BANKSHARES, INC.",
+      "cik": 842717,
+      "ticker": "BRBS",
+      "all_tickers": [
+        "BRBS"
+      ],
+      "filer_name": "BLUE RIDGE BANKSHARES, INC.",
+      "filer_cik": 842717,
+      "filer_ticker": "BRBS",
+      "items": [
+        "5.07",
+        "8.01",
+        "9.01"
+      ],
+      "score": 4,
+      "matched_keywords": [
+        "agreement and plan of merger"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 15, 2026 BLUE RIDGE BANKSHARES, INC. (Exact name of Registrant as Specified in Its Charter) Virginia 001-39165 54-1838100 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 1801 Bayberry Court Suite 101 Richmond , Virginia 23226 (Address of Principal Executive Offices) (Zip Code) Registrant’s Telephone Number, Including Area Code: (888) 331-6521 (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, no par value BRBS NYSE American LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 5.07 Submission of Matters to a",
+      "context": "…6 (the “Joint Proxy Statement/Prospectus”). The proposals and voting results for each proposal were as follows: Proposal 1. A proposal to approve the Agreement and Plan of Merger (as may be amended or supplemented from time to time in accordance with its terms), dated August 16, 2026, by and among H…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/842717/000119312526497623/0001193125-26-497623-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/842717/0001193125-26-497623.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T06:27:09Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001140361-26-048185",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-15",
+      "company_name": "BARNWELL INDUSTRIES INC",
+      "cik": 10048,
+      "ticker": "BRN",
+      "all_tickers": [
+        "BRN"
+      ],
+      "filer_name": "BARNWELL INDUSTRIES INC",
+      "filer_cik": 10048,
+      "filer_ticker": "BRN",
+      "items": [],
+      "score": 6,
+      "matched_keywords": [
+        "tender offer",
+        "will acquire all of the outstanding"
+      ],
+      "snippet": "TABLE OF CONTENTS UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE 14A Proxy Statement Pursuant to Section 14(a) of the Securities Exchange Act of 1934 Filed by the Registrant ☒ Filed by a Party other than the Registrant ☐ Check the appropriate box: ☐ Preliminary Proxy Statement ☐ Confidential, for Use of the Commission Only (as permitted by Rule 14a-6(e)(2)) ☒ Definitive Proxy Statement ☐ Definitive Additional Materials ☐ Soliciting Material under § 240.14a-12 Barnwell Industries, Inc. (Name of Registrant as Specified In Its Charter) (Name of Person(s) Filing Proxy Statement if other than the Registrant) Payment of Filing Fee (Check the appropriate box): ☐ No fee required ☒ Fees paid previously with preliminary materials. ☐ Fee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11. TABLE OF CONTENTS BARNWELL INDUSTRIES, INC. 24 Greenway Plaza, Suite 1800Q Houston, Texas 77046 December 15, 2026 Dear Stockholder: You are cordially invited to attend a special meeting of stockholders (the “Special Meeting”) of Barnwell Industries, Inc. (“Barnwell,” the “Company,” “we,” “us” or “our”), to be held on January 12, 2027 , at 10:00 a.m., Central Time, at the Company’s executive offices, 24 Greenway Plaza, Suite 1800Q, Houston, Texas 77046. At the Special Meeting, you will be asked to consider and vote on a proposal to approve the sale of the Company’s Canadian oil and natural gas business (the “Asset Sale”) to 2798913 Alberta Ltd., an Alberta corporation (the “Purchaser”), pursuant to the Share Purchase and Sale Agreement, dated October 5, 2026, between the Company and the Purchaser (as amended by the Amending Agreement, dated November 27, 2026 (the “Amending Agreement”), and the Second Amending Agreement, dated December 11, 2026 (the “Second Amending Agreement”), and as it may be further amended from time to time, the “Purchase Agreement”). The Asset Sale may constitute a sale of all or substantially ",
+      "context": "…al contacts, negotiations or transactions between the Company or its affiliates and the Purchaser or its affiliates concerning a merger, acquisition, tender offer, election of directors or sale of a material amount of assets. 18 TABLE OF CONTENTS THE PURCHASE AGREEMENT The following summarizes mater…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/10048/000114036126048185/0001140361-26-048185-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/10048/0001140361-26-048185.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T06:27:14Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-137428",
+      "form": "S-4",
+      "filed_date": "2026-12-15",
+      "company_name": "Ameris Bancorp",
+      "cik": 351569,
+      "ticker": "ABCB",
+      "all_tickers": [
+        "ABCB"
+      ],
+      "filer_name": "Ameris Bancorp",
+      "filer_cik": 351569,
+      "filer_ticker": "ABCB",
+      "items": [],
+      "score": 9,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger",
+        "termination fee",
+        "exchange ratio"
+      ],
+      "snippet": "tm2631531-1_s4 - none - 21.3552127s Table of Contents As filed with the Securities and Exchange Commission on December 15, 2026 Registration No. 333- ​ ​ ​ UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 ​ FORM S-4 REGISTRATION STATEMENT UNDER THE SECURITIES ACT OF 1933 ​ AMERIS BANCORP (Exact name of registrant as specified in its charter) ​ ​ Georgia ​ ​ 6022 ​ ​ 58-1456434 ​ ​ (State or other jurisdiction of incorporation or organization) ​ ​ (Primary Standard Industrial Classification Code Number) ​ ​ (I.R.S. Employer Identification Number) ​ ​ ​ ​ ​ 3490 Piedmont Road N.E., Suite 1550 Atlanta, Georgia 30305 (404) 639-6500 ​ ​ ​ ​ (Address, including zip code, and telephone number, including area code, of registrant’s principal executive offices) ​ H. Palmer Proctor, Jr. Chief Executive Officer Ameris Bancorp 3490 Piedmont Road N.E., Suite 1550 Atlanta, Georgia 30305 (404) 639-6500 (Name, address, including zip code, and telephone number, including area code, of agent for service) ​ Copies to: ​ Edward D. Herlihy, Esq. Brandon C. Price, Esq. Wachtell, Lipton, Rosen & Katz 51 West 52nd Street New York, New York 10019 Telephone: (212) 403-1367 ​ ​ Paul J. Noris Chairman and Chief Executive Officer Bank of Central Florida Holding Company 5015 S. Florida Avenue Lakeland, Florida 33813 Telephone: (863) 904-4101 ​ ​ John P. Greeley, Esq. Smith Mackinnon, PA 301 East Pine Street, Suite 750 Orlando, Florida 32801 Telephone: (407) 843-7300 ​ Approximate date of commencement of the proposed sale of the securities to the public: As soon as practicable after this Registration Statement becomes effective and upon completion of the merger described in the enclosed document. If the securities being registered on this Form are being offered in connection with the formation of a holding company and there is compliance with General Instruction G, check the following box. ☐ If this Form is filed to register additional securities for an offering pursuant to ",
+      "context": "…Ameris Bancorp, which we refer to as Ameris, and Bank of Central Florida Holding Company, which we refer to as BOCF Holding Company, entered into an Agreement and Plan of Merger, which we refer to as the merger agreement, that provides for the acquisition of BOCF Holding Company by Ameris. Under th…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/351569/000110465926137428/0001104659-26-137428-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/351569/0001104659-26-137428.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T06:27:14Z",
       "status": "new"
     },
     {
@@ -65,6 +307,64 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1649904/0001104659-26-137100.txt",
       "source": "current-feed",
       "found_at": "2026-12-15T15:22:39Z",
+      "status": "new"
+    },
+    {
+      "accession": "0000950103-26-019315",
+      "form": "8-K",
+      "filed_date": "2026-12-15",
+      "company_name": "Braze, Inc.",
+      "cik": 1676238,
+      "ticker": "BRZE",
+      "all_tickers": [
+        "BRZE"
+      ],
+      "filer_name": "Braze, Inc.",
+      "filer_cik": 1676238,
+      "filer_ticker": "BRZE",
+      "items": [
+        "8.01"
+      ],
+      "score": 4,
+      "matched_keywords": [
+        "merger agreement",
+        "termination fee"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 ____________________________ FORM 8-K ____________________________ CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 15, 2026 ____________________________ Braze, Inc. (Exact Name of Registrant as Specified in Its Charter) ____________________________ Delaware 001-41065 45-2505271 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 63 Madison Building 28 East 28th Street, Floor 12 New York , New York 10016 (Address of Principal Executive Offices, Including Zip Code) ( 609 ) 964-0585 (Registrant’s Telephone Number, Including Area Code) Not Applicable (Former Name or Former Address, if Changed Since Last Report) ____________________________ Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A Common Stock, par value $0.0001 per share BRZE The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected ",
+      "context": "…tion from ongoing business operations, (iv) the occurrence of any event, change or other circumstances that could give rise to the termination of the Merger Agreement, (v) the risk that the Merger Agreement may be terminated in circumstances requiring Parent or the Company to pay a termination fee,…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1676238/000095010326019315/0000950103-26-019315-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1676238/0000950103-26-019315.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T06:27:05Z",
+      "status": "new"
+    },
+    {
+      "accession": "0000950103-26-019310",
+      "form": "8-K",
+      "filed_date": "2026-12-15",
+      "company_name": "Iridium Communications Inc.",
+      "cik": 1418819,
+      "ticker": "IRDM",
+      "all_tickers": [
+        "IRDM"
+      ],
+      "filer_name": "Iridium Communications Inc.",
+      "filer_cik": 1418819,
+      "filer_ticker": "IRDM",
+      "items": [
+        "8.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 December 15, 2026 (Date of earliest event reported) Iridium Communications Inc. (Exact name of registrant as specified in its charter) Delaware 001-33963 26-1344998 (State or Other Jurisdiction of Incorporation) (Commission File Number) (I.R.S. Employer Identification Number) 1676 International Drive , Suite 1100 , McLean , Virginia 22102 (Address of principal executive offices) (Zip Code) ( 703 ) 287-7400 (Registrant’s telephone number, including area code) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.001 par value IRDM The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01 Other Events. As previously disclosed in the Current Report on Form 8-K filed b",
+      "context": "…Current Report on Form 8-K filed by the Company with the Securities and Exchange Commission (the “SEC”) on June 29, 2026, the Company entered into an Agreement and Plan of Merger, dated as of June 28, 2026 (the “Merger Agreement”), with Rocket Lab, Ion Merger Sub I, Inc. (“Merger Sub I”) and Ion Mer…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019310/0000950103-26-019310-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1418819/0000950103-26-019310.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T06:27:12Z",
       "status": "new"
     },
     {

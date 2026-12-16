@@ -1,15 +1,1394 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T15:48:12Z",
+  "generated_at": "2026-12-16T06:27:37Z",
   "feeds": {
-    "businesswire-all": "ok (69)",
+    "businesswire-all": "ok (65)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
     "globenewswire-public": "ok (20)",
-    "finnhub": "ok (32)"
+    "finnhub": "ok (29)"
   },
   "items": [
+    {
+      "title": "Sinopec présente ses perspectives énergétiques lors du forum annuel de Pékin et entrevoit un possible pic de la demande de pétrole avant 2030",
+      "url": "https://www.prnewswire.com/news-releases/sinopec-presente-ses-perspectives-energetiques-lors-du-forum-annuel-de-pekin-et-entrevoit-un-possible-pic-de-la-demande-de-petrole-avant-2030-302968871.html",
+      "published": "2026-12-16T06:16:00Z",
+      "summary": "PÉKIN, 16 décembre 2026 /PRNewswire/ -- La demande mondiale de pétrole pourrait atteindre son pic avant 2030, tandis que la consommation totale d'énergie primaire devrait culminer vers 2040, selon de nouvelles perspectives énergétiques publiées par China Petroleum & Chemical Corporation...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8a34f974a7fa23dd",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "STMicroelectronics further expands strategic engagement with Amazon Web Services to supply lasers at scale for cloud optical interconnect deployment in AI data centers",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html",
+      "published": "2026-12-16T06:15:00Z",
+      "summary": "STMicroelectronics further expands strategic engagement with Amazon Web Services to supply lasers at scale for cloud optical interconnect deployment in AI data centers",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "28e648698f28a4ef",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "STMicroelectronics STMicroelectronics étend davantage son engagement stratégique avec Amazon Web Services pour fournir des lasers à grande échelle pour le déploiement d’interconnexions optiques cloud dans les centres de données d’IA",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422337/0/fr/stmicroelectronics-stmicroelectronics-%C3%A9tend-davantage-son-engagement-strat%C3%A9gique-avec-amazon-web-services-pour-fournir-des-lasers-%C3%A0-grande-%C3%A9chelle-pour-le-d%C3%A9ploiement-d-interconnex.html",
+      "published": "2026-12-16T06:15:00Z",
+      "summary": "STMicroelectronics étend davantage son engagement stratégique avec Amazon Web Services pour fournir des lasers à grande échelle pour le déploiement d’interconnexions optiques cloud dans les centres de données d’IA",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "73cfff85c630ddbe",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Interpretación de Bach a cargo de la pianista Martha Argerich en Japón, acompañada de danza Noh",
+      "url": "https://www.prnewswire.com/news-releases/interpretacion-de-bach-a-cargo-de-la-pianista-martha-argerich-en-japon-acompanada-de-danza-noh-302968862.html",
+      "published": "2026-12-16T06:12:00Z",
+      "summary": "-Ya disponible para su visualización en todo el mundo: la interpretación de Bach a cargo de la pianista Martha Argerich en Japón, acompañada de danza Noh - La actuación de Argerich con una danza Noh creada para la ocasión estrenada a nivel mundial en un evento vinculado al Festival de...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "25709543ce1bddb9",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ESA Contracts NeuralAgent to Advance Technologies for Europe's Autonomous AI Infrastructure in Orbit",
+      "url": "http://www.businesswire.com/news/home/20261214258773/en/ESA-Contracts-NeuralAgent-to-Advance-Technologies-for-Europes-Autonomous-AI-Infrastructure-in-Orbit/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T06:10:00Z",
+      "summary": "MUNICH--(BUSINESS WIRE)--CASAS aims to establish a foundation for a more resilient, interoperable and sovereign European orbital AI infrastructure.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0bebd9a8ad658854",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Film der Bach-Aufführung der Pianistin Martha Argerich mit Noh-Tanz in Japan jetzt weltweit im Stream verfügbar",
+      "url": "https://www.prnewswire.com/news-releases/film-der-bach-auffuhrung-der-pianistin-martha-argerich-mit-noh-tanz-in-japan-jetzt-weltweit-im-stream-verfugbar-302968857.html",
+      "published": "2026-12-16T06:10:00Z",
+      "summary": "– Argerichs Aufführung mit einem neu geschaffenen Noh-Tanz als Weltpremiere bei einer Veranstaltung im Zusammenhang mit dem Beppu Argerich Music Festival, zusammen mit dem Dokumentarfilm „ENCOUNTER\" im Stream auf STAGE+ der Deutschen Grammophon verfügbar – BEPPU, Japan, 16. Dezember 2026...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "82f06bee5015ed78",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cristiano Amon, PDG de Qualcomm, tête d'affiche de CES Foundry dont le programme dure désormais trois jours",
+      "url": "https://www.prnewswire.com/news-releases/cristiano-amon-pdg-de-qualcomm-tete-daffiche-de-ces-foundry-dont-le-programme-dure-desormais-trois-jours-302968854.html",
+      "published": "2026-12-16T06:09:00Z",
+      "summary": "C. Amon sera l'invité d'honneur de CES Foundry, qui se déroulera du 6 au 8 janvier au Fontainebleau Las Vegas. ARLINGTON (Virginie), 16 décembre 2026 /PRNewswire/ -- La Consumer Technology Association (CTA)® annonce le tout premier discours principal de CES Foundry au cours de CES ® 2027,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8d7681b330ba2fb2",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Vital Medtech heißt CJ Medical nach dessen Übernahme durch Fannin UK, ein Unternehmen von Vital Medtech, in der Unternehmensgruppe willkommen",
+      "url": "https://www.prnewswire.com/news-releases/vital-medtech-heiWt-cj-medical-nach-dessen-ubernahme-durch-fannin-uk-ein-unternehmen-von-vital-medtech-in-der-unternehmensgruppe-willkommen-302968853.html",
+      "published": "2026-12-16T06:08:00Z",
+      "summary": "Die Übernahme stärkt die Präsenz von Vital Medtech im Vereinigten Königreich und baut dessen Fachkompetenz in der Endourologie aus MEASHAM, England, 16. Dezember 2026 /PRNewswire/ -- Vital Medtech, eine europäische Medizintechnikgruppe mit Schwerpunkt auf minimalinvasiven Eingriffen,...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b8c28762947532f3",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "BioPhorum Strategic Advisory Board welcomes new members as it sets priorities for 2027",
+      "url": "https://www.prnewswire.com/news-releases/biophorum-strategic-advisory-board-welcomes-new-members-as-it-sets-priorities-for-2027-302968024.html",
+      "published": "2026-12-16T06:00:00Z",
+      "summary": "Senior industry leaders strengthen BioPhorum's strategic perspective on shared challenges including regulatory convergence, AI and data and turning best practice into measurable results LONDON, Dec. 16, 2026 /PRNewswire/ -- BioPhorum has welcomed Iwan Roberts, Vice President, Technology...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5dda746f838c8cbf",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Yaacov Afik and Family Take Cyprus to International Arbitration for $428 Million",
+      "url": "https://www.prnewswire.com/news-releases/yaacov-afik-and-family-take-cyprus-to-international-arbitration-for-428-million-302968656.html",
+      "published": "2026-12-16T06:00:00Z",
+      "summary": "LONDON, Dec. 16, 2026 /PRNewswire/ -- Mr Yaacov Afik and his family have brought an arbitration claim against the Republic of Cyprus under the rules of the International Centre for Settlement of Investment Disputes (ICSID), a World Bank body that resolves disputes between foreign...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "941f8d94dbe00ff1",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Enjoy Skiing Surrounded by Superb Powder Snow: Loma Snow Season 2027 \"Loma Private Experience with BUTLER\"",
+      "url": "https://www.prnewswire.com/news-releases/enjoy-skiing-surrounded-by-superb-powder-snow-loma-snow-season-2027-loma-private-experience-with-butler-302968705.html",
+      "published": "2026-12-16T06:00:00Z",
+      "summary": "- Special Packages to Explore Ski Resorts across Northern Shinano's Five Peaks: Kurohime, Myoko, Madarao, Togakushi and Iizuna - SHINANOMACHI, Japan and TOKYO, Dec. 16, 2026 /PRNewswire/ -- \"Loma Central Peaks\" (hereinafter \"Loma\"), the Sakurajuji Group's luxury resort in Kurohime Kogen,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1368eac702dc9fa0",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "STMicroelectronics acquires laser capabilities from Almae and unveils ST Lumiere, the industry’s most comprehensive semiconductor technology platform, to tackle the AI infrastructure connectivity bottleneck",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422336/0/en/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-the-industry-s-most-comprehensive-semiconductor-technology-platform-to-tackle-the-ai-infrastructure.html",
+      "published": "2026-12-16T06:00:00Z",
+      "summary": "STMicroelectronics acquires laser capabilities from Almae and unveils ST Lumiere, the industry’s most comprehensive semiconductor technology platform, to tackle the AI infrastructure connectivity bottleneck",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "e25f295ceacfaba7",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "STMicroelectronics acquiert les capacités laser d’Almae et présente ST Lumiere, la plateforme la plus complète du secteur, pour résoudre le goulet d’étranglement de la connectivité dans les infrastructures d’IA",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422336/0/fr/stmicroelectronics-acquiert-les-capacit%C3%A9s-laser-d-almae-et-pr%C3%A9sente-st-lumiere-la-plateforme-la-plus-compl%C3%A8te-du-secteur-pour-r%C3%A9soudre-le-goulet-d-%C3%A9tranglement-de-la-connectivit%C3%A9-d.html",
+      "published": "2026-12-16T06:00:00Z",
+      "summary": "STMicroelectronics acquiert les capacités laser d’Almae et présente ST Lumiere, la plateforme technologique de semiconducteurs la plus complète du secteur, pour résoudre le goulet d’étranglement de la connectivité dans les infrastructures d’IA",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "524891898958841a",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IBA unveils Rhodotron® Full SSA: a game changer in industrial electron beam technology",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422334/0/en/iba-unveils-rhodotron-full-ssa-a-game-changer-in-industrial-electron-beam-technology.html",
+      "published": "2026-12-16T06:00:00Z",
+      "summary": "A modular solid-state RF system designed to maximize uptime, simplify maintenance and grow with customers’ needs",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0b3dc1c8f79d9107",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IBA lance le Rhodotron® Full SSA : une révolution dans la technologie industrielle des faisceaux d’électrons",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422334/0/fr/iba-lance-le-rhodotron-full-ssa-une-r%C3%A9volution-dans-la-technologie-industrielle-des-faisceaux-d-%C3%A9lectrons.html",
+      "published": "2026-12-16T06:00:00Z",
+      "summary": "Un système de radiofréquence modulaire à semi-conducteurs conçu pour maximiser la disponibilité, simplifier la maintenance et évoluer avec les besoins des clients",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b7ae82ee0cc6f830",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TGS Awarded 4D Streamer Acquisition Contract in the North Sea",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422335/0/en/tgs-awarded-4d-streamer-acquisition-contract-in-the-north-sea.html",
+      "published": "2026-12-16T06:00:00Z",
+      "summary": "OSLO, Norway (16 December, 2026) – TGS, a leading provider of energy data and intelligence, is pleased to announce the award of a 4D streamer acquisition contract for the 2027 Northern Europe summer season. Acquisition is scheduled to commence in May, with an estimated duration of approximately 35 days.",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "1412fe117a0e71bc",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Daicel Corporation HPPs SBU Develops New LAPEROS (R) LCP with Excellent Heat Shock Resistance and Improved Productivity for Insert-molded Components",
+      "url": "https://www.prnewswire.com/news-releases/daicel-corporation-hpps-sbu-develops-new-laperos-r-lcp-with-excellent-heat-shock-resistance-and-improved-productivity-for-insert-molded-components-302968835.html",
+      "published": "2026-12-16T05:55:00Z",
+      "summary": "OSAKA, Japan, Dec. 16, 2026 /PRNewswire/ -- Daicel Corporation's High Performance Polymers (HPPs) SBU (formerly Polyplastics Co., Ltd.), a global leader in engineering plastics, has developed a new LAPEROS (R) liquid crystal polymer (LCP) with excellent heat shock resistance, providing a...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bfdaaafdcfd62f09",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Raymond James choisit LTM pour accélérer sa transformation technologique",
+      "url": "http://www.businesswire.com/news/home/20261214664014/fr/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T05:47:00Z",
+      "summary": "MUMBAI, Inde--(BUSINESS WIRE)--LTM, partenaire en matière de créativité d’entreprise auprès des plus grandes sociétés mondiales, a annoncé aujourd’hui l’élargissement de son partenariat stratégique avec Raymond James Wealth Management Limited (RJWM), une société britannique de gestion de patrimoine de premier plan appartenant à Raymond James Financial, Inc., afin de faire progresser son parcours de transformation technologique. Dans le cadre de ce partenariat élargi, LTM continuera à accompagne",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "974a6bf00b478c02",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Raymond James setzt auf LTM, um seine technologische Transformation zu beschleunigen",
+      "url": "http://www.businesswire.com/news/home/20261214920450/de/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T05:47:00Z",
+      "summary": "MUMBAI, Indien--(BUSINESS WIRE)--LTM, der Business Creativity-Partner der weltweit größten Unternehmen, baut seine strategische Partnerschaft mit Raymond James Wealth Management Limited (RJWM) aus, einem führenden britischen Vermögensverwalter und Teil von Raymond James Financial, Inc. Ziel ist es, die technologische Transformation von RJWM weiter fortzuführen. Im Rahmen der erweiterten Partnerschaft unterstützt LTM Raymond James weiterhin bei der Anwendungsentwicklung, bei Cloud- und Infrastru",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "46dca813524382bf",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "KIND Presents New Data at ASH 2026 Highlighting AND017's Novel Approach to Sickle Cell Disease Through Enhanced Mitochondrial Clearance",
+      "url": "https://www.prnewswire.com/news-releases/kind-presents-new-data-at-ash-2026-highlighting-and017s-novel-approach-to-sickle-cell-disease-through-enhanced-mitochondrial-clearance-302968823.html",
+      "published": "2026-12-16T05:47:00Z",
+      "summary": "AND017 improves red blood cell quality and lifespan through enhanced erythroid maturation and mitochondrial clearance AND017 substantially extends survival in sickle cell disease mice independently of fetal hemoglobin induction Human erythroid cell studies demonstrate enhanced...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2e3c54ef7219f45c",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Resumen: Raymond James elige a LTM para acelerar su transformación tecnológica",
+      "url": "http://www.businesswire.com/news/home/20261214358572/es/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T05:46:00Z",
+      "summary": "MUMBAI, India--(BUSINESS WIRE)--LTM, socio para creatividad empresarial de las mayores empresas del mundo, acaba de anunciar la ampliación de su alianza estratégica con Raymond James Wealth Management Limited (RJWM), empresa líder en gestión patrimonial del Reino Unido y que forma parte de Raymond James Financial, Inc., para impulsar su proceso de transformación tecnológica. En el marco de esta alianza ampliada, LTM seguirá prestando apoyo a Raymond James en el desarrollo de aplicaciones, servi",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "96bc4e7ab3be65e4",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Samenvatting: Raymond James kiest LTM om technologische transformatie te versnellen",
+      "url": "http://www.businesswire.com/news/home/20261214959205/nl/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T05:46:00Z",
+      "summary": "MUMBAI, India--(BUSINESS WIRE)--LTM, de partner op het gebied van zakelijke creativiteit voor ’s werelds grootste ondernemingen, heeft vandaag aangekondigd dat het zijn strategisch partnerschap met Raymond James Wealth Management Limited (RJWM) verder uitbreidt, met als doel de technologische transformatie te versnellen. RJWM is een toonaangevende Britse vermogensbeheerder en onderdeel van Raymond James Financial, Inc. In het kader van deze uitgebreide samenwerking zal LTM Raymond James blijven",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e0a3aa3fb8cf76fb",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Riassunto: Raymond James seleziona LTM per accelerare la trasformazione tecnologica",
+      "url": "http://www.businesswire.com/news/home/20261214981088/it/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T05:46:00Z",
+      "summary": "MUMBAI, India--(BUSINESS WIRE)--LTM, il partner di Business Creativity per le più grandi aziende al mondo, ha annunciato oggi un'espansione della sua partnership strategica con Raymond James Wealth Management Limited (RJWM), una società di gestione patrimoniale leader nel Regno Unito e parte di Raymond James Financial, Inc., volta a dare ulteriore impulso al suo percorso di trasformazione tecnologica. Nell'ambito della partnership ampliata, LTM continuerà a sostenere Raymond James negli ambiti",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a27dc06344876794",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Le film de l'interprétation de Bach par la pianiste Martha Argerich au Japon, accompagné de danse nô, est désormais disponible en streaming dans le monde entier",
+      "url": "https://www.prnewswire.com/news-releases/le-film-de-linterpretation-de-bach-par-la-pianiste-martha-argerich-au-japon-accompagne-de-danse-no-est-desormais-disponible-en-streaming-dans-le-monde-entier-302968821.html",
+      "published": "2026-12-16T05:46:00Z",
+      "summary": "- La performance d'Argerich avec une danse Noh nouvellement créée est présentée en première mondiale lors d'un événement du Beppu Argerich Music Festival accompagné du documentaire « ENCOUNTER », diffusé en streaming sur STAGE+ de Deutsche Grammophon - BEPPU, Japon, 16 décembre 2026...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3afc04fb98d3d3f0",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cyient wird von Frost & Sullivan für seine globale Global Innovation Leadership im Bereich Intelligent Lifecycle Engineering ausgezeichnet.",
+      "url": "https://www.prnewswire.com/news-releases/cyient-wird-von-frost--sullivan-fur-seine-globale-global-innovation-leadership-im-bereich-intelligent-lifecycle-engineering-ausgezeichnet-302968819.html",
+      "published": "2026-12-16T05:45:00Z",
+      "summary": "Die Auszeichnung spiegelt die technische Innovation über den gesamten Produkt- und Anlagenlebenszyklus hinweg wider. HYDERABAD, Indien, 16. Dezember 2026 /PRNewswire/ -- Frost & Sullivan hat Cyient mit dem Global Innovation Leadership Recognition 2026 für Intelligent Lifecycle Engineering...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f73363f9bab62601",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LightSpeed Studios Launches Kubee, an AI-Powered Platform to Build, Publish, and Remix Games",
+      "url": "https://www.prnewswire.com/news-releases/lightspeed-studios-launches-kubee-an-ai-powered-platform-to-build-publish-and-remix-games-302968787.html",
+      "published": "2026-12-16T05:11:00Z",
+      "summary": "Powered by its proprietary ForgeAX engine and Kubee Plugin, Kubee goes beyond passive AI demos: it lets creators turn ideas into playable multi-genre games, while players discover and remix them on the spot LOS ANGELES, Dec. 15, 2026 /PRNewswire/ -- Kubee, an AI-native game creation and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "acf7e66cc09055ac",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Un gusano de arena icónico de las dunas cobra vida en el desierto de Liwa de Abu Dabi, hogar de Arrakis",
+      "url": "https://www.prnewswire.com/news-releases/un-gusano-de-arena-iconico-de-las-dunas-cobra-vida-en-el-desierto-de-liwa-de-abu-dabi-hogar-de-arrakis-302967443.html",
+      "published": "2026-12-16T05:00:00Z",
+      "summary": "El mundo de Dune cobra vida gracias a una experiencia única de Etihad Rail en Abu Dabi, Emiratos Árabes Unidos Etihad Rail transforma un tren de pasajeros en un gusano de arena gigante antes del estreno mundial de Dune: Parte 3 La colaboración junto a la Creative Media Authority, la Abu...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f64141b298a559ca",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Ein legendärer Dünen-Sandwurm erwacht in der Liwa-Wüste von Abu Dhabi, der Heimat der Arrakis, zum Leben.",
+      "url": "https://www.prnewswire.com/news-releases/ein-legendarer-dunen-sandwurm-erwacht-in-der-liwa-wuste-von-abu-dhabi-der-heimat-der-arrakis-zum-leben-302967418.html",
+      "published": "2026-12-16T05:00:00Z",
+      "summary": "Die Welt von Dune wird durch ein einzigartiges Erlebnis mit Etihad Rail in Abu Dhabi, UAE, von der Leinwand zur Realität. Etihad Rail verwandelt einen Personenzug in einen riesigen Sandwurm im Vorfeld der weltweiten Veröffentlichung von Dune: Teil Drei Die Zusammenarbeit mit der Creative...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2f5957cf54803bbf",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "AN ICONIC DUNE SANDWORM COMES TO LIFE IN ABU DHABI'S LIWA DESERT, HOME OF ARRAKIS",
+      "url": "https://www.prnewswire.com/news-releases/an-iconic-dune-sandworm-comes-to-life-in-abu-dhabis-liwa-desert-home-of-arrakis-302967404.html",
+      "published": "2026-12-16T05:00:00Z",
+      "summary": "The world of Dune transitions from screen to reality through a one-of-a-kind Etihad Rail experience in Abu Dhabi, UAE Etihad Rail transforms a passenger train into a giant sandworm ahead of the global release of Dune: Part Three The collaboration with the Creative Media Authority, Abu...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "32b3243c32cd092c",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Daicel Corporation HPPs SBU Develops New LAPEROS (R) LCP with Excellent Heat Shock Resistance and Improved Productivity for Insert-molded Components",
+      "url": "https://www.prnewswire.com/news-releases/daicel-corporation-hpps-sbu-develops-new-laperos-r-lcp-with-excellent-heat-shock-resistance-and-improved-productivity-for-insert-molded-components-302968709.html",
+      "published": "2026-12-16T05:00:00Z",
+      "summary": "OSAKA, Japan, Dec. 16, 2026 /PRNewswire/ -- Daicel Corporation's High Performance Polymers (HPPs) SBU (formerly Polyplastics Co., Ltd.), a global leader in engineering plastics, has developed a new LAPEROS (R) liquid crystal polymer (LCP) with excellent heat shock resistance, providing a...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "41146a20c9a97db1",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Triple-A receives full VARA licence for Broker-Dealer Services in Dubai",
+      "url": "https://www.prnewswire.com/news-releases/triple-a-receives-full-vara-licence-for-broker-dealer-services-in-dubai-302968485.html",
+      "published": "2026-12-16T05:00:00Z",
+      "summary": "The licence will authorise Triple-A's Dubai entity to provide virtual asset broker-dealer services to eligible clients. DUBAI, UAE, Dec. 16, 2026 /PRNewswire/ -- Triple-A, a global stablecoin payments provider, today announced that Dubai's Virtual Assets Regulatory Authority (VARA) has...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b76dd908e37a6878",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Un ver des sables emblématique prend vie dans le désert de Liwa à Abou Dabi, berceau des Arrakis.",
+      "url": "https://www.prnewswire.com/news-releases/un-ver-des-sables-emblematique-prend-vie-dans-le-desert-de-liwa-a-abou-dabi-berceau-des-arrakis-302967415.html",
+      "published": "2026-12-16T05:00:00Z",
+      "summary": "L'univers de Dune passe de l'écran à la réalité grâce à une expérience ferroviaire unique en son genre proposée par Etihad Rail à Abu Dhabi, aux UAE. Etihad Rail transforme un train de voyageurs en ver des sables géant avant la sortie mondiale de Dune : Troisième partie La collaboration...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f1f56ecb343f4675",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Western Uranium & Vanadium Announces Normal Course Issuer Bid Renewal",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422329/0/en/western-uranium-vanadium-announces-normal-course-issuer-bid-renewal.html",
+      "published": "2026-12-16T04:48:00Z",
+      "summary": "Toronto, Ontario and Nucla, Colorado, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Western Uranium & Vanadium Corp. (CSE: WUC) (“ Western ” or the ” Company ”) announces the implementation of a normal course issuer bid (the “ 2027 NCIB ”) to purchase up to 6,450,000 of its common shares (the \" Shares \") representing less than 10% of the Company’s “public float”, as defined under the policies of the Canadian Securities Exchange (the “ CSE ”).",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a8fcbae33eed0eb8",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Health Hope Pharma Appoints Dr. Richard Pazdur and Dr. Wiley Chambers as Senior Advisors",
+      "url": "https://www.prnewswire.com/news-releases/health-hope-pharma-appoints-dr-richard-pazdur-and-dr-wiley-chambers-as-senior-advisors-302968747.html",
+      "published": "2026-12-16T04:47:00Z",
+      "summary": "HONG KONG, Dec. 15, 2026 /PRNewswire/ -- Health Hope Pharma Limited (HHP) today announced the appointment of Richard Pazdur, M.D., and Wiley A. Chambers, M.D., as senior advisors to provide strategic guidance on the company's global drug development programs in oncology and ophthalmology,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "44f1cfaeecfcc0db",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Accenture to Acquire Global Security Experts in Japan",
+      "url": "http://www.businesswire.com/news/home/20261215425189/en/Accenture-to-Acquire-Global-Security-Experts-in-Japan/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T04:45:00Z",
+      "summary": "TOKYO--(BUSINESS WIRE)--Accenture today announced the successful completion of its tender offer for Global Security Experts Inc. (GSX).",
+      "source": "businesswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "tender offer"
+      ],
+      "tickers": [],
+      "id": "ef6154f89b8da0f5",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422328/0/zh-hans/yyforce-inc-nasdaq-yfor-%E5%AE%A3%E5%B8%83%E5%9B%9E%E8%B4%AD-75-748-%E8%82%A1-a-%E7%B1%BB%E6%99%AE%E9%80%9A%E8%82%A1.html",
+      "published": "2026-12-16T04:45:00Z",
+      "summary": "董事会批准以每股 1.00 美元的价格回购 75,748 股 A 类普通股并计入库存股 董事会批准以每股 1.00 美元的价格回购 75,748 股 A 类普通股并计入库存股",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "YFOR"
+      ],
+      "id": "001e33b378a8ee5b",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "YYForce Inc. (NASDAQ: YFOR) 宣佈回購 75,748 股 A 類普通股",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422328/0/zh-hant/yyforce-inc-nasdaq-yfor-%E5%AE%A3%E4%BD%88%E5%9B%9E%E8%B3%BC-75-748-%E8%82%A1-a-%E9%A1%9E%E6%99%AE%E9%80%9A%E8%82%A1.html",
+      "published": "2026-12-16T04:45:00Z",
+      "summary": "董事會批准以每股 1.00 美元的價格回購 75,748 股 A 類普通股作為庫存股 董事會批准以每股 1.00 美元的價格回購 75,748 股 A 類普通股作為庫存股",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "YFOR"
+      ],
+      "id": "1a50063b0023daf4",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "YYForce Inc. (NASDAQ: YFOR) Mengumumkan Pembelian Kembali 75.748 Lembar Saham Biasa Kelas A",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422328/0/id/yyforce-inc-nasdaq-yfor-mengumumkan-pembelian-kembali-75-748-lembar-saham-biasa-kelas-a.html",
+      "published": "2026-12-16T04:45:00Z",
+      "summary": "Dewan Direksi menyetujui pembelian kembali 75.748 lembar saham biasa Kelas A untuk disimpan sebagai saham treasuri dengan harga US$1,00 per lembar saham Dewan Direksi menyetujui pembelian kembali 75.748 lembar saham biasa Kelas A untuk disimpan sebagai saham treasuri dengan harga US$1,00 per lembar saham",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "YFOR"
+      ],
+      "id": "b82f35470df81d0d",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "YYフォース (NASDAQ: YFOR)、75,748株のクラスA普通株式の株式買戻しを発表",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422328/0/ja/yy%E3%83%95%E3%82%A9%E3%83%BC%E3%82%B9-nasdaq-yfor-75-748%E6%A0%AA%E3%81%AE%E3%82%AF%E3%83%A9%E3%82%B9a%E6%99%AE%E9%80%9A%E6%A0%AA%E5%BC%8F%E3%81%AE%E6%A0%AA%E5%BC%8F%E8%B2%B7%E6%88%BB%E3%81%97%E3%82%92%E7%99%BA%E8%A1%A8.html",
+      "published": "2026-12-16T04:45:00Z",
+      "summary": "取締役会、1株あたり1.00米ドル (約162円) で75,748株のクラスA普通株式の株式買戻しを承認 取締役会、1株あたり1.00米ドル (約162円) で75,748株のクラスA普通株式の株式買戻しを承認",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "YFOR"
+      ],
+      "id": "2dce8f0ee12b2e38",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "YYForce Inc.(NASDAQ: YFOR), 클래스 A 보통주 7만5748주 자사주 매입 발표",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422328/0/ko/yyforce-inc-nasdaq-yfor-%ED%81%B4%EB%9E%98%EC%8A%A4-a-%EB%B3%B4%ED%86%B5%EC%A3%BC-7%EB%A7%8C5748%EC%A3%BC-%EC%9E%90%EC%82%AC%EC%A3%BC-%EB%A7%A4%EC%9E%85-%EB%B0%9C%ED%91%9C.html",
+      "published": "2026-12-16T04:45:00Z",
+      "summary": "이사회, 클래스 A 보통주 7만5748주를 주당 1.00달러에 매입해 자기주식으로 보유하는 안건 승인 이사회, 클래스 A 보통주 7만5748주를 주당 1.00달러에 매입해 자기주식으로 보유하는 안건 승인",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "YFOR"
+      ],
+      "id": "a11f291bee1f2ae5",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "YYForce Inc. (NASDAQ: YFOR) Mengumumkan Pembelian Balik 75,748 Saham Biasa Kelas A",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422328/0/ms/yyforce-inc-nasdaq-yfor-mengumumkan-pembelian-balik-75-748-saham-biasa-kelas-a.html",
+      "published": "2026-12-16T04:45:00Z",
+      "summary": "Lembaga Pengarah meluluskan pembelian balik 75,748 saham biasa Kelas A ke dalam perbendaharaan pada harga US$1.00 sesaham Lembaga Pengarah meluluskan pembelian balik 75,748 saham biasa Kelas A ke dalam perbendaharaan pada harga US$1.00 sesaham",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "YFOR"
+      ],
+      "id": "e34bcd746cf74cfc",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "YYForce Inc. (NASDAQ: YFOR) ประกาศซื้อคืนหุ้นสามัญ Class A จำนวน 75,748 หุ้น",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422328/0/th/yyforce-inc-nasdaq-yfor-%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%AB%E0%B8%B8%E0%B9%89%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%B1%E0%B8%8D-class-a-%E0%B8%88%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%99-75-748-%E0%B8%AB%E0%B8%B8%E0%B9%89%E0%B8%99.html",
+      "published": "2026-12-16T04:45:00Z",
+      "summary": "คณะกรรมการบริษัทอนุมัติการซื้อคืนหุ้นสามัญ Class A กลับมาเป็นหุ้นทุนซื้อคืนจำนวน 75,748 หุ้น ในราคาหุ้นละ 1.00 ดอลลาร์สหรัฐ คณะกรรมการบริษัทอนุมัติการซื้อคืนหุ้นสามัญ Class A กลับมาเป็นหุ้นทุนซื้อคืนจำนวน 75,748 หุ้น ในราคาหุ้นละ 1.00 ดอลลาร์สหรัฐ",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "YFOR"
+      ],
+      "id": "bfb02b644af5d404",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Oruka Therapeutics Announces Pricing of Upsized $800 Million Underwritten Public Offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422323/0/en/oruka-therapeutics-announces-pricing-of-upsized-800-million-underwritten-public-offering.html",
+      "published": "2026-12-16T03:40:00Z",
+      "summary": "MENLO PARK, Calif., Dec. 15, 2026 (GLOBE NEWSWIRE) -- Oruka Therapeutics, Inc. (Nasdaq: ORKA), a clinical-stage biotechnology company developing novel biologics designed to set a new standard for the treatment of chronic skin diseases including plaque psoriasis and hidradenitis suppurativa, today announced the pricing of its upsized underwritten public offering of 8,000,000 shares of its common stock at a price to the public of $100.00 per share. The gross proceeds to Oruka from this offering are expected to be $800 million, before deducting underwriting discounts and commissions and other off",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ORKA"
+      ],
+      "id": "20a6ce05710bd36e",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NetJets opera agora a maior frota da aviação privada equipada com Wi-Fi via satélite",
+      "url": "http://www.businesswire.com/news/home/20261215452895/pt/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T03:35:00Z",
+      "summary": "COLUMBUS, Ohio--(BUSINESS WIRE)--A NetJets®, líder global em aviação privada, anunciou que equipou mais de 500 de suas aeronaves com internet de alta velocidade. Com esse marco, a NetJets passa a oferecer conectividade em uma escala sem precedentes na aviação privada, uma vez que o tamanho da frota da NetJets equipada com Wi-Fi via satélite supera a frota total de qualquer outro operador. O investimento reflete a dedicação da empresa em aprimorar continuamente a experiência a bordo, permitindo q",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "152d1ddd75c4a224",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "National Healthcare Properties, Inc. Announces Pricing of Public Offering of Common Stock",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422317/0/en/national-healthcare-properties-inc-announces-pricing-of-public-offering-of-common-stock.html",
+      "published": "2026-12-16T03:16:00Z",
+      "summary": "NEW YORK, Dec. 15, 2026 (GLOBE NEWSWIRE) -- National Healthcare Properties, Inc. (Nasdaq: NHP) (the “Company”) announced today the pricing of an underwritten public offering of 13,000,000 shares of its common stock, consisting of 6,000,000 shares of common stock offered directly by the Company and 7,000,000 shares of common stock offered on a forward basis in connection with the forward sale agreements described below. The aggregate gross proceeds to the Company from the offering, before deducting the underwriting discount and estimated offering expenses and assuming full physical settlement o",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NHP"
+      ],
+      "id": "6bca070653e509b8",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "شركة NetJets تشغّل الآن أكبر أسطول مزود بشبكة الواي فاي عبر الأقمار الصناعية في قطاع الطيران الخاص",
+      "url": "http://www.businesswire.com/news/home/20261215447933/ar/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T03:02:00Z",
+      "summary": "كولومبوس، أوهايو--(BUSINESS WIRE)--أعلنت شركة NetJets®‏، الرائدة عالميًا في مجال الطيران الخاص، أنها زوّدت أكثر من 500 طائرة من أسطولها بخدمة الإنترنت فائق السرعة. وبتحقيق هذا الإنجاز، توفر NetJets خدمات اتصال على نطاق لا مثيل له في قطاع الطيران الخاص، إذ يتجاوز حجم أسطول NetJets المزود بشبكة الواي فاي عبر الأقمار الصناعية الحجم الإجمالي لأسطول أي مشغّل آخر. يعكس هذا الاستثمار التزام الشركة المستمر بالارتقاء بالتجربة على متن الطائرة، مما يمكّن العملاء — المعروفين باسم المُلّاك (Owners) — من الاس",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "612930f7f819d06e",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ネットジェッツ、プライベート航空業界で最大規模の衛星Wi-Fi搭載フリートを運航",
+      "url": "http://www.businesswire.com/news/home/20261215511072/ja/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T02:23:00Z",
+      "summary": "米国オハイオ州コロンバス--(BUSINESS WIRE)--（ビジネスワイヤ） -- プライベート航空のグローバルリーダーであるネットジェッツ（NetJets®）は、500機を超える保有機に高速インターネットを搭載したと発表しました。この節目により、ネットジェッツはプライベート航空業界で比類のない規模のコネクティビティを提供しています。同社の衛星Wi-Fi搭載機の数は、他のどの運航会社の保有機材の総数をも上回っています。今回の投資は、機内体験を絶えず向上させるという同社の姿勢を反映したもので、「オーナー」と呼ばれる顧客は、移動中も、より高い生産性と充実したエンターテインメントを享受できます。 ネットジェッツ・エイビエーション（NetJets Aviation）のプレジデントであるパトリック・ギャラガー（Patrick Gallagher）氏は、「この水準のコネクティビティは、オーナーの皆様にとってまさに欠かせないものです。世界各地を移動しながら商談を行う場合も、同僚と連携する場合も、大切な方々とのつながりを保つ場合も同様です。今回の節目は、最高の技術と体験に投資し、オーナーの皆様に",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9ef8557c978f5459",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NetJets exploite désormais la plus grande flotte d’avions privés équipés du Wi-Fi par satellite",
+      "url": "http://www.businesswire.com/news/home/20261215822978/fr/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T02:19:00Z",
+      "summary": "COLUMBUS, Ohio--(BUSINESS WIRE)--NetJets®, le leader mondial de l’aviation privée, a annoncé avoir équipé plus de 500 de ses appareils d’une connexion Internet à haut débit. Grâce à cette avancée majeure, NetJets déploie une capacité de connectivité sans équivalent dans le secteur de l’aviation privée, sa flotte équipée du Wi-Fi par satellite dépassant en taille celle de tout autre opérateur du secteur. Cet investissement témoigne de la volonté de la compagnie d’améliorer continuellement l’expé",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "449508db46550a26",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Samenvatting: NetJets beschikt nu over grootste vloot in privéluchtvaart die is uitgerust met satelliet-wifi",
+      "url": "http://www.businesswire.com/news/home/20261215293981/nl/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T02:16:00Z",
+      "summary": "COLUMBUS, Ohio--(BUSINESS WIRE)--NetJets®, wereldwijd marktleider in de privéluchtvaart, heeft meer dan 500 van zijn vliegtuigen uitgerust met snel internet. Met deze mijlpaal biedt NetJets een niveau van connectiviteit dat ongeëvenaard is in de privéluchtvaart; de omvang van de vloot van NetJets die over satelliet-wifi beschikt, is namelijk groter dan de totale vloot van welke andere aanbieder dan ook. Deze investering onderstreept het streven van het bedrijf om de ervaring aan boord continu t",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2a4cb5733b21bbcc",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NetJets現已營運私人航空領域規模最大、配備衛星Wi-Fi的機隊",
+      "url": "http://www.businesswire.com/news/home/20261215341531/zh-HK/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T02:11:00Z",
+      "summary": "俄亥俄州哥倫布--(BUSINESS WIRE)--(美國商業資訊)-- 私人航空領域的全球領導者NetJets®宣布，已為其超過500架飛機配備高速網際網路。隨著這一里程碑的實現，NetJets提供了私人航空領域無可匹敵的規模化連網服務，配備衛星Wi-Fi的NetJets機隊規模已大於任何其他營運商的整體機隊規模。這一投資體現了公司致力於不斷提升機上體驗，使被稱為「機主」的客戶在旅途中享受更高的生產力與娛樂體驗。 NetJets Aviation總裁Patrick Gallagher表示：「這種等級的連網對我們的機主來說至關重要，無論他們是在處理業務、與同事合作，還是在環球旅行中與摯愛之人保持聯絡。這一里程碑彰顯了我們致力於投資最佳技術與體驗，以提供機主理應享有、且只有NetJets才能提供的順暢、可靠服務。」 以無可匹敵的規模提供升級版Wi-Fi連網 在擁有業界首屈一指的機上Wi-Fi機隊的基礎上，NetJets正穩步推進，預計到2026年底將擁有近600架配備該系統的飛機。安裝完成後，身為全球最大、最多樣化的私人飛機機隊，NetJets將有超過70%的飛機配備Starlink。S",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0aec51b4e54cf271",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SEALSQ Announces $150.0 Million Registered Direct Offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422310/0/en/sealsq-announces-150-0-million-registered-direct-offering.html",
+      "published": "2026-12-16T02:10:00Z",
+      "summary": "Offering to be led by an affiliate of Heights Capital Management, Inc., and will consist of ordinary shares sold at $3.00 per share. Offering to be led by an affiliate of Heights Capital Management, Inc., and will consist of ordinary shares sold at $3.00 per share.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7eebd4c720eca565",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NetJets现已运营私人航空领域规模最大、配备卫星Wi-Fi的机队",
+      "url": "http://www.businesswire.com/news/home/20261215464944/zh-CN/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T02:07:00Z",
+      "summary": "俄亥俄州哥伦布--(BUSINESS WIRE)--(美国商业资讯)-- 私人航空领域的全球领导者NetJets®宣布，已为其超过500架飞机配备高速互联网。随着这一里程碑的实现，NetJets提供了私人航空领域无可匹敌的规模化连接服务，配备卫星Wi-Fi的NetJets机队规模已大于任何其他运营商的整体机队规模。这一投资体现了公司致力于不断提升机上体验，使被称为“机主”的客户在旅途中享受更高的生产力与娱乐体验。 NetJets Aviation总裁Patrick Gallagher表示：“这种级别的连接对我们的机主来说至关重要，无论他们是在处理业务、与同事协作，还是在环球旅行中与挚爱之人保持联系。这一里程碑彰显了我们致力于投资最佳技术与体验，以提供机主理应享有、且只有NetJets才能提供的无缝、可靠服务。” 以无可匹敌的规模提供升级版Wi-Fi连接 在拥有行业领先的机上Wi-Fi机队的基础上，NetJets正稳步推进，预计到2026年底将拥有近600架配备该系统的飞机。安装完成后，作为全球最大、最多样化的私人飞机机队，NetJets将有超过70%的飞机配备Starlink。Star",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6d20629803781ebe",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Riassunto: NetJets gestisce ora la più grande flotta di aviazione privata dotata di Wi-Fi satellitare",
+      "url": "http://www.businesswire.com/news/home/20261215933104/it/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T02:04:00Z",
+      "summary": "COLUMBUS, Ohio--(BUSINESS WIRE)--NetJets®, leader globale nell'ambito dell'aviazione privata, ha annunciato di aver dotato più di 500 dei suoi velivoli con Internet ad alta velocità. Con questo traguardo, NetJets sta offrendo connettività a livelli senza precedenti nell'aviazione privata, dato che le dimensioni della flotta di NetJets dotata di Wi-Fi satellitare sono superiori a quelle dell'intera flotta di qualsiasi altro operatore. L'investimento rispecchia l'impegno dell'azienda a migliorare",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "148d39dff72fdd3d",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
+      "url": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-831350342.html",
+      "published": "2026-12-16T02:00:00Z",
+      "summary": "Deal expands RBC Global Asset Management's presence in Australia and the Asia-Pacific region TORONTO, Dec. 15, 2026 /CNW/ -- Royal Bank of Canada (RBC) (TSX:RY) (NYSE:RY) today announced it has completed the acquisition of Yarra Capital Management Limited (Yarra), an award-winning1 active...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "RY"
+      ],
+      "id": "e3d39423773152dc",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
+      "url": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-302968550.html",
+      "published": "2026-12-16T02:00:00Z",
+      "summary": "Deal expands RBC Global Asset Management's presence in Australia and the Asia-Pacific region TORONTO, Dec. 15, 2026 /PRNewswire/ -- Royal Bank of Canada (RBC) (TSX:RY) (NYSE:RY) today announced it has completed the acquisition of Yarra Capital Management Limited (Yarra), an award-winning1...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "RY"
+      ],
+      "id": "71fae05299ab4486",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
+      "url": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-302968569.html",
+      "published": "2026-12-16T02:00:00Z",
+      "summary": "Deal expands RBC Global Asset Management's presence in Australia and the Asia-Pacific region TORONTO, Dec. 16, 2026 /PRNewswire/ -- Royal Bank of Canada (RBC) (TSX:RY) (NYSE:RY) today announced it has completed the acquisition of Yarra Capital Management Limited (Yarra), an award-winning1...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "RY"
+      ],
+      "id": "013a8e01b461fd67",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "NetJets betreibt nun die größte mit Satelliten-WLAN ausgestattete Flotte der privaten Luftfahrt",
+      "url": "http://www.businesswire.com/news/home/20261215813745/de/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T01:59:00Z",
+      "summary": "COLUMBUS, Ohio--(BUSINESS WIRE)--NetJets®, der weltweit führende Anbieter im Bereich der Privatluftfahrt, gab bekannt, dass das Unternehmen mehr als 500 seiner Flugzeuge mit Highspeed-Internet ausgestattet hat. Mit diesem Meilenstein bietet NetJets eine in der Privatluftfahrt beispiellose Netzabdeckung, da die Flotte von NetJets, die mit Satelliten-WLAN ausgestattet ist, größer ist als die jeweilige Flotte aller anderen Betreiber. Diese Investition spiegelt das Engagement des Unternehmens wider",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0116885fde57a05e",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NetJets ya cuenta con la mayor flota de aviación privada equipada con Wi-Fi satelital",
+      "url": "http://www.businesswire.com/news/home/20261215538944/es/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T01:44:00Z",
+      "summary": "COLUMBUS, Ohio--(BUSINESS WIRE)--NetJets®, líder mundial en aviación privada, anunció que ya equipó más de 500 aeronaves con Internet de alta velocidad. Gracias a este avance, la compañía ofrece conectividad sin precedentes en el sector: su flota de aeronaves con Wi-Fi satelital supera en tamaño a la flota completa de cualquier otro operador. Esta inversión refleja el compromiso de NetJets con la mejora continua de la experiencia a bordo y permite que sus clientes, a quienes denomina «Propietar",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "282189e0cfde6aff",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Codexis Announces Inducement Grant to Chief Commercial Officer",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422303/24825/en/codexis-announces-inducement-grant-to-chief-commercial-officer.html",
+      "published": "2026-12-16T00:52:00Z",
+      "summary": "REDWOOD CITY, Calif., Dec. 15, 2026 (GLOBE NEWSWIRE) -- Codexis, Inc. (NASDAQ: CDXS), a leading provider of enzymatic solutions for efficient and scalable manufacturing of complex therapeutics, today announced that the Compensation Committee of Codexis’ Board of Directors approved an equity grant to Beth Thompson-Webb, the company’s recently appointed Chief Commercial Officer. As an inducement material to her entering into employment with Codexis, Ms. Thompson-Webb was granted an option to purchase 750,000 shares of Codexis common stock under the company’s 2024 Inducement Plan, effective Decem",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CDXS"
+      ],
+      "id": "d6be95a99bd84fa3",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LIS Technologies Announces Pricing of its Initial Public Offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422289/0/en/lis-technologies-announces-pricing-of-its-initial-public-offering.html",
+      "published": "2026-12-16T00:20:00Z",
+      "summary": "Oak Ridge, T.N., Dec. 15, 2026 (GLOBE NEWSWIRE) -- LIS Technologies Inc. (NASDAQ: LIS) (“ LIS ” or the “ Company ”), a U.S.-based nuclear fuel technology company advancing its patented, U.S.-origin CRISLA laser-based uranium enrichment platform and associated proprietary capabilities toward commercial deployment, today announced the pricing of its initial public offering (the “Offering”) of 3,100,000 shares of its common stock at a public offering price of $6.00 per share. The Offering is expected to result in gross proceeds of $18.6 million, before deducting underwriting discounts and offerin",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "LIS"
+      ],
+      "id": "5e5a1dd619134f42",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cognizant führt KI-gestützte Hypothekenplattform für europäische Finanzinstitute ein",
+      "url": "https://www.prnewswire.com/news-releases/cognizant-fuhrt-ki-gestutzte-hypothekenplattform-fur-europaische-finanzinstitute-ein-302968509.html",
+      "published": "2026-12-15T23:51:00Z",
+      "summary": "Cognizant schließt die Übernahme von Ohpen ab, um seine neue Hypothekenplattform zu betreiben Rabobank unterzeichnet Vereinbarung über den Erwerb einer Minderheitsbeteiligung an der Hypothekenplattform von Cognizant AMSTERDAM, 16. Dezember 2026 /PRNewswire/ -- Cognizant (NASDAQ: CTSH) gab...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CTSH"
+      ],
+      "id": "91f8044ea345d2c3",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cognizant lance un service de gestion de prêts hypothécaires basée sur l'IA pour les institutions financières européennes",
+      "url": "https://www.prnewswire.com/news-releases/cognizant-lance-un-service-de-gestion-de-prets-hypothecaires-basee-sur-lia-pour-les-institutions-financieres-europeennes-302968507.html",
+      "published": "2026-12-15T23:49:00Z",
+      "summary": "Cognizant finalise l'acquisition d'Ohpen pour renforcer son nouveau service de gestion de prêts hypothécaires Rabobank signe un accord visant la prise d'une participation minoritaire dans le service de gestion de prêts hypothécaires de Cognizant AMSTERDAM, 16 décembre 2026 /PRNewswire/ --...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "8f847db2a44e12a0",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ALIMENTATION COUCHE-TARD ANNOUNCES THE CLOSING OF ITS ACQUISITION OF IRVING OIL'S RETAIL FUEL AND CARDLOCK ASSETS IN QUÉBEC AND ONTARIO",
+      "url": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-announces-the-closing-of-its-acquisition-of-irving-oils-retail-fuel-and-cardlock-assets-in-quebec-and-ontario-302968451.html",
+      "published": "2026-12-15T22:30:00Z",
+      "summary": "LAVAL, QC, Dec. 15, 2026 /PRNewswire/ -- Alimentation Couche-Tard Inc. (\"Couche-Tard\" or the \"Corporation\") (TSX: ATD) today announced the successful completion of its acquisition of Irving Oil Limited's retail fuel and cardlock assets in Québec and Ontario. The transaction closed less...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "d8cc00efa41e632f",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Data Center World 2027 Heads to Nashville With a Reimagined Program, a Premium VIP Experience and a New Industry Awards Gala",
+      "url": "http://www.businesswire.com/news/home/20261215780776/en/Data-Center-World-2027-Heads-to-Nashville-With-a-Reimagined-Program-a-Premium-VIP-Experience-and-a-New-Industry-Awards-Gala/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T22:16:00Z",
+      "summary": "NASHVILLE--(BUSINESS WIRE)--Data Center World 2027 (May 24-27, Nashville) is the largest global conference and expo for data center facilities and IT infrastructure professionals",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e084d1f2a1b3ef30",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hyperscale Data Reminds Stockholders to Tender Shares in Exchange Offer Ahead of December 18, 2026 Deadline",
+      "url": "https://www.prnewswire.com/news-releases/hyperscale-data-reminds-stockholders-to-tender-shares-in-exchange-offer-ahead-of-december-18-2026-deadline-302968339.html",
+      "published": "2026-12-15T21:30:00Z",
+      "summary": "LAS VEGAS, Dec. 15, 2026 /PRNewswire/ -- Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company (\"Hyperscale Data\" or the \"Company\"), today reminds its stockholders that the deadline for the Company's stockholders to tender shares in its...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "GPUS"
+      ],
+      "id": "05567026b99ad202",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Gerresheimer gains on report One Rock Capital, CD&R evaluating takeover offer",
+      "url": "https://seekingalpha.com/news/4683041-gerresheimer-gains-on-report-one-rock-capital-cd-and-r-evaluating-takeover-offer?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-15T21:29:33Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d3dafc752a4c646b",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Briar Capital Management Acquires $232 Million Summit Portfolio, 956 Class A Apartments in Lexington and Hampton Roads",
+      "url": "https://www.prnewswire.com/news-releases/briar-capital-management-acquires-232-million-summit-portfolio-956-class-a-apartments-in-lexington-and-hampton-roads-302968407.html",
+      "published": "2026-12-15T21:28:00Z",
+      "summary": "NEW YORK, Dec. 15, 2026 /PRNewswire/ -- Briar Capital Management, LLC (\"Briar\"), a New York-based real estate investment firm, has acquired the Summit Portfolio­—a $232 million, 956-unit Class A multifamily portfolio in Lexington, Kentucky, and Hampton Roads, Virginia. Briar assembled the...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "d5912d398600b2f0",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FCC Approves Rocket Lab’s Acquisition of Iridium Communications",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3422149/0/en/fcc-approves-rocket-lab-s-acquisition-of-iridium-communications.html",
+      "published": "2026-12-15T21:10:00Z",
+      "summary": "The Federal Communications Commission has approved Rocket Lab's acquisition of Iridium.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "fa8358d3d185f704",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Trimble Accelerates Growth as a Global Construction Technology Leader with $2.2 Billion Sale of Transportation & Logistics Segment",
+      "url": "https://www.prnewswire.com/news-releases/trimble-accelerates-growth-as-a-global-construction-technology-leader-with-2-2-billion-sale-of-transportation--logistics-segment-302968375.html",
+      "published": "2026-12-15T21:05:00Z",
+      "summary": "Trimble to divest Transportation & Logistics: Advent and Generation Investment Management to acquire Transporeon, Enterprise and Forestry and Welsh, Carson, Anderson & Stowe to acquire Maps for a combined cash consideration of $2.2 billion, following a broad and comprehensive sale process...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "1bc4dc04d67dcc22",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SMHI and SPWH Shareholders: Amparo Law Firm PLLC Is Investigating Whether Two Pending Sales Deliver the Best Value for Shareholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3422127/0/en/smhi-and-spwh-shareholders-amparo-law-firm-pllc-is-investigating-whether-two-pending-sales-deliver-the-best-value-for-shareholders.html",
+      "published": "2026-12-15T20:46:00Z",
+      "summary": "Amparo Law Firm PLLC, through its Amparo Investor Rights practice, is investigating whether the announced prices are the best prices shareholders of SEACOR Marine Holdings Inc. (NYSE: SMHI) and Sportsman's Warehouse Holdings, Inc. (Nasdaq: SPWH) could obtain, whether the boards ran sale...",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "SMHI",
+        "SPWH"
+      ],
+      "id": "d025b88b568f45d2",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "GulfStar Group Announces the Acquisition of Gajeske by Core & Main",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3422123/0/en/gulfstar-group-announces-the-acquisition-of-gajeske-by-core-main.html",
+      "published": "2026-12-15T20:32:00Z",
+      "summary": "GulfStar served as the exclusive financial advisor to Gajeske, a leading distributor of fusible HDPE pipe, on its sale to Core & Main.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "cbec497dc879ac76",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Thompson Acquires ICS Fire Systems, Expanding Specialized Fire Protection Capabilities in New England",
+      "url": "https://www.prnewswire.com/news-releases/thompson-acquires-ics-fire-systems-expanding-specialized-fire-protection-capabilities-in-new-england-302968359.html",
+      "published": "2026-12-15T20:29:00Z",
+      "summary": "Acquisition deepens expertise in special hazard and clean-agent suppression systems and strengthens Thompson's presence in the Greater Boston market. HOUSTON, Dec. 15, 2026 /PRNewswire/ -- Thompson, a national provider of fire protection and workplace safety services, today announced the...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "5f2f2ed324463f60",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Riassunto: IQM è stata selezionata per guidare il consorzio per l'informatica quantistica da 14 milioni di GBP come parte del programma ProQure del governo britannico, e annuncia programmi di apertura di un nuovo hub di R&S a Edimburgo a sostegno del progetto",
+      "url": "http://www.businesswire.com/news/home/20261215165299/it/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T19:33:00Z",
+      "summary": "LONDRA e EDIMBURGO, REGNO UNITO--(BUSINESS WIRE)--IQM Quantum Computers (Nasdaq: IQMX), leader globale in computer quantistici superconduttori, ha annunciato oggi di essere stato selezionato per guidare un consorzio di fase 1 del programma ProQure del governo britannico, a sostegno dello sviluppo e dell'implementazione di capacità di calcolo quantistico aanzate nel Regno Unito. Il testo originale del presente annuncio, redatto nella lingua di partenza, è la versione ufficiale che fa fede. Le tr",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "IQMX"
+      ],
+      "id": "0d2830b20933b9b9",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Samenvatting: IQM is geselecteerd om een kwantumcomputingconsortium van GBP 14 miljoen te leiden in het kader van het ProQure-programma van de Britse overheid, en kondigt plannen aan om in Edinburgh een nieuwe R&D-hub te openen ter ondersteuning van het project",
+      "url": "http://www.businesswire.com/news/home/20261215489738/nl/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T19:33:00Z",
+      "summary": "LONDEN & EDINBURGH, UK--(BUSINESS WIRE)--IQM Quantum Computers (Nasdaq: IQMX), een wereldleider in supergeleidende kwantumcomputers, maakte vandaag bekend dat het bedrijf is geselecteerd om een consortium te leiden in Fase 1 van het ProQure-programma van de Britse overheid, ter ondersteuning van de ontwikkeling en implementatie van geavanceerde kwantumcomputingcapaciteiten in de UK. Deze bekendmaking is officieel geldend in de originele brontaal. Vertalingen zijn slechts als leeshulp bedoeld en",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "IQMX"
+      ],
+      "id": "250aba5ff7b238a3",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "作为英国政府ProQure计划的一部分，IQM获选领导1400万英镑量子计算联合体，并宣布计划在爱丁堡开设新研发中心以支持该项目",
+      "url": "http://www.businesswire.com/news/home/20261215746533/zh-CN/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T19:33:00Z",
+      "summary": "英国伦敦和爱丁堡--(BUSINESS WIRE)--(美国商业资讯)-- 超导量子计算机领域的全球领导者IQM Quantum Computers (Nasdaq: IQMX)今日宣布，已获选在英国政府ProQure计划的第一阶段领导一个联合体，以支持在英国开发和部署先进的量子计算能力。授予该联合体的第一阶段合同总价值约为1400万英镑（含增值税），将根据联合体成员承担的工作量按比例分配。 IQM将领导FabriQ联合体，该联合体汇聚了量子计算、量子纠错、控制系统、高性能计算、低温电子学及实际应用等领域的专业知识。作为项目的一部分，IQM及联合体成员将共同提供一个具备量子纠错探索能力的可编程150量子比特超导量子计算测试平台。该测试平台基于IQM专有的量子处理器架构、量子纠错码理念及稳健的产品设计构建，将部署在EPCC，作为可运行系统供国家量子计算中心(NQCC)进行独立评估。联合体的其他成员包括HPE、Riverlane、爱丁堡大学、EPCC、Zurich Instruments、QMatter、QMill和SemiQon。该联合体还将验证未来量子计算机规模化所需的技术和架构，以支",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "IQMX"
+      ],
+      "id": "a7680454c1e42364",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IQM獲選領導1400萬英鎊量子運算聯盟，此為英國政府ProQure計畫的一部分，並宣布計畫在愛丁堡設立新研發中心以支援該專案",
+      "url": "http://www.businesswire.com/news/home/20261215805746/zh-HK/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T19:33:00Z",
+      "summary": "英國倫敦和愛丁堡--(BUSINESS WIRE)--(美國商業資訊)-- 超導量子電腦領域的全球領導者IQM Quantum Computers (Nasdaq: IQMX)今日宣布，已獲選在英國政府ProQure計畫的第一階段領導一個聯盟，以支援在英國開發和佈署先進的量子運算能力。該聯盟獲得的第一階段合約總價值約為1400萬英鎊（含加值型營業稅），將根據聯盟成員承擔的工作量按比例分配。 IQM將領導FabriQ聯盟，該聯盟匯聚量子運算、量子錯誤更正、控制系統、高效能運算、低溫電子學及實際應用等領域的專長。在此一專案中，IQM及聯盟成員將共同提供一個具備量子錯誤更正探索能力的可程式化150量子位元超導量子運算測試平台。該測試平台以IQM專有的量子處理器架構、量子改錯碼構想及穩健的產品設計為基礎建構，將佈署在EPCC，做為可運行系統供國家量子運算中心(NQCC)進行獨立評估。聯盟的其他成員包括HPE、Riverlane、愛丁堡大學、EPCC、Zurich Instruments、QMatter、QMill和SemiQon。該聯盟還將驗證未來量子電腦規模化所需的技術和架構，以支援英國的量",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "IQMX"
+      ],
+      "id": "ff4d2b3d05ca3353",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IQM、英国政府のProQureプログラムで1,400万ポンド規模の量子コンピューティング・コンソーシアムを主導、プロジェクトを支える研究開発拠点をエディンバラに新設へ",
+      "url": "http://www.businesswire.com/news/home/20261215999091/ja/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T19:33:00Z",
+      "summary": "英国・ロンドン＆エディンバラ--(BUSINESS WIRE)--（ビジネスワイヤ） -- 伝導量子コンピューターの世界的リーダーであるIQMクオンタム・コンピューターズ（ナスダック：IQMX）は本日、英国政府のProQureプログラムのフェーズ1において、コンソーシアムを主導する企業に選定されたと発表しました。これにより、英国における先進的な量子コンピューティング能力の開発と導入を支援します。コンソーシアムが受注したフェーズ1契約の総額は、付加価値税（VAT）込みで約1,400万ポンドで、各メンバーが実施する作業量に応じて配分されます。 IQMが主導するFabriQコンソーシアムは、量子コンピューティング、量子誤り訂正、制御システム、高性能コンピューティング（HPC）、極低温エレクトロニクス、実用アプリケーションにわたる専門知識を結集します。本プロジェクトの一環として、IQMとコンソーシアムのメンバーは共同で、量子誤り訂正の探究が可能な、プログラム可能な150量子ビットの超伝導量子コンピューティング・テストベッドを提供します。IQM独自の量子プロセッサー・アーキテクチャ、量子誤り訂",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "acfe15ce5ed798db",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Resumen: IQM ha sido elegida para liderar un consorcio de computación cuántica de 14 millones de libras esterlinas dentro del marco del programa ProQure del Gobierno del Reino Unido y anuncia sus planes de inaugurar un nuevo centro de I+D en Edimburgo...",
+      "url": "http://www.businesswire.com/news/home/20261215416355/es/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T19:32:00Z",
+      "summary": "LONDRES Y EDIMBURGO, Reino Unido--(BUSINESS WIRE)-- IQM ha sido elegida para liderar un consorcio de computación cuántica de 14 millones de libras esterlinas dentro del marco del programa ProQure del Gobierno del Reino Unido y anuncia sus planes de inaugurar un nuevo centro de I+D en Edimburgo para respaldar el proyecto IQM Quantum Computers (Nasdaq: IQMX), líder mundial en ordenadores cuánticos superconductores, acaba de anunciar que ha sido seleccionada para liderar un consorcio en la Fase 1",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "IQMX"
+      ],
+      "id": "638fb93aa1ccb28a",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IQM a été choisie pour diriger un consortium dédié à l'informatique quantique, doté d'un budget de 14 millions de livres sterling, dans le cadre du programme ProQure du gouvernement britannique, et annonce son intention d'ouvrir un nouveau pôle...",
+      "url": "http://www.businesswire.com/news/home/20261215485145/fr/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T19:32:00Z",
+      "summary": "LONDRES ET ÉDIMBOURG, ROYAUME-UNI--(BUSINESS WIRE)-- IQM a été choisie pour diriger un consortium dédié à l'informatique quantique, doté d'un budget de 14 millions de livres sterling, dans le cadre du programme ProQure du gouvernement britannique, et annonce son intention d'ouvrir un nouveau pôle de R&D à Édimbourg pour soutenir ce projet IQM Quantum Computers (Nasdaq : IQMX), chef de file mondial de l'informatique quantique supraconductrice, a annoncé aujourd’hui avoir été sélectionné pou",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "IQMX"
+      ],
+      "id": "9306a4de6b396b4f",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IQM wurde im Rahmen des ProQure-Programms der britischen Regierung als Leiter eines 14-Millionen-GBP-Konsortiums für Quantencomputing ausgewählt und kündigt Pläne zur Eröffnung eines neuen Forschungs- und Entwicklungszentrums in Edinburgh zur...",
+      "url": "http://www.businesswire.com/news/home/20261215984247/de/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T19:32:00Z",
+      "summary": "LONDON & EDINBURGH, GB--(BUSINESS WIRE)-- IQM wurde im Rahmen des ProQure-Programms der britischen Regierung als Leiter eines 14-Millionen-GBP-Konsortiums für Quantencomputing ausgewählt und kündigt Pläne zur Eröffnung eines neuen Forschungs- und Entwicklungszentrums in Edinburgh zur Unterstützung des Projekts an IQM Quantum Computers (Nasdaq: IQMX), ein weltweit führender Anbieter von supraleitenden Quantencomputern, gab heute bekannt, dass das Unternehmen ausgewählt wurde, ein Konsortium in",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "IQMX"
+      ],
+      "id": "77141da35f025cca",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CJ Medical rejoint Vital Medtech à la suite de son acquisition par Fannin UK, une société du groupe Vital Medtech",
+      "url": "https://www.prnewswire.com/news-releases/cj-medical-rejoint-vital-medtech-a-la-suite-de-son-acquisition-par-fannin-uk-une-societe-du-groupe-vital-medtech-302968283.html",
+      "published": "2026-12-15T19:22:00Z",
+      "summary": "Cette acquisition permet à Vital Medtech de renforcer sa présence au Royaume-Uni et de développer ses compétences spécialisées en endourologie MEASHAM, Angleterre, 15 décembre 2026 /PRNewswire/ -- Vital Medtech, un groupe européen de technologies médicales spécialisé dans les procédures...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "d60f8405d39ba656",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Vital Medtech da la bienvenida a CJ Medical al grupo tras su adquisición por parte de Fannin UK",
+      "url": "https://www.prnewswire.com/news-releases/vital-medtech-da-la-bienvenida-a-cj-medical-al-grupo-tras-su-adquisicion-por-parte-de-fannin-uk-302968281.html",
+      "published": "2026-12-15T19:20:00Z",
+      "summary": "-Vital Medtech da la bienvenida a CJ Medical al grupo tras su adquisición por parte de Fannin UK, una empresa de Vital Medtech La adquisición refuerza la presencia de Vital Medtech en el Reino Unido y amplía sus capacidades especializadas en endourología. MEASHAM, Inglaterra, 15 de...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c387348da1e9fb37",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Unity Software drops amid disclosure that Silver Lake plans to reduce stake",
+      "url": "https://seekingalpha.com/news/4682789-unity-software-drops-amid-disclosure-that-silver-lake-plans-to-reduce-stake?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-15T18:05:58Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1eb372a898f44a1f",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Flō Networks aumenta el precio de su oferta pública de adquisición por Axtel a MXN 4.25 por CPO",
+      "url": "https://www.prnewswire.com/news-releases/flo-networks-aumenta-el-precio-de-su-oferta-publica-de-adquisicion-por-axtel-a-mxn-4-25-por-cpo-826137441.html",
+      "published": "2026-12-15T17:39:00Z",
+      "summary": "Las ofertas actualizadas, pagaderas íntegramente en efectivo, reflejan la convicción de Flō en el valor a largo plazo de combinar ambas compañías y representan una prima de 52.8% sobre el precio promedio ponderado por volumen de 30 días de Axtel antes del anuncio de cualquier oferta....",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "877b1dc7a594d11e",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Rymar Acquires Rubaroc and Builds on Four Decades of Rubber Surfacing Innovation",
+      "url": "https://www.prnewswire.com/news-releases/rymar-acquires-rubaroc-and-builds-on-four-decades-of-rubber-surfacing-innovation-302968174.html",
+      "published": "2026-12-15T17:39:00Z",
+      "summary": "The Dallas-founded pioneer joins a Rymar network with 13 distribution locations and more than 1,000 dealers and installers across Canada and the United States. CALGARY, AB, Dec. 15, 2026 /PRNewswire/ -- Rymar North America has acquired Rubaroc, a company that helped change what a pool...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "404cba4dd930e15d",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Flō Networks Increases Tender Offer Price for Axtel to MXN 4.25 per CPO",
+      "url": "https://www.prnewswire.com/news-releases/flo-networks-increases-tender-offer-price-for-axtel-to-mxn-4-25-per-cpo-839090810.html",
+      "published": "2026-12-15T17:30:00Z",
+      "summary": "Revised all-cash offers reflect Flō's conviction in the long-term value of combining the two companies and represent a 52.8% premium to Axtel's 30-day volume-weighted average trading price before any offer was announced. EL PASO, Texas and MEXICO CITY, Dec. 15, 2026 /PRNewswire-HISPANIC...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "tender offer"
+      ],
+      "tickers": [],
+      "id": "b9c34a1021897fce",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Eagle Wireless Advances U.S.-based Design and Manufacturing of Cellular Modules and Devices with $25 Million in New Funding",
+      "url": "http://www.businesswire.com/news/home/20261215094367/en/Eagle-Wireless-Advances-U.S.-based-Design-and-Manufacturing-of-Cellular-Modules-and-Devices-with-25-Million-in-New-Funding/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T17:25:00Z",
+      "summary": "CLEVELAND--(BUSINESS WIRE)--Eagle Wireless raised $25M led by The O.H.I.O. Fund ($55M in 2026) to scale U.S. 5G module and device production at a new Solon, Ohio factory.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "894ab29cd8a6deef",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SunSource Joins Forces with Singer Industrial",
+      "url": "https://www.prnewswire.com/news-releases/sunsource-joins-forces-with-singer-industrial-302968159.html",
+      "published": "2026-12-15T17:21:00Z",
+      "summary": "SunSource and Singer to Join Forces to create leading technical solution-based industrial distributor Singer to continue operating under its name and leadership team as it expands SunSource's industrial rubber, fluid conveyance and fluid power capabilities and distribution network...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fcabf57cae0d6c27",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "MacLean Power Systems and SEDIVER Join Forces to Expand Global Presence and Strengthen Transmission Grid Solutions Offering",
+      "url": "https://www.prnewswire.com/news-releases/maclean-power-systems-and-sediver-join-forces-to-expand-global-presence-and-strengthen-transmission-grid-solutions-offering-302968155.html",
+      "published": "2026-12-15T17:18:00Z",
+      "summary": "FORT MILL, S.C., Dec. 15, 2026 /PRNewswire/ -- MacLean Power Systems (\"MPS\") and SEDIVER Group (\"SEDIVER\"), both owned by funds affiliated with Blackstone (\"Blackstone\"), today announced that they have entered into a definitive agreement to combine their businesses. The combination brings...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "definitive agreement"
+      ],
+      "tickers": [],
+      "id": "9b4ed9b5108192bf",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Acquisition of 50% stake in Westfield UTC makes US largest retail exposure of Westfield Group",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3422020/0/en/acquisition-of-50-stake-in-westfield-utc-makes-us-largest-retail-exposure-of-westfield-group.html",
+      "published": "2026-12-15T17:18:00Z",
+      "summary": "Paris, December 15, 2026",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "27c411ce6afe6ad2",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "The Tel-Aviv Stock Exchange (TASE) Entry into Agreements for the Acquisition of Shares in Bank Clearing Center Ltd.",
+      "url": "https://www.prnewswire.com/news-releases/the-tel-aviv-stock-exchange-tase-entry-into-agreements-for-the-acquisition-of-shares-in-bank-clearing-center-ltd-302968151.html",
+      "published": "2026-12-15T17:16:00Z",
+      "summary": "TEL AVIV, Israel, Dec. 15, 2026 /PRNewswire/ -- The Tel-Aviv Stock Exchange Ltd. (TASE: TASE) announces that, on December 15, 2026 it has entered with Bank Leumi Le-Israel Ltd. (hereafter: \"Leumi\") and with Bank Mizrahi-Tefahot Ltd. (hereafter, respectively: \"Mizrahi Tefahot\", and...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "9572875453fab9b6",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IEQ Capital Announces Acquisition of RiskBridge Advisors",
+      "url": "https://www.prnewswire.com/news-releases/ieq-capital-announces-acquisition-of-riskbridge-advisors-302967365.html",
+      "published": "2026-12-15T17:00:00Z",
+      "summary": "SAN FRANCISCO, Dec. 15, 2026 /PRNewswire/ -- IEQ Capital (\"IEQ\"), an independent wealth management firm and multi-family office overseeing $53 billion in regulatory assets under management (RAUM)¹, today announced the acquisition of RiskBridge Advisors, LLC (\"RiskBridge\"), a...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "92de5e11603412e4",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - Ramsdens Holdings Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421987/0/en/form-8-3-ramsdens-holdings-plc.html",
+      "published": "2026-12-15T16:57:00Z",
+      "summary": "Downing LLP LEI: 213800G3X76VBG9SB504 15 December 2026 Form 8.3 re. Ramsdens Holdings Plc",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "55b7544a1c4a4148",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
+      "url": "http://www.businesswire.com/news/home/20261211922206/en/Accenture-Acquires-Indigo-Consulting-to-Expand-Identity-Cybersecurity-Capabilities-in-Canada/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T16:15:00Z",
+      "summary": "NEW YORK & MONTREAL--(BUSINESS WIRE)--Accenture today announced its acquisition of Indigo Consulting, a Montreal-based identity security company.",
+      "source": "businesswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "934161f173cc5388",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
+    {
+      "title": "RYTM Shareholders: Amparo Law Firm PLLC Is Investigating Whether the AstraZeneca Deal Delivers the Best Value for Rhythm Pharmaceuticals Shareholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421955/0/en/rytm-shareholders-amparo-law-firm-pllc-is-investigating-whether-the-astrazeneca-deal-delivers-the-best-value-for-rhythm-pharmaceuticals-shareholders.html",
+      "published": "2026-12-15T16:13:00Z",
+      "summary": "Amparo Law Firm PLLC, through its Amparo Investor Rights practice, is investigating whether the announced price is the best price Rhythm Pharmaceuticals, Inc. (Nasdaq: RYTM) shareholders could obtain, whether the board ran a sale process designed to get it, and whether shareholders may have...",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "RYTM"
+      ],
+      "id": "522921d1ab036ced",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "Keysight Named a Leader in the 2026 Gartner® Magic Quadrant™ for Agentic Software Quality Assurance Platforms",
+      "url": "http://www.businesswire.com/news/home/20261215423911/en/Keysight-Named-a-Leader-in-the-2026-Gartner%C2%AE-Magic-Quadrant%E2%84%A2-for-Agentic-Software-Quality-Assurance-Platforms/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T16:00:00Z",
+      "summary": "SANTA ROSA, Calif.--(BUSINESS WIRE)--Keysight is cited by Gartner as a Leader in the Magic Quadrant for Agentic Software Quality Assurance Platforms for its Keysight Eggplant solution.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3a98d961983e5f17",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
+    },
     {
       "title": "GE Aerospace to Invest $350 Million in New Southwest Ohio Facility",
       "url": "https://www.prnewswire.com/news-releases/ge-aerospace-to-invest-350-million-in-new-southwest-ohio-facility-302968023.html",
@@ -117,6 +1496,19 @@
       "tickers": [],
       "id": "dd74ac5c5e2a63bc",
       "fetched_at": "2026-12-15T15:48:12Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DeVry University Ranks in Top 12 in National Cyber League Competition for Third Consecutive Season",
+      "url": "http://www.businesswire.com/news/home/20261215355193/en/DeVry-University-Ranks-in-Top-12-in-National-Cyber-League-Competition-for-Third-Consecutive-Season/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-15T15:44:00Z",
+      "summary": "LISLE, Ill.--(BUSINESS WIRE)-- #Competition--DeVry University Ranks in Top 12 in National Cyber League Competition for Third Consecutive Season.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f1850bbfa92745da",
+      "fetched_at": "2026-12-16T06:27:36Z",
       "risk_tags": []
     },
     {
@@ -1388,6 +2780,23 @@
           "keyword": "completed its acquisition"
         }
       ]
+    },
+    {
+      "title": "Tecsys to be acquired by Haveli Investments for C$60.00 per share in cash",
+      "url": "https://seekingalpha.com/news/4682548-tecsys-to-be-acquired-by-haveli-investments-for-c6000-per-share-in-cash?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-15T13:43:40Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "to be acquired",
+        "per share in cash"
+      ],
+      "tickers": [],
+      "id": "39684501b06574b2",
+      "fetched_at": "2026-12-16T06:27:36Z",
+      "risk_tags": []
     },
     {
       "title": "Vonage Brings Richer and More Dynamic Customer Engagement to Intelligent Workspace",

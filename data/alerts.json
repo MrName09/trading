@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T15:48:12Z",
+  "generated_at": "2026-12-16T06:27:38Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,216 @@
     }
   },
   "alerts": [
+    {
+      "id": "2b215983917a",
+      "key": "candidate:0001753926-26-002424",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Rocket Lab Corp (RKLB)",
+      "message": "8-K din 2026-12-15, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "RKLB",
+      "link": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/0001753926-26-002424-index.htm",
+      "created_at": "2026-12-16T06:27:38Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "cbb3c706d72b",
+      "key": "candidate:0001538263-26-000128",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: HomeTrust Bancshares, Inc. (HTB)",
+      "message": "8-K din 2026-12-15, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "HTB",
+      "link": "https://www.sec.gov/Archives/edgar/data/1538263/000153826326000128/0001538263-26-000128-index.htm",
+      "created_at": "2026-12-16T06:27:38Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "3afd214494e8",
+      "key": "candidate:0001213900-26-129730",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: VARONIS SYSTEMS INC (VRNS)",
+      "message": "8-K din 2026-12-15, scor 8; cuvinte: merger agreement, agreement and plan of merger, termination fee",
+      "ticker": "VRNS",
+      "link": "https://www.sec.gov/Archives/edgar/data/1361113/000121390026129730/0001213900-26-129730-index.htm",
+      "created_at": "2026-12-16T06:27:38Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "8-K"
+    },
+    {
+      "id": "27b61cd72ac7",
+      "key": "candidate:0001213900-26-129720",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: AIR INDUSTRIES GROUP (AIRI)",
+      "message": "8-K din 2026-12-15, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "AIRI",
+      "link": "https://www.sec.gov/Archives/edgar/data/1009891/000121390026129720/0001213900-26-129720-index.htm",
+      "created_at": "2026-12-16T06:27:38Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "efd2b18bcb73",
+      "key": "candidate:0001193125-26-497628",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: DANA Inc (DAN)",
+      "message": "8-K din 2026-12-15, scor 9; cuvinte: merger agreement, agreement and plan of merger, offer to purchase",
+      "ticker": "DAN",
+      "link": "https://www.sec.gov/Archives/edgar/data/26780/000119312526497628/0001193125-26-497628-index.htm",
+      "created_at": "2026-12-16T06:27:38Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 9,
+      "form": "8-K"
+    },
+    {
+      "id": "02b396a537eb",
+      "key": "candidate:0001193125-26-497623",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: BLUE RIDGE BANKSHARES, INC. (BRBS)",
+      "message": "8-K din 2026-12-15, scor 4; cuvinte: agreement and plan of merger",
+      "ticker": "BRBS",
+      "link": "https://www.sec.gov/Archives/edgar/data/842717/000119312526497623/0001193125-26-497623-index.htm",
+      "created_at": "2026-12-16T06:27:38Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 4,
+      "form": "8-K"
+    },
+    {
+      "id": "095e408deda9",
+      "key": "candidate:0001140361-26-048185",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: BARNWELL INDUSTRIES INC (BRN)",
+      "message": "DEFM14A din 2026-12-15, scor 6; cuvinte: tender offer, will acquire all of the outstanding",
+      "ticker": "BRN",
+      "link": "https://www.sec.gov/Archives/edgar/data/10048/000114036126048185/0001140361-26-048185-index.htm",
+      "created_at": "2026-12-16T06:27:38Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 6,
+      "form": "DEFM14A"
+    },
+    {
+      "id": "c9bb9446a731",
+      "key": "candidate:0001104659-26-137428",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Ameris Bancorp (ABCB)",
+      "message": "S-4 din 2026-12-15, scor 9; cuvinte: merger agreement, tender offer, agreement and plan of merger, termination fee, exchange ratio",
+      "ticker": "ABCB",
+      "link": "https://www.sec.gov/Archives/edgar/data/351569/000110465926137428/0001104659-26-137428-index.htm",
+      "created_at": "2026-12-16T06:27:38Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 9,
+      "form": "S-4"
+    },
+    {
+      "id": "fc264836e466",
+      "key": "candidate:0000950103-26-019315",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Braze, Inc. (BRZE)",
+      "message": "8-K din 2026-12-15, scor 4; cuvinte: merger agreement, termination fee",
+      "ticker": "BRZE",
+      "link": "https://www.sec.gov/Archives/edgar/data/1676238/000095010326019315/0000950103-26-019315-index.htm",
+      "created_at": "2026-12-16T06:27:38Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 4,
+      "form": "8-K"
+    },
+    {
+      "id": "adc930595d0d",
+      "key": "candidate:0000950103-26-019310",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Iridium Communications Inc. (IRDM)",
+      "message": "8-K din 2026-12-15, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "IRDM",
+      "link": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019310/0000950103-26-019310-index.htm",
+      "created_at": "2026-12-16T06:27:38Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
     {
       "id": "aa62926e8d17",
       "key": "candidate:0001286139-26-000039",
