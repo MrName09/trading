@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T09:38:31Z",
+  "generated_at": "2026-12-16T21:39:05Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,216 @@
     }
   },
   "alerts": [
+    {
+      "id": "aeab36c4c6be",
+      "key": "candidate:0001628280-26-079728",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Fox Corp (FOXA)",
+      "message": "8-K din 2026-12-16, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "FOXA",
+      "link": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026079728/0001628280-26-079728-index.htm",
+      "created_at": "2026-12-16T21:39:05Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "e40aaee80c4a",
+      "key": "candidate:0001493152-26-057001",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Pulmatrix, Inc. (PULM)",
+      "message": "425 din 2026-12-16, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "PULM",
+      "link": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226057001/0001493152-26-057001-index.htm",
+      "created_at": "2026-12-16T21:39:05Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "45ab6c5690f3",
+      "key": "candidate:0001193125-26-498602",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Criteo S.A. (CRTO)",
+      "message": "425 din 2026-12-16, scor 4; cuvinte: per share in cash",
+      "ticker": "CRTO",
+      "link": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/0001193125-26-498602-index.htm",
+      "created_at": "2026-12-16T21:39:05Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 4,
+      "form": "425"
+    },
+    {
+      "id": "00b1ac206b9f",
+      "key": "candidate:0001193125-26-498582",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Criteo S.A. (CRTO)",
+      "message": "425 din 2026-12-16, scor 11; cuvinte: merger agreement, per share in cash, all-cash transaction, termination fee",
+      "ticker": "CRTO",
+      "link": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498582/0001193125-26-498582-index.htm",
+      "created_at": "2026-12-16T21:39:05Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 11,
+      "form": "425"
+    },
+    {
+      "id": "40ec9a3575a3",
+      "key": "candidate:0001193125-26-498580",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Criteo S.A. (CRTO)",
+      "message": "425 din 2026-12-16, scor 11; cuvinte: merger agreement, per share in cash, all-cash transaction, termination fee",
+      "ticker": "CRTO",
+      "link": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498580/0001193125-26-498580-index.htm",
+      "created_at": "2026-12-16T21:39:05Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 11,
+      "form": "425"
+    },
+    {
+      "id": "af72342ebb24",
+      "key": "candidate:0001193125-26-498574",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Criteo S.A. (CRTO)",
+      "message": "425 din 2026-12-16, scor 10; cuvinte: merger agreement, per share in cash, all-cash transaction",
+      "ticker": "CRTO",
+      "link": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498574/0001193125-26-498574-index.htm",
+      "created_at": "2026-12-16T21:39:05Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 10,
+      "form": "425"
+    },
+    {
+      "id": "2b51419446dd",
+      "key": "candidate:0001193125-26-498570",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Criteo S.A. (CRTO)",
+      "message": "425 din 2026-12-16, scor 10; cuvinte: merger agreement, per share in cash, all-cash transaction",
+      "ticker": "CRTO",
+      "link": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498570/0001193125-26-498570-index.htm",
+      "created_at": "2026-12-16T21:39:05Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 10,
+      "form": "425"
+    },
+    {
+      "id": "18ed07f48737",
+      "key": "candidate:0001193125-26-498538",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Criteo S.A. (CRTO)",
+      "message": "425 din 2026-12-16, scor 15; cuvinte: merger agreement, tender offer, agreement and plan of merger, in cash, without interest, termination fee, hart-scott-rodino",
+      "ticker": "CRTO",
+      "link": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498538/0001193125-26-498538-index.htm",
+      "created_at": "2026-12-16T21:39:05Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 15,
+      "form": "425"
+    },
+    {
+      "id": "1a467b62e546",
+      "key": "candidate:0001193125-26-498535",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Criteo S.A. (CRTO)",
+      "message": "425 din 2026-12-16, scor 15; cuvinte: merger agreement, tender offer, agreement and plan of merger, in cash, without interest, termination fee, hart-scott-rodino",
+      "ticker": "CRTO",
+      "link": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498535/0001193125-26-498535-index.htm",
+      "created_at": "2026-12-16T21:39:05Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 15,
+      "form": "425"
+    },
+    {
+      "id": "db1ad204864d",
+      "key": "candidate:0001140361-26-048328",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: BRINKS CO (BCO)",
+      "message": "8-K din 2026-12-16, scor 9; cuvinte: merger agreement, agreement and plan of merger, offer to purchase",
+      "ticker": "BCO",
+      "link": "https://www.sec.gov/Archives/edgar/data/78890/000114036126048328/0001140361-26-048328-index.htm",
+      "created_at": "2026-12-16T21:39:05Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 3,
+        "ntfy": true
+      },
+      "score": 9,
+      "form": "8-K"
+    },
     {
       "id": "2b215983917a",
       "key": "candidate:0001753926-26-002424",

@@ -1,7 +1,299 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T09:38:27Z",
+  "generated_at": "2026-12-16T21:38:58Z",
   "candidates": [
+    {
+      "accession": "0001628280-26-079728",
+      "form": "8-K",
+      "filed_date": "2026-12-16",
+      "company_name": "Fox Corp",
+      "cik": 1754301,
+      "ticker": "FOXA",
+      "all_tickers": [
+        "FOXA",
+        "FOX"
+      ],
+      "filer_name": "Fox Corp",
+      "filer_cik": 1754301,
+      "filer_ticker": "FOXA",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "fox-20261216 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 DATE OF REPORT (DATE OF EARLIEST EVENT REPORTED) December 16, 2026 Fox Corporation (EXACT NAME OF REGISTRANT AS SPECIFIED IN ITS CHARTER) Delaware 001-38776 83-1825597 (STATE OR OTHER JURISDICTION OF INCORPORATION) (COMMISSION FILE NO.) (IRS EMPLOYER IDENTIFICATION NO.) 1211 Avenue of the Americas , New York , New York 10036 (ADDRESS OF PRINCIPAL EXECUTIVE OFFICES, INCLUDING ZIP CODE) (212) 852-7000 (REGISTRANT’S TELEPHONE NUMBER, INCLUDING AREA CODE) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbols Name of Each Exchange on Which Registered Class A Common Stock, par value $0.01 per share FOXA The Nasdaq Global Select Market Class B Common Stock, par value $0.01 per share FOX The Nasdaq Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of ",
+      "context": "…of the Exchange Act. ☐ Item 8.01. Other Events. Acquisition of Roku, Inc. On June 14, 2026, Fox Corporation (“FOX” or the “Company”) entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Roku, Inc. (“Roku”), Falcon Merger Sub 1, Inc. and Falcon Merger Sub 2, LLC. On November 6,…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026079728/0001628280-26-079728-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1754301/0001628280-26-079728.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T21:38:52Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001493152-26-057001",
+      "form": "425",
+      "filed_date": "2026-12-16",
+      "company_name": "Pulmatrix, Inc.",
+      "cik": 1574235,
+      "ticker": "PULM",
+      "all_tickers": [
+        "PULM"
+      ],
+      "filer_name": "Pulmatrix, Inc.",
+      "filer_cik": 1574235,
+      "filer_ticker": "PULM",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "Filed by Pulmatrix, Inc. Pursuant to Rule 425 under the Securities Act of 1933 and deemed filed pursuant to Rule 14a-12 of the Securities Exchange Act of 1934 Subject Companies: Pulmatrix, Inc. and Eos SENOLYTIX, Inc. Commission File No. 333-297342 Eos SENOLYTIX Reports New Preclinical Data Suggesting PTC-2105 May Slow, and Potentially Salvage, the Terminal Decline of Aging in Mice ● “Speedy,” an aged mouse treated weekly with PTC-2105 since 80 weeks of age, has reached 175 weeks of age. That is about 20 weeks beyond the reported ~155-week maximum lifespan for his strain, and 38 weeks (27.7%) beyond the last surviving saline-treated control in his study. ● Data presented at SCWD 2026 showed a 31% slower rate of terminal decline in aged mice treated with PTC-2105 25 mg/kg compared with saline (not statistically significant). Two of 10 mice on PTC-2105 2.5 mg/kg never entered terminal decline. ● In a separate study, a 155-week-old mouse fed a high fat diet (“HFD”) that had entered advanced age-related functional decline showed improving locomotor-score measured healthspan over four consecutive weeks after PTC-2105 treatment was resumed. HOUSTON, Dec. 16, 2026 (GLOBE NEWSWIRE) — Eos SENOLYTIX, Inc. (“Eos” or the “Company”), a biotechnology company developing mitochondria-targeted MitoXcel™ geropeptides that target the biology of aging to improve healthspan, today reported new preclinical data on the effects of its lead clinical candidate, PTC-2105, on the “terminal decline of aging.” This is a distinct late-life phase marked by sharp, unrecovered weight loss and declining function. Researchers have reported that, once entered, this phase has generally been followed by death in the species studied. Speedy Reaches 175 Weeks of Age Researchers have reported a maximum observed lifespan for many species, which differs by species. For C57BL/6J inbred laboratory mice like Speedy, the maximum lifespan reported in the scientific literature is about 155 weeks (about 36 months, o",
+      "context": "…h 27, 2026, Pulmatrix, PUOS Merger Sub, Inc., a Delaware corporation and wholly owned subsidiary of Pulmatrix (“Merger Sub”), and Eos entered into an Agreement and Plan of Merger and Reorganization, dated as of March 26, 2026 (the “Merger Agreement”), pursuant to which Merger Sub will merge with and…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226057001/0001493152-26-057001-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1574235/0001493152-26-057001.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T21:38:46Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-498602",
+      "form": "425",
+      "filed_date": "2026-12-16",
+      "company_name": "Criteo S.A.",
+      "cik": 1576427,
+      "ticker": "CRTO",
+      "all_tickers": [
+        "CRTO"
+      ],
+      "filer_name": "Criteo Holdings, Inc.",
+      "filer_cik": 2144230,
+      "filer_ticker": null,
+      "items": [],
+      "score": 4,
+      "matched_keywords": [
+        "per share in cash"
+      ],
+      "snippet": "425 Filed by Criteo Holdings, Inc. pursuant to Rule 425 under the Securities Act of 1933 and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934 Subject Company: Criteo S.A. Commission File No.: 001-36153 The following communications were posted to social media by Criteo in connection with the contemplated transaction described below. LINKEDIN POST Today, Criteo announced that it has received a binding offer from AppLovin to acquire the company for $27.50 per share in cash. The offer represents a 55% premium to Criteo’s unaffected 30-day volume-weighted average share price through July 2, 2026. This is a proud moment for Criteo. For over two decades, the dedication of Criteos around the world have earned the trust of advertisers and retailers worldwide. Bringing Criteo’s commerce intelligence platform together with AppLovin’s AI-driven advertising technology and reach would create new opportunities for our Performance Media and Retail Media customers and give brands a stronger choice for reaching consumers across the open web and mobile. Thank you to our talented teams for what they’ve built and to our clients and partners for their continued trust—we can’t wait for what’s next. As we move through this process, we remain focused on serving our clients and executing our strategy. X POST Today, Criteo announced that it has received a binding offer from AppLovin to acquire the company for $27.50 per share in cash. The offer represents a 55% premium to Criteo’s unaffected 30-day volume-weighted average share price through July 2, 2026. IMPORTANT DISCLAIMERS Forward Looking Statements This communication contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934. Forward-looking statements generally relate to future events or our future financial or operating performance. In some cases, you can identify forward-looking statements because they contain ",
+      "context": "…ansaction described below. LINKEDIN POST Today, Criteo announced that it has received a binding offer from AppLovin to acquire the company for $27.50 per share in cash. The offer represents a 55% premium to Criteo’s unaffected 30-day volume-weighted average share price through July 2, 2026. This is…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498602/0001193125-26-498602-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1576427/0001193125-26-498602.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T21:38:47Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-498582",
+      "form": "425",
+      "filed_date": "2026-12-16",
+      "company_name": "Criteo S.A.",
+      "cik": 1576427,
+      "ticker": "CRTO",
+      "all_tickers": [
+        "CRTO"
+      ],
+      "filer_name": "Criteo Holdings, Inc.",
+      "filer_cik": 2144230,
+      "filer_ticker": null,
+      "items": [],
+      "score": 11,
+      "matched_keywords": [
+        "merger agreement",
+        "per share in cash",
+        "all-cash transaction",
+        "termination fee"
+      ],
+      "snippet": "425 Filed by Criteo Holdings, Inc. pursuant to Rule 425 under the Securities Act of 1933 and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934 Subject Company: Criteo S.A. Commission File No.: 001-36153 The following FAQs are being used by Criteo in connection with the contemplated transaction described below. 1. What exactly has been announced? • Criteo has announced its contemplated acquisition by AppLovin for $27.50 per share in cash. The contemplated transaction remains subject to a number of steps and approvals before it can be completed. 2. Why is selling Criteo the best outcome for shareholders, and why now? • Our Board carefully evaluated Criteo’s standalone strategy and all strategic alternatives, with the support of independent advisors. • It considered the potential value, timing, execution requirements and risks associated with the available paths, including some out of Criteo’s control. • The Board also considered remaining a standalone public company and carefully assessed the expected long-term financial projections. • As a standalone company, Criteo has valuable capabilities and growth opportunities. Realizing that potential, though, would require significant time, investment, and sustained execution through a challenging period while the ecosystem evolves faster and faster. • Following a robust process and extensive outreach, the Board concluded that pursuing the contemplated transaction with AppLovin offers the best path forward for shareholders. • The contemplated all-cash transaction would maximize shareholder value as well as certainty of buyer closing. 3. Why is AppLovin the right owner for Criteo, and what are the strategic benefits of combining our businesses? • AppLovin is a leading marketing platform and knows our industry well. It sees our trusted advertiser relationships, together with our team’s European experience and established network, as uniquely valuable to accelerating the growth of its consumer advert",
+      "context": "…templated transaction described below. 1. What exactly has been announced? • Criteo has announced its contemplated acquisition by AppLovin for $27.50 per share in cash. The contemplated transaction remains subject to a number of steps and approvals before it can be completed. 2. Why is selling Crite…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498582/0001193125-26-498582-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1576427/0001193125-26-498582.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T21:38:47Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-498580",
+      "form": "425",
+      "filed_date": "2026-12-16",
+      "company_name": "Criteo S.A.",
+      "cik": 1576427,
+      "ticker": "CRTO",
+      "all_tickers": [
+        "CRTO"
+      ],
+      "filer_name": "Criteo S.A.",
+      "filer_cik": 1576427,
+      "filer_ticker": "CRTO",
+      "items": [],
+      "score": 11,
+      "matched_keywords": [
+        "merger agreement",
+        "per share in cash",
+        "all-cash transaction",
+        "termination fee"
+      ],
+      "snippet": "425 Filed by Criteo Holdings, Inc. pursuant to Rule 425 under the Securities Act of 1933 and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934 Subject Company: Criteo S.A. Commission File No.: 001-36153 The following FAQs are being used by Criteo in connection with the contemplated transaction described below. 1. What exactly has been announced? • Criteo has announced its contemplated acquisition by AppLovin for $27.50 per share in cash. The contemplated transaction remains subject to a number of steps and approvals before it can be completed. 2. Why is selling Criteo the best outcome for shareholders, and why now? • Our Board carefully evaluated Criteo’s standalone strategy and all strategic alternatives, with the support of independent advisors. • It considered the potential value, timing, execution requirements and risks associated with the available paths, including some out of Criteo’s control. • The Board also considered remaining a standalone public company and carefully assessed the expected long-term financial projections. • As a standalone company, Criteo has valuable capabilities and growth opportunities. Realizing that potential, though, would require significant time, investment, and sustained execution through a challenging period while the ecosystem evolves faster and faster. • Following a robust process and extensive outreach, the Board concluded that pursuing the contemplated transaction with AppLovin offers the best path forward for shareholders. • The contemplated all-cash transaction would maximize shareholder value as well as certainty of buyer closing. 3. Why is AppLovin the right owner for Criteo, and what are the strategic benefits of combining our businesses? • AppLovin is a leading marketing platform and knows our industry well. It sees our trusted advertiser relationships, together with our team’s European experience and established network, as uniquely valuable to accelerating the growth of its consumer advert",
+      "context": "…templated transaction described below. 1. What exactly has been announced? • Criteo has announced its contemplated acquisition by AppLovin for $27.50 per share in cash. The contemplated transaction remains subject to a number of steps and approvals before it can be completed. 2. Why is selling Crite…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498580/0001193125-26-498580-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1576427/0001193125-26-498580.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T21:38:47Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-498574",
+      "form": "425",
+      "filed_date": "2026-12-16",
+      "company_name": "Criteo S.A.",
+      "cik": 1576427,
+      "ticker": "CRTO",
+      "all_tickers": [
+        "CRTO"
+      ],
+      "filer_name": "Criteo Holdings, Inc.",
+      "filer_cik": 2144230,
+      "filer_ticker": null,
+      "items": [],
+      "score": 10,
+      "matched_keywords": [
+        "merger agreement",
+        "per share in cash",
+        "all-cash transaction"
+      ],
+      "snippet": "425 Filed by Criteo Holdings, Inc. pursuant to Rule 425 under the Securities Act of 1933 and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934 Subject Company: Criteo S.A. Commission File No.: 001-36153 The following communication was sent to Criteo employees by Michael Komasinski, Chief Executive Officer of Criteo, in connection with the contemplated transaction described below. Hi Criteos, A few moments ago, we announced our contemplated acquisition by AppLovin for $27.50 per share in cash. You can read the full announcement below. I know you’ll have questions about what this could mean for you and for Criteo. Until the contemplated transaction closes, we remain an independent company, and you should continue operating as usual. While we won’t have all the answers today, we’ll keep you updated as the process progresses. Interest from AppLovin reflects the value of what we’ve built at Criteo, especially our commerce data and deep customer relationships that set us apart in a rapidly evolving advertising ecosystem and give us a strong foundation to help clients drive results across various channels. AppLovin sees our trusted advertiser relationships, together with our team’s experience and established network, as uniquely valuable to accelerating the growth of its consumer advertising business. AppLovin’s self-serve platform has helped thousands of businesses acquire customers and drive purchases, sign-ups, and subscriptions since its launch. AppLovin has also built one of the most powerful AI-driven advertising technologies, and access to its reach and capabilities would be a real benefit to both our performance media and retail media customers. We’re confident that joining forces would unlock significant opportunities to expand the value we provide to advertisers. A thoughtful and deliberate decision Our Board of Directors carefully evaluated our standalone strategy, the opportunities ahead, and all alternatives. It considered the time",
+      "context": "…on with the contemplated transaction described below. Hi Criteos, A few moments ago, we announced our contemplated acquisition by AppLovin for $27.50 per share in cash. You can read the full announcement below. I know you’ll have questions about what this could mean for you and for Criteo. Until the…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498574/0001193125-26-498574-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1576427/0001193125-26-498574.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T21:38:48Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-498570",
+      "form": "425",
+      "filed_date": "2026-12-16",
+      "company_name": "Criteo S.A.",
+      "cik": 1576427,
+      "ticker": "CRTO",
+      "all_tickers": [
+        "CRTO"
+      ],
+      "filer_name": "Criteo S.A.",
+      "filer_cik": 1576427,
+      "filer_ticker": "CRTO",
+      "items": [],
+      "score": 10,
+      "matched_keywords": [
+        "merger agreement",
+        "per share in cash",
+        "all-cash transaction"
+      ],
+      "snippet": "425 Filed by Criteo Holdings, Inc. pursuant to Rule 425 under the Securities Act of 1933 and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934 Subject Company: Criteo S.A. Commission File No.: 001-36153 The following communication was sent to Criteo employees by Michael Komasinski, Chief Executive Officer of Criteo, in connection with the contemplated transaction described below. Hi Criteos, A few moments ago, we announced our contemplated acquisition by AppLovin for $27.50 per share in cash. You can read the full announcement below. I know you’ll have questions about what this could mean for you and for Criteo. Until the contemplated transaction closes, we remain an independent company, and you should continue operating as usual. While we won’t have all the answers today, we’ll keep you updated as the process progresses. Interest from AppLovin reflects the value of what we’ve built at Criteo, especially our commerce data and deep customer relationships that set us apart in a rapidly evolving advertising ecosystem and give us a strong foundation to help clients drive results across various channels. AppLovin sees our trusted advertiser relationships, together with our team’s experience and established network, as uniquely valuable to accelerating the growth of its consumer advertising business. AppLovin’s self-serve platform has helped thousands of businesses acquire customers and drive purchases, sign-ups, and subscriptions since its launch. AppLovin has also built one of the most powerful AI-driven advertising technologies, and access to its reach and capabilities would be a real benefit to both our performance media and retail media customers. We’re confident that joining forces would unlock significant opportunities to expand the value we provide to advertisers. A thoughtful and deliberate decision Our Board of Directors carefully evaluated our standalone strategy, the opportunities ahead, and all alternatives. It considered the time",
+      "context": "…on with the contemplated transaction described below. Hi Criteos, A few moments ago, we announced our contemplated acquisition by AppLovin for $27.50 per share in cash. You can read the full announcement below. I know you’ll have questions about what this could mean for you and for Criteo. Until the…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498570/0001193125-26-498570-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1576427/0001193125-26-498570.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T21:38:48Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-498538",
+      "form": "425",
+      "filed_date": "2026-12-16",
+      "company_name": "Criteo S.A.",
+      "cik": 1576427,
+      "ticker": "CRTO",
+      "all_tickers": [
+        "CRTO"
+      ],
+      "filer_name": "Criteo Holdings, Inc.",
+      "filer_cik": 2144230,
+      "filer_ticker": null,
+      "items": [],
+      "score": 15,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "termination fee",
+        "hart-scott-rodino"
+      ],
+      "snippet": "425 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 16, 2026 CRITEO S.A. (Exact name of registrant as specified in its charter) Grand Duchy of Luxembourg 001-36153 Not Applicable (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 5 Place de la Gare, L-1616, Luxembourg Grand Duchy of Luxembourg (Address of principal executive offices) Registrant’s telephone number, including area code: +352 27866850 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Ordinary Shares, nominal value €0.025 per share CRTO Nasdaq Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2). Emerging growth company ☐ Item 1.01 Entry into a Material Definitive Agreement. Put Option Agreement On December 16, 2026 (the “ Put Option Date ”), Criteo S.A., a public limited liability company ( société anonyme ) incorporated and existing under the laws of the Grand Duchy of Luxembourg (the “ C",
+      "context": "…rger Sub irrevocably agreed and undertook, subject to the terms and conditions of the Put Option Agreement, to execute and deliver to the Company the Agreement and Plan of Merger in the form attached thereto (the “ Merger Agreement ”) upon notice by the Company to Parent and Merger Sub of its exerci…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498538/0001193125-26-498538-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1576427/0001193125-26-498538.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T21:38:48Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-498535",
+      "form": "425",
+      "filed_date": "2026-12-16",
+      "company_name": "Criteo S.A.",
+      "cik": 1576427,
+      "ticker": "CRTO",
+      "all_tickers": [
+        "CRTO"
+      ],
+      "filer_name": "Criteo S.A.",
+      "filer_cik": 1576427,
+      "filer_ticker": "CRTO",
+      "items": [],
+      "score": 15,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "termination fee",
+        "hart-scott-rodino"
+      ],
+      "snippet": "425 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 16, 2026 CRITEO S.A. (Exact name of registrant as specified in its charter) Grand Duchy of Luxembourg 001-36153 Not Applicable (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 5 Place de la Gare, L-1616, Luxembourg Grand Duchy of Luxembourg (Address of principal executive offices) Registrant’s telephone number, including area code: +352 27866850 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Ordinary Shares, nominal value €0.025 per share CRTO Nasdaq Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2). Emerging growth company ☐ Item 1.01 Entry into a Material Definitive Agreement. Put Option Agreement On December 16, 2026 (the “ Put Option Date ”), Criteo S.A., a public limited liability company ( société anonyme ) incorporated and existing under the laws of the Grand Duchy of Luxembourg (the “ C",
+      "context": "…rger Sub irrevocably agreed and undertook, subject to the terms and conditions of the Put Option Agreement, to execute and deliver to the Company the Agreement and Plan of Merger in the form attached thereto (the “ Merger Agreement ”) upon notice by the Company to Parent and Merger Sub of its exerci…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498535/0001193125-26-498535-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1576427/0001193125-26-498535.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T21:38:48Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001140361-26-048328",
+      "form": "8-K",
+      "filed_date": "2026-12-16",
+      "company_name": "BRINKS CO",
+      "cik": 78890,
+      "ticker": "BCO",
+      "all_tickers": [
+        "BCO"
+      ],
+      "filer_name": "BRINKS CO",
+      "filer_cik": 78890,
+      "filer_ticker": "BCO",
+      "items": [
+        "1.01",
+        "2.03",
+        "9.01"
+      ],
+      "score": 9,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "offer to purchase"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of Earliest Event Reported): December 16, 2026 THE BRINK’S COMPANY (Exact name of registrant as specified in its charter) Virginia 001-09148 54-1317776 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 1801 Bayberry Court P. O. Box 18100 Richmond , VA 23226-8100 (Address and zip code of principal executive offices) Registrant’s telephone number, including area code: ( 804 ) 289-9600 Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $1.00 per share BCO New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreement. Offering of Senior Notes On Dec",
+      "context": "…fund the cash consideration payable in connection with the Company’s proposed acquisition of NCR Atleos Corporation (“ NCR Atleos ”) pursuant to the Agreement and Plan of Merger entered into on February 26, 2026, by and among the Company, NCR Atleos, Novus Merger Sub, Inc. and Novus Merger Sub II,…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/78890/000114036126048328/0001140361-26-048328-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/78890/0001140361-26-048328.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-16T21:38:53Z",
+      "status": "new"
+    },
     {
       "accession": "0001753926-26-002424",
       "form": "8-K",
