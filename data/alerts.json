@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T01:57:14Z",
+  "generated_at": "2026-12-17T18:20:00Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,296 @@
     }
   },
   "alerts": [
+    {
+      "id": "a44d81c0c640",
+      "key": "candidate:0001753926-26-002444",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Rocket Lab Corp (RKLB)",
+      "message": "8-K din 2026-12-17, scor 5; cuvinte: merger agreement, agreement and plan of merger, exchange ratio",
+      "ticker": "RKLB",
+      "link": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/0001753926-26-002444-index.htm",
+      "created_at": "2026-12-17T18:20:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "a14772892e78",
+      "key": "candidate:0001437749-26-040093",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Aqua Metals, Inc. (AQMS)",
+      "message": "8-K din 2026-12-17, scor 4; cuvinte: merger agreement, termination fee",
+      "ticker": "AQMS",
+      "link": "https://www.sec.gov/Archives/edgar/data/1621832/000143774926040093/0001437749-26-040093-index.htm",
+      "created_at": "2026-12-17T18:20:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4,
+        "ntfy": true
+      },
+      "score": 4,
+      "form": "8-K"
+    },
+    {
+      "id": "5f4dcf7d351d",
+      "key": "candidate:0001193125-26-500410",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Alcoa Corp (AA)",
+      "message": "8-K din 2026-12-17, scor 5; cuvinte: tender offer, offer to purchase",
+      "ticker": "AA",
+      "link": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526500410/0001193125-26-500410-index.htm",
+      "created_at": "2026-12-17T18:20:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "94d63950ab86",
+      "key": "candidate:0001193125-26-500402",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: PYXUS INTERNATIONAL, INC. (PYYX)",
+      "message": "8-K din 2026-12-17, scor 4; cuvinte: per share in cash",
+      "ticker": "PYYX",
+      "link": "https://www.sec.gov/Archives/edgar/data/939930/000119312526500402/0001193125-26-500402-index.htm",
+      "created_at": "2026-12-17T18:20:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4,
+        "ntfy": true
+      },
+      "score": 4,
+      "form": "8-K"
+    },
+    {
+      "id": "367c761f4638",
+      "key": "candidate:0001193125-26-500385",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Avere Therapeutics, Inc. (AVRX)",
+      "message": "8-K din 2026-12-17, scor 5; cuvinte: merger agreement, agreement and plan of merger, exchange ratio",
+      "ticker": "AVRX",
+      "link": "https://www.sec.gov/Archives/edgar/data/1661059/000119312526500385/0001193125-26-500385-index.htm",
+      "created_at": "2026-12-17T18:20:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "684490c2e19f",
+      "key": "candidate:0001140361-26-048492",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: SUNation Energy, Inc. (SUNE)",
+      "message": "S-4 din 2026-12-17, scor 8; cuvinte: merger agreement, tender offer, agreement and plan of merger, exchange ratio",
+      "ticker": "SUNE",
+      "link": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048492/0001140361-26-048492-index.htm",
+      "created_at": "2026-12-17T18:20:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "S-4"
+    },
+    {
+      "id": "1b385bda3b3d",
+      "key": "candidate:0000950103-26-019386",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Iridium Communications Inc. (IRDM)",
+      "message": "8-K din 2026-12-17, scor 5; cuvinte: merger agreement, agreement and plan of merger, exchange ratio",
+      "ticker": "IRDM",
+      "link": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/0000950103-26-019386-index.htm",
+      "created_at": "2026-12-17T18:20:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "e3905e80d618",
+      "key": "candidate:0001683168-26-009567",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: CLOUDASTRUCTURE, INC. (CSAI)",
+      "message": "8-K din 2026-12-16, scor 6; cuvinte: merger agreement, agreement and plan of merger, termination fee, exchange ratio",
+      "ticker": "CSAI",
+      "link": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
+      "created_at": "2026-12-17T18:20:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4,
+        "ntfy": true
+      },
+      "score": 6,
+      "form": "8-K"
+    },
+    {
+      "id": "ab04434403b1",
+      "key": "candidate:0001193125-26-498548",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: AppLovin Corp (APP)",
+      "message": "8-K din 2026-12-16, scor 9; cuvinte: merger agreement, agreement and plan of merger, termination fee, hart-scott-rodino",
+      "ticker": "APP",
+      "link": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+      "created_at": "2026-12-17T18:20:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4,
+        "ntfy": true
+      },
+      "score": 9,
+      "form": "8-K"
+    },
+    {
+      "id": "3b865c7d405a",
+      "key": "candidate:0001193125-26-498526",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Criteo S.A. (CRTO)",
+      "message": "8-K din 2026-12-16, scor 12; cuvinte: merger agreement, agreement and plan of merger, in cash, without interest, termination fee, hart-scott-rodino",
+      "ticker": "CRTO",
+      "link": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
+      "created_at": "2026-12-17T18:20:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4,
+        "ntfy": true
+      },
+      "score": 12,
+      "form": "8-K"
+    },
+    {
+      "id": "774dd91970af",
+      "key": "candidate:0001140361-26-048243",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: LIFECORE BIOMEDICAL, INC. \\DE\\ (LFCR)",
+      "message": "8-K din 2026-12-16, scor 8; cuvinte: merger agreement, agreement and plan of merger, termination fee",
+      "ticker": "LFCR",
+      "link": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/0001140361-26-048243-index.htm",
+      "created_at": "2026-12-17T18:20:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4
+      },
+      "score": 8,
+      "form": "8-K"
+    },
+    {
+      "id": "3638aa86f97f",
+      "key": "candidate:0001104659-26-137629",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Reservoir Media, Inc. (RSVR)",
+      "message": "8-K din 2026-12-16, scor 12; cuvinte: merger agreement, agreement and plan of merger, in cash, without interest, termination fee, hart-scott-rodino",
+      "ticker": "RSVR",
+      "link": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm",
+      "created_at": "2026-12-17T18:20:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4
+      },
+      "score": 12,
+      "form": "8-K"
+    },
+    {
+      "id": "e6ac806582e2",
+      "key": "candidate:0001104659-26-137591",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Harmony Biosciences Holdings, Inc. (HRMY)",
+      "message": "8-K din 2026-12-16, scor 8; cuvinte: merger agreement, agreement and plan of merger, hart-scott-rodino",
+      "ticker": "HRMY",
+      "link": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
+      "created_at": "2026-12-17T18:20:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4
+      },
+      "score": 8,
+      "form": "8-K"
+    },
+    {
+      "id": "6d78a5e16771",
+      "key": "candidate:0001104659-26-137510",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: ICAHN ENTERPRISES L.P. (IEP)",
+      "message": "8-K din 2026-12-16, scor 5; cuvinte: tender offer, offer to purchase",
+      "ticker": "IEP",
+      "link": "https://www.sec.gov/Archives/edgar/data/813762/000110465926137510/0001104659-26-137510-index.htm",
+      "created_at": "2026-12-17T18:20:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4
+      },
+      "score": 5,
+      "form": "8-K"
+    },
     {
       "id": "302499523e2e",
       "key": "candidate:0001193125-26-499474",

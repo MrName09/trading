@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T01:57:10Z",
+  "generated_at": "2026-12-17T18:19:54Z",
   "processed": {
     "0001213900-26-128465": {
       "status": "ok",
@@ -117,10 +117,132 @@
     "0001062993-26-006578": {
       "status": "ok",
       "at": "2026-12-17T01:45:52Z"
+    },
+    "0001683168-26-009567": {
+      "status": "ok",
+      "at": "2026-12-17T18:19:52Z"
+    },
+    "0001193125-26-498548": {
+      "status": "ok",
+      "at": "2026-12-17T18:19:52Z"
+    },
+    "0001193125-26-498526": {
+      "status": "ok",
+      "at": "2026-12-17T18:19:53Z"
+    },
+    "0001140361-26-048243": {
+      "status": "ok",
+      "at": "2026-12-17T18:19:53Z"
+    },
+    "0001104659-26-137629": {
+      "status": "ok",
+      "at": "2026-12-17T18:19:53Z"
+    },
+    "0001104659-26-137591": {
+      "status": "ok",
+      "at": "2026-12-17T18:19:54Z"
     }
   },
   "extractor_version": 1,
   "drafts": [
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "CLOUDASTRUCTURE, INC.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "CSAI",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "CLOUDASTRUCTURE, INC.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "stock",
+        "snippet": "unitholder will receive a number of shares of Series 3 Preferred Stock based on an exchange ratio set out in an allocation certificate Paramount will deliver at closing. No cash",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
+        "note": null
+      },
+      "consideration_label": "acțiuni",
+      "announced_date": {
+        "value": "2026-12-16",
+        "snippet": "“ Securities Act ”), to Paramount unitholders. Item 8.01 Other Events. On December 16, 2026, the Company issued a press release announcing entry into the Merger Agreement. A copy is filed as Exhibit",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": "first quarter of 2027",
+        "snippet": "CSAI anticipates closing the acquisition of Paramount and the debt purchase in the first quarter of 2027 and plans to file a proxy statement and convene a stockholder meeting as soon as",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-03-31",
+        "snippet": "CSAI anticipates closing the acquisition of Paramount and the debt purchase in the first quarter of 2027 and plans to file a proxy statement and convene a stockholder meeting as soon as",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație acțiuni – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001683168-26-009567",
+      "form": "8-K",
+      "filed_date": "2026-12-16",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1709628/0001683168-26-009567.txt",
+      "origin": "candidate",
+      "cik": 1709628,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-17T18:19:52Z"
+    },
     {
       "extractor_version": 1,
       "target_name": {
@@ -227,6 +349,231 @@
     {
       "extractor_version": 1,
       "target_name": {
+        "value": "AppLovin Corp",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "APP",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "AppLovin Corp",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": 27.5,
+        "snippet": "December 16, 2026 \n EX-99.1 Exhibit 99.1 AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business Proposed Transaction",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "December 16, 2026 \n EX-99.1 Exhibit 99.1 AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business Proposed Transaction",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-12-16",
+        "snippet": "public disclosures. Item 7.01 Regulation FD Disclosure On December 16, 2026, AppLovin and Criteo jointly issued a press release announcing the execution of the Put Option Agreement in",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": "mid-2027",
+        "snippet": "a definitive agreement be reached, the proposed transaction would be expected to close in mid-2027, subject to applicable regulatory reviews and other customary conditions, including Criteo",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+        "note": "Perioadă vagă („early/mid/late”) – am ales sfârșitul ei."
+      },
+      "proposed_close_date": {
+        "value": "2027-09-30",
+        "snippet": "a definitive agreement be reached, the proposed transaction would be expected to close in mid-2027, subject to applicable regulatory reviews and other customary conditions, including Criteo",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate. Perioadă vagă („early/mid/late”) – am ales sfârșitul ei."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Data de închidere propusă: încredere mediu – verifică.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "APP-2026-12",
+        "target_ticker": "APP",
+        "target_name": "AppLovin Corp",
+        "acquirer_name": "AppLovin Corp",
+        "offer_price_cash": 27.5,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-12-16",
+        "expected_close_date": "2027-09-30",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+        "notes": "Draft automat din 8-K 0001193125-26-498548 – DE VERIFICAT: Data de închidere propusă: încredere mediu – verifică.; Cumpărătorul: încredere mic – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001193125-26-498548",
+      "form": "8-K",
+      "filed_date": "2026-12-16",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1751008/0001193125-26-498548.txt",
+      "origin": "candidate",
+      "cik": 1751008,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-17T18:19:52Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Criteo S.A.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "CRTO",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Criteo S.A.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": "Officer 10 \n EX-99.1 Exhibit 99.1 AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business Proposed Transaction",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
+        "note": "Valoare nesigură (cel mai probabil $27.5) – lăsată goală. Atenție: foreign_currency."
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "Officer 10 \n EX-99.1 Exhibit 99.1 AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business Proposed Transaction",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-12-16",
+        "snippet": "filings it makes with the SEC. 6 Item 8.01 Other Events. On December 16, 2026, the Company and Parent issued a joint press release announcing their entry into the Put Option Agreement. A copy",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": "mid-2027",
+        "snippet": "a definitive agreement be reached, the proposed transaction would be expected to close in mid-2027, subject to applicable regulatory reviews and other customary conditions, including Criteo",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
+        "note": "Perioadă vagă („early/mid/late”) – am ales sfârșitul ei."
+      },
+      "proposed_close_date": {
+        "value": "2027-09-30",
+        "snippet": "a definitive agreement be reached, the proposed transaction would be expected to close in mid-2027, subject to applicable regulatory reviews and other customary conditions, including Criteo",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate. Perioadă vagă („early/mid/late”) – am ales sfârșitul ei."
+      },
+      "milestones": [],
+      "flags": [
+        "foreign_currency"
+      ],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Apare o valoare în altă monedă decât USD.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Data de închidere propusă: încredere mediu – verifică.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "CRTO-2026-12",
+        "target_ticker": "CRTO",
+        "target_name": "Criteo S.A.",
+        "acquirer_name": "Criteo S.A.",
+        "offer_price_cash": null,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-12-16",
+        "expected_close_date": "2027-09-30",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
+        "notes": "Draft automat din 8-K 0001193125-26-498526 – DE VERIFICAT: Apare o valoare în altă monedă decât USD.; Prețul ofertei: negăsit – completează manual.; Tipul contraprestației: încredere mediu – verifică.; Data de închidere propusă: încredere mediu – verifică.; Cumpărătorul: încredere mic – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001193125-26-498526",
+      "form": "8-K",
+      "filed_date": "2026-12-16",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1576427/0001193125-26-498526.txt",
+      "origin": "candidate",
+      "cik": 1576427,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-17T18:19:53Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
         "value": "BRINKS CO",
         "snippet": null,
         "confidence": "mare",
@@ -323,6 +670,351 @@
       "is_amendment": false,
       "truncated": true,
       "created_at": "2026-12-16T21:38:59Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "LIFECORE BIOMEDICAL, INC. \\DE\\",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/0001140361-26-048243-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "LFCR",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/0001140361-26-048243-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "LIFECORE BIOMEDICAL, INC. \\DE\\",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/0001140361-26-048243-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/0001140361-26-048243-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/0001140361-26-048243-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/0001140361-26-048243-index.htm",
+        "note": "Include CVR (drept de plată condiționat) – valoarea suplimentară nu este inclusă în preț."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/0001140361-26-048243-index.htm",
+        "note": "Nu am găsit data anunțului."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/0001140361-26-048243-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/0001140361-26-048243-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [
+        {
+          "snippet": "10, 2026 (the “proxy statement”) with respect to the special meeting of the Company’s stockholders scheduled to be held on December 23, 2026 (the “special meeting”) in connection with the Merger.",
+          "confidence": "mare",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/0001140361-26-048243-index.htm",
+          "note": null,
+          "type": "shareholder_meeting",
+          "label": "Adunarea acționarilor",
+          "date": "2026-12-23"
+        }
+      ],
+      "flags": [
+        "cvr"
+      ],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Include CVR – plată suplimentară condiționată, neinclusă în preț.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data anunțului: negăsit – completează manual.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001140361-26-048243",
+      "form": "8-K",
+      "filed_date": "2026-12-16",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/0001140361-26-048243-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1005286/0001140361-26-048243.txt",
+      "origin": "candidate",
+      "cik": 1005286,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-17T18:19:53Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Reservoir Media, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "RSVR",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "investor group led by Wesbild",
+        "snippet": "is being made in respect of the proposed acquisition of the Company by an investor group led by Wesbild and affiliates of Richmond Hill. In connection with the proposed transaction, the",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": "Ares Capital Management LLC",
+        "snippet": "the transactions contemplated by the Merger Agreement. Under an equity commitment letter, funds managed by Ares Capital Management LLC have committed, subject to its terms and conditions, to invest",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm",
+        "note": "Sursă de finanțare menționată în document."
+      },
+      "offer_price_cash": {
+        "value": 11.75,
+        "snippet": "TO BE ACQUIRED BY WESBILD AND RICHMOND HILL FOR $1.2 BILLION Reservoir Stockholders to Receive $11.75 per Share in Cash Transaction Represents a Premium of 55% to Unaffected Closing Price on",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "TO BE ACQUIRED BY WESBILD AND RICHMOND HILL FOR $1.2 BILLION Reservoir Stockholders to Receive $11.75 per Share in Cash Transaction Represents a Premium of 55% to Unaffected Closing Price on",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-12-16",
+        "snippet": "Represents a Premium of 55% to Unaffected Closing Price on February 25, 2026 NEW YORK, December 16, 2026 — Reservoir Media, Inc. (NASDAQ: RSVR) (“Reservoir” or the “Company”), Wesbild Inc.",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm",
+        "note": "Data din antetul comunicatului de presă."
+      },
+      "closing_period": {
+        "value": "first half of 2027",
+        "snippet": "commitment from Truist Securities. The transaction is currently expected to close in the first half of 2027, subject to the satisfaction of customary conditions, including the expiration or",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-06-30",
+        "snippet": "commitment from Truist Securities. The transaction is currently expected to close in the first half of 2027, subject to the satisfaction of customary conditions, including the expiration or",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [
+        {
+          "snippet": "for both the Company and Parent, including, among others, (i) if the Merger has not been completed by July 31, 2027 (the “End Date”), (ii) if a final, non-appealable injunction or order entered",
+          "confidence": "mediu",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm",
+          "note": null,
+          "type": "outside_date",
+          "label": "Data limită din contract (outside date)",
+          "date": "2027-07-31"
+        }
+      ],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Cumpărătorul: încredere mediu – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "RSVR-2026-12",
+        "target_ticker": "RSVR",
+        "target_name": "Reservoir Media, Inc.",
+        "acquirer_name": "investor group led by Wesbild (finanțare: Ares Capital Management LLC)",
+        "offer_price_cash": 11.75,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-12-16",
+        "expected_close_date": "2027-06-30",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm",
+        "notes": "Draft automat din 8-K 0001104659-26-137629 – DE VERIFICAT: Cumpărătorul: încredere mediu – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001104659-26-137629",
+      "form": "8-K",
+      "filed_date": "2026-12-16",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926137629/0001104659-26-137629-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1824403/0001104659-26-137629.txt",
+      "origin": "candidate",
+      "cik": 1824403,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-17T18:19:53Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Harmony Biosciences Holdings, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "HRMY",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Harmony Biosciences Holdings, Inc.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": null,
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-12-16",
+        "snippet": "public disclosures. ​ Item 7.01. Regulation FD Disclosure. ​ On December 16, 2026, the Company and Neurelis issued a joint press release relating to the entry into the Merger Agreement. A copy of",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": "first quarter of 2027",
+        "snippet": "been approved by the boards of directors of both companies, is expected to close in the first quarter of 2027, subject to customary closing conditions. ​ “Epilepsy remains an area of significant",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-03-31",
+        "snippet": "been approved by the boards of directors of both companies, is expected to close in the first quarter of 2027, subject to customary closing conditions. ​ “Epilepsy remains an area of significant",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "HRMY-2026-12",
+        "target_ticker": "HRMY",
+        "target_name": "Harmony Biosciences Holdings, Inc.",
+        "acquirer_name": "Harmony Biosciences Holdings, Inc.",
+        "offer_price_cash": null,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-12-16",
+        "expected_close_date": "2027-03-31",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
+        "notes": "Draft automat din 8-K 0001104659-26-137591 – DE VERIFICAT: Prețul ofertei: negăsit – completează manual.; Tipul contraprestației: încredere mediu – verifică.; Cumpărătorul: încredere mic – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001104659-26-137591",
+      "form": "8-K",
+      "filed_date": "2026-12-16",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1802665/0001104659-26-137591.txt",
+      "origin": "candidate",
+      "cik": 1802665,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-17T18:19:54Z"
     },
     {
       "extractor_version": 1,
