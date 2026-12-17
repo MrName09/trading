@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T21:39:05Z",
+  "generated_at": "2026-12-17T01:45:56Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,48 @@
     }
   },
   "alerts": [
+    {
+      "id": "302499523e2e",
+      "key": "candidate:0001193125-26-499474",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Alcoa Corp (AA)",
+      "message": "8-K din 2026-12-16, scor 5; cuvinte: tender offer, offer to purchase",
+      "ticker": "AA",
+      "link": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526499474/0001193125-26-499474-index.htm",
+      "created_at": "2026-12-17T01:45:56Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "242d79216558",
+      "key": "candidate:0001062993-26-006578",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: ENERGY FUELS INC (UUUU)",
+      "message": "8-K din 2026-12-16, scor 8; cuvinte: merger agreement, agreement and plan of merger, hart-scott-rodino",
+      "ticker": "UUUU",
+      "link": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/0001062993-26-006578-index.htm",
+      "created_at": "2026-12-17T01:45:56Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "8-K"
+    },
     {
       "id": "aeab36c4c6be",
       "key": "candidate:0001628280-26-079728",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T21:38:58Z",
+  "generated_at": "2026-12-17T01:45:51Z",
   "candidates": [
     {
       "accession": "0001628280-26-079728",
@@ -58,6 +58,36 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1574235/0001493152-26-057001.txt",
       "source": "current-feed",
       "found_at": "2026-12-16T21:38:46Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-499474",
+      "form": "8-K",
+      "filed_date": "2026-12-16",
+      "company_name": "Alcoa Corp",
+      "cik": 1675149,
+      "ticker": "AA",
+      "all_tickers": [
+        "AA"
+      ],
+      "filer_name": "Alcoa Corp",
+      "filer_cik": 1675149,
+      "filer_ticker": "AA",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 5,
+      "matched_keywords": [
+        "tender offer",
+        "offer to purchase"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 16, 2026 ALCOA CORP ORATION (Exact name of registrant as specified in its charter) Delaware 1-37816 81-1789115 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 201 Isabella Street , Suite 500 Pittsburgh , Pennsylvania 15212-5858 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: 412 - 315-2900 Not applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.01 per share AA New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to S",
+      "context": "…Other Events. On December 16, 2026, Alcoa Corporation (the “Company”) issued a press release announcing the pricing terms of its previously announced tender offers by its wholly-owned subsidiaries, Alcoa Nederland Holding B.V. (“ANHBV”) and Alumina Pty Ltd (ABN 85 004 820 419) (“Alumina”), to purcha…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526499474/0001193125-26-499474-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1675149/0001193125-26-499474.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-17T01:45:50Z",
       "status": "new"
     },
     {
@@ -292,6 +322,37 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/78890/0001140361-26-048328.txt",
       "source": "current-feed",
       "found_at": "2026-12-16T21:38:53Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001062993-26-006578",
+      "form": "8-K",
+      "filed_date": "2026-12-16",
+      "company_name": "ENERGY FUELS INC",
+      "cik": 1385849,
+      "ticker": "UUUU",
+      "all_tickers": [
+        "UUUU"
+      ],
+      "filer_name": "ENERGY FUELS INC",
+      "filer_cik": 1385849,
+      "filer_ticker": "UUUU",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 8,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "hart-scott-rodino"
+      ],
+      "snippet": "Energy Fuels Inc.: Form 8-K - Filed by newsfilecorp.com UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 ___________________________ FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 16, 2026 ENERGY FUELS INC. (Exact name of registrant as specified in its charter) Ontario 001-36204 98-1067994 (State or other jurisdiction (Commission (IRS Employer of incorporation) File Number) Identification No.) 225 Union Blvd., Suite 600 Lakewood , Colorado , United States 80228 (Address of principal executive offices) (ZIP Code) Registrant’s telephone number, including area code: ( 303 ) 974-2140 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbols Name of each exchange on which registered Common shares, no par value UUUU NYSE American LLC EFR Toronto Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b -2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised",
+      "context": "…d June 26, 2026 (the \" VAC Announcing 8-K \"), Energy Fuels Inc. (the \" Company \" or \" Energy Fuels \" or \" we \" or \" us \" or \" our \"), entered into an agreement and plan of merger on June 23, 2026 with the parties named in the VAC Announcing 8-K (the \" Merger Agreement \") pursuant to which Energy Fue…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/0001062993-26-006578-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1385849/0001062993-26-006578.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-17T01:45:49Z",
       "status": "new"
     },
     {

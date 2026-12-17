@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T21:39:04Z",
+  "generated_at": "2026-12-17T01:45:56Z",
   "feeds": {
-    "businesswire-all": "ok (80)",
+    "businesswire-all": "ok (82)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
@@ -10,6 +10,661 @@
     "finnhub": "ok (21)"
   },
   "items": [
+    {
+      "title": "The Inner Circle acknowledges Samantha Lauritzen as a Pinnacle Professional Member Inner Circle of Excellence.",
+      "url": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-samantha-lauritzen-as-a-pinnacle-professional-member-inner-circle-of-excellence-302969977.html",
+      "published": "2026-12-17T01:45:00Z",
+      "summary": "SEATTLE, Dec. 16, 2026 /PRNewswire/ -- Prominently featured in The Inner Circle, Samantha Lauritzen is acknowledged as a Pinnacle Professional Member Inner Circle of Excellence for her contributions to Residential Real Estate Guidance. Samantha Lauritzen is a residential real estate...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "03fbcc9f547c77d2",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Dräger Receives Frost & Sullivan's 2026 Global Product Leadership Recognition for Integrated Ventilation Monitoring Solutions",
+      "url": "https://www.prnewswire.com/news-releases/drager-receives-frost--sullivans-2026-global-product-leadership-recognition-for-integrated-ventilation-monitoring-solutions-302970043.html",
+      "published": "2026-12-17T01:43:00Z",
+      "summary": "Recognized for advancing connected respiratory care through intelligent ventilation technologies, real-time monitoring, and evidence-based solutions designed to support more personalized and efficient patient care. TELFORD, Pa. and HOUSTON, Dec. 16, 2026 /PRNewswire/ -- As healthcare...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "116ddb7fbc864778",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ABR Deadline: ABR Investors Have Opportunity to Lead Arbor Realty Trust, Inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/abr-deadline-abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-302969958.html",
+      "published": "2026-12-17T01:31:00Z",
+      "summary": "NEW YORK, Dec. 16, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of Arbor Realty Trust, Inc. (NYSE: ABR) between February 27, 2026 and October 30, 2026, inclusive (the \"Class Period\"), of the important January 8, 2027 lead...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ABR"
+      ],
+      "id": "cb800e674a47a7fe",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "securities fraud"
+        }
+      ]
+    },
+    {
+      "title": "Casio to Release EDIFICE Homage to the Honda TYPE R",
+      "url": "https://www.prnewswire.com/news-releases/casio-to-release-edifice-homage-to-the-honda-type-r-302970038.html",
+      "published": "2026-12-17T01:29:00Z",
+      "summary": "An Official Collaboration with Honda Iconic Design Details Honor Generations of Honda TYPE R Models TOKYO, Dec. 17, 2026 /PRNewswire/ -- Casio Computer Co., Ltd. announced today the release of the EDIFICE Honda TYPE R Black Edition ECB-2300HTR, the second-generation Honda TYPE R...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6bb86e739f3eba3c",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "BBW Investors Have Opportunity to Lead Build-A-Bear Workshop, Inc. Securities Fraud Lawsuit First Filed by The Rosen Law Firm",
+      "url": "https://www.prnewswire.com/news-releases/bbw-investors-have-opportunity-to-lead-build-a-bear-workshop-inc-securities-fraud-lawsuit-first-filed-by-the-rosen-law-firm-302969952.html",
+      "published": "2026-12-17T01:27:00Z",
+      "summary": "NEW YORK, Dec. 16, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of Build-A-Bear Workshop, Inc. (NYSE: BBW) between May 28, 2026 and August 26, 2026, both dates inclusive (the \"Class Period\"), of the important January 19, 2027...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BBW"
+      ],
+      "id": "de7c744c986b81b4",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "securities fraud"
+        }
+      ]
+    },
+    {
+      "title": "GOOGL, GOOG, GOOGM, GOOGN Investors Have Opportunity to Lead Alphabet Inc. Securities Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/googl-goog-googm-googn-investors-have-opportunity-to-lead-alphabet-inc-securities-lawsuit-302969948.html",
+      "published": "2026-12-17T01:20:00Z",
+      "summary": "NEW YORK, Dec. 16, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of Alphabet Inc. (NASDAQ: GOOGL, GOOG, GOOGM, GOOGN) pursuant and/or traceable to the registration statement and related prospectuses (collectively, the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "42729c48044f2042",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "law firm"
+        }
+      ]
+    },
+    {
+      "title": "EYPT Investors Have Opportunity to Lead EyePoint, Inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/eypt-investors-have-opportunity-to-lead-eyepoint-inc-securities-fraud-lawsuit-302969945.html",
+      "published": "2026-12-17T01:15:00Z",
+      "summary": "NEW YORK, Dec. 16, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of EyePoint, Inc. (NASDAQ: EYPT) between May 27, 2025 and August 14, 2026, inclusive (the \"Class Period\"), of the important January 19, 2027 lead plaintiff...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "EYPT"
+      ],
+      "id": "07a5f20b80c80876",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "securities fraud"
+        }
+      ]
+    },
+    {
+      "title": "FRVO Investors Have Opportunity to Lead Fervo Energy Company Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/frvo-investors-have-opportunity-to-lead-fervo-energy-company-securities-fraud-lawsuit-302969937.html",
+      "published": "2026-12-17T01:08:00Z",
+      "summary": "NEW YORK, Dec. 16, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock of Fervo Energy Company (NASDAQ: FRVO) pursuant and/or traceable to the Registration Statement and Prospectus (collectively, the \"Offering Documents\") issued in...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "FRVO"
+      ],
+      "id": "aa457038e70e9b0a",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "securities fraud"
+        }
+      ]
+    },
+    {
+      "title": "Casio to Release EDIFICE Homage to the Honda TYPE R",
+      "url": "https://www.prnewswire.com/news-releases/casio-to-release-edifice-homage-to-the-honda-type-r-302970011.html",
+      "published": "2026-12-17T01:00:00Z",
+      "summary": "An Official Collaboration with Honda Iconic Design Details Honor Generations of Honda TYPE R Models TOKYO, Dec. 17, 2026 /PRNewswire/ -- Casio Computer Co., Ltd. announced today the release of the EDIFICE Honda TYPE R Black Edition ECB-2300HTR, the second-generation Honda TYPE R...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4af5755dcaf4f8b2",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "House Passes Safe Access to Cash Act",
+      "url": "https://www.prnewswire.com/news-releases/house-passes-safe-access-to-cash-act-302969967.html",
+      "published": "2026-12-17T01:00:00Z",
+      "summary": "The Bill, Which Extends Federal Protections to All Off-Premises ATMs, Now Heads to the President for Signature JACKSONVILLE, Fla., Dec. 16, 2026 /PRNewswire/ -- The National ATM Council (NAC) announced today that the U.S. House of Representatives has passed the Safe Access to Cash Act (S....",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b9b72ed8f959b341",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Palmetto Publishing Releases M.H. Gray's New Children's Picture Book About a One-of-a-Kind Creature",
+      "url": "https://www.prnewswire.com/news-releases/palmetto-publishing-releases-mh-grays-new-childrens-picture-book-about-a-one-of-a-kind-creature-302970014.html",
+      "published": "2026-12-17T01:00:00Z",
+      "summary": "The newly published picture book follows Rani, the daughter of a rhinoceros and an Alicorn, as she searches for friends and a place to belong in the jungle. CHARLESTON, S.C., Dec. 16, 2026 /PRNewswire/ -- Palmetto Publishing has released RANI THE RHINOCORN, a new picture book written by...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fd1a5262c17b8329",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Rosen Law Firm Encourages The Cooper Companies, Inc. Investors to Inquire About Securities Class Action Investigation - COO",
+      "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-the-cooper-companies-inc-investors-to-inquire-about-securities-class-action-investigation---coo-302969943.html",
+      "published": "2026-12-17T00:59:00Z",
+      "summary": "NEW YORK, Dec. 16, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of The Cooper Companies, Inc. (NASDAQ: COO) resulting from allegations that Cooper Companies may have issued materially...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "COO"
+      ],
+      "id": "6da95b280a8c3c05",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Les dirigeants gouvernementaux américains et internationaux en tête d'affiche du programme consacré aux politiques d'innovation au CES 2027",
+      "url": "https://www.prnewswire.com/news-releases/les-dirigeants-gouvernementaux-americains-et-internationaux-en-tete-daffiche-du-programme-consacre-aux-politiques-dinnovation-au-ces-2027-302970010.html",
+      "published": "2026-12-17T00:58:00Z",
+      "summary": "Les secrétaires d'État, les ministres, les législateurs et les organismes de réglementation se pencheront sur l'IA et les autres technologies émergentes. ARLINGTON, Virginie, 17 décembre 2026 /PRNewswire/ -- La Consumer Technology Association (CTA)® a annoncé aujourd'hui une liste...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "78ea14dc7d315424",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Yiren Deadline: YRD Investors Have Opportunity to Lead Yiren Digital Ltd. Securities Fraud Lawsuit Filed by The Rosen Law Firm",
+      "url": "https://www.prnewswire.com/news-releases/yiren-deadline-yrd-investors-have-opportunity-to-lead-yiren-digital-ltd-securities-fraud-lawsuit-filed-by-the-rosen-law-firm-302969844.html",
+      "published": "2026-12-17T00:58:00Z",
+      "summary": "NEW YORK, Dec. 16, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of Yiren Digital Ltd. (NYSE: YRD) between April 29, 2026 and October 13, 2026, both dates inclusive (the \"Class Period\"), of the important December 28, 2026...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "YRD"
+      ],
+      "id": "c21afcebab2a2b24",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "securities fraud"
+        }
+      ]
+    },
+    {
+      "title": "Rosemont Pharmaceuticals announces expiration and completion of Aytu tender offer",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423211/0/en/rosemont-pharmaceuticals-announces-expiration-and-completion-of-aytu-tender-offer.html",
+      "published": "2026-12-17T00:57:00Z",
+      "summary": "GREENVILLE, S.C. and LEEDS, United Kingdom, Dec. 16, 2026 (GLOBE NEWSWIRE) -- Rosemont Pharmaceuticals Holdings, Inc. (“Rosemont”), a global specialty pharmaceutical company focused on designing and delivering medicines around patients’ needs, today announced that the tender offer (the “Offer”) by RoseApollo Merger Sub, Inc. (“Purchaser”), a direct wholly-owned subsidiary of Rosemont, to purchase all of the issued and outstanding shares of common stock, par value $0.0001 per share (the “Shares”) of Aytu BioPharma, Inc. (“Aytu”) in exchange for $2.70 per Share, net to the stockholder in cash, w",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "tender offer"
+      ],
+      "tickers": [],
+      "id": "bd155e1f4ba845a7",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Rosen Law Firm Encourages Barclays PLC Investors to Inquire About Securities Class Action Investigation - BCS",
+      "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-barclays-plc-investors-to-inquire-about-securities-class-action-investigation--bcs-302969933.html",
+      "published": "2026-12-17T00:55:00Z",
+      "summary": "NEW YORK, Dec. 16, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of Barclays PLC (NYSE: BCS) resulting from allegations that Barclays may have issued materially misleading...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BCS"
+      ],
+      "id": "03297f10e5f7a3e1",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Meta's data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills",
+      "url": "https://www.prnewswire.com/news-releases/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills-302970006.html",
+      "published": "2026-12-17T00:50:00Z",
+      "summary": "LPSC today approves infrastructure investment to support the project where Meta pays 100% of its power costs Approval will total $4 billion in benefits for other customers over two decades Meta will contribute $3 million annually to bill assistance for financially vulnerable customers...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c672ec162088e0e3",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Palmetto Publishing Releases Andrea P. Johnson's Debut Fantasy Novel Slaying the Pet Master",
+      "url": "https://www.prnewswire.com/news-releases/palmetto-publishing-releases-andrea-p-johnsons-debut-fantasy-novel-slaying-the-pet-master-302970001.html",
+      "published": "2026-12-17T00:45:00Z",
+      "summary": "The newly published young adult fantasy follows a refugee family hiding from dragons, and the small, tame creature one sister brings home on a rope. CHARLESTON, S.C., Dec. 16, 2026 /PRNewswire/ -- Palmetto Publishing has released Slaying the Pet Master, the first work of fiction by Andrea...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b36325b2a21cd3d6",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "T1 Energy Announces Launch of Proposed Public Offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423210/0/en/t1-energy-announces-launch-of-proposed-public-offering.html",
+      "published": "2026-12-17T00:41:00Z",
+      "summary": "AUSTIN, Texas and NEW YORK, Dec. 16, 2026 (GLOBE NEWSWIRE) -- T1 Energy Inc. (NYSE: TE) (“T1,” “T1 Energy,” or the “Company”) today announced that it has commenced a public offering (the “Offering”), subject to market and other conditions, to offer and sell shares of its common stock (or pre-funded warrants to purchase shares of its common stock in lieu thereof) and common warrants to purchase shares of its common stock. All of the shares of common stock (or pre-funded warrants in lieu thereof) and accompanying common warrants are being offered by the Company. The final terms of the Offering w",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "TE"
+      ],
+      "id": "aef461447dc34d70",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "RCAT Investors Have Opportunity to Lead Red Cat Holdings, Inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/rcat-investors-have-opportunity-to-lead-red-cat-holdings-inc-securities-fraud-lawsuit-302969843.html",
+      "published": "2026-12-17T00:39:00Z",
+      "summary": "NEW YORK, Dec. 16, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, announces a class action lawsuit on behalf of purchasers of common stock of Red Cat Holdings, Inc. (NASDAQ: RCAT) between May 7, 2026 and November 16, 2026, inclusive (the \"Class Period\"). A...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "RCAT"
+      ],
+      "id": "0cb30112715bb32f",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "GSMA veranstaltet Rundtischgespräch zum Datenkanal für New Calling in Hangzhou und fördert damit die globale Zusammenarbeit im Ökosystem sowie den Konsens unter Endgeräteherstellern",
+      "url": "https://www.prnewswire.com/news-releases/gsma-veranstaltet-rundtischgesprach-zum-datenkanal-fur-new-calling-in-hangzhou-und-fordert-damit-die-globale-zusammenarbeit-im-okosystem-sowie-den-konsens-unter-endgerateherstellern-302969991.html",
+      "published": "2026-12-17T00:25:00Z",
+      "summary": "HANGZHOU, China, 17. Dezember 2026 /PRNewswire/ -- Am 27. November 2026 fand in Hangzhou das von der GSMA veranstaltete „Rundtischgespräch zum Datenkanal für New Calling (Entwicklung des globalen Ökosystems und Konsens unter Endgeräteherstellern)\" statt. Vertreter von...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "00edcb285b408fb3",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Ho-Chi-Minh-Stadt: Ein Planer-Toolkit für Asiens führendes MICE-Reiseziel",
+      "url": "https://www.prnewswire.com/news-releases/ho-chi-minh-stadt-ein-planer-toolkit-fur-asiens-fuhrendes-mice-reiseziel-302969990.html",
+      "published": "2026-12-17T00:24:00Z",
+      "summary": "Ein neuer MICE-Reiseführer, der im Rahmen der Kampagne „Vibrant Ho Chi Minh City #MoreVibrantThanEver\" vorgestellt wurde, vereint Veranstaltungsorte von Weltklasse, professionelle Kompetenzen, einzigartige Erlebnisse und langfristige Anreize und bietet internationalen Veranstaltern damit...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "650ceb1facbf1566",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "High Arctic Announces Results of Shareholders’ Meeting and Closing of Sale of Non-Core Real Estate Asset",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423208/0/en/high-arctic-announces-results-of-shareholders-meeting-and-closing-of-sale-of-non-core-real-estate-asset.html",
+      "published": "2026-12-17T00:00:00Z",
+      "summary": "High Arctic Announces Results of Shareholders’ Meeting and Closing of Sale of Non-Core Real Estate Asset",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e829cfc7e81909ab",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Autonomix Medical Strengthens U.S. Intellectual Property Portfolio with New Neural Sensing and Feedback-Guided Denervation Patent",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423207/0/en/autonomix-medical-strengthens-u-s-intellectual-property-portfolio-with-new-neural-sensing-and-feedback-guided-denervation-patent.html",
+      "published": "2026-12-17T00:00:00Z",
+      "summary": "U.S. patent expands protection for proprietary technologies designed to enable real-time nerve monitoring, mapping and feedback-guided neuromodulation",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6f121e29c5ad91d6",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Gran Tierra Energy Inc. Announces Leadership Appointments and Right-Sized G&A to Deliver Its Canada and Azerbaijan Growth Portfolio",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423205/0/en/gran-tierra-energy-inc-announces-leadership-appointments-and-right-sized-g-a-to-deliver-its-canada-and-azerbaijan-growth-portfolio.html",
+      "published": "2026-12-16T23:15:00Z",
+      "summary": "CALGARY, Alberta, Dec. 16, 2026 (GLOBE NEWSWIRE) -- Gran Tierra Energy Inc. ( “Gran Tierra” or the “Company” ) ( NYSE American:GTE ) ( TSX:GTE ) ( LSE:GTE ) today announced changes to its executive leadership and the right-sizing of its general and administrative (“G&A”) costs, following the completion of the sale of its Colombian and Ecuadorian businesses (the “Sale”) to a subsidiary of Établissements Maurel & Prom S.A. (“Maurel & Prom”), announced earlier today. The changes align the Company’s leadership and cost structure with its debt-free balance sheet and its portfolio in Canada and Azer",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0176ab234c9f368c",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Gran Tierra Energy Inc. Completes Sale of Colombian and Ecuadorian Businesses and Announces Fully Funded, Debt-Free 2027 Program",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423202/0/en/gran-tierra-energy-inc-completes-sale-of-colombian-and-ecuadorian-businesses-and-announces-fully-funded-debt-free-2027-program.html",
+      "published": "2026-12-16T23:08:00Z",
+      "summary": "CALGARY, Alberta, Dec. 16, 2026 (GLOBE NEWSWIRE) -- Gran Tierra Energy Inc. ( “Gran Tierra” or the “Company” ) (NYSE American:GTE) (TSX:GTE) (LSE: GTE) today announced the completion of the sale of its Colombian and Ecuadorian businesses (the “Sale”) to a subsidiary of Établissements Maurel & Prom S.A. (“Maurel & Prom”), as well as its 2027 capital budget and production guidance. All dollar amounts are in United States (“U.S.”) dollars and all production volumes are on an average working interest (“WI”) before royalties basis unless otherwise indicated. Production is expressed in barrels (“bbl",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "GTE"
+      ],
+      "id": "151302b8cd64f7f5",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Esker Infrastructure Corp. Announces Extension of Closing Date for Brokered Private Placement Led by Canaccord Genuity",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423200/0/en/esker-infrastructure-corp-announces-extension-of-closing-date-for-brokered-private-placement-led-by-canaccord-genuity.html",
+      "published": "2026-12-16T23:04:00Z",
+      "summary": "Esker Infrastructure Corp. Announces Extension of Closing Date for Brokered Private Placement Led by Canaccord Genuity",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "89d6c5f78bbcab1c",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Resouro Acknowledges Integra Capital’s Announced Takeover Bid",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423199/0/en/resouro-acknowledges-integra-capital-s-announced-takeover-bid.html",
+      "published": "2026-12-16T23:02:00Z",
+      "summary": "Shareholders and CDI holders advised to TAKE NO ACTION Shareholders and CDI holders advised to TAKE NO ACTION",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b121d89d718aa285",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Conectiv Expands Licensing and Manufacturing-on-Demand Capabilities Through Acquisition of Allied Vaughn",
+      "url": "https://www.prnewswire.com/news-releases/conectiv-expands-licensing-and-manufacturing-on-demand-capabilities-through-acquisition-of-allied-vaughn-302969905.html",
+      "published": "2026-12-16T23:00:00Z",
+      "summary": "MEMPHIS, Tenn., Dec. 16, 2026 /PRNewswire/ -- Conectiv today announced the acquisition of Allied Vaughn, a leader in content licensing, manufacturing-on-demand (MOD), and content management services. The acquisition is the latest step in Conectiv's strategy to build a more diversified,...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "59b18bc2fce058ba",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Liberty Defense Grants Restricted Share Units to Directors of the Company",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423186/0/en/liberty-defense-grants-restricted-share-units-to-directors-of-the-company.html",
+      "published": "2026-12-16T22:30:00Z",
+      "summary": "Liberty Defense Grants Restricted Share Units to Directors",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d9144b994b0446a3",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "AutoZone Authorizes Additional Stock Repurchase",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423187/3935/en/autozone-authorizes-additional-stock-repurchase.html",
+      "published": "2026-12-16T22:30:00Z",
+      "summary": "MEMPHIS, Tenn., Dec. 16, 2026 (GLOBE NEWSWIRE) -- AutoZone, Inc. (NYSE: AZO), today, announced its Board of Directors authorized the repurchase of an additional $1.5 billion of the Company’s common stock in connection with its ongoing share repurchase program. Since the inception of the repurchase program in 1998, and including the above amount, AutoZone’s Board of Directors has authorized $43.7 billion in share repurchases.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "AZO"
+      ],
+      "id": "759b72a49d6774ff",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Helios Final Offer for CAB Payments Holdings plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423183/0/en/helios-final-offer-for-cab-payments-holdings-plc.html",
+      "published": "2026-12-16T22:15:00Z",
+      "summary": "Day 21 acceptance level update",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "dd4c38ccbc8d7481",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Editas Medicine Announces Beam Therapeutics’ Exercise of Cas9 Patent Option",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423181/0/en/editas-medicine-announces-beam-therapeutics-exercise-of-cas9-patent-option.html",
+      "published": "2026-12-16T22:14:00Z",
+      "summary": "Beam exercises $30 million option to license certain Cas9 patent rights for development and commercialization",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f60c2151656e4956",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Picton Mahoney Asset Management Announces Distribution for PICTON Multi-Strategy Alternative Fund Exchange Traded Fund Units",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423178/0/en/picton-mahoney-asset-management-announces-distribution-for-picton-multi-strategy-alternative-fund-exchange-traded-fund-units.html",
+      "published": "2026-12-16T22:09:00Z",
+      "summary": "TORONTO, Dec. 16, 2026 (GLOBE NEWSWIRE) -- (TSX: PFMS) Picton Mahoney Asset Management announced (“PICTON Investments”) today that it has declared the December 2026 year-end cash distribution of $0.5075 per unit for the ETF units (“ETF Units”) of the PICTON Multi-Strategy Alternative Fund.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a7d33316ce59f320",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Picton Mahoney Asset Management Announces Distribution for PICTON Long Short Equity (130/30) Alternative Fund Exchange Traded Fund Units",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423176/0/en/picton-mahoney-asset-management-announces-distribution-for-picton-long-short-equity-130-30-alternative-fund-exchange-traded-fund-units.html",
+      "published": "2026-12-16T22:04:00Z",
+      "summary": "TORONTO, Dec. 16, 2026 (GLOBE NEWSWIRE) -- (TSX: PFAE) Picton Mahoney Asset Management (“PICTON Investments”) announced today that it has declared the December 2026 year-end cash distribution of $0.1288 per unit for the ETF units (“ETF Units”) of the PICTON Long Short Equity (130/30) Alternative Fund.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a47e4fa45925ff82",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Surf Internet Closes $100 Million Follow-On Fiber ABS Issuance, Expanding Long-Term Financing Platform",
+      "url": "http://www.businesswire.com/news/home/20261216030213/en/Surf-Internet-Closes-100-Million-Follow-On-Fiber-ABS-Issuance-Expanding-Long-Term-Financing-Platform/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T22:00:00Z",
+      "summary": "ELKHART, Ind.--(BUSINESS WIRE)-- #AssetBackedSecurities--Surf Internet closed a $100M follow-on fiber asset-backed securitization, building on its inaugural ABS in March and supporting network expansion.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ba222f66885a075d",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "New Relic to Launch Data Centre in Australia",
+      "url": "http://www.businesswire.com/news/home/20261216990695/en/New-Relic-to-Launch-Data-Centre-in-Australia/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-16T22:00:00Z",
+      "summary": "SYDNEY--(BUSINESS WIRE)--New Relic, the Intelligent Observability platform, today announced plans to launch its first Australian data centre. Hosted on Amazon Web Services (AWS), the strategic investment will provide Australian customers with a new, local data storage option, providing greater customer choice on where their data is stored. The Australian data centre will be New Relic’s second data centre in the Asia Pacific region, following the launch of its Japanese data centre in August 2026",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a1b2277224ec2e64",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "J-Star Holding Co., Ltd. Regains Compliance with Nasdaq Minimum Publicly Held Shares Requirement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423172/0/en/j-star-holding-co-ltd-regains-compliance-with-nasdaq-minimum-publicly-held-shares-requirement.html",
+      "published": "2026-12-16T22:00:00Z",
+      "summary": "TAICHUNG CITY, Taiwan, Dec. 16, 2026 (GLOBE NEWSWIRE) -- J-Star Holding Co., Ltd. (Nasdaq: YMAT) (“J-Star” or the “Company”), an innovator in advanced composite manufacturing, today announced that it received a formal written determination from the Listing Qualifications Department of The Nasdaq Stock Market LLC (\"Nasdaq\") dated December 16, 2026, confirming that the Company has regained compliance with the minimum 500,000 publicly held shares standard under Nasdaq Listing Rule 5550(a)(4) for continued listing on The Nasdaq Capital Market.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "YMAT"
+      ],
+      "id": "f535e566cf675e46",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Miata Metals Announces Grant of Stock Options",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423174/0/en/miata-metals-announces-grant-of-stock-options.html",
+      "published": "2026-12-16T22:00:00Z",
+      "summary": "VANCOUVER, British Columbia, Dec. 16, 2026 (GLOBE NEWSWIRE) -- Miata Metals Corp. (TSXV: MMET; FSE: 8NQ; OTCQX: MMETF) (“Miata” or the “Company”) announces the grant of an aggregate of 2,500,000 stock options (“Options”) on December 16, 2026, to directors, officers and other personnel of the Company pursuant to its Omnibus Equity Incentive Plan (the “Omnibus Plan”).",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5501e128515306ef",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Picton Mahoney Asset Management Announces Monthly Distribution for PICTON Long Short Income Alternative Fund Exchange Traded Fund Units, PICTON Credit Opportunities Alternative Fund Exchange Traded Fund Units, PICTON Core Bond Fund Exchange Traded Fund Units, PICTON Multi-Strategy Alpha Alternative Fund Exchange Traded Fund Units and PICTON Investment Grade Alternative Fund Exchange Traded Fund Units",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423171/0/en/picton-mahoney-asset-management-announces-monthly-distribution-for-picton-long-short-income-alternative-fund-exchange-traded-fund-units-picton-credit-opportunities-alternative-fund.html",
+      "published": "2026-12-16T21:58:00Z",
+      "summary": "TORONTO, Dec. 16, 2026 (GLOBE NEWSWIRE) -- (TSX: PFIA, PFCO, PFCB, PFAA, PFIG) Picton Mahoney Asset Management (“PICTON Investments”) announced today that it has declared the December 2026 monthly cash distribution of $0.0676 per unit for the ETF units (“ETF Units”) of the PICTON Long Short Income Alternative Fund.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c19b04c1297aaf6e",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Picton Mahoney Asset Management Announces Quarterly Distribution for PICTON Income Fund Exchange Traded Fund Units",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423169/0/en/picton-mahoney-asset-management-announces-quarterly-distribution-for-picton-income-fund-exchange-traded-fund-units.html",
+      "published": "2026-12-16T21:53:00Z",
+      "summary": "TORONTO, Dec. 16, 2026 (GLOBE NEWSWIRE) -- (TSX: PFIN) Picton Mahoney Asset Management (“PICTON Investments”) announced today that it has declared the December 2026 quarterly cash distribution of $0.1243 per unit for the ETF units (“ETF Units”) of the PICTON Income Fund.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b5cbcf1290b83a86",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TeraWulf Schedules Update Conference Call",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423166/0/en/terawulf-schedules-update-conference-call.html",
+      "published": "2026-12-16T21:46:00Z",
+      "summary": "EASTON, Md., Dec. 16, 2026 (GLOBE NEWSWIRE) -- TeraWulf Inc. (Nasdaq: WULF) (“TeraWulf” or the “Company”), a vertically integrated owner, developer and operator of large-scale digital infrastructure, today announced that it will host an update conference call on Thursday, December 17, 2026 at 8:00 a.m. Eastern Time.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "WULF"
+      ],
+      "id": "f53c57e24ac15046",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TeraWulf Inc. Announces Pricing of $5.25 Billion of Senior Secured Notes to Finance Justified Data Campus",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423162/0/en/terawulf-inc-announces-pricing-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus.html",
+      "published": "2026-12-16T21:40:00Z",
+      "summary": "EASTON, Md., Dec. 16, 2026 (GLOBE NEWSWIRE) -- TeraWulf Inc. (Nasdaq: WULF) (“TeraWulf” or the “Company”), a vertically integrated owner, developer and operator of large-scale digital infrastructure, today announced that its subsidiary, Raylan Finance LLC (“Raylan Finance”), has priced a $5.25 billion offering (the “Offering”) of 10.250% senior secured notes due 2031 (the “Notes”) at an issue price of 97.500%. Pursuant to a letter agreement between TeraWulf, Raylan Data LLC and Anthropic, PBC (“Anthropic”), TeraWulf and Anthropic will share the interest cost of the Notes, with TeraWulf bearing",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "WULF"
+      ],
+      "id": "8eca0c3b6c5b9c91",
+      "fetched_at": "2026-12-17T01:45:56Z",
+      "risk_tags": []
+    },
     {
       "title": "Great Elm Group, Inc. Announces Updates to the Board of Directors",
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3423157/0/en/great-elm-group-inc-announces-updates-to-the-board-of-directors.html",
@@ -301,6 +956,23 @@
       "tickers": [],
       "id": "15886036cd5710f6",
       "fetched_at": "2026-12-16T21:39:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NOG Advances Portfolio Optimization with $406 Million of Non-Core Texas Delaware Basin Divestitures and $194 Million Core New Mexico Acquisition",
+      "url": "http://www.businesswire.com/news/home/20261216161003/en/NOG-Advances-Portfolio-Optimization-with-406-Million-of-Non-Core-Texas-Delaware-Basin-Divestitures-and-194-Million-Core-New-Mexico-Acquisition/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-16T21:25:00Z",
+      "summary": "MINNEAPOLIS--(BUSINESS WIRE)--NOG (NYSE: NOG) (“NOG” or the “Company”) today announced three concurrent Delaware Basin transactions: the divestiture of certain non-core non-operated working interests in Reeves and Ward Counties, Texas for an unadjusted initial consideration of $406 million in cash, and the acquisition of non-operated working interests in Lea and Eddy Counties, New Mexico for an unadjusted initial consideration of $194 million in cash, each subject to customary closing adjustmen",
+      "source": "finnhub:BusinessWire",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "NOG"
+      ],
+      "id": "0f8e3c5ab016b765",
+      "fetched_at": "2026-12-17T01:45:56Z",
       "risk_tags": []
     },
     {

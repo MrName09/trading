@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T21:38:59Z",
+  "generated_at": "2026-12-17T01:45:52Z",
   "processed": {
     "0001213900-26-128465": {
       "status": "ok",
@@ -113,6 +113,10 @@
     "0001140361-26-048328": {
       "status": "ok",
       "at": "2026-12-16T21:38:59Z"
+    },
+    "0001062993-26-006578": {
+      "status": "ok",
+      "at": "2026-12-17T01:45:52Z"
     }
   },
   "extractor_version": 1,
@@ -319,6 +323,106 @@
       "is_amendment": false,
       "truncated": true,
       "created_at": "2026-12-16T21:38:59Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "ENERGY FUELS INC",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/0001062993-26-006578-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "UUUU",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/0001062993-26-006578-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "ENERGY FUELS INC",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/0001062993-26-006578-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/0001062993-26-006578-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/0001062993-26-006578-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/0001062993-26-006578-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/0001062993-26-006578-index.htm",
+        "note": "Nu am găsit data anunțului."
+      },
+      "closing_period": {
+        "value": "first quarter of 2027",
+        "snippet": "(\" HSR \") Act. The parties currently anticipate Closing as early as the first quarter of 2027 but not likely later than the end of the second quarter of 2027. Until completion, the",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/0001062993-26-006578-index.htm",
+        "note": "Documentul menționează mai multe perioade: 2027-03-31, 2027-06-30."
+      },
+      "proposed_close_date": {
+        "value": "2027-03-31",
+        "snippet": "(\" HSR \") Act. The parties currently anticipate Closing as early as the first quarter of 2027 but not likely later than the end of the second quarter of 2027. Until completion, the",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/0001062993-26-006578-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate. Documentul menționează mai multe perioade: 2027-03-31, 2027-06-30."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data anunțului: negăsit – completează manual.",
+        "Data de închidere propusă: încredere mic – verifică.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001062993-26-006578",
+      "form": "8-K",
+      "filed_date": "2026-12-16",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/0001062993-26-006578-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1385849/0001062993-26-006578.txt",
+      "origin": "candidate",
+      "cik": 1385849,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-17T01:45:52Z"
     },
     {
       "extractor_version": 1,
