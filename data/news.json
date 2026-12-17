@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T01:45:56Z",
+  "generated_at": "2026-12-17T01:57:14Z",
   "feeds": {
-    "businesswire-all": "ok (82)",
+    "businesswire-all": "ok (81)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
@@ -10,6 +10,45 @@
     "finnhub": "ok (21)"
   },
   "items": [
+    {
+      "title": "تنشر Kilo Energy شواحن Beam Global الشمسية للسيارات الكهربائية غير المتصلة بالشبكة في مهرجان ليوا الدولي بأبوظبي",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423215/0/ar/%D8%AA%D9%86%D8%B4%D8%B1-kilo-energy-%D8%B4%D9%88%D8%A7%D8%AD%D9%86-beam-global-%D8%A7%D9%84%D8%B4%D9%85%D8%B3%D9%8A%D8%A9-%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%AA%D8%B5%D9%84%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9-%D9%81%D9%8A-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D9%84%D9%8A%D9%88%D8%A7-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A8%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A.html",
+      "published": "2026-12-17T01:53:00Z",
+      "summary": "سان دييغو, Dec. 17, 2026 (GLOBE NEWSWIRE) -- أعلنت شركة Beam Global (Nasdaq: BEEM )، إحدى الشركات الرائدة في توفير حلول البنية التحتية المبتكرة والمستدامة لتخزين الطاقة وأمنها، وكهربة قطاع النقل، والبنية التحتية للمدن الذكية، إلى جانب عملياتها في الشرق الأوسط ممثلةً في Beam Middle East، اليوم أن شركة Kilo Energy ، المتخصصة في توفير حلول الطاقة المتنقلة المستدامة للفعاليات، قد وقع اختيارها على Beam Middle East لتوفير الطاقة للمهرجانات والفعاليات الخارجية في منطقة الخليج. في إطار أول عملية نشر للأنظمة بموجب هذه الشراكة، تعمل Kilo Energy على نشر أنظمة EV ARC™‎ لتوفير الكهرباء بالطاقة الشمسية، وشح",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "08cd06e4ed9fadb5",
+      "fetched_at": "2026-12-17T01:57:14Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Pydantic Logfire erweitert um Frontend-Observability und vereint Browser, Backend und KI-Agenten in einer einzigen Trace-Aufzeichnung",
+      "url": "http://www.businesswire.com/news/home/20261216691771/de/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-17T01:51:00Z",
+      "summary": "LONDON--(BUSINESS WIRE)--Pydantic gab heute die allgemeine Verfügbarkeit der Frontend-Observability in Pydantic Logfire bekannt, wobei die Funktion „Session Replay“ im Early-Access-Zugang verfügbar ist. Teams können nun den Weg eines einzelnen Benutzerklicks über den API-Aufruf, den KI-Agenten, den Modellaufruf und die Datenbankabfrage in einem einzigen Trace verfolgen. „Die meisten Teams, die KI-Produkte auf den Markt bringen, nutzen ein Tool für das Frontend, ein weiteres für APM und ein drit",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8956c563e14063a7",
+      "fetched_at": "2026-12-17T01:57:14Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tencent Video Unveils 2027 Global Content Lineup as It Expands Across North America",
+      "url": "https://www.prnewswire.com/news-releases/tencent-video-unveils-2027-global-content-lineup-as-it-expands-across-north-america-302970048.html",
+      "published": "2026-12-17T01:51:00Z",
+      "summary": "Star-studded Chinese dramas and new Thai BL and GL productions headline Tencent Video's 2027 slate, alongside international fan experiences and enhanced viewing features SAN FRANCISCO, Dec. 16, 2026 /PRNewswire/ -- Tencent Video, Tencent's streaming service for international audiences...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "14690eea5dae4f0a",
+      "fetched_at": "2026-12-17T01:57:14Z",
+      "risk_tags": []
+    },
     {
       "title": "The Inner Circle acknowledges Samantha Lauritzen as a Pinnacle Professional Member Inner Circle of Excellence.",
       "url": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-samantha-lauritzen-as-a-pinnacle-professional-member-inner-circle-of-excellence-302969977.html",
