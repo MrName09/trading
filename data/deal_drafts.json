@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T18:19:54Z",
+  "generated_at": "2026-12-17T22:26:00Z",
   "processed": {
     "0001213900-26-128465": {
       "status": "ok",
@@ -141,10 +141,115 @@
     "0001104659-26-137591": {
       "status": "ok",
       "at": "2026-12-17T18:19:54Z"
+    },
+    "0001493152-26-057241": {
+      "status": "ok",
+      "at": "2026-12-17T22:26:00Z"
     }
   },
   "extractor_version": 1,
   "drafts": [
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "OptimumBank Holdings, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1288855/000149315226057241/0001493152-26-057241-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "OPHC",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1288855/000149315226057241/0001493152-26-057241-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "OptimumBank Holdings, Inc.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1288855/000149315226057241/0001493152-26-057241-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1288855/000149315226057241/0001493152-26-057241-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1288855/000149315226057241/0001493152-26-057241-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "mixed",
+        "snippet": "common stock on September 17, 2026 (the reference price used in the Merger Agreement), the stock election and mixed election had implied values of approximately $22.06 and $21.52 per share,",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1288855/000149315226057241/0001493152-26-057241-index.htm",
+        "note": null
+      },
+      "consideration_label": "mixt",
+      "announced_date": {
+        "value": "2026-12-17",
+        "snippet": "the Merger. Item 7.01 Regulation FD Disclosure. On December 17, 2026, OptimumBank Holdings and Florida Bancshares issued a joint press release announcing the execution of the Merger Agreement. A",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1288855/000149315226057241/0001493152-26-057241-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": "second quarter of 2027",
+        "snippet": "is not subject to a financing condition. The Merger is expected to be completed in the second quarter of 2027. The Merger Agreement may be terminated in certain circumstances, including by either",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1288855/000149315226057241/0001493152-26-057241-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-06-30",
+        "snippet": "is not subject to a financing condition. The Merger is expected to be completed in the second quarter of 2027. The Merger Agreement may be terminated in certain circumstances, including by either",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1288855/000149315226057241/0001493152-26-057241-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [],
+      "flags": [
+        "election"
+      ],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Acționarii pot alege între cash și acțiuni (posibil cu proporționare).",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație mixt – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001493152-26-057241",
+      "form": "8-K",
+      "filed_date": "2026-12-17",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1288855/000149315226057241/0001493152-26-057241-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1288855/0001493152-26-057241.txt",
+      "origin": "candidate",
+      "cik": 1288855,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-17T22:26:00Z"
+    },
     {
       "extractor_version": 1,
       "target_name": {

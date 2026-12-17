@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T18:19:52Z",
+  "generated_at": "2026-12-17T22:25:59Z",
   "candidates": [
     {
       "accession": "0001753926-26-002444",
@@ -37,6 +37,39 @@
       "status": "new"
     },
     {
+      "accession": "0001493152-26-057241",
+      "form": "8-K",
+      "filed_date": "2026-12-17",
+      "company_name": "OptimumBank Holdings, Inc.",
+      "cik": 1288855,
+      "ticker": "OPHC",
+      "all_tickers": [
+        "OPHC"
+      ],
+      "filer_name": "OptimumBank Holdings, Inc.",
+      "filer_cik": 1288855,
+      "filer_ticker": "OPHC",
+      "items": [
+        "1.01",
+        "7.01",
+        "9.01"
+      ],
+      "score": 6,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee",
+        "exchange ratio"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 17, 2026 OPTIMUMBANK HOLDINGS, INC. (Exact name of registrant as specified in its charter) Florida 001-42447 55-0865043 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 2929 East Commercial Boulevard , Suite 303 , Fort Lauderdale , Florida 33308 (Address of principal executive offices) (Zip Code) (954) 900-2800 (Registrant’s telephone number, including area code) Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.01 par value OPHC NYSE American LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item",
+      "context": "…ntry into a Material Definitive Agreement. Merger Agreement On December 17, 2026, OptimumBank Holdings, Inc. (“OptimumBank Holdings”) entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Florida Bancshares, Inc. (“Florida Bancshares”), the parent company of First National Bank…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1288855/000149315226057241/0001493152-26-057241-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1288855/0001493152-26-057241.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-17T22:25:32Z",
+      "status": "new"
+    },
+    {
       "accession": "0001437749-26-040093",
       "form": "8-K",
       "filed_date": "2026-12-17",
@@ -67,6 +100,65 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1621832/0001437749-26-040093.txt",
       "source": "current-feed",
       "found_at": "2026-12-17T18:19:29Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-501547",
+      "form": "8-K",
+      "filed_date": "2026-12-17",
+      "company_name": "BYLINE BANCORP, INC.",
+      "cik": 1702750,
+      "ticker": "BY",
+      "all_tickers": [
+        "BY"
+      ],
+      "filer_name": "BYLINE BANCORP, INC.",
+      "filer_cik": 1702750,
+      "filer_ticker": "BY",
+      "items": [
+        "7.01",
+        "8.01",
+        "9.01"
+      ],
+      "score": 4,
+      "matched_keywords": [
+        "agreement and plan of merger"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 17, 2026 BYLINE BANCORP, INC. (Exact name of Registrant as Specified in Its Charter) Delaware 001-38139 36-3012593 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 180 North LaSalle Street, Suite 300 Chicago , Illinois 60601 (Address of Principal Executive Offices) (Zip Code) Registrant’s Telephone Number, Including Area Code: (773) 244-7000 Not Applicable (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock BY The New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 7.01 Regulation FD Discl",
+      "context": "…☐ Item 7.01 Regulation FD Disclosure. On December 17, 2026, Byline Bancorp, Inc., a Delaware corporation (\" Byline \"), announced the execution of an Agreement and Plan of Merger in connection with its proposed acquisition of F.N.B.C. of La Grange, Inc., an Illinois corporation (\"FNBC\"), and FNBC’s…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1702750/000119312526501547/0001193125-26-501547-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1702750/0001193125-26-501547.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-17T22:25:31Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-501439",
+      "form": "8-K",
+      "filed_date": "2026-12-17",
+      "company_name": "BOX INC",
+      "cik": 1372612,
+      "ticker": "BOX",
+      "all_tickers": [
+        "BOX",
+        "BXCAP"
+      ],
+      "filer_name": "BOX INC",
+      "filer_cik": 1372612,
+      "filer_ticker": "BOX",
+      "items": [
+        "8.01"
+      ],
+      "score": 4,
+      "matched_keywords": [
+        "per share in cash"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of report (Date of earliest event reported): December 17, 2026 Box, Inc. (Exact name of Registrant as specified in its charter) Delaware 001-36805 20-2714444 (State or other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification Number) 900 Jefferson Ave. Redwood City , California 94063 (Address of Principal Executive Offices, including zip code) (877) 729-4269 (Registrant’s Telephone Number, Including Area Code) Not Applicable (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A Common Stock, par value of $0.0001 per share BOX New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). ☐ Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act I",
+      "context": "…terms used but not otherwise defined herein have the meanings given to them in the Certificate of Designations. The redemption price will be $1050.62 per share in cash, equal to 105% of the sum of the Liquidation Preference and Accrued Dividends with respect to such share as of the Redemption Date,…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526501439/0001193125-26-501439-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1372612/0001193125-26-501439.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-17T22:25:50Z",
       "status": "new"
     },
     {
@@ -169,6 +261,34 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1661059/0001193125-26-500385.txt",
       "source": "current-feed",
       "found_at": "2026-12-17T18:19:29Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001140361-26-048516",
+      "form": "425",
+      "filed_date": "2026-12-17",
+      "company_name": "SUNation Energy, Inc.",
+      "cik": 22701,
+      "ticker": "SUNE",
+      "all_tickers": [
+        "SUNE"
+      ],
+      "filer_name": "SUNation Energy, Inc.",
+      "filer_cik": 22701,
+      "filer_ticker": "SUNE",
+      "items": [],
+      "score": 5,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "exchange ratio"
+      ],
+      "snippet": "United States SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (date of earliest event reported): December 17, 2026 SUNation Energy, Inc. (Exact name of Registrant as Specified in its Charter) Delaware (State Or Other Jurisdiction Of Incorporation) 001-31588 41-0957999 (Commission File Number) (I.R.S. Employer Identification No.) 171 Remington Boulevard Ronkonkoma, NY 11779 (Address of Principal Executive Offices) (Zip Code) (631) 750-9454 Registrant’s Telephone Number, Including Area Code Securities registered pursuant to Section 12(b) of the Act Title of Each Class Trading Symbol Name of each exchange on which registered Common Stock, par value, $.05 per share SUNE The Nasdaq Stock Market, LLC Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01 Other Events As previously disclosed, on June 5, 2026, SUNation Energy, Inc., a Delaware corporation (“SUNation”), SUNation Merger Sub, Inc., a Delawa",
+      "context": "…a Delaware corporation and a wholly owned subsidiary of SUNation (“Merger Sub”), and Suniva, Inc., a Delaware corporation (“Suniva”), entered into an Agreement and Plan of Merger (the “Merger Agreement”), as amended on September 4, 2026, pursuant to which, among other matters, and subject to the sat…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048516/0001140361-26-048516-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/22701/0001140361-26-048516.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-17T22:25:30Z",
       "status": "new"
     },
     {

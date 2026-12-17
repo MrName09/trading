@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T18:20:00Z",
+  "generated_at": "2026-12-17T22:26:04Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,103 @@
     }
   },
   "alerts": [
+    {
+      "id": "e4e1f2f7632e",
+      "key": "candidate:0001493152-26-057241",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: OptimumBank Holdings, Inc. (OPHC)",
+      "message": "8-K din 2026-12-17, scor 6; cuvinte: merger agreement, agreement and plan of merger, termination fee, exchange ratio",
+      "ticker": "OPHC",
+      "link": "https://www.sec.gov/Archives/edgar/data/1288855/000149315226057241/0001493152-26-057241-index.htm",
+      "created_at": "2026-12-17T22:26:04Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4,
+        "ntfy": true
+      },
+      "score": 6,
+      "form": "8-K"
+    },
+    {
+      "id": "a4da40b6a046",
+      "key": "candidate:0001193125-26-501547",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: BYLINE BANCORP, INC. (BY)",
+      "message": "8-K din 2026-12-17, scor 4; cuvinte: agreement and plan of merger",
+      "ticker": "BY",
+      "link": "https://www.sec.gov/Archives/edgar/data/1702750/000119312526501547/0001193125-26-501547-index.htm",
+      "created_at": "2026-12-17T22:26:04Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4,
+        "ntfy": true
+      },
+      "score": 4,
+      "form": "8-K"
+    },
+    {
+      "id": "912047354869",
+      "key": "candidate:0001193125-26-501439",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: BOX INC (BOX)",
+      "message": "8-K din 2026-12-17, scor 4; cuvinte: per share in cash",
+      "ticker": "BOX",
+      "link": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526501439/0001193125-26-501439-index.htm",
+      "created_at": "2026-12-17T22:26:04Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4,
+        "ntfy": true
+      },
+      "score": 4,
+      "form": "8-K"
+    },
+    {
+      "id": "356c4431d146",
+      "key": "candidate:0001140361-26-048516",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: SUNation Energy, Inc. (SUNE)",
+      "message": "425 din 2026-12-17, scor 5; cuvinte: merger agreement, agreement and plan of merger, exchange ratio",
+      "ticker": "SUNE",
+      "link": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048516/0001140361-26-048516-index.htm",
+      "created_at": "2026-12-17T22:26:04Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 4,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "425"
+    },
+    {
+      "id": "6cf16f326372",
+      "key": "news:e1ddc7ec782b9fcf",
+      "type": "news",
+      "severity": "info",
+      "title": "Știre despre HOWL",
+      "message": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+      "ticker": "HOWL",
+      "link": "https://www.globenewswire.com/news-release/2026/12/17/3424039/0/en/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics.html",
+      "created_at": "2026-12-17T22:26:04Z",
+      "notify": [],
+      "notified": {}
+    },
     {
       "id": "a44d81c0c640",
       "key": "candidate:0001753926-26-002444",

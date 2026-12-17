@@ -1,15 +1,793 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T18:19:59Z",
+  "generated_at": "2026-12-17T22:26:04Z",
   "feeds": {
-    "businesswire-all": "ok (59)",
+    "businesswire-all": "ok (46)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
     "globenewswire-public": "ok (20)",
-    "finnhub": "ok (19)"
+    "finnhub": "ok (16)"
   },
   "items": [
+    {
+      "title": "OXIO Completes Acquisition of Movistar Mexico",
+      "url": "http://www.businesswire.com/news/home/20261217524929/en/OXIO-Completes-Acquisition-of-Movistar-Mexico/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-17T22:22:00Z",
+      "summary": "NEW YORK & MEXICO CITY--(BUSINESS WIRE)--OXIO, a Telecom-as-a-Service technology company, today announces the acquisition of Movistar Mexico from Telefónica.",
+      "source": "businesswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "d11f5e16889b256b",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Condor’s Production Achieves 19,312 boe/d With Three Additional New Wells to Be Completed and Tied in",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424111/0/en/condor-s-production-achieves-19-312-boe-d-with-three-additional-new-wells-to-be-completed-and-tied-in.html",
+      "published": "2026-12-17T22:22:00Z",
+      "summary": "CALGARY, Alberta, Dec. 17, 2026 (GLOBE NEWSWIRE) -- Condor Energies Inc. (“Condor” or the “Company”) (TSX: CDR) is pleased to provide an update on its activities in Uzbekistan and Kazakhstan.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b2b734b878998a0f",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FDA approves Novo's Glemway®, the first combination GLP-1 RA and amylin analog treatment for adults with obesity",
+      "url": "https://www.prnewswire.com/news-releases/fda-approves-novos-glemway-the-first-combination-glp-1-ra-and-amylin-analog-treatment-for-adults-with-obesity-302971286.html",
+      "published": "2026-12-17T22:19:00Z",
+      "summary": "Glemway® is a new obesity treatment, combining semaglutide and cagrilintide to help adults with obesity lose weight and keep it off, along with diet and exercise1 Average weight loss of ~23% (54 pounds) at 68 weeks in adults with obesity if all people stayed on treatment with Glemway®*...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1ce0e1adfdf64a6d",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "VISION House SHAWOOD Showcases a New Measure of Home Value",
+      "url": "https://www.prnewswire.com/news-releases/vision-house-shawood-showcases-a-new-measure-of-home-value-302971285.html",
+      "published": "2026-12-17T22:18:00Z",
+      "summary": "Green Builder Media and Sekisui House invite visitors to explore high-performance homes designed around resilience, wellness and long-term value. LAKE CITY, Colo., Dec. 17, 2026 /PRNewswire/ -- What makes a home valuable over time? Green Builder Media and Sekisui House will explore that...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8fbad56b58ab2f6c",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TEAMSTERS-BACKED DELIVERY PROTECTION ACT PASSES IN NEW YORK CITY COUNCIL",
+      "url": "https://www.prnewswire.com/news-releases/teamsters-backed-delivery-protection-act-passes-in-new-york-city-council-302971282.html",
+      "published": "2026-12-17T22:17:00Z",
+      "summary": "Amazon Threats Fail as Workers Applaud Landmark First-of-Its-Kind Legislation NEW YORK, Dec. 17, 2026 /PRNewswire/ -- The Teamsters-backed Delivery Protection Act, a groundbreaking bill that effectively ends Amazon's \"Delivery Service Partner\" (DSP) model across the five boroughs, has...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "55888fc4c34b3e67",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Travis Manion Foundation Receives $5 Million Grant from Lilly Endowment to Advance Nationwide Veteran-Led Volunteer Network",
+      "url": "https://www.prnewswire.com/news-releases/travis-manion-foundation-receives-5-million-grant-from-lilly-endowment-to-advance-nationwide-veteran-led-volunteer-network-302971283.html",
+      "published": "2026-12-17T22:17:00Z",
+      "summary": "Investment will build on recent organizational growth and expand opportunities for veterans and families of the fallen to lead and serve in their communities. DOYLESTOWN, Pa., Dec. 17, 2026 /PRNewswire/ -- Travis Manion Foundation (TMF), the nation's largest veteran-led volunteer network,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fb941941acde0ee5",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "J.F. Lehman & Company Raises $4 Billion for Oversubscribed Fund VII",
+      "url": "https://www.prnewswire.com/news-releases/jf-lehman--company-raises-4-billion-for-oversubscribed-fund-vii-302971280.html",
+      "published": "2026-12-17T22:15:00Z",
+      "summary": "NEW YORK, Dec. 17, 2026 /PRNewswire/ -- J.F. Lehman & Company (\"JFLCO\"), a leading alternative asset manager focused exclusively on the aerospace, defense, government, maritime, environmental and infrastructure sectors, today announced that it has raised approximately $4 billion for its...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "357cd580eb885636",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FDA approves Novo's Glemway® (CagriSema), the first dual GLP-1 and amylin peptide combination treatment for weight loss",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424107/0/en/fda-approves-novo-s-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+      "published": "2026-12-17T22:15:00Z",
+      "summary": "FDA approves Novo's Glemway® (CagriSema), the first dual GLP-1 and amylin peptide combination treatment for weight loss",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4ad3560656522b91",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ROMTech® Named No. 3 Most Innovative U.S. Startup by LexisNexis",
+      "url": "https://www.prnewswire.com/news-releases/romtech-named-no-3-most-innovative-us-startup-by-lexisnexis-302971274.html",
+      "published": "2026-12-17T22:06:00Z",
+      "summary": "While ROMTech has successfully commercialized and scaled its groundbreaking technology far beyond the startup phase, the company falls within LexisNexis' definition of startup: no older than 15 years, privately held, and operationally active. BROOKFIELD, Conn., Dec. 17, 2026 /PRNewswire/...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3736c347a18e204b",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "COSCIENS ANNOUNCES RENEWAL OF SIGNIFICANT SUPPLY AND DISTRIBUTION AGREEMENT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424102/0/en/cosciens-announces-renewal-of-significant-supply-and-distribution-agreement.html",
+      "published": "2026-12-17T22:05:00Z",
+      "summary": "TORONTO, ONTARIO, Dec. 17, 2026 (GLOBE NEWSWIRE) -- COSCIENS Biopharma Inc. (TSX: CSCI) (OTCQB: CSCIF) (“ COSCIENS ” or the “ Company ”) announced today that its wholly-owned subsidiary, Ceapro Inc. (\" Ceapro \"), has renewed its supply and distribution agreement (the \" Agreement \") with its largest customer. The renewal extends the Agreement for a three-year term commencing January 1, 2027 and ending December 31, 2029. The Agreement was scheduled to expire on December 31, 2026.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "24b8c6033f6de09d",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Ascend Wellness Holdings Repurchases Approximately 5.6% of Shares Outstanding Under New Share Buyback Program",
+      "url": "https://www.prnewswire.com/news-releases/ascend-wellness-holdings-repurchases-approximately-5-6-of-shares-outstanding-under-new-share-buyback-program-302971258.html",
+      "published": "2026-12-17T22:00:00Z",
+      "summary": "Total repurchases reach approximately 27 million shares outstanding since 2024 NEW YORK, Dec. 17, 2026 /PRNewswire/ -- Ascend Wellness Holdings, Inc. (\"AWH,\" \"Ascend,\" or the \"Company\") (CSE: AAWH.U) (OTCQX: AAWH), a multi-state, vertically integrated cannabis operator and consumer...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "81dd9205c3317a2f",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Primis Financial Corp. Announces Reauthorization of Stock Repurchase Program",
+      "url": "https://www.prnewswire.com/news-releases/primis-financial-corp-announces-reauthorization-of-stock-repurchase-program-302971016.html",
+      "published": "2026-12-17T22:00:00Z",
+      "summary": "WASHINGTON, Dec. 17, 2026 /PRNewswire/ -- Primis Financial Corp. (NASDAQ: FRST) (\"Primis\" or the \"Company\"), today announced that the board of directors of the Company (the \"Board\") approved a stock repurchase program for up to 750,000 of the outstanding shares of the Company's common...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "FRST"
+      ],
+      "id": "5b025c0183575a5c",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Lightspeed Commerce Appoints Seasoned Technology and Business Executive Katya Laviolette to Board of Directors",
+      "url": "https://www.prnewswire.com/news-releases/lightspeed-commerce-appoints-seasoned-technology-and-business-executive-katya-laviolette-to-board-of-directors-302971169.html",
+      "published": "2026-12-17T22:00:00Z",
+      "summary": "Laviolette brings experience scaling cybersecurity SaaS and digital commerce businesses, with a focus on technology-enabled growth, organizational transformation and workforce readiness MONTREAL, Dec. 17, 2026 /PRNewswire/ -- Lightspeed Commerce Inc. (NYSE: LSPD) (TSX: LSPD) (\"Lightspeed\"...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "LSPD"
+      ],
+      "id": "2ee27a6f68eb0df2",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Enghouse Releases Fourth Quarter and Year End Results",
+      "url": "https://www.prnewswire.com/news-releases/enghouse-releases-fourth-quarter-and-year-end-results-302971247.html",
+      "published": "2026-12-17T22:00:00Z",
+      "summary": "MARKHAM, ON, Dec. 17, 2026 /PRNewswire/ -- Enghouse Systems Limited (TSX: ENGH) announces its fourth quarter (unaudited) and audited year-end financial results for the period ended October 31, 2026. All figures are denominated in Canadian dollars unless otherwise indicated. Fourth Quarter...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5cd3d8857dcddbe6",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Lightspeed Commerce Appoints Seasoned Technology and Business Executive Katya Laviolette to Board of Directors",
+      "url": "https://www.prnewswire.com/news-releases/lightspeed-commerce-appoints-seasoned-technology-and-business-executive-katya-laviolette-to-board-of-directors-859713022.html",
+      "published": "2026-12-17T22:00:00Z",
+      "summary": "Laviolette brings experience scaling cybersecurity SaaS and digital commerce businesses, with a focus on technology-enabled growth, organizational transformation and workforce readiness MONTREAL, Dec. 17, 2026 /CNW/ -- Lightspeed Commerce Inc. (NYSE: LSPD) (TSX: LSPD) (\"Lightspeed\" or the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "LSPD"
+      ],
+      "id": "6dfdcd8468338a33",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NXG Cushing® Midstream Energy Fund (NYSE: SRV) Announces Distributions",
+      "url": "https://www.prnewswire.com/news-releases/nxg-cushing-midstream-energy-fund-nyse-srv-announces-distributions-302971272.html",
+      "published": "2026-12-17T22:00:00Z",
+      "summary": "DALLAS, Dec. 17, 2026 /PRNewswire/ -- The NXG Cushing® Midstream Energy Fund (NYSE: SRV) (the \"Fund\") declared a special distribution of $1.38 per common share. This special distribution will be payable to common shareholders pursuant to the table below: Record Date Ex-Dividend Date...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "SRV"
+      ],
+      "id": "5f1c2d514b78b451",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "StorageVault to Acquire $58 Million of Storage Assets, Fixed Interest Rate on $212 Million of Debt and Grants Stock Options",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424099/0/en/storagevault-to-acquire-58-million-of-storage-assets-fixed-interest-rate-on-212-million-of-debt-and-grants-stock-options.html",
+      "published": "2026-12-17T22:00:00Z",
+      "summary": "TORONTO, Dec. 17, 2026 (GLOBE NEWSWIRE) -- STORAGEVAULT CANADA INC. (“ StorageVault ”) ( SVI-TSX) is pleased to announce that it has: (i) agreed to acquire five storage assets from two arm’s length vendors (the “ Vendors ”) for an aggregate purchase price of $58,000,000, subject to customary adjustments (the “ Acquisition ”); (ii) fixed the interest rate on $212 million of its floating rate debt through interest rate swaps; and (iii) granted stock options to directors, officers, employees and consultants, each as described below.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "981576d7c983e63f",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Embecta to Participate at the J.P. Morgan 2027 Healthcare Conference",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424095/0/en/embecta-to-participate-at-the-j-p-morgan-2027-healthcare-conference.html",
+      "published": "2026-12-17T22:00:00Z",
+      "summary": "PARSIPPANY, N.J., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Embecta Corp. (\"embecta\") (Nasdaq: EMBC), a global leader in diabetes injection supplies now advancing its 100-year legacy in insulin delivery to become a broad-based medical supplies company, today announced that management will present at the J.P. Morgan Healthcare Conference in San Francisco on Wednesday, January 13, 2027, at 4:30 p.m. PT / 7:30 p.m. ET.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "EMBC"
+      ],
+      "id": "a8987573f68e7406",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DIRTT Announces Renewal of Normal Course Issuer Bid for Common Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424096/0/en/dirtt-announces-renewal-of-normal-course-issuer-bid-for-common-shares.html",
+      "published": "2026-12-17T22:00:00Z",
+      "summary": "CALGARY, Alberta, Dec. 17, 2026 (GLOBE NEWSWIRE) -- DIRTT Environmental Solutions Ltd. (TSX: DRT; OTCQX: DRTTF) (\"DIRTT\" or the \"Company\"), a leader in industrialized construction, announced today that the Toronto Stock Exchange (\"TSX\") has accepted DIRTT's notice of intention to renew its normal course issuer bid (the \"Renewed NCIB\") for common shares in the capital of DIRTT (\"Common Shares\"). The Renewed NCIB is expected to commence on December 22, 2026, following the expiry of the Company's current NCIB (the \"Prior NCIB\") on December 21, 2026, and terminate on December 21, 2027.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8299c6f49394d4a0",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Northview Residential REIT Announces December Distribution",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424097/0/en/northview-residential-reit-announces-december-distribution.html",
+      "published": "2026-12-17T22:00:00Z",
+      "summary": "Not for distribution to U.S. newswire services or for dissemination in the United States.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "413618df33d8285e",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "South Bow to Acquire Remaining 50% Interest in Grand Rapids Pipeline System",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424098/0/en/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system.html",
+      "published": "2026-12-17T22:00:00Z",
+      "summary": "CALGARY, Alberta, Dec. 17, 2026 (GLOBE NEWSWIRE) -- South Bow Corp. (TSX & NYSE: SOBO) (South Bow or the Company) announces that it has entered into an agreement with PetroChina Canada Ltd. (PetroChina) to acquire PetroChina's 50% interest in the Grand Rapids Pipeline System (GRP), a highly contracted intra-Alberta crude oil pipeline system operated by South Bow (the Transaction). All financial figures are in U.S. dollars unless otherwise noted.",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "0e5bc75f66740943",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Spinnova Postpones Its Planned U.S. Initial Public Offering and Dual Listing on the Nasdaq Capital Market",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424093/0/en/spinnova-postpones-its-planned-u-s-initial-public-offering-and-dual-listing-on-the-nasdaq-capital-market.html",
+      "published": "2026-12-17T21:59:00Z",
+      "summary": "Spinnova Postpones Its Planned U.S. Initial Public Offering and Dual Listing on the Nasdaq Capital Market",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "887216c54195dc49",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tysons Trial Law and co-counsel file suits for 41 women over allegedly counterfeit or unapproved birth control devices",
+      "url": "https://www.prnewswire.com/news-releases/tysons-trial-law-and-co-counsel-file-suits-for-41-women-over-allegedly-counterfeit-or-unapproved-birth-control-devices-302971271.html",
+      "published": "2026-12-17T21:56:00Z",
+      "summary": "MCLEAN, Va., Dec. 17, 2026 /PRNewswire/ -- Tysons Trial Law, PLLC, and co-counsel MichieHamlett filed three lawsuits in Arlington County Circuit Court on December 16 on behalf of 41 women who allege they received counterfeit or unapproved contraceptive devices at All Female OB/GYN, a...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7211b7f19d20359d",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "First Commonwealth Announces Additional Share Repurchase Program",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424092/0/en/first-commonwealth-announces-additional-share-repurchase-program.html",
+      "published": "2026-12-17T21:54:00Z",
+      "summary": "INDIANA, Pa., Dec. 17, 2026 (GLOBE NEWSWIRE) -- First Commonwealth Financial Corporation (NYSE: FCF) today announced that its Board of Directors has authorized a new $25.0 million share repurchase program of the company's common stock.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "FCF"
+      ],
+      "id": "9548f105ea020e0a",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "YRD Investor Alert - Yiren Digital Ltd. Stockholders with Large Losses Should Contact Robbins LLP for Information About the Securities Fraud Class Action Lawsuit Before the December 28, 2026 Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/yrd-investor-alert--yiren-digital-ltd-stockholders-with-large-losses-should-contact-robbins-llp-for-information-about-the-securities-fraud-class-action-lawsuit-before-the-december-28-2026-lead-plaintiff-deadline-302971165.html",
+      "published": "2026-12-17T21:52:00Z",
+      "summary": "SAN DIEGO, Dec. 17, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Yiren Digital Ltd. (NYSE: YRD) securities between April 29, 2026 and October 13, 2026, inclusive...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "YRD"
+      ],
+      "id": "9fead30a4b4f741f",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Azul s'associe à Air France et KLM pour développer sa connectivité avec l'Europe",
+      "url": "https://www.prnewswire.com/news-releases/azul-sassocie-a-air-france-et-klm-pour-developper-sa-connectivite-avec-leurope-302971270.html",
+      "published": "2026-12-17T21:52:00Z",
+      "summary": "L'accord interligne avec les compagnies aériennes européennes offre aux voyageurs internationaux davantage de possibilités d'atteindre les destinations brésiliennes desservies par Azul. SÃO PAULO, 17 décembre 2026 /PRNewswire/ -- Azul, la plus grande compagnie aérienne du Brésil en nombre...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "dd1542c42b0be002",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TIGR Investor Alert - Up Fintech Holding Limited Stockholders with Large Losses Should Contact Robbins LLP for Information About the Securities Fraud Class Action Lawsuit Before the December 28, 2026 Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/tigr-investor-alert--up-fintech-holding-limited-stockholders-with-large-losses-should-contact-robbins-llp-for-information-about-the-securities-fraud-class-action-lawsuit-before-the-december-28-2026-lead-plaintiff-deadline-302971167.html",
+      "published": "2026-12-17T21:48:00Z",
+      "summary": "SAN DIEGO, Dec. 17, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons and entities who purchased or otherwise acquired UP Fintech Holding Limited (NASDAQ: TIGR) securities between April 22, 2024 and June...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "TIGR"
+      ],
+      "id": "5df25c00cc478092",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "ADR Ratio Change",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424091/0/en/adr-ratio-change.html",
+      "published": "2026-12-17T21:48:00Z",
+      "summary": "December 17, 2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "66bb4c9ab54fdec7",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Toppan Merrill Leader Cornel Mitrut Honored as a CODiE 2026 Technology Leadership Award Finalist",
+      "url": "https://www.prnewswire.com/news-releases/toppan-merrill-leader-cornel-mitrut-honored-as-a-codie-2026-technology-leadership-award-finalist-302971259.html",
+      "published": "2026-12-17T21:45:00Z",
+      "summary": "Inaugural CODiE Award recognizes engineering leadership behind Quinn by Toppan Merrill. NEW YORK and ST. PAUL, Minn., Dec. 17, 2026 /PRNewswire/ -- Toppan Merrill today celebrated technology leader Cornel Mitrut, Senior Director of Software Engineering, a finalist for the first CODiE...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0674eea56e90eb76",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Eledon Pharmaceuticals Announces Proposed Public Offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424089/0/en/eledon-pharmaceuticals-announces-proposed-public-offering.html",
+      "published": "2026-12-17T21:45:00Z",
+      "summary": "Eledon Pharmaceuticals Announces Proposed Public Offering",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "691bc1328428fc0a",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Perficient Acquires Full Spectrum Software, Deepening Healthcare and Medical Device Expertise",
+      "url": "http://www.businesswire.com/news/home/20261217316564/en/Perficient-Acquires-Full-Spectrum-Software-Deepening-Healthcare-and-Medical-Device-Expertise/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-17T21:45:00Z",
+      "summary": "ST. LOUIS & BOSTON--(BUSINESS WIRE)--Perficient announced it has acquired Full Spectrum Software, LLC, a medical technology systems engineering and product development firm.",
+      "source": "finnhub:BusinessWire",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "9cadde31ad10f9df",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CordenPharma rejoint le consortium français FAR-M100 pour améliorer l'approvisionnement en lipides en vue d'accélérer le développement des vaccins à ARNm",
+      "url": "https://www.prnewswire.com/news-releases/cordenpharma-rejoint-le-consortium-francais-far-m100-pour-ameliorer-lapprovisionnement-en-lipides-en-vue-daccelerer-le-developpement-des-vaccins-a-arnm-302971264.html",
+      "published": "2026-12-17T21:40:00Z",
+      "summary": "CordenPharma apporte à FAR-M100 une expertise éprouvée en matière de développement de lipides, de mise à l'échelle et de fabrication conforme aux BPF, renforçant ainsi le développement des vaccins à ARNm et la préparation aux futures pandémies BÂLE, Suisse, 17 décembre 2026 /PRNewswire/...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3634c07f283066aa",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Manchin Injury Law Group Donates $10,000 to DAC-Wilfong Wellness Center",
+      "url": "https://www.prnewswire.com/news-releases/manchin-injury-law-group-donates-10-000-to-dac-wilfong-wellness-center-302971265.html",
+      "published": "2026-12-17T21:40:00Z",
+      "summary": "Gift comes as the Disability Action Center prepares for a Dec. 17 ribbon-cutting in Fairmont FAIRMONT, W.Va., Dec. 17, 2026 /PRNewswire/ -- Manchin Injury Law Group, PLLC has donated $10,000 to the Disability Action Center (DAC) to help complete the DAC-Wilfong Wellness Center. The firm...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c91b4696d488e11f",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Erez Asset Management Releases Sixth Installment of Its \"Right Horse, Wrong Jockey: The Case for Change at UMH Properties\" Series",
+      "url": "https://www.prnewswire.com/news-releases/erez-asset-management-releases-sixth-installment-of-its-right-horse-wrong-jockey-the-case-for-change-at-umh-properties-series-302971262.html",
+      "published": "2026-12-17T21:36:00Z",
+      "summary": "Details How UMH's Board Pays Management to Grow the Company at Shareholders' Expense and \"Moves the Goalposts\" to Award Bonuses NEW ROCHELLE, N.Y., Dec. 17, 2026 /PRNewswire/ -- Erez Asset Management, LLC (\"Erez\"), which owns approximately 5.95% of the outstanding shares of UMH...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "72a1e2fef323035c",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Paramount Gold Achieves Historic Permitting Milestone at the Grassy Mountain Gold Project",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424085/0/en/paramount-gold-achieves-historic-permitting-milestone-at-the-grassy-mountain-gold-project.html",
+      "published": "2026-12-17T21:35:00Z",
+      "summary": "Paramount Gold Nevada (NYSE American: PZG) receives final consolidated permit package from DOGAMI for its high-grade Grassy Mountain Gold Project in Oregon",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "PZG"
+      ],
+      "id": "a59bab3ac5636240",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Helport AI Deploys Over 300 Autonomous AI Workforce Units for Southeast Asian Fintech Customer",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424084/0/en/helport-ai-deploys-over-300-autonomous-ai-workforce-units-for-southeast-asian-fintech-customer.html",
+      "published": "2026-12-17T21:35:00Z",
+      "summary": "Helport AI now has 300+ autonomous AI Workforce units operating for a Southeast Asian fintech lender, outperforming human collection teams on recoveries.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ac50921e68774066",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Kura Oncology to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424083/35186/en/kura-oncology-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference.html",
+      "published": "2026-12-17T21:34:00Z",
+      "summary": "SAN DIEGO, Dec. 17, 2026 (GLOBE NEWSWIRE) -- Kura Oncology, Inc. (Nasdaq: KURA), a biopharmaceutical company focused on precision medicines for the treatment of cancer, will present at the 45 th Annual J.P. Morgan Healthcare Conference in San Francisco on Thursday, January 14, 2027, at 8:15 am PT.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "KURA"
+      ],
+      "id": "cd8b267ffba808f3",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Automotive Finco Corp. Announces Quarterly Cash Dividend and Future Transaction Update",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424082/0/en/automotive-finco-corp-announces-quarterly-cash-dividend-and-future-transaction-update.html",
+      "published": "2026-12-17T21:33:00Z",
+      "summary": "Not for distribution to United States newswire services or for dissemination in the United States. This news release does not constitute an offer to sell or a solicitation of an offer to buy any of the securities in the United States.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4ed1a8632d1f0e7b",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "GitLab 19.7 Helps Teams Reduce Risk as Agents Work Across Every Step of Software Delivery",
+      "url": "http://www.businesswire.com/news/home/20261217299777/en/GitLab-19.7-Helps-Teams-Reduce-Risk-as-Agents-Work-Across-Every-Step-of-Software-Delivery/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-17T21:30:00Z",
+      "summary": "SAN FRANCISCO--(BUSINESS WIRE)--All Remote - GitLab Inc., the intelligent orchestration platform for DevSecOps, today announced GitLab 19.7, which delivers more than 270 new capabilities that improve how teams build, secure, and release software at agent scale. New capabilities let teams govern the skills coding agents follow, catch breaking changes before they merge, find more leaked secrets with a new detection engine, and control daily agent spend. Agents write a growing share of enterprise",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "158c1717226ec8c7",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Arthur J. Gallagher & Co. Acquires Gorst & Compass Insurance",
+      "url": "https://www.prnewswire.com/news-releases/arthur-j-gallagher--co-acquires-gorst--compass-insurance-302971139.html",
+      "published": "2026-12-17T21:30:00Z",
+      "summary": "ROLLING MEADOWS, Ill., Dec. 17, 2026 /PRNewswire/ -- Arthur J. Gallagher & Co. today announced that its U.S. wholesale brokerage, binding authority and programs division, Risk Placement Services, Inc. (RPS), has acquired Woodland Hills, California-based Gorst & Compass Insurance (Gorst &...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "860a9ab9ef172ae0",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Host Hotels & Resorts and White Lodging Announce Joint Venture Investments in Two Charlotte Hotels",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424076/0/en/host-hotels-resorts-and-white-lodging-announce-joint-venture-investments-in-two-charlotte-hotels.html",
+      "published": "2026-12-17T21:30:00Z",
+      "summary": "Joint venture acquires Westin Charlotte and Host Hotels & Resorts to acquire a minority stake in JW Marriott Charlotte Joint venture acquires Westin Charlotte and Host Hotels & Resorts to acquire a minority stake in JW Marriott Charlotte",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "c3ffaa22764daeeb",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cytek Biosciences to present at the 45th Annual J.P. Morgan Healthcare Conference",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424077/0/en/cytek-biosciences-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference.html",
+      "published": "2026-12-17T21:30:00Z",
+      "summary": "FREMONT, Calif., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Cytek Biosciences, Inc. (Nasdaq: CTKB), a leading cell analysis solutions company, today announced the company will be participating in the upcoming 45 th Annual J.P. Morgan Healthcare Conference in San Francisco, CA.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CTKB"
+      ],
+      "id": "f84837fee43b0e20",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SNDL Announces Settlement Agreement with AGCO",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424078/0/en/sndl-announces-settlement-agreement-with-agco.html",
+      "published": "2026-12-17T21:30:00Z",
+      "summary": "Agreement resolves regulatory matters relating to Ontario cannabis retail operations and establishes framework for continued operations of Value Buds and Spiritleaf stores Agreement resolves regulatory matters relating to Ontario cannabis retail operations and establishes framework for continued operations of Value Buds and Spiritleaf stores",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4275d9a6e73b0e93",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Red River Bancshares, Inc. Announces Renewal and Increase of Stock Repurchase Program",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424079/0/en/red-river-bancshares-inc-announces-renewal-and-increase-of-stock-repurchase-program.html",
+      "published": "2026-12-17T21:30:00Z",
+      "summary": "ALEXANDRIA, La., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Red River Bancshares, Inc. (Nasdaq: RRBI) (the “Company”) announced today that its board of directors approved the renewal and increase of its stock repurchase program, which will expire on December 31, 2026. The renewed and increased repurchase program authorizes the Company to purchase up to $20.0 million of its outstanding shares of common stock beginning January 1, 2027. The repurchase program has no expiration date and may be modified, suspended, or discontinued at any time at the Company’s discretion. The Company anticipates that it may,",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "RRBI"
+      ],
+      "id": "ddef4853a87f6b2c",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "BigBear.ai and Washington Commanders Bring Football and Holiday Cheer to 100 Local Children",
+      "url": "http://www.businesswire.com/news/home/20261217935133/en/BigBear.ai-and-Washington-Commanders-Bring-Football-and-Holiday-Cheer-to-100-Local-Children/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-17T21:15:00Z",
+      "summary": "MCLEAN, Va.--(BUSINESS WIRE)--For 100 local children, an evening of football with the Washington Commanders ended with holiday gifts chosen just for them. BigBear.ai partnered with the Washington Commanders this week to host the team’s annual Holiday Huddle at the BigBear.ai Performance Center in Ashburn, Virginia.Children from Northern Virginia Family Services and Our Military Kids took part in a flag football clinic led by Commanders players and staff alongside BigBear.ai volunteers. After the",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5b8fee99f56fe2d0",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CPP Announces Acquisition and Rehabilitation of Three Affordable Senior Housing Communities in Hollister, California",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424044/0/en/cpp-announces-acquisition-and-rehabilitation-of-three-affordable-senior-housing-communities-in-hollister-california.html",
+      "published": "2026-12-17T21:03:00Z",
+      "summary": "CPP acquires three affordable senior housing communities in Hollister, California, rehabilitating and preserving 63 affordable homes.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "637b1d35523e5344",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424039/0/en/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics.html",
+      "published": "2026-12-17T21:01:00Z",
+      "summary": "WALTHAM, Mass., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Werewolf Therapeutics, Inc. (“Werewolf”) (Nasdaq: HOWL), a biopharmaceutical company that has developed conditionally activated therapeutics engineered to stimulate the body’s immune system for the treatment of cancer, today announced that its stockholders voted to approve each of the proposals presented in connection with the previously announced proposed merger with Ambros Therapeutics, Inc. (“Ambros”), at Werewolf’s special meeting of stockholders held earlier today.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [
+        "HOWL"
+      ],
+      "id": "e1ddc7ec782b9fcf",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Thomasville Bancshares, Inc. Announces Acquisition of Cypress Capital",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424022/0/en/thomasville-bancshares-inc-announces-acquisition-of-cypress-capital.html",
+      "published": "2026-12-17T20:15:00Z",
+      "summary": "THOMASVILLE, Ga., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Thomasville Bancshares, Inc. (OTCID:THVB), the parent company of Thomasville National Bank, today announced the acquisition of CyCap Partners, LLC and CyCap Insurance, LLC, collectively operating as Cypress Capital, effective January 1, 2027.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "a3fc478ad2fdfe45",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CHAMPIONS GROUP WELCOMES HOFFMANN BROTHERS TO ITS FAMILY OF BRANDS",
+      "url": "https://www.prnewswire.com/news-releases/champions-group-welcomes-hoffmann-brothers-to-its-family-of-brands-302970025.html",
+      "published": "2026-12-17T20:01:00Z",
+      "summary": "IRVINE, Calif., Dec. 17, 2026 /PRNewswire/ -- CHAMPIONS GROUP HOLDINGS, a leading provider of essential home services, today announced the acquisition of Hoffmann Brothers, a highly regarded home services company serving customers throughout Greater St. Louis, Nashville, and Denver. Led...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "bdca709ea912e2d1",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hyde Park Capital Advises ClearObject on the Sale of Its Engineering Services Business Unit to SodiusWillert",
+      "url": "https://www.prnewswire.com/news-releases/hyde-park-capital-advises-clearobject-on-the-sale-of-its-engineering-services-business-unit-to-sodiuswillert-302971162.html",
+      "published": "2026-12-17T19:07:00Z",
+      "summary": "NASHVILLE, Tenn., Dec. 17, 2026 /PRNewswire/ -- Hyde Park Capital announced today that its client, ClearObject, Inc. (\"ClearObject\"), a portfolio company of ABS Capital Partners and Egis Capital Partners, has completed the sale of its Engineering Services business unit to SodiusWillert....",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "43031e42b9ca810d",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Sharp HealthCare and WellStack Partner to Turn Enterprise Data into a Strategic Advantage",
+      "url": "http://www.businesswire.com/news/home/20261217764809/en/Sharp-HealthCare-and-WellStack-Partner-to-Turn-Enterprise-Data-into-a-Strategic-Advantage/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-17T19:00:00Z",
+      "summary": "SAN DIEGO & MADISON, Wis.--(BUSINESS WIRE)--Sharp HealthCare, one of San Diego’s leading health systems, and WellStack, a healthcare data and AI company, recently announced a partnership to modernize Sharp’s enterprise data, analytics, and AI capabilities. The work began with a strategic assessment and now extends into three initiatives to support faster data-enabled decision making and more effective agentic AI-driven workflows. From assessment to action Sharp HealthCare is a health care syste",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3d4d3073bc42a566",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "P5 Infra Acquires Hudson Tank Terminal",
+      "url": "https://www.prnewswire.com/news-releases/p5-infra-acquires-hudson-tank-terminal-302971149.html",
+      "published": "2026-12-17T18:49:00Z",
+      "summary": "NEW YORK, Dec. 17, 2026 /PRNewswire/ -- P5 Infra, together with its partners, announced today that HTT Investment LP has completed the acquisition of Hudson Tank Terminal (HTT). Based at Port Newark, HTT provides bulk liquid storage and distribution, including food-grade oils. P5 Infra...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "bf26905a9ded1874",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ECE Fiber Invests in Calix Agent Workforce To Accelerate Growth, Building on 76 NPS and ARPU Gains",
+      "url": "http://www.businesswire.com/news/home/20261217494088/en/ECE-Fiber-Invests-in-Calix-Agent-Workforce-To-Accelerate-Growth-Building-on-76-NPS-and-ARPU-Gains/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-17T18:30:00Z",
+      "summary": "SAN JOSE, Calif.--(BUSINESS WIRE)---- $CALX #calix--ECE Fiber invests in Calix Agent Workforce after nearly 10% small business ARPU growth and doubling SmartBiz subscribers with Calix Success.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "90026e5eab367384",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TOP INTERNATIONAL GmbH se convierte en accionista de VCH-Hotels Deutschland GmbH",
+      "url": "https://www.prnewswire.com/news-releases/top-international-gmbh-se-convierte-en-accionista-de-vch-hotels-deutschland-gmbh-302971135.html",
+      "published": "2026-12-17T18:29:00Z",
+      "summary": "El grupo, que forma parte de Grand Metropolitan Hotels, se apoya en más de 20 años de colaboración con VCH Hotels. Los contratos vigentes con los hoteles miembros permanecen sin cambios. ZURICH, 17 de diciembre de 2026 /PRNewswire/ -- La red VCH Hotels está ampliando su base comercial....",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "761d944c4e1a9306",
+      "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
     {
       "title": "Pulse Launches Evals So Enterprises Can Measure Document AI Accuracy on Their Own Documents",
       "url": "https://www.prnewswire.com/news-releases/pulse-launches-evals-so-enterprises-can-measure-document-ai-accuracy-on-their-own-documents-302970965.html",
