@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T00:26:00Z",
+  "generated_at": "2026-12-18T01:02:06Z",
   "feeds": {
     "businesswire-all": "ok (47)",
     "prnewswire-ma": "ok (20)",
@@ -10,6 +10,99 @@
     "finnhub": "ok (16)"
   },
   "items": [
+    {
+      "title": "ProLogium and TDAC Provide Update on Proposed Business Combination",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424153/0/en/prologium-and-tdac-provide-update-on-proposed-business-combination.html",
+      "published": "2026-12-18T01:00:00Z",
+      "summary": "Transaction now expected to close by the end of March 2027, subject to applicable closing conditions",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b0558210d4efa34a",
+      "fetched_at": "2026-12-18T01:02:05Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Controller Malia M. Cohen Announces Appointments",
+      "url": "https://www.prnewswire.com/news-releases/controller-malia-m-cohen-announces-appointments-302971349.html",
+      "published": "2026-12-18T00:57:00Z",
+      "summary": "SACRAMENTO, Calif., Dec. 17, 2026 /PRNewswire/ -- Today, State Controller Malia M. Cohen announces the following appointments to the Advisory Committee on County Accounting Procedures, the Committee on County Tax Collecting Procedures, and the Local Government Advisory Committee on...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8cc51d5c1a6af087",
+      "fetched_at": "2026-12-18T01:02:05Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Orca Announces Cash Distribution to Shareholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424148/0/en/orca-announces-cash-distribution-to-shareholders.html",
+      "published": "2026-12-18T00:40:00Z",
+      "summary": "TORTOLA, British Virgin Islands, Dec. 17, 2026 (GLOBE NEWSWIRE) -- Orca Energy Group Inc. (\"Orca\" or the \"Company\") today announced that its Board of Directors has declared a cash distribution (the \"Special Distribution\") of $0.14 (Cdn) per Class A Common Voting Share (the \"Class A Shares\") of the Company and $0.14 (Cdn) per Class B Subordinate Voting Share (the \"Class B Shares\", and together with the Class A Shares, the \"Common Shares\") of the Company. The Special Distribution will be payable on December 31, 2026 to holders of Common Shares of record at the close of business on December 17, 2",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2a34db6d714ac1e4",
+      "fetched_at": "2026-12-18T01:02:05Z",
+      "risk_tags": []
+    },
+    {
+      "title": "/C O R R E C T I O N - Grgich Hills Estate/",
+      "url": "https://www.prnewswire.com/news-releases/grgich-hills-estate-awarded-healthy-soils-grant-through-zero-foodprint-to-launch-landmark-biodiversity-project-ahead-of-winerys-50th-anniversary-302970623.html",
+      "published": "2026-12-18T00:36:00Z",
+      "summary": "In the news release, Grgich Hills Estate Awarded Healthy Soils Grant Through Zero Foodprint to Launch Landmark Biodiversity Project Ahead of Winery's 50th Anniversary, issued 17-Dec-2026 by Grgich Hills Estate over PR Newswire, we are advised by the company that changes have been made....",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7d8516702d54a223",
+      "fetched_at": "2026-12-18T01:02:05Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Fairmount Biotech Opportunities Corp. Announces Pricing of $75 Million Initial Public Offering",
+      "url": "https://www.prnewswire.com/news-releases/fairmount-biotech-opportunities-corp-announces-pricing-of-75-million-initial-public-offering-302971341.html",
+      "published": "2026-12-18T00:36:00Z",
+      "summary": "WEST CONSHOHOCKEN, Pa., Dec. 17, 2026 /PRNewswire/ -- Fairmount Biotech Opportunities Corp. (the \"Company\"), a special purpose acquisition company, announced the pricing of its initial public offering of 7,500,000 Class A ordinary shares at a price of $10.00 per share. The Class A...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "54c780c79473e104",
+      "fetched_at": "2026-12-18T01:02:05Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Vireo Growth Announces Executive Automatic Securities Purchase Plan",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424146/0/en/vireo-growth-announces-executive-automatic-securities-purchase-plan.html",
+      "published": "2026-12-18T00:28:00Z",
+      "summary": "Vireo Growth Announces Executive Automatic Securities Purchase Plan",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c87213068b1625bb",
+      "fetched_at": "2026-12-18T01:02:05Z",
+      "risk_tags": []
+    },
+    {
+      "title": "INDATA Announces 2026 Software Release",
+      "url": "https://www.prnewswire.com/news-releases/indata-announces-2026-software-release-302971337.html",
+      "published": "2026-12-18T00:25:00Z",
+      "summary": "Over 900 Enhancements Spanning Trading, Portfolio Management, Portfolio Accounting and INDATA Nexus GREENWICH, Conn., Dec. 17, 2026 /PRNewswire/ -- INDATA, a leading provider of cloud-native, SaaS-based investment management solutions for buyside firms, has announced its 2026 software...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "790f20bb7977bc16",
+      "fetched_at": "2026-12-18T01:02:05Z",
+      "risk_tags": []
+    },
     {
       "title": "Greenberg Traurig Advises Colovore on Preferred Equity Investment of Up to $600M for Data Center Expansion",
       "url": "https://www.prnewswire.com/news-releases/greenberg-traurig-advises-colovore-on-preferred-equity-investment-of-up-to-600m-for-data-center-expansion-302971321.html",
