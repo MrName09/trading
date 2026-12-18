@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T22:26:04Z",
+  "generated_at": "2026-12-18T00:26:00Z",
   "feeds": {
-    "businesswire-all": "ok (46)",
+    "businesswire-all": "ok (47)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
@@ -10,6 +10,507 @@
     "finnhub": "ok (16)"
   },
   "items": [
+    {
+      "title": "Greenberg Traurig Advises Colovore on Preferred Equity Investment of Up to $600M for Data Center Expansion",
+      "url": "https://www.prnewswire.com/news-releases/greenberg-traurig-advises-colovore-on-preferred-equity-investment-of-up-to-600m-for-data-center-expansion-302971321.html",
+      "published": "2026-12-18T00:10:00Z",
+      "summary": "BOSTON, Dec. 17, 2026 /PRNewswire/ -- Global law firm Greenberg Traurig, LLP represented Colovore Parent Holdings, LLC (Colovore), a developer and operator of high-density data centers purpose-built for enterprise artificial intelligence (AI), in connection with a preferred equity...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "be156d2cc043c231",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "law firm"
+        }
+      ]
+    },
+    {
+      "title": "Destination XL Investor Alert: Kahn Swick & Foti, LLC Investigates Merger of Destination XL Group, Inc. - DXLG",
+      "url": "https://www.prnewswire.com/news-releases/destination-xl-investor-alert-kahn-swick--foti-llc-investigates-merger-of-destination-xl-group-inc---dxlg-302971246.html",
+      "published": "2026-12-18T00:09:00Z",
+      "summary": "NEW ORLEANS, Dec. 17, 2026 /PRNewswire/ -- Former Attorney General of Louisiana Charles C. Foti, Jr., Esq. and the law firm of Kahn Swick & Foti, LLC (\"KSF\") are investigating the proposed merger of Destination XL Group, Inc. (NasdaqGM: DXLG) and FBB Holdings I, Inc. Upon closing of the...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "43c1ea5f82ce8c86",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "MNTN Investors Have Opportunity to Lead MNTN, Inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/mntn-investors-have-opportunity-to-lead-mntn-inc-securities-fraud-lawsuit-302971036.html",
+      "published": "2026-12-18T00:04:00Z",
+      "summary": "NEW YORK, Dec. 17, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of MNTN, Inc. (NYSE: MNTN) between August 5, 2026 and November 4, 2026, both dates inclusive (the \"Class Period\"), of the important January 19, 2027 lead...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "MNTN"
+      ],
+      "id": "42f9e8d14cffb272",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "securities fraud"
+        }
+      ]
+    },
+    {
+      "title": "WuXi AppTec Receives \"Double A\" Score from CDP for Climate Change and Water Security Leadership for the Second Consecutive Year",
+      "url": "https://www.prnewswire.com/news-releases/wuxi-apptec-receives-double-a-score-from-cdp-for-climate-change-and-water-security-leadership-for-the-second-consecutive-year-302970490.html",
+      "published": "2026-12-18T00:00:00Z",
+      "summary": "SHANGHAI, Dec. 17, 2026 /PRNewswire/ -- WuXi AppTec, a leading global pharmaceutical CRDMO (Contract Research, Development, and Manufacturing Organization), today announced that it has been named to CDP's 2026 \"Corporate A List\" for the second consecutive year, with recognition for...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c0bf9f046d4a3da8",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "KGC Deadline: KGC Investors Have Opportunity to Lead Kinross Gold Corporation Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/kgc-deadline-kgc-investors-have-opportunity-to-lead-kinross-gold-corporation-securities-fraud-lawsuit-302971020.html",
+      "published": "2026-12-17T23:50:00Z",
+      "summary": "NEW YORK, Dec. 17, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock of Kinross Gold Corporation (NYSE: KGC) between February 18, 2026 and September 23, 2026, inclusive (the \"Class Period\"), of the important January 5, 2027...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "KGC"
+      ],
+      "id": "5a3b9d862fc283ba",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "securities fraud"
+        }
+      ]
+    },
+    {
+      "title": "Purecore Upsizes Non-Brokered Flow-Through Private Placement to $3.5m",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424140/0/en/purecore-upsizes-non-brokered-flow-through-private-placement-to-3-5m.html",
+      "published": "2026-12-17T23:45:00Z",
+      "summary": "NOT FOR DISTRIBUTION TO UNITED STATES NEWS WIRE SERVICES OR FOR DISSEMINATION IN THE UNITED STATES",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "53bbab39faecb503",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Zayo relie plus de CPU, de GPU et de capacité de centres de données que tout autre fournisseur en Amérique du Nord",
+      "url": "http://www.businesswire.com/news/home/20261217410662/fr/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-17T23:44:00Z",
+      "summary": "DENVER--(BUSINESS WIRE)--Zayo, le plus grand fournisseur d’infrastructure de réseau numérique en Amérique du Nord, annonce aujourd’hui que son réseau de fibre optique relie plus de CPU, de GPU et de capacité de centres de données que tout autre fournisseur en Amérique du Nord, ce qui offre aux exploitants de centres de données, aux fournisseurs d’IA et d’infonuagique et aux entreprises davantage de choix quant à l’endroit et à la façon de se raccorder. Zayo a atteint cette position en combinant",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "250695f4c8dfdd99",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Serina Therapeutics Reports Positive Unblinded Results from First Two Single-Dose Cohorts of SER-252 Registrational Study in Advanced Parkinson’s Disease",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424137/0/en/serina-therapeutics-reports-positive-unblinded-results-from-first-two-single-dose-cohorts-of-ser-252-registrational-study-in-advanced-parkinson-s-disease.html",
+      "published": "2026-12-17T23:40:00Z",
+      "summary": "– In unblinded analyses, 8 of 12 patients who received SER-252 (3 of 6 in Cohort 1; 5 of 6 in Cohort 2) transitioned from the practically defined “OFF” state to full “ON” after a single subcutaneous dose, most within two hours, with a median “ON” duration of 11 hours (up to 48 hours) without their usual Parkinson’s medications –",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "35fd26ca0bd14e53",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Rosen Law Firm Encourages Freedom Holding Corp. Investors to Inquire About Securities Class Action Investigation - FRHC",
+      "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-freedom-holding-corp-investors-to-inquire-about-securities-class-action-investigation---frhc-302970973.html",
+      "published": "2026-12-17T23:31:00Z",
+      "summary": "NEW YORK, Dec. 17, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of Freedom Holding Corp. (NASDAQ: FRHC) resulting from allegations that Freedom Holding Corp. may have issued...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "FRHC"
+      ],
+      "id": "d47b899788495a0a",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Gran Tierra Energy Inc. Announces Intention to Commence $80 Million Modified Dutch Auction Tender Offer",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424136/0/en/gran-tierra-energy-inc-announces-intention-to-commence-80-million-modified-dutch-auction-tender-offer.html",
+      "published": "2026-12-17T23:31:00Z",
+      "summary": "CALGARY, Alberta, Dec. 17, 2026 (GLOBE NEWSWIRE) -- Gran Tierra Energy Inc. ( “Gran Tierra” or the “Company” ) ( NYSE American:GTE ) ( TSX:GTE ) ( LSE:GTE ) today announced the intention to commence a modified “Dutch auction” tender offer (the “Offer”) to purchase up to $80 million in value of shares of its common stock, par value $0.001 per share (the “Shares”), at a price per Share of not less than $9.95 and not greater than $10.95, in cash, less any applicable withholding taxes and without interest. All dollar amounts are in United States (“U.S.”) dollars unless otherwise indicated.",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "tender offer"
+      ],
+      "tickers": [],
+      "id": "8c5b95a6892cc4b0",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Maxim Power Corp. Provides Update on Normal Course Issuer Bid Purchases",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424135/0/en/maxim-power-corp-provides-update-on-normal-course-issuer-bid-purchases.html",
+      "published": "2026-12-17T23:30:00Z",
+      "summary": "CALGARY, Alberta, Dec. 17, 2026 (GLOBE NEWSWIRE) -- Maxim Power Corp. (“MAXIM” or the “Corporation”) (TSX: MXG) announced today that it has purchased 1,654,328 common shares of the Corporation (the “Shares”) since the commencement of the current normal course issuer bid (“NCIB”) program. The total cost of these Shares was $7.4 million with a weighted average price of $4.50. Following cancellation of all Shares currently purchased under the NCIB the Corporation will have a total of 61,799,095 Shares issued and outstanding.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "034e629a68bbd188",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ViaWest and Clarion Partners to Transform Salt Lake City Office Site into 120,480 SF Industrial Development, Cushman & Wakefield Facilitates Acquisition",
+      "url": "http://www.businesswire.com/news/home/20261217711184/en/ViaWest-and-Clarion-Partners-to-Transform-Salt-Lake-City-Office-Site-into-120480-SF-Industrial-Development-Cushman-Wakefield-Facilitates-Acquisition/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-17T23:23:00Z",
+      "summary": "NEW YORK--(BUSINESS WIRE)--ViaWest Group, a leading commercial real estate investment, development and property management firm, in a joint venture with leading real estate investment firm Clarion Partners, has acquired a 6.88-acre property at 4750 West 2100 South in Salt Lake City, Utah. The existing office building will be demolished to make way for a modern 120,480-square-foot speculative industrial development. Construction is anticipated to commence in the first half of 2027, with delivery",
+      "source": "finnhub:BusinessWire",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "fce6a3478d7a3909",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Home Genius Exteriors Earns Three Major Honors for Roofing Excellence, Leadership and Community Service",
+      "url": "https://www.prnewswire.com/news-releases/home-genius-exteriors-earns-three-major-honors-for-roofing-excellence-leadership-and-community-service-302971319.html",
+      "published": "2026-12-17T23:19:00Z",
+      "summary": "National and regional recognition highlights the company's customer-first culture, industry leadership and commitment to giving back STREETSBORO, Ohio, Dec. 17, 2026 /PRNewswire/ -- Home Genius Exteriors, one of America's fastest-growing exterior home improvement companies, has earned...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c9f10acdd1a67784",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "PayJoy Introduces Blockchain Publication of Loan Records to Strengthen Transparency",
+      "url": "https://www.prnewswire.com/news-releases/payjoy-introduces-blockchain-publication-of-loan-records-to-strengthen-transparency-302971294.html",
+      "published": "2026-12-17T23:18:00Z",
+      "summary": "Initiative gives investors and lenders an independent way to verify the integrity of PayJoy's loan reporting without exposing customer information. SAN FRANCISCO, Dec. 17, 2026 /PRNewswire/ -- PayJoy, a leading financial services provider to underserved consumers across emerging markets,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "06ea8989c45d9d35",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Bryan Bros and Back Nine Deepen Their Shared Commitment to Growing the Game of Golf with Long Term Partnership",
+      "url": "https://www.prnewswire.com/news-releases/bryan-bros-and-back-nine-deepen-their-shared-commitment-to-growing-the-game-of-golf-with-long-term-partnership-302971317.html",
+      "published": "2026-12-17T23:15:00Z",
+      "summary": "Partnership unites one of golf's most influential digital brands with the nation's largest network of 24/7 indoor golf facilities — built for play, practice and community ST. GEORGE, Utah, Dec. 17, 2026 /PRNewswire/ -- Back Nine Golf, the nation's largest network of 24/7 indoor golf...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9fa3d9f794c03d80",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "GoMacro Voluntarily Recalls Select Lots of Cherries + Berries MacroBar and Breakfast Variety Pack Due to Potential Health Risk From Cherry Pits and Fragments",
+      "url": "https://www.prnewswire.com/news-releases/gomacro-voluntarily-recalls-select-lots-of-cherries--berries-macrobar-and-breakfast-variety-pack-due-to-potential-health-risk-from-cherry-pits-and-fragments-302971309.html",
+      "published": "2026-12-17T23:06:00Z",
+      "summary": "VIOLA, Wis., Dec. 17, 2026 /PRNewswire/ -- GoMacro is voluntarily recalling four lots of its Cherries + Berries MacroBar (2 oz) and four lots of its Breakfast Variety Packs because the recalled Cherries + Berries MacroBars (including those in the recalled Breakfast Variety Packs) may...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6654ef96635e7139",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "6K Inc. to Go Public Through a Business Combination with D. Boral Acquisition I Corp.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424129/0/en/6k-inc-to-go-public-through-a-business-combination-with-d-boral-acquisition-i-corp.html",
+      "published": "2026-12-17T23:03:00Z",
+      "summary": "Transaction expected to create a U.S. publicly listed domestic battery cathode materials producer using proprietary patented technology intended to help strengthen the American advanced battery and defense supply chains.",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "91e0ac038d248595",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Clairvest Agrees to Sell Air Tindi and Discovery Mining Services to Chorus Aviation",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424128/0/en/clairvest-agrees-to-sell-air-tindi-and-discovery-mining-services-to-chorus-aviation.html",
+      "published": "2026-12-17T23:00:00Z",
+      "summary": "TORONTO, Dec. 17, 2026 (GLOBE NEWSWIRE) -- Clairvest Group Inc. (TSX: CVG) (“CVG”) today announced that it, together with Clairvest Equity Partners IV (“CEP IV”, collectively “Clairvest”), has entered into an agreement to sell its interest in Air Tindi Ltd. (“Air Tindi”) and Discovery Mining Services Ltd. (“DMS”) to Chorus Aviation Inc. (TSX: CHR) (“Chorus”).",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2c6d453fec23ac0e",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CordenPharma entra a far parte del consorzio francese FAR-M100 per potenziare la fornitura di lipidi e accelerare lo sviluppo di vaccini a mRNA",
+      "url": "https://www.prnewswire.com/news-releases/cordenpharma-entra-a-far-parte-del-consorzio-francese-far-m100-per-potenziare-la-fornitura-di-lipidi-e-accelerare-lo-sviluppo-di-vaccini-a-mrna-302971306.html",
+      "published": "2026-12-17T22:57:00Z",
+      "summary": "CordenPharma mette a disposizione di FAR-M100 la propria comprovata esperienza nello sviluppo di lipidi, nell'aumento di scala produttiva e nella produzione secondo le norme GMP, contribuendo a rafforzare lo sviluppo di vaccini a mRNA e la preparazione a future pandemie BASILEA, Svizzera,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "83dc93a95f096176",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LULU Deadline: LULU Investors Have Opportunity to Lead lululemon athletica inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/lulu-deadline-lulu-investors-have-opportunity-to-lead-lululemon-athletica-inc-securities-fraud-lawsuit-302971030.html",
+      "published": "2026-12-17T22:57:00Z",
+      "summary": "NEW YORK, Dec. 17, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of lululemon athletica inc. (NASDAQ: LULU) between March 18, 2026 and September 3, 2026 inclusive (the \"Class Period\"), of the important January 4, 2027 lead...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "LULU"
+      ],
+      "id": "95ec90b734fc2499",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "securities fraud"
+        }
+      ]
+    },
+    {
+      "title": "Artly Closes $8.8 Million Funding Round, Bringing Total Investment to $23 Million",
+      "url": "https://www.prnewswire.com/news-releases/artly-closes-8-8-million-funding-round-bringing-total-investment-to-23-million-302970249.html",
+      "published": "2026-12-17T22:55:00Z",
+      "summary": "Company Builds on Commercial Success of Its Robotic Barista Business to Scale Its Full-Stack Automation Platform, Proprietary Robotics Hardware, and Intelligent Robotic Applications SEATTLE, Dec. 17, 2026 /PRNewswire/ -- Artly, a full-stack physical AI company building the infrastructure...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ae9d14c1fcd529d2",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "PMET Files NI 43-101 Technical Report on the Enhanced CV5 Lithium-Tantalum Feasibility Study on its Shaakichiuwaanaan Project",
+      "url": "https://www.prnewswire.com/news-releases/pmet-files-ni-43-101-technical-report-on-the-enhanced-cv5-lithium-tantalum-feasibility-study-on-its-shaakichiuwaanaan-project-302971302.html",
+      "published": "2026-12-17T22:52:00Z",
+      "summary": "MONTREAL, Dec. 17, 2026 /PRNewswire/ -- December 18, 2026 – Sydney, Australia PMET Resources Inc. (the \"Company\" or \"PMET\") (TSX: PMET) (ASX: PMT) (OTCQX: PMETF) (FSE: R9GA) is pleased to announce it has filed on SEDAR+ a technical report (the \"Technical Report\"), prepared in accordance...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "48ef077e69a3c549",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Continued Innovation and Automation Adoption Poised to Drive Industrial Technology Investment Activity",
+      "url": "https://www.prnewswire.com/news-releases/continued-innovation-and-automation-adoption-poised-to-drive-industrial-technology-investment-activity-302971300.html",
+      "published": "2026-12-17T22:51:00Z",
+      "summary": "BGL Industrial Technology Market Update NEW YORK, Dec. 17, 2026 /PRNewswire/ -- A diverse set of evolving dynamics, including structural labor shortages, reshoring, AI infrastructure investment, and advances in physical AI, provides strong support for both investment and M&A activity...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "23358fc86a83c00e",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ArrowMark Financial Corp. Releases Month End Estimated Net Asset Value As Of November 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424125/0/en/arrowmark-financial-corp-releases-month-end-estimated-net-asset-value-as-of-november-2026.html",
+      "published": "2026-12-17T22:49:00Z",
+      "summary": "DENVER, Dec. 17, 2026 (GLOBE NEWSWIRE) -- ArrowMark Financial Corp., (NASDAQ: BANX) (\"ArrowMark Financial\"), today announced that BANX’s estimated and unaudited Net Asset Value (“NAV”) as of November 30, 2026, was $20.25.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BANX"
+      ],
+      "id": "820b8a02f981af6c",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Karpowership Signs Agreements with CORPOELEC to Deliver Floating Power Generation in Venezuela",
+      "url": "https://www.prnewswire.com/news-releases/karpowership-signs-agreements-with-corpoelec-to-deliver-floating-power-generation-in-venezuela-302971299.html",
+      "published": "2026-12-17T22:48:00Z",
+      "summary": "CARACAS, Venezuela, Dec. 17, 2026 /PRNewswire/ -- Karpowership, a global leader in floating power generation, has signed agreements with Venezuela's national electricity company, CORPOELEC, to provide 200 MW of electricity generation capacity in Zulia state. The project will deploy two...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1824dbc917750466",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "JEAR Logistics Named an Inaugural Transportation Best in Blue Book Honoree, Ranking in the Top 1%",
+      "url": "https://www.prnewswire.com/news-releases/jear-logistics-named-an-inaugural-transportation-best-in-blue-book-honoree-ranking-in-the-top-1-302971298.html",
+      "published": "2026-12-17T22:47:00Z",
+      "summary": "Leading 3PL recognized among the top 1% of about 500 transportation and logistics companies evaluated on trade practices, pay performance and credit strength DALLAS, Dec. 17, 2026 /PRNewswire/ -- JEAR Logistics, a full-service third-party logistics (3PL) provider specializing in...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "164ed2cb31b61a23",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SMR Deadline: SMR Investors Have Opportunity to Lead NuScale Power Corporation Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/smr-deadline-smr-investors-have-opportunity-to-lead-nuscale-power-corporation-securities-fraud-lawsuit-302971026.html",
+      "published": "2026-12-17T22:45:00Z",
+      "summary": "NEW YORK, Dec. 17, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of NuScale Power Corporation (NYSE: SMR) between February 27, 2026 and September 10, 2026, inclusive (the \"Class Period\"), of the important January 11, 2027...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "SMR"
+      ],
+      "id": "e159434c058da5f8",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "securities fraud"
+        }
+      ]
+    },
+    {
+      "title": "Karpowership Signs Agreements with CORPOELEC to Deliver Floating Power Generation in Venezuela",
+      "url": "https://www.prnewswire.com/news-releases/karpowership-signs-agreements-with-corpoelec-to-deliver-floating-power-generation-in-venezuela-302971297.html",
+      "published": "2026-12-17T22:45:00Z",
+      "summary": "CARACAS, Venezuela, Dec. 17, 2026 /PRNewswire/ -- Karpowership, a global leader in floating power generation, has signed agreements with Venezuela's national electricity company, CORPOELEC, to provide 200 MW of electricity generation capacity in Zulia state. The project will deploy two...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "731b3800902759a0",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Westbridge Completes Sale of Red Willow Solar and Battery Storage Project",
+      "url": "https://www.prnewswire.com/news-releases/westbridge-completes-sale-of-red-willow-solar-and-battery-storage-project-302971295.html",
+      "published": "2026-12-17T22:43:00Z",
+      "summary": "LUXEMBOURG, Dec. 17, 2026 /PRNewswire/ -- Westbridge Renewable Energy S.A. (TSXV: WEB) (OTCQX: WEGYF) (FRA: PUQ) (\"Westbridge\" or the \"Company\") announces that on December 15, 2026 it completed the previously announced sale of all issued and outstanding shares of Red Willow Solar Inc.,...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5e1f7e3d1f5c33f3",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Navigator Gas Announces Signing of $137.76 Million Senior Secured Term Loan",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424123/0/en/navigator-gas-announces-signing-of-137-76-million-senior-secured-term-loan.html",
+      "published": "2026-12-17T22:40:00Z",
+      "summary": "LONDON, Dec. 17, 2026 (GLOBE NEWSWIRE) -- Navigator Gas plc (“ Navigator Gas ” or the “ Company ”) (NYSE: NVGS), the owner and operator of the world’s largest fleet of handysize liquefied gas carriers, is pleased to announce that today, its subsidiaries Navigator Galaxy L.L.C., Navigator Genesis L.L.C., Navigator Grace L.L.C., Navigator Gusto L.L.C., Navigator Glory L.L.C., Navigator Galaxy Ltd, Navigator Genesis Ltd, Navigator Grace Ltd, Navigator Gusto Ltd, Navigator Glory Ltd, Navigator Atlantic Ltd and Navigator Balearic Ltd (together, the “ Borrowers ”) have entered into a senior secured ",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NVGS"
+      ],
+      "id": "3f93faa27c966752",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Speyside Equity Fund I LP Announces the Sale of AccessSMT to ADENTRA",
+      "url": "https://www.prnewswire.com/news-releases/speyside-equity-fund-i-lp-announces-the-sale-of-accesssmt-to-adentra-302971293.html",
+      "published": "2026-12-17T22:39:00Z",
+      "summary": "SOUTHFIELD, Mich., Dec. 17, 2026 /PRNewswire/ -- Speyside Equity Fund I LP (\"SEFI\") has sold 100% of the stock in its portfolio company AccessSMT Holdings Ltd. (\"AccessSMT\") to ADENTRA Inc. (TSX: ADEN) (\"ADENTRA\"), for a base purchase price of C$230 million plus a working capital...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c5b8e826a2d57bfb",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Nanobiotix Provides Operational Update and Next Steps for the JNJ-1900 (NBTXR3) Development Program",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424120/0/en/nanobiotix-provides-operational-update-and-next-steps-for-the-jnj-1900-nbtxr3-development-program.html",
+      "published": "2026-12-17T22:36:00Z",
+      "summary": "PARIS and CAMBRIDGE, Mass., Dec. 17, 2026 (GLOBE NEWSWIRE) -- NANOBIOTIX (Euronext: NANO - NASDAQ: NBTX - the “Company”), a late-stage clinical biotechnology company developing new categories of physics-based nanotherapeutics, today provided an operational update on the JNJ-1900 (NBTXR3) 1 global development program.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9e5a6ee7ed6cf9b9",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Nanobiotix fait le point sur le programme de développement de JNJ-1900 (NBTXR3) et ses prochaines étapes",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424120/0/fr/nanobiotix-fait-le-point-sur-le-programme-de-d%C3%A9veloppement-de-jnj-1900-nbtxr3-et-ses-prochaines-%C3%A9tapes.html",
+      "published": "2026-12-17T22:36:00Z",
+      "summary": "PARIS and CAMBRIDGE, Mass., 17 déc. 2026 (GLOBE NEWSWIRE) -- NANOBIOTIX (Euronext: NANO - NASDAQ: NBTX - “la Société”), société française de biotechnologie en phase de développement clinique avancé, qui développe de nouvelles catégories de solutions nanothérapeutiques fondées sur la physique, présente aujourd’hui un point d’étape opérationnel sur le programme de développement de JNJ-1900 (NBTXR3) 1 .",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8b075bb5bab07522",
+      "fetched_at": "2026-12-18T00:25:59Z",
+      "risk_tags": []
+    },
     {
       "title": "OXIO Completes Acquisition of Movistar Mexico",
       "url": "http://www.businesswire.com/news/home/20261217524929/en/OXIO-Completes-Acquisition-of-Movistar-Mexico/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",

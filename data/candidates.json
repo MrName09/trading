@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T22:25:59Z",
+  "generated_at": "2026-12-18T00:25:55Z",
   "candidates": [
     {
       "accession": "0001753926-26-002444",
@@ -34,6 +34,37 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1819994/0001753926-26-002444.txt",
       "source": "current-feed",
       "found_at": "2026-12-17T18:19:26Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001628280-26-080064",
+      "form": "S-4",
+      "filed_date": "2026-12-17",
+      "company_name": "MCCORMICK & CO INC",
+      "cik": 63754,
+      "ticker": "MKC",
+      "all_tickers": [
+        "MKC",
+        "MKC-V"
+      ],
+      "filer_name": "MCCORMICK & CO INC",
+      "filer_cik": 63754,
+      "filer_ticker": "MKC",
+      "items": [],
+      "score": 9,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger",
+        "hart-scott-rodino",
+        "exchange ratio"
+      ],
+      "snippet": "Document As filed with the Securities and Exchange Commission on December 17, 2026 Registration No. 333- UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM S-4 REGISTRATION STATEMENT UNDER THE SECURITIES ACT OF 1933 McCORMICK & COMPANY, INCORPORATED (Exact name of registrant as specified in its charter) Maryland (State or other jurisdiction of incorporation or organization) 2090 (Primary Standard Industrial Classification Code Number) 52-0408290 (I.R.S. Employer Identification Number) 24 Schilling Road, Suite 1 Hunt Valley, Maryland 21031 (410) 771-7301 (Address, including zip code, and telephone number, including area code, of registrant’s principal executive offices) Jeffery D. Schwartz Vice President, General Counsel & Secretary McCormick & Company, Incorporated 24 Schilling Road, Suite 1 Hunt Valley, Maryland 21031 (410) 771-7301 (Name, address, including zip code, and telephone number, including area code, of agent for service) With copies to: Glenn P. McGrory, Esq. Charles W. Allen, Esq. Helena K. Grannis, Esq. Cleary Gottlieb Steen & Hamilton LLP One Liberty Plaza New York, New York 10006 (212) 225-2000 Benjamin M. Roth, Esq. Jenna E. Levine, Esq. Ahsan M. Barkatullah, Esq. Wachtell, Lipton, Rosen & Katz 51 West 52nd Street New York, New York 10019 (212) 403-1000 Approximate date of commencement of proposed sale of the securities to the public: As soon as practicable after this Registration Statement becomes effective and the date on which all other conditions to the Distribution and Mergers described in the enclosed proxy statement/prospectus have been satisfied or waived. If the securities being registered on this Form are being offered in connection with the formation of a holding company and there is compliance with General Instruction G, check the following box. ☐ If this Form is filed to register additional securities for an offering pursuant to Rule 462(b) under the Securities Act, check the following box and list the Securiti",
+      "context": "…mon Stock” and, together with McCormick Voting Common Stock, “McCormick Common Stock”), of McCormick (the “Share Issuance Proposal”), pursuant to the Agreement and Plan of Merger, dated as of March 31, 2026, by and among McCormick, Unilever PLC (“Unilever”), Unilever Alpha HoldCo B.V., Sandman Corpo…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/63754/000162828026080064/0001628280-26-080064-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/63754/0001628280-26-080064.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T00:25:55Z",
       "status": "new"
     },
     {
@@ -318,6 +349,33 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/22701/0001140361-26-048492.txt",
       "source": "current-feed",
       "found_at": "2026-12-17T18:19:34Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-138570",
+      "form": "425",
+      "filed_date": "2026-12-17",
+      "company_name": "DOMINION ENERGY, INC",
+      "cik": 715957,
+      "ticker": "D",
+      "all_tickers": [
+        "D"
+      ],
+      "filer_name": "NEXTERA ENERGY INC",
+      "filer_cik": 753308,
+      "filer_ticker": "NEE",
+      "items": [],
+      "score": 4,
+      "matched_keywords": [
+        "merger agreement",
+        "hart-scott-rodino"
+      ],
+      "snippet": "Filed by: NextEra Energy, Inc. Pursuant to Rule 425 under the Securities Act of 1933 Subject Company: Dominion Energy, Inc. File No. of Related Registration Statement (Form S-4): 333-297351 The following communication was sent by NextEra Energy, Inc. to employees of NextEra Energy, Inc. on December 17, 2026. As we approach the end of the year, we want to take a moment to recognize the tremendous work that has gone into advancing the proposed combination of NextEra Energy and Dominion Energy since our announcement in May. Over the past several months, teams across NextEra Energy have dedicated significant time and energy to this effort, from navigating the regulatory review process to exploring what the combined company could look like if the proposed combination receives all required approvals. At the same time, employees throughout our company have remained focused on what matters most: delivering for the customers and communities who depend on us every day. We've made important progress this year, and there is more work ahead as we move into 2027. We believe strongly in the benefits this proposed combination can deliver, and we’re grateful for the dedication and commitment that have brought us to this point. As we head into the holidays, we hope you have an opportunity to spend time with loved ones and recharge for the year ahead. We wish you all a wonderful holiday season and a happy new year. A- 1 Regulatory update: Settlement reached and evidentiary hearings conclude Evidentiary hearings conclude in Virginia and South Carolina as the proposed combination moves through the regulatory review process. Article on employee intranet: The proposed combination of NextEra Energy and Dominion Energy continues to advance through the regulatory review process, with a significant proposed settlement in South Carolina and additional developments in Virginia and at the federal level. South Carolina: Evidentiary hearings conclude What happened: Ahead of evidentiary hearings, N",
+      "context": "…proposed transactions is not obtained, is delayed or is obtained subject to conditions that are not anticipated or that cause the termination of the merger agreement and abandonment of the transactions; the occurrence of any event, change or other circumstance that could give rise to the terminatio…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/715957/000110465926138570/0001104659-26-138570-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/715957/0001104659-26-138570.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T00:25:54Z",
       "status": "new"
     },
     {
