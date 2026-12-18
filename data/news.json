@@ -1,15 +1,693 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T18:02:58Z",
+  "generated_at": "2026-12-18T21:50:59Z",
   "feeds": {
     "businesswire-all": "ok (23)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
     "globenewswire-public": "ok (20)",
-    "finnhub": "ok (23)"
+    "finnhub": "ok (22)"
   },
   "items": [
+    {
+      "title": "Phoenix Energy Announces Distribution for Preferred Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424724/0/en/phoenix-energy-announces-distribution-for-preferred-shares.html",
+      "published": "2026-12-18T21:42:00Z",
+      "summary": "Phoenix Energy announces a $0.625 per preferred share cash distribution, payable January 15, 2027, to shareholders of record as of January 4, 2027.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1e614680892ad45e",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Zimmer Biomet Announces Quarterly Dividend for Fourth Quarter of 2026",
+      "url": "https://www.prnewswire.com/news-releases/zimmer-biomet-announces-quarterly-dividend-for-fourth-quarter-of-2026-302972055.html",
+      "published": "2026-12-18T21:36:00Z",
+      "summary": "WARSAW, Ind., Dec. 18, 2026 /PRNewswire/ -- Zimmer Biomet Holdings, Inc. (NYSE and SIX: ZBH), a global medical technology leader, today announced that its Board of Directors has approved the payment of a quarterly cash dividend to stockholders for the fourth quarter of 2026. The cash...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a6363022d79a6dbd",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Rice University to host Economist Enterprise's inaugural Brain Health Summit",
+      "url": "https://www.prnewswire.com/news-releases/rice-university-to-host-economist-enterprises-inaugural-brain-health-summit-302972058.html",
+      "published": "2026-12-18T21:34:00Z",
+      "summary": "Global leaders in neuroscience, policy, business and patient advocacy to convene in Houston Feb. 23 to address one of the defining health and economic challenges of our time HOUSTON, Dec. 18, 2026 /PRNewswire/ -- Rice University today announced it will serve as the host sponsor for...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "027fe91d9cd53aa1",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Bobby Jones Named to 2027 Best Lawyers in America for 3 Practice Areas",
+      "url": "https://www.prnewswire.com/news-releases/bobby-jones-named-to-2027-best-lawyers-in-america-for-3-practice-areas-302972057.html",
+      "published": "2026-12-18T21:33:00Z",
+      "summary": "GREENVILLE, S.C., Dec. 18, 2026 /PRNewswire/ -- Bobby Jones Law has been recognized by the legal community through inclusion in the 2027 edition of The Best Lawyers in America. This recognition, based entirely on a Purely Peer Review methodology, highlights the firm's standing in the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3ef64914614be740",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Activation Capital Announces Executive and Board Leadership Transition",
+      "url": "https://www.prnewswire.com/news-releases/activation-capital-announces-executive-and-board-leadership-transition-302972056.html",
+      "published": "2026-12-18T21:32:00Z",
+      "summary": "Paul Nolde named president and CEO; Elizabeth Anne Whalley elected Authority Board chair as organization expands its support for Virginia's life sciences entrepreneurs. RICHMOND, Va., Dec. 18, 2026 /PRNewswire/ -- Activation Capital, the operating name of the Virginia Biotechnology...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c3c37f1eb5fb968c",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Horton & Mendez surpasses $100 million in client recoveries over three years",
+      "url": "https://www.prnewswire.com/news-releases/horton--mendez-surpasses-100-million-in-client-recoveries-over-three-years-302972052.html",
+      "published": "2026-12-18T21:31:00Z",
+      "summary": "WILMINGTON, N.C., Sept. 22, 2026 /PRNewswire/ -- Horton & Mendez Injury & Car Accident Attorneys has officially surpassed $100 million recovered for its clients, a benchmark reached within approximately three years of operation. This milestone represents a significant transfer of funds...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8c6266532cf908fb",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Horton & Mendez Adds Madison Yashinsky as New Pre-Litigation Attorney",
+      "url": "https://www.prnewswire.com/news-releases/horton--mendez-adds-madison-yashinsky-as-new-pre-litigation-attorney-302972054.html",
+      "published": "2026-12-18T21:31:00Z",
+      "summary": "WILMINGTON, N.C., Sept. 22, 2026 /PRNewswire/ -- Horton & Mendez Injury & Car Accident Attorneys has expanded its legal roster with the appointment of Madison Yashinsky as a Pre-Litigation Attorney. This strategic move directly addresses a significant increase in the firm's caseload in...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f7aa9a9653178aa0",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Horton & Mendez Injury Attorneys Continues \"Best of NC Teachers 2026\" Contest to Honor North Carolina Teachers",
+      "url": "https://www.prnewswire.com/news-releases/horton--mendez-injury-attorneys-continues-best-of-nc-teachers-2026-contest-to-honor-north-carolina-teachers-302972053.html",
+      "published": "2026-12-18T21:31:00Z",
+      "summary": "Voting Now Open – $4,000 in Prizes Available WILMINGTON, N.C., Sept. 22, 2026 /PRNewswire/ -- Following an overwhelming response to the Best of NC Teachers 2025 campaign — with over 500 nominations and votes submitted from communities across the state — Horton & Mendez Injury Attorneys is...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b3985817ae6f49ba",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Luca Mining Clarifies Technical Disclosure Related to the Cozamin Mine",
+      "url": "https://www.prnewswire.com/news-releases/luca-mining-clarifies-technical-disclosure-related-to-the-cozamin-mine-302971921.html",
+      "published": "2026-12-18T21:30:00Z",
+      "summary": "VANCOUVER, BC, Dec. 18, 2026 /PRNewswire/ -- As a result of a review by the British Columbia Securities Commission, the Company is issuing the following news release to clarify its disclosure. Luca Mining Corp. (\"Luca\" or the \"Company\") (TSXV: LUCA) (OTCQX: LUCMF) (Frankfurt: Z68) has...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "97abf421041117ed",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Oatey Acquires BrassCraft Manufacturing Company, Expanding Its Product Portfolio and Manufacturing Capabilities",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424704/0/en/oatey-acquires-brasscraft-manufacturing-company-expanding-its-product-portfolio-and-manufacturing-capabilities.html",
+      "published": "2026-12-18T21:30:00Z",
+      "summary": "Oatey Acquires BrassCraft Manufacturing Company, Expanding Its Product Portfolio and Manufacturing Capabilities",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "2ed7ec6b21d86788",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Zevra Therapeutics Announces Inducement Grants under Nasdaq Listing Rule 5635(c)(4)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424702/16626/en/zevra-therapeutics-announces-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
+      "published": "2026-12-18T21:30:00Z",
+      "summary": "BOSTON, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Zevra Therapeutics, Inc. (NasdaqGS: ZVRA) (Zevra, or the Company), a commercial-stage company committed to redefining what's possible in bringing life-changing therapeutics to people living with rare diseases, today announced that the Company has granted options to purchase an aggregate of 50,500 shares of the Company’s common stock (the “Inducement Awards”) to five new employees pursuant to the Company’s 2023 Employment Inducement Award Plan. Each Inducement Award vests over four years, with 25% vesting on the first anniversary of the employee’s start",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e88d17e09e10e64e",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Reviva Announces Results from 2026 Annual Meeting",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424703/0/en/reviva-announces-results-from-2026-annual-meeting.html",
+      "published": "2026-12-18T21:30:00Z",
+      "summary": "-- Solicitation Continues for Reverse Stock Split Authorization Proposal -- CUPERTINO, Calif., Dec. 18, 2026 (GLOBE NEWSWIRE) -- Reviva Pharmaceuticals Holdings, Inc. (“Reviva” or the “Company”) (OTCQB: RVPH), today announced that it held its 2026 Annual Meeting of Stockholders (the “Annual Meeting”) on December 18, 2026.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a0c61059350671cc",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Gran Tierra Energy Inc. Announces Commencement of $80 Million Modified Dutch Auction Tender Offer",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424705/0/en/gran-tierra-energy-inc-announces-commencement-of-80-million-modified-dutch-auction-tender-offer.html",
+      "published": "2026-12-18T21:30:00Z",
+      "summary": "CALGARY, Alberta, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Gran Tierra Energy Inc. ( “Gran Tierra” or the “Company” ) ( NYSE American:GTE ) ( TSX:GTE ) ( LSE:GTE ) today announced the commencement of its previously announced modified “Dutch auction” tender offer (the “Offer”) to purchase up to $80 million in value of shares of its common stock, par value $0.001 per share (the “Shares”), at a price per Share of not less than $9.95 and not greater than $10.95, in cash, less any applicable withholding taxes and without interest. All dollar amounts are in United States (“U.S.”) dollars unless otherwise i",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "tender offer"
+      ],
+      "tickers": [],
+      "id": "46958ce5273048cf",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TOKEN CAT LIMITED ANNOUNCES RECEIPT OF NASDAQ MINIMUM BID PRICE DEFICIENCY NOTICE",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424697/0/en/token-cat-limited-announces-receipt-of-nasdaq-minimum-bid-price-deficiency-notice.html",
+      "published": "2026-12-18T21:25:00Z",
+      "summary": "BEIJING, China, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Token Cat Limited (Nasdaq: TC) (the “Company”) today announced that it received a notification letter dated December 16, 2026 (the “Notification Letter”) from The Nasdaq Stock Market LLC (“Nasdaq”), notifying the Company that it is not in compliance with the minimum bid price requirement set forth in Nasdaq Listing Rule 5550(a)(2), which requires listed securities to maintain a minimum bid price of $1.00 per share.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "TC"
+      ],
+      "id": "5c8f15a8cd728378",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "EvoChip Appoints Jerry Conrad As Non-Executive Chairman Of The Board",
+      "url": "https://www.prnewswire.com/news-releases/evochip-appoints-jerry-conrad-as-non-executive-chairman-of-the-board-302972024.html",
+      "published": "2026-12-18T21:23:00Z",
+      "summary": "Separation of Chairman and CEO roles strengthens governance as EvoChip builds on the successful commercial launch of AltiCore DANA POINT, Calif., Dec. 18, 2026 /PRNewswire/ -- EvoChip today announced the appointment of Gerald \"Jerry\" Conrad as Non-Executive Chairman of its Board of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1e063d8b30cdc7b1",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Beef 'O' Brady's Opens Its Newest Location in Ooltewah, Tennessee",
+      "url": "https://www.prnewswire.com/news-releases/beef-o-bradys-opens-its-newest-location-in-ooltewah-tennessee-302971974.html",
+      "published": "2026-12-18T21:20:00Z",
+      "summary": "The new restaurant is the second Ooltewah location for Tay and Jessica Cochran, who opened their first Beef 'O' Brady's in the community in 2008. OOLTEWAH, Tenn., Dec. 18, 2026 /PRNewswire/ -- Beef 'O' Brady's, the 120-plus-unit family-friendly sports pub franchise, opened its newest...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "95e4f2a493f06456",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Markel Completes Previously Announced Transaction with Enstar",
+      "url": "https://www.prnewswire.com/news-releases/markel-completes-previously-announced-transaction-with-enstar-302971848.html",
+      "published": "2026-12-18T21:20:00Z",
+      "summary": "RICHMOND, Va., Dec. 18, 2026 /PRNewswire/ -- Markel Insurance, the insurance operations within Markel Group Inc. (NYSE: MKL) and Enstar today announced that they have completed an adverse development cover (\"ADC\") reinsurance transaction, covering a portfolio of Markel's run-off global...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "MKL"
+      ],
+      "id": "48f7b5792d1d88ee",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Markel Completes Previously Announced Transaction with Enstar",
+      "url": "https://www.prnewswire.com/news-releases/markel-completes-previously-announced-transaction-with-enstar-302971838.html",
+      "published": "2026-12-18T21:20:00Z",
+      "summary": "RICHMOND, Va., Dec. 18, 2026 /PRNewswire/ -- Markel Insurance, the insurance operations within Markel Group Inc. (NYSE: MKL) and Enstar today announced that they have completed an adverse development cover (\"ADC\") reinsurance transaction, covering a portfolio of Markel's run-off global...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "MKL"
+      ],
+      "id": "46b10cc695d7c5b6",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Peninsula Papagayo Hosts Carlos Alcaraz for Exclusive Tennis Experience",
+      "url": "https://www.prnewswire.com/news-releases/peninsula-papagayo-hosts-carlos-alcaraz-for-exclusive-tennis-experience-302972048.html",
+      "published": "2026-12-18T21:19:00Z",
+      "summary": "Seven-time Grand Slam champion closes out his 2026 season with an exclusive tennis experience alongside members of Peninsula Papagayo and LUX Tennis. GUANACASTE, Costa Rica, Dec. 18, 2026 /PRNewswire/ -- Peninsula Papagayo, one of Costa Rica's premier club and resort communities, and LUX...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3d8f7d7bc28da70d",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LifeMD Expands Collaboration with Novo to Offer Newly Approved Glemway®",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424694/0/en/lifemd-expands-collaboration-with-novo-to-offer-newly-approved-glemway.html",
+      "published": "2026-12-18T21:18:00Z",
+      "summary": "Eligible patients can start once-weekly Glemway ® through LifeMD for $149 for the first month, with care from LifeMD-affiliated clinicians across weight management, women's health and men's health",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "483cdab3d2a3de06",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Mosaic Announces Quarterly Dividend of $0.22 Per Share",
+      "url": "https://www.prnewswire.com/news-releases/mosaic-announces-quarterly-dividend-of-0-22-per-share-302971867.html",
+      "published": "2026-12-18T21:15:00Z",
+      "summary": "TAMPA, Fla., Dec. 18, 2026 /PRNewswire/ -- The Mosaic Company (NYSE: MOS) announced today that its Board of Directors declared a quarterly dividend of $0.22 per share on the Company's common stock. The dividend will be paid on March 18, 2027, to stockholders of record at the close of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "MOS"
+      ],
+      "id": "18c3ce7f64f26131",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Paris Baguette Expands Their Growing Footprint with a Grand Opening in Silver Spring, Maryland on December 22",
+      "url": "https://www.prnewswire.com/news-releases/paris-baguette-expands-their-growing-footprint-with-a-grand-opening-in-silver-spring-maryland-on-december-22-302971961.html",
+      "published": "2026-12-18T21:15:00Z",
+      "summary": "Alex Tran and Uyen Vo set to open their Paris Baguette café at 8603 Cameron Street, Silver Spring, MD 20910. SILVER SPRING, Md., Dec. 18, 2026 /PRNewswire/ -- Paris Baguette and franchise owners Alex Tran and Uyen Vo are proud to announce the opening of the newest bakery café at 8603...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cf59da55832d7322",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Starwood Property Trust Announces $0.33 Per Share Dividend for Fourth Quarter 2026",
+      "url": "https://www.prnewswire.com/news-releases/starwood-property-trust-announces-0-33-per-share-dividend-for-fourth-quarter-2026--302972042.html",
+      "published": "2026-12-18T21:15:00Z",
+      "summary": "MIAMI, Dec. 18, 2026 /PRNewswire/ -- Starwood Property Trust, Inc. (NYSE: STWD) (\"the Company\") today announced that the Company's Board of Directors has declared a dividend of $0.33 per share of common stock for the quarter ending December 31, 2026. The dividend is payable on January 15,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "STWD"
+      ],
+      "id": "73aa9543bf122173",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Zenas BioPharma Announces Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424692/0/en/zenas-biopharma-announces-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
+      "published": "2026-12-18T21:15:00Z",
+      "summary": "WALTHAM, Mass., Dec. 18, 2026 (GLOBE NEWSWIRE) -- Zenas BioPharma, Inc. (“Zenas” or the “Company”) (Nasdaq: ZBIO), a clinical-stage global biopharmaceutical company committed to being a leader in the development and commercialization of transformative therapies for patients living with autoimmune and inflammatory diseases, today announced that on December 15, 2026 (the “Grant Date”), the Compensation Committee of the Company’s Board of Directors granted non-qualified stock options to purchase an aggregate of 17,900 shares of the Company’s common stock (“Stock Options”) and an aggregate of 37,2",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ZBIO"
+      ],
+      "id": "2a13c865643abe5f",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "BellRing Brands Announces the Passing of Chairman Robert V. Vitale",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424687/0/en/bellring-brands-announces-the-passing-of-chairman-robert-v-vitale.html",
+      "published": "2026-12-18T21:10:00Z",
+      "summary": "ST. LOUIS, Dec. 18, 2026 (GLOBE NEWSWIRE) -- BellRing Brands, Inc. (NYSE:BRBR) (“BellRing”) today announced with profound sadness that Robert V. “Rob” Vitale, Chairman of BellRing’s Board of Directors, passed away on December 18, 2026, at the age of 61.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BRBR"
+      ],
+      "id": "7d360f903e3e927e",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FOR CANCER PATIENTS, HOLIDAY CONNECTION IS MORE THAN TRADITION, NOTES PROTON THERAPY PROVIDER",
+      "url": "https://www.prnewswire.com/news-releases/for-cancer-patients-holiday-connection-is-more-than-tradition-notes-proton-therapy-provider-302972046.html",
+      "published": "2026-12-18T21:09:00Z",
+      "summary": "SOMERSET, N.J., Dec. 18, 2026 /PRNewswire/ -- For people in cancer treatment, the holidays can feel like one more thing to get through. Yet as December marks Cancer-Related Fatigue Awareness Month, ProCure Proton Therapy Center is encouraging patients to stay actively engaged in holiday...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7c8ae33204d218c8",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Armor Health Celebrates 2026 Year of Growth with 10 New Facility Contract Wins across the US as Correctional Leaders Embrace Higher Standard of Healthcare",
+      "url": "https://www.prnewswire.com/news-releases/armor-health-celebrates-2026-year-of-growth-with-10-new-facility-contract-wins-across-the-us-as-correctional-leaders-embrace-higher-standard-of-healthcare-302972044.html",
+      "published": "2026-12-18T21:07:00Z",
+      "summary": "MIAMI, Dec. 18, 2026 /PRNewswire/ -- Armor Health (ArmorHealthcare.com), a leading national provider of comprehensive correctional healthcare, is celebrating an extraordinary year of growth, securing more than 10 new facility partnerships across the country as sheriffs, wardens, and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2b0593b8e6d54432",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Post Holdings Announces the Passing of Executive Chairman Robert V. Vitale",
+      "url": "https://www.prnewswire.com/news-releases/post-holdings-announces-the-passing-of-executive-chairman-robert-v-vitale-302972014.html",
+      "published": "2026-12-18T21:05:00Z",
+      "summary": "ST. LOUIS, Dec. 18, 2026 /PRNewswire/ -- Post Holdings, Inc. (NYSE:POST), a consumer packaged goods holding company, today announced with profound sadness that Robert V. \"Rob\" Vitale, Executive Chairman, passed away on December 18, 2026, at the age of 61 following a medical leave of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "POST"
+      ],
+      "id": "0635b67ef43d44b1",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FF Robotics (FFR) Receives Nasdaq Minimum Bid Price Notification with 180-Day Compliance Period; Company Believes Continued Business Execution Can Support Regaining Compliance",
+      "url": "https://www.prnewswire.com/news-releases/ff-robotics-ffr-receives-nasdaq-minimum-bid-price-notification-with-180-day-compliance-period-company-believes-continued-business-execution-can-support-regaining-compliance-302972021.html",
+      "published": "2026-12-18T21:05:00Z",
+      "summary": "The Company has until June 14, 2027, to regain compliance and may be eligible for an additional 180-day compliance period, subject to applicable Nasdaq requirements, for a total potential compliance period of up to 360 days. Compliance can be achieved if the bid price closes at or above...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cc84452dfadc3667",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Geron Corporation Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424678/35501/en/geron-corporation-reports-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
+      "published": "2026-12-18T21:05:00Z",
+      "summary": "FOSTER CITY, Calif., Dec. 18, 2026 (GLOBE NEWSWIRE) -- Geron Corporation (Nasdaq: GERN), a hematology-focused commercial stage biopharmaceutical company pursuing more meaningful moments for people living with blood cancer, today reported that, effective December 17, 2026, it granted stock options to purchase an aggregate of 431,250 shares of common stock to three newly hired employees as an inducement material to such employees’ acceptance of employment with Geron.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "GERN"
+      ],
+      "id": "032fa9a67da17903",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Dave & Buster’s Announces Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424679/22805/en/dave-buster-s-announces-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
+      "published": "2026-12-18T21:05:00Z",
+      "summary": "DALLAS, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Dave & Buster’s Entertainment, Inc. (NASDAQ: PLAY) (“Dave & Buster’s” or “the Company”), an owner, operator, and franchisor of entertainment and dining venues, announced today that the Company made awards of stock options (“Options”), time-based restricted stock units (“RSUs”) and performance stock units (“PSUs”) to Reid Grandle as a material inducement to Mr. Grandle joining the Company as its Chief Financial Officer, effective December 7, 2026. The awards were approved by the Compensation Committee of the Board (and the full Board) in accordance with",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "PLAY"
+      ],
+      "id": "1ceeb25e94941730",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CAMP4 Therapeutics Announces Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424680/0/en/camp4-therapeutics-announces-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
+      "published": "2026-12-18T21:05:00Z",
+      "summary": "WATERTOWN, Mass., Dec. 18, 2026 (GLOBE NEWSWIRE) -- CAMP4 Therapeutics Corporation (“CAMP4” or “the Company”) (Nasdaq: CAMP), a clinical-stage biopharmaceutical company developing a pipeline of regulatory RNA-targeting therapeutics designed to upregulate gene expression with the goal of restoring healthy protein levels to treat a broad range of genetic diseases, today announced that on December 15, 2026 (the “Grant Date”), the Compensation Committee of the Company’s Board of Directors granted non-qualified stock options to purchase 31,000 shares of the Company’s common stock to two newly hired",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CAMP"
+      ],
+      "id": "fce406797ce6b10e",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Grupo Aeroportuario del Pacifico Announces the Securing of a Credit Line for Ps. 1.0 Billion",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424676/0/en/grupo-aeroportuario-del-pacifico-announces-the-securing-of-a-credit-line-for-ps-1-0-billion.html",
+      "published": "2026-12-18T21:04:00Z",
+      "summary": "GUADALAJARA, Mexico, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Grupo Aeroportuario del Pacífico, S.A.B. de C.V. (NYSE: PAC; BMV: GAP) (the “Company” or “GAP”) announces that it has secured a credit line for Ps. 1.0 billion with HSBC México, S.A. Institución de Banca Múltiple, Grupo Financiero HSBC. The credit line carries an interest rate equal to the TIIE plus a spread of 38 basis points, with a 6-month term and an option to extend for an additional 6 months.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b4107c71464b0d07",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Diamondback Energy, Inc. Announces Closing of Double Eagle Acquisition",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424673/22886/en/diamondback-energy-inc-announces-closing-of-double-eagle-acquisition.html",
+      "published": "2026-12-18T21:01:00Z",
+      "summary": "MIDLAND, Texas, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Diamondback Energy, Inc. (NASDAQ: FANG) (“Diamondback”) today announced that it has completed its previously announced acquisition of certain subsidiaries of Double Eagle IV Midco, LLC and Double Eagle V Midco, LLC (together \"Double Eagle\").",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "FANG"
+      ],
+      "id": "a01a6609216f14a5",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Protara Announces Closing of $75 Million Public Offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424670/0/en/protara-announces-closing-of-75-million-public-offering.html",
+      "published": "2026-12-18T21:01:00Z",
+      "summary": "NEW YORK, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Protara Therapeutics, Inc. (Nasdaq: TARA) (“Protara”), a clinical-stage biotechnology company committed to advancing transformative therapies for people with cancer and rare diseases, today announced the closing of its underwritten public offering of 27,002,473 shares of its common stock and, in lieu of common stock to certain investors, pre-funded warrants to purchase up to 9,597,527 shares of its common stock. Each share of common stock and each pre-funded warrant is accompanied by 0.5 of a common warrant to purchase one share of common stock (or p",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "TARA"
+      ],
+      "id": "a73c18e855611aca",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Kandal M Venture Limited Announces Receipt of Nasdaq Notification Letter Regarding Deficiency of Market Value of Publicly Held Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424664/0/en/kandal-m-venture-limited-announces-receipt-of-nasdaq-notification-letter-regarding-deficiency-of-market-value-of-publicly-held-shares.html",
+      "published": "2026-12-18T21:00:00Z",
+      "summary": "TAKHMAO, Cambodia, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Kandal M Venture Limited (Nasdaq: FMFC) (“Kandal” or the “Company”), a contract manufacturer of affordable luxury leather goods with manufacturing operations in Cambodia, today announced it has received a letter of noncompliance from The Nasdaq Stock Market LLC (“Nasdaq”), dated December 17, 2026, notifying the Company that based on the Company’s Market Value of Publicly Held Shares (“MVPHS”) for the period from November 2, 2026 through December 16, 2026, the Company no longer meets the continued listing requirement of Nasdaq under Nasdaq Li",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "FMFC"
+      ],
+      "id": "89e11e06f208e054",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cytokinetics Announces Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424665/35409/en/cytokinetics-announces-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
+      "published": "2026-12-18T21:00:00Z",
+      "summary": "SOUTH SAN FRANCISCO, Calif., Dec. 18, 2026 (GLOBE NEWSWIRE) -- Cytokinetics, Incorporated (Nasdaq: CYTK) today announced that on December 15, 2026 it granted stock options to purchase an aggregate of 74,448 shares of common stock and 49,361 restricted stock units (RSUs) that will be settled in shares of common stock upon vesting to 29 employees, whose employment commenced in November and December 2026 as a material inducement to their employment.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CYTK"
+      ],
+      "id": "3be9ebb0bcc94b7e",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Fold Holdings, Inc. Announces 1-for-25 Reverse Stock Split",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424666/0/en/fold-holdings-inc-announces-1-for-25-reverse-stock-split.html",
+      "published": "2026-12-18T21:00:00Z",
+      "summary": "Split-adjusted trading expected to begin on The Nasdaq Capital Market on December 23, 2026 Split-adjusted trading expected to begin on The Nasdaq Capital Market on December 23, 2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f49d319a3d2533c2",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Volaris Closed a Financing Facility of Up to US$200 Million",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424668/0/en/volaris-closed-a-financing-facility-of-up-to-us-200-million.html",
+      "published": "2026-12-18T21:00:00Z",
+      "summary": "MEXICO CITY, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Controladora Vuela Compañía de Aviación, S.A.B. de C.V. (NYSE: VLRS and BMV: VOLAR) (“Volaris” or “the Company”), the ultra-low-cost carrier (ULCC) serving Mexico, the United States, Central and South America, announces that today it entered into a credit facility agreement with Banco Nacional de Comercio Exterior, Sociedad Nacional de Crédito, as the lender, for an amount of up to two hundred million US dollars (US$200,000,000.00) or its equivalent in Mexican pesos, with a term of up to nine years. This line of credit optimizes the Company’s debt",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f58d99a0899695e1",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Adjustment of full-year guidance for 2026 following the adoption of France’s 2027 Finance Bill",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424655/0/en/adjustment-of-full-year-guidance-for-2026-following-the-adoption-of-france-s-2027-finance-bill.html",
+      "published": "2026-12-18T20:45:00Z",
+      "summary": "Nanterre, 18 December 2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d4fe84011d29f556",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Révision des perspectives 2026 suite à l’adoption de la loi de finances française 2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424655/0/fr/r%C3%A9vision-des-perspectives-2026-suite-%C3%A0-l-adoption-de-la-loi-de-finances-fran%C3%A7aise-2027.html",
+      "published": "2026-12-18T20:45:00Z",
+      "summary": "Nanterre, le 18 décembre 2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e20b2cb9f5f8b80a",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Marston's holder, Bradley L. Radoff, pushes for the sale of the company",
+      "url": "https://seekingalpha.com/news/4684707-marstons-holder-bradley-l-radoff-pushes-for-sale-of-company?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-18T20:42:54Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1d4f30cae10f76be",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Christian Dior : Information on the upcoming implementation of the contemplated simplification",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424654/0/en/christian-dior-information-on-the-upcoming-implementation-of-the-contemplated-simplification.html",
+      "published": "2026-12-18T20:42:00Z",
+      "summary": "THIS PRESS RELEASE MAY NOT BE DISSEMINATED, DIRECTLY OR INDIRECTLY, IN ANY JURISDICTION WHERE ITS DISTRIBUTION, PUBLICATION OR DISSEMINATION WOULD BE ILLEGAL",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0c7226abab2ad901",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Christian Dior : Information sur la mise en œuvre prochaine du projet de simplification",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424654/0/fr/christian-dior-information-sur-la-mise-en-%C5%93uvre-prochaine-du-projet-de-simplification.html",
+      "published": "2026-12-18T20:42:00Z",
+      "summary": "CE COMMUNIQUÉ NE PEUT PAS ÊTRE DIFFUSÉ, DIRECTEMENT OU INDIRECTEMENT, DANS TOUTE JURIDICTION DANS LAQUELLE LA DISTRIBUTION, LA PUBLICATION OU LA DIFFUSION SERAIT ILLÉGALE",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1127a3138054e0bd",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "GulfStar Group Announces the Acquisition of Barnhart Bolt by AFC Industries",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424652/0/en/gulfstar-group-announces-the-acquisition-of-barnhart-bolt-by-afc-industries.html",
+      "published": "2026-12-18T20:32:00Z",
+      "summary": "GulfStar served as the exclusive financial advisor to Barnhart Bolt, a distributor of industrial fasteners and gaskets to the energy infrastructure market",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "f4dc3f952d6220af",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Consertus Acquires Cracknell, a Landscape Architecture and Design Practice with More Than 2,000 Projects Across the Middle East",
+      "url": "http://www.businesswire.com/news/home/20261218827941/en/Consertus-Acquires-Cracknell-a-Landscape-Architecture-and-Design-Practice-with-More-Than-2000-Projects-Across-the-Middle-East/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-18T19:05:00Z",
+      "summary": "MIAMI--(BUSINESS WIRE)--Consertus, Inc., a capital program management, engineering and design firm and a portfolio company of RTC Partners, has acquired Cracknell, a globally recognized landscape architecture, urban design and master planning firm whose work includes Dubai’s Museum of the Future and the Wadi Hanifah restoration in Riyadh, Saudi Arabia.The acquisition adds 400 professionals across seven offices: London, UK; Dubai and Abu Dhabi, United Arab Emirates; Riyadh, Saudi Arabia; Lugano,",
+      "source": "finnhub:BusinessWire",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "415fa34f49024da4",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "UnitedHealth prepared to increase offer for Surgery Partners - filing",
+      "url": "https://seekingalpha.com/news/4684624-unitedhealth-prepared-to-increase-offer-for-surgery-partners---filing?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-18T19:04:41Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "376a14cd1f49b391",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "EigenQ Announces Martin Zinny as Post-Closing Chief Financial Officer Ahead of Anticipated Nasdaq Listing",
+      "url": "https://www.prnewswire.com/news-releases/eigenq-announces-martin-zinny-as-post-closing-chief-financial-officer-ahead-of-anticipated-nasdaq-listing-302971989.html",
+      "published": "2026-12-18T19:02:00Z",
+      "summary": "Seasoned financial executive brings more than 25 years of institutional investment and capital markets experience to support EigenQ's next phase of growth AUSTIN, Texas, Dec. 18, 2026 /PRNewswire/ -- EigenQ, Inc. (\"EigenQ\" or the \"Company\"), a cybersecurity and quantum technology company...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "79e28b90c3ac6f5e",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Flō Networks supera la oferta competidora por Axtel con MXN 4.65 por CPO",
+      "url": "https://www.prnewswire.com/news-releases/flo-networks-supera-la-oferta-competidora-por-axtel-con-mxn-4-65-por-cpo-811962140.html",
+      "published": "2026-12-18T18:08:00Z",
+      "summary": "Las ofertas actualizadas, pagaderas íntegramente en efectivo, están respaldadas por compromisos vinculantes de financiamiento y representan una prima de 67.2% sobre el precio promedio ponderado por volumen de 30 días de Axtel antes del anuncio de cualquier oferta. CIUDAD DE MÉXICO y EL...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "37502f91af8a3efe",
+      "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
     {
       "title": "Winter Fest OC Keeps the Holiday Fun Going With Two New Year's Eve Countdowns and Festive Theme Days Through January 3",
       "url": "https://www.prnewswire.com/news-releases/winter-fest-oc-keeps-the-holiday-fun-going-with-two-new-years-eve-countdowns-and-festive-theme-days-through-january-3-302971949.html",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T18:02:54Z",
+  "generated_at": "2026-12-18T21:50:56Z",
   "prices": {
     "AAPL": {
       "ticker": "AAPL",
@@ -76,27 +76,27 @@
     },
     "PRTH": {
       "ticker": "PRTH",
-      "price": 8.035,
+      "price": 8.03,
       "source": "alpaca",
-      "quote_time": "2026-12-18T17:03:55.193183877Z",
-      "fetched_at": "2026-12-18T18:02:53Z",
+      "quote_time": "2026-12-18T20:59:59.722670768Z",
+      "fetched_at": "2026-12-18T21:50:55Z",
       "cross_check": {
         "source": "finnhub",
-        "price": 8.05,
-        "diff_pct": 0.187,
+        "price": 8.02,
+        "diff_pct": 0.125,
         "ok": true
       }
     },
     "RXO": {
       "ticker": "RXO",
-      "price": 29.615,
+      "price": 29.41,
       "source": "alpaca",
-      "quote_time": "2026-12-18T18:02:37.321300953Z",
-      "fetched_at": "2026-12-18T18:02:53Z",
+      "quote_time": "2026-12-18T20:59:59.813690261Z",
+      "fetched_at": "2026-12-18T21:50:55Z",
       "cross_check": {
         "source": "finnhub",
-        "price": 29.64,
-        "diff_pct": 0.084,
+        "price": 29.4,
+        "diff_pct": 0.034,
         "ok": true
       }
     },

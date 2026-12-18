@@ -1,7 +1,65 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T18:02:52Z",
+  "generated_at": "2026-12-18T21:50:54Z",
   "candidates": [
+    {
+      "accession": "0001213900-26-130908",
+      "form": "8-K",
+      "filed_date": "2026-12-18",
+      "company_name": "Zoned Properties, Inc.",
+      "cik": 1279620,
+      "ticker": "ZDPY",
+      "all_tickers": [
+        "ZDPY"
+      ],
+      "filer_name": "Zoned Properties, Inc.",
+      "filer_cik": 1279620,
+      "filer_ticker": "ZDPY",
+      "items": [
+        "1.01",
+        "7.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, DC 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 18, 2026 Zoned Properties, Inc. (Exact Name of Registrant as Specified in its Charter) Nevada (State or Other Jurisdiction of Incorporation) 000-51640 46-5198242 (Commission File Number) (IRS Employer Identification No.) 5227 N. 7 th St. , Ste. 70241 Phoenix , AZ 85014 (Address of Principal Executive Offices) (Zip Code) (Registrant’s telephone number, including area code): ( 877 ) 360-8839 N/A (Former name, former address and former fiscal year, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2.) ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered N/A N/A N/A Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Forward-Looking Statements This Current Report on Form ",
+      "context": "…in these forward-looking statements, even if new information becomes available in the future. Item 1.01. Entry into a Material Definitive Agreement. Agreement and Plan of Merger On December 18, 2026, Zoned Properties, Inc. (the “Company”) entered into an Agreement and Plan of Merger (the “Merger Ag…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026130908/0001213900-26-130908-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1279620/0001213900-26-130908.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T21:50:52Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-130849",
+      "form": "S-4",
+      "filed_date": "2026-12-18",
+      "company_name": "Onconetix, Inc.",
+      "cik": 1782107,
+      "ticker": "ONCO",
+      "all_tickers": [
+        "ONCO"
+      ],
+      "filer_name": "Onconetix, Inc.",
+      "filer_cik": 1782107,
+      "filer_ticker": "ONCO",
+      "items": [],
+      "score": 4,
+      "matched_keywords": [
+        "tender offer",
+        "termination fee"
+      ],
+      "snippet": "As filed with the Securities and Exchange Commission on December 18, 2026. Registration No. 333- UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 Form S-4 REGISTRATION STATEMENT UNDER THE SECURITIES ACT OF 1933 ONCONETIX, INC. (Exact name of registrant as specified in its charter) Delaware 2834 83-2262816 (State or other jurisdiction of incorporation or organization) (Primary Standard Industrial Classification Code Number) (I.R.S. Employer Identification Number) 201 E. Fifth Street, Suite 1900 Cincinnati, OH 45202 (513) 620-4101 (Address, including zip code and telephone number, including area code, of registrant’s principal executive offices) David White Onconetix, Inc. 201 E. Fifth Street, Suite 1900 Cincinnati, OH 45202 (513) 620-4101 (Name, address, including zip code and telephone number, including area code, of agent for service) Copies to: Barry Grossman, Esq. Jessica Yuan, Esq. Ellenoff Grossman & Schole LLP 1345 Avenue of the Americas New York, New York 10105 Telephone: (212) 370-1300 Louis Lombardo, Esq. Meister Seelig & Schuster, PLLC 125 Park Avenue, 7 th Floor New York, New York 10017 Tel: (212) 655-3500 Approximate date of commencement of proposed sale to the public: As soon as practicable after the effective date of this registration statement and the satisfaction or waiver of all other conditions under the Share Exchange Agreement described herein. If the securities being registered on this Form are being offered in connection with the formation of a holding company and there is compliance with General Instruction G, check the following box: ☐ If this Form is filed to register additional securities for an offering pursuant to Rule 462(b) under the Securities Act, check the following box and list the Securities Act registration statement number of the earlier effective registration statement for the same offering. ☐ If this Form is a post-effective amendment filed pursuant to Rule 462(d) under the Securities Act, check the follo",
+      "context": "…X in the box to designate the appropriate rule provision relied upon in conducting this transaction: Exchange Act Rule 13e-4(i) (Cross-Border Issuer Tender Offer) ☐ Exchange Act Rule 14d-1(d) (Cross-Border Third-Party Tender Offer) ☐ The Registrant hereby amends this registration statement on such…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026130849/0001213900-26-130849-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1782107/0001213900-26-130849.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T21:50:54Z",
+      "status": "new"
+    },
     {
       "accession": "0001213900-26-130694",
       "form": "425",
@@ -407,6 +465,36 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1273441/0001193125-26-501669.txt",
       "source": "current-feed",
       "found_at": "2026-12-18T18:02:37Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001140361-26-048844",
+      "form": "8-K",
+      "filed_date": "2026-12-18",
+      "company_name": "NU SKIN ENTERPRISES, INC.",
+      "cik": 1021561,
+      "ticker": "NUS",
+      "all_tickers": [
+        "NUS"
+      ],
+      "filer_name": "NU SKIN ENTERPRISES, INC.",
+      "filer_cik": 1021561,
+      "filer_ticker": "NUS",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 5,
+      "matched_keywords": [
+        "agreement and plan of merger",
+        "termination fee"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of report (Date of earliest event reported): December 18, 2026 NU SKIN ENTERPRISES, INC. (Exact Name of Registrant as Specified in its Charter) Delaware 001-12421 87-0565309 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 75 West Center Street Provo , UT , 84601 (Address of Principal Executive Offices, including zip code) ( 801 ) 345-1000 (Registrant’s telephone number, including area code) N/A (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☒ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Name of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.001 per share NUS New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01 Other Events.",
+      "context": "…Delaware corporation (the “Company”), filed an extraordinary report with the Financial Services Agency of Japan reporting the Company’s entry into an Agreement and Plan of Merger with Sandlot Partners NS Parent LLC, a Delaware limited liability company (“Parent”), and Sandlot Partners NS Merger Sub,…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126048844/0001140361-26-048844-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1021561/0001140361-26-048844.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T21:50:52Z",
       "status": "new"
     },
     {

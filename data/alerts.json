@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T18:02:59Z",
+  "generated_at": "2026-12-18T21:50:59Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,69 @@
     }
   },
   "alerts": [
+    {
+      "id": "1afac42383aa",
+      "key": "candidate:0001213900-26-130908",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Zoned Properties, Inc. (ZDPY)",
+      "message": "8-K din 2026-12-18, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "ZDPY",
+      "link": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026130908/0001213900-26-130908-index.htm",
+      "created_at": "2026-12-18T21:50:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "d698dcd5f053",
+      "key": "candidate:0001213900-26-130849",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Onconetix, Inc. (ONCO)",
+      "message": "S-4 din 2026-12-18, scor 4; cuvinte: tender offer, termination fee",
+      "ticker": "ONCO",
+      "link": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026130849/0001213900-26-130849-index.htm",
+      "created_at": "2026-12-18T21:50:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5,
+        "ntfy": true
+      },
+      "score": 4,
+      "form": "S-4"
+    },
+    {
+      "id": "4ba40f5d2633",
+      "key": "candidate:0001140361-26-048844",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: NU SKIN ENTERPRISES, INC. (NUS)",
+      "message": "8-K din 2026-12-18, scor 5; cuvinte: agreement and plan of merger, termination fee",
+      "ticker": "NUS",
+      "link": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126048844/0001140361-26-048844-index.htm",
+      "created_at": "2026-12-18T21:50:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "8-K"
+    },
     {
       "id": "ee98b9635414",
       "key": "candidate:0001213900-26-130694",
