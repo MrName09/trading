@@ -1,7 +1,414 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T01:02:01Z",
+  "generated_at": "2026-12-18T18:02:52Z",
   "candidates": [
+    {
+      "accession": "0001213900-26-130694",
+      "form": "425",
+      "filed_date": "2026-12-18",
+      "company_name": "Burtech Acquisition Corp II",
+      "cik": 2098707,
+      "ticker": "BRKH",
+      "all_tickers": [
+        "BRKH",
+        "BRKHU",
+        "BRKHW"
+      ],
+      "filer_name": "Burtech Acquisition Corp II",
+      "filer_cik": 2098707,
+      "filer_ticker": "BRKH",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "Filed by Burtech Acquisition Corp II pursuant to Rule 425 under the U.S. Securities Act of 1933, as amended and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934, as amended Subject Company: Lia Invest, LLC Commission File No.: 001-43311 Date: December 18, 2026 As previously disclosed, on December 9, 2026, Burtech Acquisition Corp II, a Cayman Islands exempted company (“BRKH”), entered into an Agreement and Plan of Merger (as it may be amended and/or restated from time to time, the “Merger Agreement”), with Lia Invest, LLC, a Florida limited liability company (to be renamed Power Upp Holdings, LLC, “Power Upp Holdings”), Power Upp Merger Sub LLC, a Florida limited liability company and a direct, wholly owned subsidiary of BRKH, and, for the limited purposes of Sections 6.9, 6.10 and 8.6 of the Merger Agreement, Burkhan Capital LLC, a Delaware limited liability company, for a proposed business combination (the “Business Combination”). In connection with the consummation of the Business Combination, BRKH will change its name to “Power Upp Inc.” (the “Combined Company”). The following press release was issued by Power Upp Holdings on December 18, 2026. FOR IMMEDIATE RELEASE Power Upp Holdings Announces All-Cash Acquisition of West Texas Site to Power AI Data Centers 320-acre Bravo site, planned for up to 200 MW of behind-the-meter power, closes debt-free following definitive merger agreement with Burtech Acquisition Corp II (Nasdaq: BRKH) FORT LAUDERDALE, Fla., December 18, 2026 — Lia Invest, LLC (to be renamed Power Upp Holdings, LLC) (together with its consolidated subsidiaries, “Power Upp Holdings”) today announced that it has completed, via its subsidiary Power Upp Bravo LLC, the acquisition of a pipeline-adjacent site of approximately 320 acres in Andrews County, Texas. The purchase was paid entirely in cash, with no debt. The site, known as Bravo, is planned to deliver up to 200 MW of behind-the-meter power for AI data centers. The ac",
+      "context": "…ember 18, 2026 As previously disclosed, on December 9, 2026, Burtech Acquisition Corp II, a Cayman Islands exempted company (“BRKH”), entered into an Agreement and Plan of Merger (as it may be amended and/or restated from time to time, the “Merger Agreement”), with Lia Invest, LLC, a Florida limited…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026130694/0001213900-26-130694-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2098707/0001213900-26-130694.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T18:02:30Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-130656",
+      "form": "8-K",
+      "filed_date": "2026-12-18",
+      "company_name": "Rising Dragon Acquisition Corp.",
+      "cik": 2018145,
+      "ticker": "RDAC",
+      "all_tickers": [
+        "RDAC",
+        "RDACR",
+        "RDACU"
+      ],
+      "filer_name": "Rising Dragon Acquisition Corp.",
+      "filer_cik": 2018145,
+      "filer_ticker": "RDAC",
+      "items": [
+        "1.01",
+        "2.03",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 November 15, 2026 Date of Report (Date of earliest event reported) RISING DRAGON ACQUISITION CORP. (Exact Name of Registrant as Specified in its Charter) Cayman Islands 001-42368 n/a (State or other jurisdiction of incorporation) (Commission File Number) (I.R.S. Employer Identification No.) No. 604, Yixing Road , Wanbolin District , Taiyuan City , Shanxi Province , People’s Republic of China 030024 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: +86 18817777987 N/A (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Units, each consisting of one Ordinary Share, par value $0.0001 per share, and one Right entitling the holder to receive one-tenth of an Ordinary Share RDACU The Nasdaq Stock Market LLC Ordinary Shares RDAC The Nasdaq Stock Market LLC Rights RDACR The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☒ If an emerging growth c",
+      "context": "…rincipal amount of $55,637.41 (the “November Note”) to SZG Limited, the designee of HZJL Cayman Limited, the counterparty to the previously announced agreement and plan of merger dated as of January 27, 2025 (the “Merger Agreement”), pursuant to which a proposed business combination among HZJL Cayma…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2018145/000121390026130656/0001213900-26-130656-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2018145/0001213900-26-130656.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T18:02:35Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-130597",
+      "form": "425",
+      "filed_date": "2026-12-18",
+      "company_name": "D. Boral Acquisition I Corp.",
+      "cik": 2095161,
+      "ticker": "DBCA",
+      "all_tickers": [
+        "DBCA",
+        "DBCAU",
+        "DBCAW"
+      ],
+      "filer_name": "D. Boral Acquisition I Corp.",
+      "filer_cik": 2095161,
+      "filer_ticker": "DBCA",
+      "items": [],
+      "score": 5,
+      "matched_keywords": [
+        "agreement and plan of merger",
+        "hart-scott-rodino"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or Section 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 17, 2026 (December 17, 2026) D. BORAL ACQUISITION I CORP. (Exact name of registrant as specified in its charter) British Virgin Islands 001-43115 N/A (State or other jurisdiction of incorporation or organization) (Commission File Number) (IRS Employer Identification Number) 590 Madison Avenue New York, New York United States of America 10022 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (917) 576-6828 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation to the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Units, each consisting of one Class A ordinary share and one-half of one redeemable warrant DBCAU The Nasdaq Stock Market, LLC Class A ordinary shares, par value $0.0001 per share DBCA The Nasdaq Stock Market, LLC Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 DBCAW The Nasdaq Stock Market, LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 or Rule 12b-2 of the Securities Exchange Act o",
+      "context": "…reement On December 17, 2026, D. Boral Acquisition I Corp., a British Virgin Islands business company (“ DBCA ”), entered into a Business Combination Agreement and Plan of Merger (the “ Business Combination Agreement ” or “ BCA ”) by and among DBCA, DBC I Merger Sub, Inc., a Delaware corporation and…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026130597/0001213900-26-130597-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2095161/0001213900-26-130597.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T18:02:30Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-130594",
+      "form": "8-K",
+      "filed_date": "2026-12-18",
+      "company_name": "D. Boral Acquisition I Corp.",
+      "cik": 2095161,
+      "ticker": "DBCA",
+      "all_tickers": [
+        "DBCA",
+        "DBCAU",
+        "DBCAW"
+      ],
+      "filer_name": "D. Boral Acquisition I Corp.",
+      "filer_cik": 2095161,
+      "filer_ticker": "DBCA",
+      "items": [
+        "1.01",
+        "3.02",
+        "7.01",
+        "9.01"
+      ],
+      "score": 5,
+      "matched_keywords": [
+        "agreement and plan of merger",
+        "hart-scott-rodino"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or Section 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 17, 2026 ( December 17, 2026 ) D. BORAL ACQUISITION I CORP. (Exact name of registrant as specified in its charter) British Virgin Islands 001-43115 N/A (State or other jurisdiction of incorporation or organization) (Commission File Number) (IRS Employer Identification Number) 590 Madison Avenue New York , New York United States of America 10022 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: ( 917 ) 576-6828 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation to the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Units, each consisting of one Class A ordinary share and one-half of one redeemable warrant DBCAU The Nasdaq Stock Market, LLC Class A ordinary shares, par value $0.0001 per share DBCA The Nasdaq Stock Market, LLC Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 DBCAW The Nasdaq Stock Market, LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 or Rule 12b-2 of the Securities Exchange ",
+      "context": "…reement On December 17, 2026, D. Boral Acquisition I Corp., a British Virgin Islands business company (“ DBCA ”), entered into a Business Combination Agreement and Plan of Merger (the “ Business Combination Agreement ” or “ BCA ”) by and among DBCA, DBC I Merger Sub, Inc., a Delaware corporation and…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026130594/0001213900-26-130594-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2095161/0001213900-26-130594.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T18:02:37Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-502206",
+      "form": "425",
+      "filed_date": "2026-12-18",
+      "company_name": "Werewolf Therapeutics, Inc.",
+      "cik": 1785530,
+      "ticker": "HOWL",
+      "all_tickers": [
+        "HOWL"
+      ],
+      "filer_name": "Werewolf Therapeutics, Inc.",
+      "filer_cik": 1785530,
+      "filer_ticker": "HOWL",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "425 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of The Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 18, 2026 WEREWOLF THERAPEUTICS, INC. (Exact name of registrant as specified in its charter) Delaware 001-40366 82-3523180 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 303 Wyman Street, Suite 300 Waltham, MA 02451 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: (617) 952-0555 (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.0001 par value per share HOWL The Nasdaq Capital Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exc",
+      "context": "…share (the “ Common Stock ”), in connection with the previously announced proposed merger with Ambros Therapeutics, Inc. (“ Ambros ”) pursuant to the Agreement and Plan of Merger, dated as of August 21, 2026, among the Company, Ambros and Wave Atlantis Merger Sub, Inc. The Reverse Stock Split is exp…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526502206/0001193125-26-502206-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1785530/0001193125-26-502206.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T18:02:29Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-502197",
+      "form": "8-K",
+      "filed_date": "2026-12-18",
+      "company_name": "Werewolf Therapeutics, Inc.",
+      "cik": 1785530,
+      "ticker": "HOWL",
+      "all_tickers": [
+        "HOWL"
+      ],
+      "filer_name": "Werewolf Therapeutics, Inc.",
+      "filer_cik": 1785530,
+      "filer_ticker": "HOWL",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of The Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 18, 2026 WEREWOLF THERAPEUTICS, INC. (Exact name of registrant as specified in its charter) Delaware 001-40366 82-3523180 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 303 Wyman Street , Suite 300 Waltham , MA 02451 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: (617) 952-0555 (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.0001 par value per share HOWL The Nasdaq Capital Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the E",
+      "context": "…share (the “ Common Stock ”), in connection with the previously announced proposed merger with Ambros Therapeutics, Inc. (“ Ambros ”) pursuant to the Agreement and Plan of Merger, dated as of August 21, 2026, among the Company, Ambros and Wave Atlantis Merger Sub, Inc. The Reverse Stock Split is exp…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526502197/0001193125-26-502197-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1785530/0001193125-26-502197.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T18:02:32Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-502195",
+      "form": "8-K",
+      "filed_date": "2026-12-18",
+      "company_name": "Intercontinental Exchange, Inc.",
+      "cik": 1571949,
+      "ticker": "ICE",
+      "all_tickers": [
+        "ICE"
+      ],
+      "filer_name": "Intercontinental Exchange, Inc.",
+      "filer_cik": 1571949,
+      "filer_ticker": "ICE",
+      "items": [
+        "2.01",
+        "7.01",
+        "8.01",
+        "9.01"
+      ],
+      "score": 5,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "exchange ratio"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) of THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 18, 2026 Intercontinental Exchange, Inc. (Exact Name of Registrant as Specified in Charter) Delaware 001-36198 46-2286804 (State or other jurisdiction of incorporation) (Commission File No.) (I.R.S. Employer Identification Number) 5660 New Northside Drive , Third Floor , Atlanta , Georgia 30328 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: (770) 857-4700 Securities registered pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock, $0.01 par value per share ICE New York Stock Exchange Indicate by check mark NYSE Texas, Inc. Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below): ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange ",
+      "context": "…ry Note This Current Report on Form 8-K is being filed in connection with the completion of the transactions contemplated by the previously announced Agreement and Plan of Merger, dated as of July 29, 2026 (the “ Merger Agreement ”), among Intercontinental Exchange, Inc., a Delaware corporation (“ I…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/0001193125-26-502195-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1571949/0001193125-26-502195.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T18:02:32Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-502190",
+      "form": "8-K",
+      "filed_date": "2026-12-18",
+      "company_name": "MARKETAXESS HOLDINGS INC",
+      "cik": 1278021,
+      "ticker": "MKTX",
+      "all_tickers": [
+        "MKTX"
+      ],
+      "filer_name": "MARKETAXESS HOLDINGS INC",
+      "filer_cik": 1278021,
+      "filer_ticker": "MKTX",
+      "items": [
+        "1.02",
+        "2.01",
+        "3.01",
+        "3.03",
+        "5.01",
+        "5.02",
+        "5.03",
+        "8.01",
+        "9.01"
+      ],
+      "score": 12,
+      "matched_keywords": [
+        "merger agreement",
+        "per share in cash",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "exchange ratio"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K Current Report Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (date of earliest event reported): December 18, 2026 MARKETAXESS HOLDINGS INC. (Exact name of registrant as specified in its charter) Commission file number 001-34091 Delaware 52-2230784 (State or other jurisdiction of incorporation) (I.R.S. Employer Identification No.) 55 Hudson Yards 15th Floor New York , New York 10001 (Address of principal executive offices) (212) 813-6000 Registrant’s telephone number, including area code (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbol Name of Each Exchange on Which Registered Common Stock, $0.003 par value MKTX Nasdaq Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Introductory Note. This Current Report on F",
+      "context": "…praisal rights in accordance with Section 262 of the Delaware General Corporation Law (the “ DGCL ”)) was converted into the right to receive $167.00 per share in cash, without interest thereon (the “ Merger Consideration ”). Company Options: At the Effective Time, each option to purchase Shares (ot…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1278021/000119312526502190/0001193125-26-502190-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1278021/0001193125-26-502190.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T18:02:32Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-502188",
+      "form": "PREM14A",
+      "filed_date": "2026-12-18",
+      "company_name": "BILL Holdings, Inc.",
+      "cik": 1786352,
+      "ticker": "BILL",
+      "all_tickers": [
+        "BILL"
+      ],
+      "filer_name": "BILL Holdings, Inc.",
+      "filer_cik": 1786352,
+      "filer_ticker": "BILL",
+      "items": [],
+      "score": 19,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "per share in cash",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "termination fee",
+        "hart-scott-rodino"
+      ],
+      "snippet": "PREM14A Table of Contents UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE 14A Proxy Statement Pursuant to Section 14(a) of the Securities Exchange Act of 1934 Filed by the Registrant ☒ Filed by a Party other than the Registrant ☐ Check the appropriate box: ☒ Preliminary Proxy Statement ☐ Confidential, for Use of the Commission Only (as permitted by Rule 14a-6(e)(2)) ☐ Definitive Proxy Statement ☐ Definitive Additional Materials ☐ Soliciting Material under § 240.14a-12 BILL HOLDINGS, INC. (Name of Registrant as Specified In Its Charter) (Name of Person(s) Filing Proxy Statement, if other than the Registrant) Payment of Filing Fee (Check the appropriate box): ☐ No fee required. ☒ Fee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11. ☐ Fee paid previously with preliminary materials. Table of Contents PRELIMINARY PROXY STATEMENT – SUBJECT TO COMPLETION DATED DECEMBER 18, 2026 MERGER PROPOSED—YOUR VOTE IS VERY IMPORTANT Dear BILL Holdings, Inc. Stockholder: On November 19, 2026, BILL Holdings, Inc. (referred to as “BILL,” “we,” “us” or “our”), Blizzard Borrower 2026, Inc. (referred to as “Parent”) and Blizzard Merger Sub 2026, Inc., a wholly owned subsidiary of Parent (referred to as “Merger Sub”), entered into an Agreement and Plan of Merger that provides for the acquisition of BILL by Parent (such agreement, as it may be amended from time to time, referred to as the “Merger Agreement”). Pursuant to the terms of the Merger Agreement, Merger Sub will merge with and into BILL (referred to as the “Merger”), with BILL surviving the Merger as a wholly owned subsidiary of Parent. Parent and Merger Sub are entities affiliated with funds managed by affiliates of TPG, the global alternative asset management firm (referred to as “TPG”), and Corpay, Inc. (referred to as “Corpay”) will also be a direct or indirect investor in Parent. The board of directors of BILL has unanimously approved the Merger Agr",
+      "context": "…act as its financial advisor in connection with a potential transaction such as the Merger and to evaluate whether the Merger Consideration of $63.25 per share in cash, without interest, to be received by the holders of shares of BILL Common Stock (other than Parent or any affiliate of Parent) pursu…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526502188/0001193125-26-502188-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1786352/0001193125-26-502188.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T18:02:38Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-501998",
+      "form": "8-K",
+      "filed_date": "2026-12-18",
+      "company_name": "SEACOR Marine Holdings Inc.",
+      "cik": 1690334,
+      "ticker": "SMHI",
+      "all_tickers": [
+        "SMHI"
+      ],
+      "filer_name": "SEACOR Marine Holdings Inc.",
+      "filer_cik": 1690334,
+      "filer_ticker": "SMHI",
+      "items": [
+        "1.01",
+        "9.01"
+      ],
+      "score": 11,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "termination fee"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 14, 2026 SEACOR MARINE HOLDINGS INC. (Exact name of registrant as specified in its charter) Delaware 001-37966 47-2564547 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 12121 Wickchester Lane , Suite 500 , Houston , Texas 77079 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (346) 980-1700 N/A (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☒ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.01 per share SMHI New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 ",
+      "context": "…evised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreement. Agreement and Plan of Merger On December 14, 2026, SEACOR Marine Holdings Inc., a Delaware corporation (the “Company”), entered into an Agreement and…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526501998/0001193125-26-501998-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1690334/0001193125-26-501998.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T18:02:35Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-501836",
+      "form": "S-4",
+      "filed_date": "2026-12-18",
+      "company_name": "Array Technologies, Inc.",
+      "cik": 1820721,
+      "ticker": "ARRY",
+      "all_tickers": [
+        "ARRY"
+      ],
+      "filer_name": "Array Technologies, Inc.",
+      "filer_cik": 1820721,
+      "filer_ticker": "ARRY",
+      "items": [],
+      "score": 10,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger",
+        "termination fee",
+        "hart-scott-rodino",
+        "exchange ratio"
+      ],
+      "snippet": "S-4 Table of Contents As filed with the U.S. Securities and Exchange Commission on December 17, 2026 Registration No. 333- UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM S-4 REGISTRATION STATEMENT UNDER THE SECURITIES ACT OF 1933 Array Technologies, Inc. (Exact Name of Registrant as Specified in Its Charter) Delaware 3674 83-2747826 (State of Incorporation) (Primary Standard Industrial Classification Code Number) (IRS Employer Identification No.) 701 Atrisco Vista Blvd NW Albuquerque, New Mexico 87120 (505) 881-7567 (Address, including Zip Code, and Telephone Number, Including Area Code, of Registrant’s Principal Executive Offices) Gina K. Gunning Chief Legal Officer and Corporate Secretary Array Technologies, Inc. 701 Atrisco Vista Blvd NW Albuquerque, New Mexico 87120 (505) 881-7567 (Name, Address, including Zip Code, and Telephone Number, including Area Code, of Agent for Service) With a copy to: Bradley C. Faris Michele M. Anderson Latham & Watkins LLP 330 North Wabash Avenue Suite 2800 Chicago, IL 60611 (312) 876-7700 Bobbie L. King, Jr. Chief Legal Officer and Corporate Secretary Shoals Technologies Group, Inc. 1500 Shoals Way Portland, TN 37148 (615) 451-1400 Benjamin L. Stulberg Kimberly J. Pustulka Jones Day 901 Lakeside Avenue Cleveland, Ohio 44114 (216) 586-3939 Approximate date of commencement of proposed sale of the securities to the public: As soon as practicable after this registration statement is declared effective. If the securities being registered on this form are being offered in connection with the formation of a holding company and there is compliance with General Instruction G, please check the following box. ☐ If this form is filed to register additional securities for an offering pursuant to Rule 462(b) under the Securities Act of 1933, as amended (the “Securities Act”), check the following box and list the Securities Act registration statement number of the earlier effective registration statement for the same",
+      "context": "…sacola Merger Sub, Inc., a newly formed Delaware corporation and a direct wholly owned subsidiary of Array (“Merger Sub”), and Shoals entered into an Agreement and Plan of Merger and Reorganization (as it may be amended from time to time, the “Merger Agreement”), which provides that, upon the terms…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1820721/000119312526501836/0001193125-26-501836-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1820721/0001193125-26-501836.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T18:02:38Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-501708",
+      "form": "SC TO-C",
+      "filed_date": "2026-12-18",
+      "company_name": "GRAN TIERRA ENERGY INC.",
+      "cik": 1273441,
+      "ticker": "GTE",
+      "all_tickers": [
+        "GTE"
+      ],
+      "filer_name": "GRAN TIERRA ENERGY INC.",
+      "filer_cik": 1273441,
+      "filer_ticker": "GTE",
+      "items": [],
+      "score": 5,
+      "matched_keywords": [
+        "tender offer",
+        "offer to purchase"
+      ],
+      "snippet": "SC TO-C UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(D) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 17, 2026 GRAN TIERRA ENERGY INC. (Exact Name of Registrant as Specified in its Charter) Delaware 001-34018 98-0479924 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 500 Centre Street S.E. Calgary, Alberta, Canada T2G 1A6 (Address of Principal Executive Offices) (Zip Code) (403) 265-3221 (Registrant’s Telephone Number, Including Area Code) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☒ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.001 per share GTE NYSE American Indicate by check Toronto Stock Exchange London Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01. Other Events. On",
+      "context": "…Inc., a Delaware corporation (“Gran Tierra” or the “Company”), issued a press release announcing its intention to commence a modified “Dutch auction” tender offer (the “Offer”) to purchase up to $80 million in value of shares of its common stock, par value $0.001 per share (the “Shares”), at a price…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526501708/0001193125-26-501708-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1273441/0001193125-26-501708.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T18:02:40Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-501669",
+      "form": "8-K",
+      "filed_date": "2026-12-18",
+      "company_name": "GRAN TIERRA ENERGY INC.",
+      "cik": 1273441,
+      "ticker": "GTE",
+      "all_tickers": [
+        "GTE"
+      ],
+      "filer_name": "GRAN TIERRA ENERGY INC.",
+      "filer_cik": 1273441,
+      "filer_ticker": "GTE",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 5,
+      "matched_keywords": [
+        "tender offer",
+        "offer to purchase"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(D) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 17, 2026 GRAN TIERRA ENERGY INC. (Exact Name of Registrant as Specified in its Charter) Delaware 001-34018 98-0479924 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 500 Centre Street S.E. Calgary , Alberta , Canada T2G 1A6 (Address of Principal Executive Offices) (Zip Code) (403) 265-3221 (Registrant’s Telephone Number, Including Area Code) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☒ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.001 per share GTE NYSE American Indicate by check Toronto Stock Exchange London Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01. Other Events. On D",
+      "context": "…Inc., a Delaware corporation (“Gran Tierra” or the “Company”), issued a press release announcing its intention to commence a modified “Dutch auction” tender offer (the “Offer”) to purchase up to $80 million in value of shares of its common stock, par value $0.001 per share (the “Shares”), at a price…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526501669/0001193125-26-501669-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1273441/0001193125-26-501669.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-18T18:02:37Z",
+      "status": "new"
+    },
     {
       "accession": "0001753926-26-002444",
       "form": "8-K",
@@ -320,6 +727,37 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/22701/0001140361-26-048516.txt",
       "source": "current-feed",
       "found_at": "2026-12-17T22:25:30Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001140361-26-048511",
+      "form": "8-K",
+      "filed_date": "2026-12-17",
+      "company_name": "SUNation Energy, Inc.",
+      "cik": 22701,
+      "ticker": "SUNE",
+      "all_tickers": [
+        "SUNE"
+      ],
+      "filer_name": "SUNation Energy, Inc.",
+      "filer_cik": 22701,
+      "filer_ticker": "SUNE",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 5,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "exchange ratio"
+      ],
+      "snippet": "United States SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (date of earliest event reported): December 17, 2026 SUNation Energy, Inc. (Exact name of Registrant as Specified in its Charter) Delaware (State Or Other Jurisdiction Of Incorporation) 001-31588 41-0957999 (Commission File Number) (I.R.S. Employer Identification No.) 171 Remington Boulevard Ronkonkoma , NY 11779 (Address of Principal Executive Offices) (Zip Code) ( 631 ) 750-9454 Registrant’s Telephone Number, Including Area Code Securities registered pursuant to Section 12(b) of the Act Title of Each Class Trading Symbol Name of each exchange on which registered Common Stock, par value, $.05 per share SUNE The Nasdaq Stock Market, LLC Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01 Other Events As previously disclosed, on June 5, 2026, SUNation Energy, Inc., a Delaware corporation (“SUNation”), SUNation Merger Sub, Inc., a Del",
+      "context": "…a Delaware corporation and a wholly owned subsidiary of SUNation (“Merger Sub”), and Suniva, Inc., a Delaware corporation (“Suniva”), entered into an Agreement and Plan of Merger (the “Merger Agreement”), as amended on September 4, 2026, pursuant to which, among other matters, and subject to the sat…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048511/0001140361-26-048511-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/22701/0001140361-26-048511.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-18T18:02:50Z",
       "status": "new"
     },
     {

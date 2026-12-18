@@ -1,15 +1,1463 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T01:02:06Z",
+  "generated_at": "2026-12-18T18:02:58Z",
   "feeds": {
-    "businesswire-all": "ok (47)",
+    "businesswire-all": "ok (23)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
     "globenewswire-public": "ok (20)",
-    "finnhub": "ok (16)"
+    "finnhub": "ok (23)"
   },
   "items": [
+    {
+      "title": "Winter Fest OC Keeps the Holiday Fun Going With Two New Year's Eve Countdowns and Festive Theme Days Through January 3",
+      "url": "https://www.prnewswire.com/news-releases/winter-fest-oc-keeps-the-holiday-fun-going-with-two-new-years-eve-countdowns-and-festive-theme-days-through-january-3-302971949.html",
+      "published": "2026-12-18T18:01:00Z",
+      "summary": "Celebrate New Year's Eve at Winter Fest OC with Live Music from The Black Eyed Tease, Family-Friendly Attractions and More! COSTA MESA, Calif., Dec. 18, 2026 /PRNewswire/ -- The holiday magic continues at Winter Fest OC, Southern California's largest winter festival, at the OC Fair &...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "26f3018d02e7dff5",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hyperscale Data's Alliance Cloud Services Receives City Approval to Complete Its Dowagiac, Michigan AI Data Center",
+      "url": "https://www.prnewswire.com/news-releases/hyperscale-datas-alliance-cloud-services-receives-city-approval-to-complete-its-dowagiac-michigan-ai-data-center-302971950.html",
+      "published": "2026-12-18T18:01:00Z",
+      "summary": "LAS VEGAS, Dec. 18, 2026 /PRNewswire/ -- Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company (\"Hyperscale Data\" or the \"Company\"), today announced that its indirect wholly owned subsidiary, Alliance Cloud Services, LLC (\"Alliance Cloud...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "GPUS"
+      ],
+      "id": "44bd6645ff4cef3d",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tres de cada cuatro agentes de Texas Realtors prevén un mercado de compradores en su área en 2027",
+      "url": "https://www.prnewswire.com/news-releases/tres-de-cada-cuatro-agentes-de-texas-realtors-preven-un-mercado-de-compradores-en-su-area-en-2027-881568215.html",
+      "published": "2026-12-18T18:00:00Z",
+      "summary": "Un nuevo informe de Texas Realtors explora las predicciones de sus miembros AUSTIN, Texas, 18 de diciembre de 2026 /PRNewswire-HISPANIC PR WIRE/ -- La mayoría de los agentes inmobiliarios anticipa un mercado inmobiliario que favorecerá a los compradores en la mayoría de las áreas de Texas...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8b914c60d1196194",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Georgia Supreme Court Declines Review of Hanson Spur Railroad Case",
+      "url": "https://www.prnewswire.com/news-releases/georgia-supreme-court-declines-review-of-hanson-spur-railroad-case-302971948.html",
+      "published": "2026-12-18T18:00:00Z",
+      "summary": "Decision leaves intact lower court rulings affirming Sandersville Railroad's authority to acquire property for Hancock County rail project SANDERSVILLE, Ga., Dec. 18, 2026 /PRNewswire/ -- Sandersville Railroad Company today welcomed the Georgia Supreme Court's decision to deny a petition...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "5964e90a72439f8c",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "/UPDATE - Mill Creek Residential/",
+      "url": "https://www.prnewswire.com/news-releases/mill-creek-promotes-kellie-hughes-to-chief-marketing-officer-302971273.html",
+      "published": "2026-12-18T17:59:00Z",
+      "summary": "In the news release, Mill Creek Promotes Kellie Hughes to Chief Marketing Officer, issued 18-Dec-2026 by Mill Creek Residential over PR Newswire, we are advised by the company that changes have been made. The complete, corrected release follows, with additional details at the end: Mill...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2dfc61dc37fe77c3",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CenterPoint Energy Announces 2027 Winter Season Preparedness Campaign to Strengthen System-Wide Electric and Gas Reliability",
+      "url": "https://www.prnewswire.com/news-releases/centerpoint-energy-announces-2027-winter-season-preparedness-campaign-to-strengthen-system-wide-electric-and-gas-reliability-302971944.html",
+      "published": "2026-12-18T17:58:00Z",
+      "summary": "Multi-Month Winter Preparedness campaign includes a series of critical actions including: inspecting and weatherizing critical infrastructure equipment, strengthening the grid, as well as coordinating with critical local and state agency partners. Important winter safety tips,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "25fdc78a6b082acc",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hilco Global Launches Store Closing Sales at All Party WOW! Locations in Alabama and Mississippi",
+      "url": "https://www.prnewswire.com/news-releases/hilco-global-launches-store-closing-sales-at-all-party-wow-locations-in-alabama-and-mississippi-302971943.html",
+      "published": "2026-12-18T17:57:00Z",
+      "summary": "Everything Must Go: party supplies, seasonal décor, costumes and store fixtures NORTHBROOK, Ill., Dec. 18, 2026 /PRNewswire/ -- Hilco Global has been retained by Party WOW! Enterprises, LLC (\"Party WOW!\") to conduct store closing sales at the retailer's locations in Florence, Alabama, and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e305d0ba7c49047e",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NYC Common Sense: Is NYC Really Safer? Not in One Out of Four Precincts.",
+      "url": "https://www.prnewswire.com/news-releases/nyc-common-sense-is-nyc-really-safer-not-in-one-out-of-four-precincts-302971942.html",
+      "published": "2026-12-18T17:56:00Z",
+      "summary": "New Analysis Shows Crime Rising Beneath City Hall's 'Record-Low' Headline Murders up tenfold in Riverdale. Hate crimes up 14%. Felony assaults rising in 44 precincts. A precinct-by-precinct review of NYPD's own data tells a very different story. NEW YORK, Dec. 18, 2026 /PRNewswire/ --...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "34b634683d285bb3",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Clearway Capital: creditor rights upheld at GZO, focus now on maximum recovery",
+      "url": "https://www.prnewswire.com/news-releases/clearway-capital-creditor-rights-upheld-at-gzo-focus-now-on-maximum-recovery-302971939.html",
+      "published": "2026-12-18T17:51:00Z",
+      "summary": "ZURICH, Dec. 18, 2026 /PRNewswire/ -- Clearway Capital Partners ICAV (\"Clearway\"), which together with its co-investors is one of the largest holders of the CHF 170 million 1.875% bond (ISIN CH0240109618) issued by GZO AG Spital Wetzikon (\"GZO\"), and leader of the GZO Creditor Group,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2f13942016226e9b",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Riassunto: emnify nominata Major Player nella IDC MarketScape: Worldwide Managed IoT Connectivity Services 2026–2027 Vendor Assessment",
+      "url": "http://www.businesswire.com/news/home/20261218605272/it/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T17:47:00Z",
+      "summary": "BERLINO--(BUSINESS WIRE)--emnify, fornitore globale di connettività IoT cloud-native, ha annunciato oggi di essere stato nominato Major Player nella IDC MarketScape: Worldwide Managed IoT Connectivity Services 2026–2027 Vendor Assessment (IDC #US54122526, December 2026). emnify ritiene che la nomina a Major Player sia la dimostrazione di tre punti di forza che portano maggiore velocità e controllo alla connettività IoT: una piattaforma per gestire ogni tipo di SIM ed eSIM, tra cui il nuovo stan",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d6952da0fca7efdb",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SEGG Media Recaps 90 Days: Three Business Lines Live, Nine-Month Revenue Up 1,172%",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424605/0/en/segg-media-recaps-90-days-three-business-lines-live-nine-month-revenue-up-1-172.html",
+      "published": "2026-12-18T17:45:00Z",
+      "summary": "Company relaunched Lottery.com, TicketStub.com and Sports.com between November 18 and December 17, and expects all three business lines to be generating revenue in the first quarter of 2027 Company relaunched Lottery.com, TicketStub.com and Sports.com between November 18 and December 17, and expects all three business lines to be generating revenue in the first quarter of 2027",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a7dd045917616cc7",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "emnify é classificada como Major Player no relatório IDC MarketScape: Worldwide Managed IoT Connectivity Services 2026–2027 Vendor Assessment",
+      "url": "http://www.businesswire.com/news/home/20261218027231/pt/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T17:44:00Z",
+      "summary": "BERLIM--(BUSINESS WIRE)--A emnify, provedora global de conectividade IoT nativa em nuvem, anunciou hoje que foi classificada como Major Player no relatório IDC MarketScape: Worldwide Managed IoT Connectivity Services 2026–2027 Vendor Assessment (IDC #US54122526, dezembro de 2026). A emnify acredita que essa classificação de Major Player reflete três pontos fortes que conferem maior agilidade e controle à conectividade IoT: uma plataforma única para gerenciar todos os tipos de SIM e eSIM, inclui",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bb00019cf720d1b1",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "emnify als „Major Player“ im IDC MarketScape: Worldwide Managed IoT Connectivity Services 2026–2027 Vendor Assessment",
+      "url": "http://www.businesswire.com/news/home/20261218465792/de/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T17:43:00Z",
+      "summary": "BERLIN--(BUSINESS WIRE)--emnify, ein globaler Anbieter von cloud-nativer IoT-Konnektivität, gab heute bekannt, dass es als Major Player im IDC MarketScape: Worldwide Managed IoT Connectivity Services 2026–2027 Vendor Assessment (IDC #US54122526, December 2026) ausgezeichnet wurde. emnify ist der Ansicht, dass die Einstufung als Major Player drei Stärken widerspiegelt, die für mehr Geschwindigkeit und Kontrolle bei der IoT-Konnektivität sorgen: eine einzige Plattform zur Verwaltung aller SIM- un",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a89b69d1b2f7bc16",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Clearway Capital: creditor rights upheld at GZO, focus now on maximum recovery",
+      "url": "https://www.prnewswire.com/news-releases/clearway-capital-creditor-rights-upheld-at-gzo-focus-now-on-maximum-recovery-302971931.html",
+      "published": "2026-12-18T17:43:00Z",
+      "summary": "ZURICH, Dec. 18, 2026 /PRNewswire/ -- Clearway Capital Partners ICAV (\"Clearway\"), which together with its co-investors is one of the largest holders of the CHF 170 million 1.875% bond (ISIN CH0240109618) issued by GZO AG Spital Wetzikon (\"GZO\"), and leader of the GZO Creditor Group,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d123aaf15af09e59",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "What founders should know heading into 2027: ASU research on AI talent, ethics, and going solo",
+      "url": "https://www.prnewswire.com/news-releases/what-founders-should-know-heading-into-2027-asu-research-on-ai-talent-ethics-and-going-solo-302971930.html",
+      "published": "2026-12-18T17:42:00Z",
+      "summary": "W. P. Carey professor Travis Howell's recent research examines what attracts AI talent, how a second-in-command can curb ethical risks, and when solo founders are better positioned to succeed TEMPE, Ariz., Dec. 18, 2026 /PRNewswire/ -- Founders head into 2027 competing for scarce AI...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "238f61c0220d0a33",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "New 2027 Orlando Family Travel Report Finds 86% of Families Request Car Seats as Spring and Fall Outpace Summer",
+      "url": "https://www.prnewswire.com/news-releases/new-2027-orlando-family-travel-report-finds-86-of-families-request-car-seats-as-spring-and-fall-outpace-summer-302971928.html",
+      "published": "2026-12-18T17:40:00Z",
+      "summary": "Analysis of approximately 5,000 reservations in 2026 reveals shifting Orlando seasonality, high child-gear demand, and top Disney resort trends. ORLANDO, Fla., Dec. 18, 2026 /PRNewswire/ -- Families planning 2027 Orlando vacations are increasingly trading mid-summer trips for spring and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bdb646dcddae536b",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Flō Networks Tops Competing Axtel Offer with MXN 4.65 per CPO",
+      "url": "https://www.prnewswire.com/news-releases/fl-networks-tops-competing-axtel-offer-with-mxn-4-65-per-cpo-302971924.html",
+      "published": "2026-12-18T17:37:00Z",
+      "summary": "Revised all-cash offers are backed by binding financing commitments and represent a 67.2% premium to Axtel's 30-day volume-weighted average trading price before any offer was announced. EL PASO, Texas and MEXICO CITY, Dec. 18, 2026 /PRNewswire/ -- Transtelco Holding, Inc. (doing business...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3a22193f5af42b04",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Miami Is Betting Big on Longevity. Princeton Longevity Center Is Bringing the Medical Expertise Behind It",
+      "url": "https://www.prnewswire.com/news-releases/miami-is-betting-big-on-longevity-princeton-longevity-center-is-bringing-the-medical-expertise-behind-it-302971925.html",
+      "published": "2026-12-18T17:37:00Z",
+      "summary": "Princeton Longevity Center is expanding to Miami with a physician-led approach to help detect serious health risks before symptoms appear. MIAMI, Dec. 18, 2026 /PRNewswire/ -- Miami has become a destination for longevity, biohacking, and health optimization. But as more people focus on...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8ddd826e8cb670b9",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Safran and THEON join forces in electro-optical gimbals for all platforms",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424602/0/en/safran-and-theon-join-forces-in-electro-optical-gimbals-for-all-platforms.html",
+      "published": "2026-12-18T17:37:00Z",
+      "summary": "PRESS RELEASE",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3d45ee9808acfb3a",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Feedzai Named a Leader in 2026 Gartner® Magic Quadrant™ for Fraud Detection in Banking Payments",
+      "url": "https://www.prnewswire.com/news-releases/feedzai-named-a-leader-in-2026-gartner-magic-quadrant-for-fraud-detection-in-banking-payments-302971923.html",
+      "published": "2026-12-18T17:35:00Z",
+      "summary": "NEW YORK and LISBON, Portugal, Dec. 18, 2026 /PRNewswire/ -- Feedzai, the global leader in AI-native financial crime prevention, today announced it has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Fraud Detection in Banking Payments. The recognition comes as AI reshapes...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0f7d31b1e1593c05",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Samenvatting: emnify benoemd tot Major Player in de IDC MarketScape: Worldwide Managed IoT Connectivity Services 2026–2027 Vendor Assessment",
+      "url": "http://www.businesswire.com/news/home/20261218615600/nl/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T17:32:00Z",
+      "summary": "BERLIJN--(BUSINESS WIRE)--emnify, een wereldwijde aanbieder van cloud-native IoT-connectiviteit, heeft vandaag bekendgemaakt dat het is aangemerkt als Major Player in de IDC MarketScape: Worldwide Managed IoT Connectivity Services 2026–2027 Vendor Assessment (IDC #US54122526, december 2026). Volgens emnify onderstreept deze status als Major Player drie sterke punten die zorgen voor meer snelheid en controle bij IoT-connectiviteit: één platform voor het beheer van alle typen simkaarten en eSIM's",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0e88bb45d7f5dbbc",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Eledon Pharmaceuticals Announces up to $20 Million Funding Commitment from Breakthrough T1D to Advance Tegoprubart in Islet Cell Transplantation for People Living with Type 1 Diabetes",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424599/0/en/eledon-pharmaceuticals-announces-up-to-20-million-funding-commitment-from-breakthrough-t1d-to-advance-tegoprubart-in-islet-cell-transplantation-for-people-living-with-type-1-diabet.html",
+      "published": "2026-12-18T17:30:00Z",
+      "summary": "Eledon Pharmaceuticals Announces up to $20 Million Funding Commitment from Breakthrough T1D to Advance Tegoprubart in Islet Cell Transplantation for People",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8ebc190d1499ce05",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "INEA boucle avec succès son programme d’arbitrages 2026 avec la cession du parc d’activités Innovespace Lieusaint",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424600/0/fr/inea-boucle-avec-succ%C3%A8s-son-programme-d-arbitrages-2026-avec-la-cession-du-parc-d-activit%C3%A9s-innovespace-lieusaint.html",
+      "published": "2026-12-18T17:30:00Z",
+      "summary": "INEA boucle avec succès son programme d’arbitrages 2026 avec la cession du parc d'activités Innovespace Lieusaint",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "85ab207aabdcb043",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Westbridge Confirms C$15.255 Million Received on Closing of Red Willow Sale",
+      "url": "https://www.prnewswire.com/news-releases/westbridge-confirms-c15-255-million-received-on-closing-of-red-willow-sale-302971919.html",
+      "published": "2026-12-18T17:28:00Z",
+      "summary": "LUXEMBOURG, Dec. 18, 2026 /PRNewswire/ -- Westbridge Renewable Energy S.A. (TSXV: WEB) (OTCQX: WEGYF) (FRA: PUQ) (\"Westbridge\" or the \"Company\") announces a correction to its news release dated December 17, 2026 (the \"Original Release\"), which announced the completion on December 15, 2026...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "58d5c2b69aaece2f",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Apella Wealth Welcomes the Addition of Alliger Financial",
+      "url": "http://www.businesswire.com/news/home/20261217840250/en/Apella-Wealth-Welcomes-the-Addition-of-Alliger-Financial/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-18T17:28:00Z",
+      "summary": "WEST HARTFORD, Conn.--(BUSINESS WIRE)--Apella Wealth (“Apella”), a financial advisory and wealth management firm serving individuals, families and businesses, announced today that Alliger Financial (“Alliger”) has joined the firm. Based in Exton, Pa., Alliger manages approximately $254 million in assets under management (as of 6/30/26). Led by Bradford “Brad” Alliger, CEPA, Alliger brings more than three decades of financial services experience, including more than 20 years serving clients in s",
+      "source": "finnhub:BusinessWire",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2a87d09032b767a1",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Marvell, Lumentum expect to get FTC second request soon",
+      "url": "https://seekingalpha.com/news/4684560-marvell-lumentum-expect-to-get-ftc-second-request-soon?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-18T17:27:08Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "de184ea9ad213f71",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": [
+        {
+          "category": "antitrust",
+          "label": "Antitrust / reglementare",
+          "severity": "high",
+          "keyword": "second request"
+        }
+      ]
+    },
+    {
+      "title": "First Rate Announces Investment and Strategic Partnership with governr to Bring Continuous AI Risk Assurance to Wealth Managers and Banks",
+      "url": "http://www.businesswire.com/news/home/20261218458633/en/First-Rate-Announces-Investment-and-Strategic-Partnership-with-governr-to-Bring-Continuous-AI-Risk-Assurance-to-Wealth-Managers-and-Banks/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T17:25:00Z",
+      "summary": "ARLINGTON, Texas--(BUSINESS WIRE)--First Rate Ventures invests in and partners with governr to advance continuous AI risk management for wealth managers, asset managers and banks.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fca5baccd87abe3b",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Wayback Burgers Opens First Kentucky Restaurant in Bowling Green",
+      "url": "https://www.prnewswire.com/news-releases/wayback-burgers-opens-first-kentucky-restaurant-in-bowling-green-302971910.html",
+      "published": "2026-12-18T17:25:00Z",
+      "summary": "Longtime Business Partners of More Than 20 Years Bring the Hometown Burger Joint to the Bluegrass State BOWLING GREEN, Ky., Dec. 18, 2026 /PRNewswire/ -- Wayback Burgers, America's favorite hometown burger joint and one of the nation's fastest-growing franchises, is opening its first...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d6e9add10c0bc15c",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Pakistani Media Executive Named in Las Vegas Sexual Assault Lawsuit Filed by Eglet Law",
+      "url": "https://www.prnewswire.com/news-releases/pakistani-media-executive-named-in-las-vegas-sexual-assault-lawsuit-filed-by-eglet-law-302971918.html",
+      "published": "2026-12-18T17:25:00Z",
+      "summary": "Robert Eglet: Metro confirms police report LAS VEGAS, Dec. 18, 2026 /PRNewswire/ -- A civil lawsuit filed by Eglet Law in Clark County District Court accuses Salman Iqbal of sexually assaulting a California woman in his room at the Bellagio Hotel and Casino. As reported by 8 News Now, the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4be37c72355cf232",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "PRESS RELEASE: The Commercial Court of Lille Metropole approves the accelerated safeguard plan for Bigben Interactive",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424594/0/en/press-release-the-commercial-court-of-lille-metropole-approves-the-accelerated-safeguard-plan-for-bigben-interactive.html",
+      "published": "2026-12-18T17:24:00Z",
+      "summary": "Lesquin, 18 December 2026, 18:00",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "043b2ab57c4e2027",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "COMMUNIQUE DE PRESSE: Le Tribunal de Commerce de Lille Métropole arrête le plan de sauvegarde accélérée de Bigben Interactive",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424594/0/fr/communique-de-presse-le-tribunal-de-commerce-de-lille-m%C3%A9tropole-arr%C3%AAte-le-plan-de-sauvegarde-acc%C3%A9l%C3%A9r%C3%A9e-de-bigben-interactive.html",
+      "published": "2026-12-18T17:24:00Z",
+      "summary": "Lesquin, 18 décembre 2026, 18h00",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "672bda8523eb1fed",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Qtonic Quantum Corp Releases The Quantum Almanac 2027-2028 With 10 Findings on Post-Quantum Cybersecurity",
+      "url": "https://www.prnewswire.com/news-releases/qtonic-quantum-corp-releases-the-quantum-almanac-20272028-with-10-findings-on-post-quantum-cybersecurity-302971915.html",
+      "published": "2026-12-18T17:21:00Z",
+      "summary": "Qtonic Quantum Corp's third volume examines how mathematical superintelligence could compound quantum risk. Two retired U.S. lieutenant generals contribute forewords, and readers weigh a fictional bank's $80,000 decision. MIAMI, Dec. 18, 2026 /PRNewswire/ -- Qtonic Quantum Corp announced...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "503042301a9953a8",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NACON: The Lille Métropole Commercial Court approves Nacon's reorganization plan",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424591/0/en/nacon-the-lille-m%C3%A9tropole-commercial-court-approves-nacon-s-reorganization-plan.html",
+      "published": "2026-12-18T17:17:00Z",
+      "summary": "Lesquin, 18 December 2026, 6:00 pm",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0f0454224868b150",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NACON: Le Tribunal de Commerce de Lille Métropole arrête le plan de redressement de Nacon",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424591/0/fr/nacon-le-tribunal-de-commerce-de-lille-m%C3%A9tropole-arr%C3%AAte-le-plan-de-redressement-de-nacon.html",
+      "published": "2026-12-18T17:17:00Z",
+      "summary": "Lesquin, 18 décembre 2026, 18h00",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "92d09f695f48b21c",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Rocket Lab Launches First Mission Under Record $266M Contract with U.S. Space Force",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424590/0/en/rocket-lab-launches-first-mission-under-record-266m-contract-with-u-s-space-force.html",
+      "published": "2026-12-18T17:15:00Z",
+      "summary": "LONG BEACH, Calif., Dec. 18, 2026 (GLOBE NEWSWIRE) -- Rocket Lab Corporation (Nasdaq: RKLB), a global leader in launch services and space systems, today announced it has successfully completed the first mission under a $266 million multi-launch contract with the U.S. Space Force, its largest launch contract to date.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "RKLB"
+      ],
+      "id": "a4410eb043ee4c8f",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "EDF awards NEXEN-EPR2 consortium the civil engineering contract for the construction of six EPR2 reactors in France",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424588/0/en/edf-awards-nexen-epr2-consortium-the-civil-engineering-contract-for-the-construction-of-six-epr2-reactors-in-france.html",
+      "published": "2026-12-18T17:15:00Z",
+      "summary": "On 18 December 2026, EDF and the NEXEN-EPR2 consortium, comprising Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil and Razel-Bec, signed the contract for the main civil engineering works for three pairs of EPR2 reactors in France, at Penly (Normandy), Gravelines (Hauts-de-France) and Bugey (Auvergne-Rhône-Alpes).",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "525578d67a48bb60",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424588/0/fr/edf-confie-au-groupement-nexen-epr2-le-contrat-de-g%C3%A9nie-civil-pour-la-construction-de-six-r%C3%A9acteurs-epr2-en-france.html",
+      "published": "2026-12-18T17:15:00Z",
+      "summary": "Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et Razel-Bec, ont signé le contrat de réalisation des travaux de génie civil principal de trois paires de réacteurs EPR2 en France, à Penly (Seine-Maritime), Gravelines (Nord) et Bugey (Ain).",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fb935c23b241c3e2",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NOW INVESTOR ALERT: Hagens Berman Urges ServiceNow, Inc. (NYSE: NOW) Investors with Substantial Losses to Contact Firm Ahead of February 9, 2027 Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/now-investor-alert-hagens-berman-urges-servicenow-inc-nyse-now-investors-with-substantial-losses-to-contact-firm-ahead-of-february-9-2027-lead-plaintiff-deadline-302971827.html",
+      "published": "2026-12-18T17:12:00Z",
+      "summary": "SAN FRANCISCO, Dec. 18, 2026 /PRNewswire/ -- ServiceNow (NYSE: NOW) and certain executives face a securities class action in the wake of a massive 27% fall in the price of the stock on October 29, 2026. The move lower wiped out roughly $42 billion of the company's market value in a single...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NOW"
+      ],
+      "id": "475cb15c9c489352",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Toll Brothers Announces Final Opportunity at Middletown Walk in Middletown, New Jersey",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424585/1924/en/toll-brothers-announces-final-opportunity-at-middletown-walk-in-middletown-new-jersey.html",
+      "published": "2026-12-18T17:06:00Z",
+      "summary": "MIDDLETOWN, N.J., Dec. 18, 2026 (GLOBE NEWSWIRE) -- Toll Brothers, Inc. (NYSE:TOL), the nation's leading builder of luxury homes, today announced the final opportunity to own a new home at Middletown Walk , its premier luxury home community in Middletown, New Jersey. Only two homes remain in this sought-after community close to downtown Red Bank and trains or ferries to New York City.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "TOL"
+      ],
+      "id": "3ea1bf405057a880",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Bleecker : MISE A DISPOSITION DU DOCUMENT D'ENREGISTREMENT UNIVERSEL DEPOSE LE 17.12.2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424578/0/fr/bleecker-mise-a-disposition-du-document-d-enregistrement-universel-depose-le-17-12-2026.html",
+      "published": "2026-12-18T17:00:00Z",
+      "summary": "BLEECKER",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "305769ba93e99f42",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "KBC Group: Results of the capital increase of KBC Group NV for the employees and effects on the transparency obligations",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424579/0/en/kbc-group-results-of-the-capital-increase-of-kbc-group-nv-for-the-employees-and-effects-on-the-transparency-obligations.html",
+      "published": "2026-12-18T17:00:00Z",
+      "summary": "Results of the capital increase of KBC Group NV for the employees and effects on the transparency obligations",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1227c7ccb4805a2b",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "KBC Groep: Resultaat van de kapitaalverhoging van KBC Groep NV voor het personeel en gevolgen in het kader van de transparantiewetgeving",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424579/0/nl/kbc-groep-resultaat-van-de-kapitaalverhoging-van-kbc-groep-nv-voor-het-personeel-en-gevolgen-in-het-kader-van-de-transparantiewetgeving.html",
+      "published": "2026-12-18T17:00:00Z",
+      "summary": "Resultaat van de kapitaalverhoging van KBC Groep NV voor het personeel en gevolgen in het kader van de transparantiewetgeving",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9a3d9e28d93c0f27",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Bleecker : REVENUS LOCATIFS DU 1ER TRIMESTRE 2026/2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424580/0/fr/bleecker-revenus-locatifs-du-1er-trimestre-2026-2027.html",
+      "published": "2026-12-18T17:00:00Z",
+      "summary": "BLEECKER",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e8bb3deb7645e23d",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ALSTOM S.A: Alstom advances its industrial transformation through agreement on the future of its Kassel site",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424581/0/en/alstom-s-a-alstom-advances-its-industrial-transformation-through-agreement-on-the-future-of-its-kassel-site.html",
+      "published": "2026-12-18T17:00:00Z",
+      "summary": "18 December 2026 – Alstom, global leader in smart and sustainable mobility, and Rheinmetall, an integrated technology group specialising in security and defence, have signed an agreement regarding the future of Alstom’s industrial site in Kassel, Germany, following negotiations initiated in April 2026. The agreement marks a further step in Alstom’s ongoing industrial transformation, designed to strengthen operational performance, focus industrial expertise and enhance the Group’s ability to deliver on strong demand for sustainable rail mobility.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4e6f5c39ec67dda1",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ALSTOM S.A : Alstom franchit une nouvelle étape dans sa transformation industrielle avec un accord sur son site de Kassel, en Allemagne",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424581/0/fr/alstom-s-a-alstom-franchit-une-nouvelle-%C3%A9tape-dans-sa-transformation-industrielle-avec-un-accord-sur-son-site-de-kassel-en-allemagne.html",
+      "published": "2026-12-18T17:00:00Z",
+      "summary": "18 décembre 2026 – Alstom, leader mondial de la mobilité intelligente et durable, et Rheinmetall, groupe technologique intégré spécialisé dans la sécurité et la défense, ont signé un accord concernant l’avenir du site industriel d’Alstom à Kassel, en Allemagne, clôturant un cycle de négociations entamées en avril 2026. Cet accord marque une nouvelle étape dans la transformation industrielle initiée par Alstom pour renforcer la performance opérationnelle du Groupe, concentrer son expertise industrielle et améliorer sa capacité à répondre à la forte demande en matière de mobilité durable.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7e8cb4b2706629e5",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Forestière Equatoriale : Cession de la participation dans Société Bordelaise Africaine",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424571/0/fr/foresti%C3%A8re-equatoriale-cession-de-la-participation-dans-soci%C3%A9t%C3%A9-bordelaise-africaine.html",
+      "published": "2026-12-18T16:45:00Z",
+      "summary": "LA FORESTIÈRE ÉQUATORIALE",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "688d1fa82e613cc6",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "BIC: Share capital reduction by cancellation of Treasury Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424570/0/en/bic-share-capital-reduction-by-cancellation-of-treasury-shares.html",
+      "published": "2026-12-18T16:45:00Z",
+      "summary": "Share Capital Reduction By Cancellation Of Treasury Shares",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "40c853b21fef4e54",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "BIC: Réduction du Capital par annulation des actions auto-détenues",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424570/0/fr/bic-r%C3%A9duction-du-capital-par-annulation-des-actions-auto-d%C3%A9tenues.html",
+      "published": "2026-12-18T16:45:00Z",
+      "summary": "Réduction Du Capital Par Annulation Des Actions Auto-Détenues",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c63da8134957c510",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Reconocimiento a emnify como “Major Player” en el informe IDC MarketScape: Evaluación de proveedores de servicios de conectividad de IoT gestionados a nivel mundial 2026–2027",
+      "url": "http://www.businesswire.com/news/home/20261218501594/es/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T16:23:00Z",
+      "summary": "BERLÍN--(BUSINESS WIRE)--emnify, un proveedor global de conectividad de IoT nativa de la nube, anunció hoy que ha sido nombrado Major Player (Actor principal) en el informe IDC MarketScape: Worldwide Managed IoT Connectivity Services 2026–2027 Vendor Assessment (IDC MarketScape: Evaluación de proveedores de servicios de conectividad de IoT gestionados a nivel mundial 2026–2027) (IDC n.º US54122526, diciembre de 2026). Para emnify, ser nombrado “Major Player” refleja tres fortalezas que aportan",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "511ff8da328b41cd",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "emnify désigné Major Player dans l’IDC MarketScape: Worldwide Managed IoT Connectivity Services 2026–2027 Vendor Assessment",
+      "url": "http://www.businesswire.com/news/home/20261218850944/fr/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T16:23:00Z",
+      "summary": "BERLIN--(BUSINESS WIRE)--emnify, fournisseur mondial de connectivité IoT basée sur le cloud, a annoncé aujourd’hui avoir été désigné Major Player dans l’IDC MarketScape: Worldwide Managed IoT Connectivity Services 2026–2027 Vendor Assessment (IDC #US54122526, décembre 2026). emnify estime que cette désignation en tant que Major Player reflète trois atouts qui apportent plus de rapidité et de contrôle à la connectivité IoT : une plateforme unique pour gérer tous les types de cartes SIM et d’eSIM",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "72183c17cfe36b2d",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ReNew Wound Care and Encore Wound Care Merge to Form RenewCore Health",
+      "url": "https://www.prnewswire.com/news-releases/renew-wound-care-and-encore-wound-care-merge-to-form-renewcore-health-302971865.html",
+      "published": "2026-12-18T16:14:00Z",
+      "summary": "Combined organization brings expanded clinical expertise, ongoing education, and provider resources to more than 1,000 long-term care facilities across 14 states CLEVELAND, Dec. 18, 2026 /PRNewswire/ -- ReNew Wound Care and Encore Wound Care today announced the completion of a merger that...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "c98d85e22c79a1e9",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Enterprises Invest in AI, Integration to Improve Customer Service",
+      "url": "http://www.businesswire.com/news/home/20261218567392/en/Enterprises-Invest-in-AI-Integration-to-Improve-Customer-Service/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T16:00:00Z",
+      "summary": "STAMFORD, Conn.--(BUSINESS WIRE)---- $III #AI--Enterprises are integrating AI and unified customer data foundations into contact centers to increase the value of service interactions, ISG says.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a0c9daea206d29ab",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Jencap Group to Acquire Tysers Live",
+      "url": "https://www.prnewswire.com/news-releases/jencap-group-to-acquire-tysers-live-302971758.html",
+      "published": "2026-12-18T15:47:00Z",
+      "summary": "Acquisition expands Jencap's global entertainment insurance capabilities and builds on its existing UK presence. NEW YORK, Dec. 18, 2026 /PRNewswire/ -- Jencap Group LLC (Jencap) announced today that JCG Wholesale & Specialty Holdings Ltd., a wholly owned subsidiary of Jencap, has entered...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "d2ae61f59a134d7d",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "アジア太平洋地域企業、Google Cloudへの要求水準が高まる",
+      "url": "http://www.businesswire.com/news/home/20261217962629/ja/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T15:40:00Z",
+      "summary": "シドニー--(BUSINESS WIRE)--（ビジネスワイヤ） -- アジア太平洋地域でGoogle Cloudを採用する企業は、AI主導のクラウド環境が拡大する中、プラットフォームによる意思決定の改善とエンジニアリング・サイクルの短縮を期待しています。これは、AIを中心とした世界的なテクノロジー調査・アドバイザリー企業であるインフォメーション・サービス・グループ（ISG）（Nasdaq: III）が発表した新しい調査レポートによるものです。 「2026 ISG Provider Lens® Google Cloudパートナー・エコシステム（アジア太平洋地域）」レポートによると、クラウドの近代化に関する優先事項は地域によって異なります。大規模なデジタル・エンジニアリングの人材を抱えるインドや東南アジアの一部地域の企業は、経済的な事業拡大を模索しています。オーストラリアとニュージーランドの購入企業は、リスク評価と組織的な説明責任に焦点を当てた、制御された近代化を進めています。アジア太平洋地域の規制が厳しいセクターでは、データ・レジデンシーとセキュリティー要件に基づき、ワークロードの配",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "df2147cecee22c22",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "亞太區企業對 Google Cloud 提出更高要求",
+      "url": "http://www.businesswire.com/news/home/20261217828291/zh-HK/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T15:35:00Z",
+      "summary": "雪梨--(BUSINESS WIRE)--(美國商業資訊)-- 全球以 AI 為核心的科技研究與顧問公司 Information Services Group (ISG) (Nasdaq: III) 今日發布最新研究報告指出，在 AI 驅動程度日益提高的雲端環境中，採用 Google Cloud 的亞太區企業期待該平台能改善決策並縮短工程週期。 《2026 年亞太區 ISG Provider Lens® Google Cloud 合作夥伴生態系》報告發現，區域內各地的雲端現代化優先順序不盡相同。印度與部分東南亞地區的企業擁有龐大數位工程人力，正尋求以具成本效益的方式擴展營運規模。澳洲與紐西蘭的採購方則著重風險評估與組織權責，以妥善控管的方式推動現代化轉型。在亞太區受高度監管的產業中，企業依據資料駐留與資安要求，決定工作負載的部署位置以及 AI 系統存取企業資訊的權限。 ISG 亞太區合夥人暨區域主管 Michael Gale 表示：「亞太區企業期待 Google Cloud 投資能為業務運作模式帶來可衡量的改善。Google Cloud 移轉計畫必須明確說明軟體、資料與作業方式將如何改",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "III"
+      ],
+      "id": "b09a85d87d0ec926",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "亚太地区企业提高对Google Cloud的要求",
+      "url": "http://www.businesswire.com/news/home/20261217069111/zh-CN/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T15:29:00Z",
+      "summary": "悉尼--(BUSINESS WIRE)--(美国商业资讯)-- 全球以AI为核心的技术研究与咨询公司Information Services Group（ISG）（Nasdaq: III）今天发布的一份新研究报告显示，在日益由AI驱动的云环境中，亚太地区采用Google Cloud的企业期望该平台能够改善决策并缩短工程周期。 面向亚太地区的《2026年ISG Provider Lens® Google Cloud合作伙伴生态系统》（2026 ISG Provider Lens®Google Cloud Partner Ecosystem）报告发现，该地区各国的云现代化优先级各不相同。印度和东南亚部分地区的企业拥有庞大的数字工程人才队伍，寻求经济高效地扩大运营规模。澳大利亚和新西兰的买家正在开展可控的现代化改造，重点关注风险评估和组织问责制。在亚太地区受严格监管的行业中，企业利用数据驻留和安全要求来决定工作负载的部署位置以及AI系统对企业信息的访问权限。 ISG亚太区合伙人兼区域负责人Michael Gale表示：“亚太地区的企业期望Google Cloud投资能够切实改善其业务运作方式",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f82fbdfbb1cd858f",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Davidson Kempner Capital Management LP : Form 8.3 - Tate & Lyle Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424518/0/en/davidson-kempner-capital-management-lp-form-8-3-tate-lyle-plc.html",
+      "published": "2026-12-18T15:20:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5225ef1a9e63cd55",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Sprott, Yellow Cake in advanced talks for potential combination",
+      "url": "https://seekingalpha.com/news/4684440-sprott-yellow-cake-in-advanced-talks-for-potential-combination?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-18T15:17:45Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "47a9952f3e20431f",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CTS Eventim speculated to have attracted takeover interest - report",
+      "url": "https://seekingalpha.com/news/4684432-cts-eventim-speculated-to-have-attracted-takeover-interest-report?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-18T15:03:30Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "abf6e9f937307943",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Coupa Named a Leader in the 2026 IDC MarketScape for AI-Enabled Sourcing Applications for the Third Time",
+      "url": "http://www.businesswire.com/news/home/20261218996956/en/Coupa-Named-a-Leader-in-the-2026-IDC-MarketScape-for-AI-Enabled-Sourcing-Applications-for-the-Third-Time/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T15:00:00Z",
+      "summary": "FOSTER CITY, Calif.--(BUSINESS WIRE)--Coupa, the leading platform for autonomous spend management, today announced that it has been named a Leader in the 2026 IDC MarketScape for AI-Enabled Sourcing Applications (Doc #US55043826, December 2026) Coupa believes the continued recognition reflects the strength of its sourcing capabilities as part of a complete spend management platform, informed by community data at scale and the ability to model real-world trade-offs before an award is made. The I",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9c64fd89b8bde7e4",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Stonepeak and Bernhard Complete Acquisition of Cleco",
+      "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html",
+      "published": "2026-12-18T15:00:00Z",
+      "summary": "NEW YORK and BATON ROUGE, La. and PINEVILLE, La. and VICTORIA, BC , Dec. 18, 2026 /PRNewswire/ -- Stonepeak and Bernhard Capital Partners (\"Bernhard\") today announced that they have completed the acquisition of Cleco Group LLC (\"Cleco\" or the \"Company\") from a consortium comprised of...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "7cf1f2197fc5ed1e",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial Credit Union sign an agreement for the acquisition of the assets of First Federal Bank of Wisconsin",
+      "url": "https://www.prnewswire.com/news-releases/ffbw-inc-first-federal-bank-of-wisconsin-and-trustone-financial-credit-union-sign-an-agreement-for-the-acquisition-of-the-assets-of-first-federal-bank-of-wisconsin-302971466.html",
+      "published": "2026-12-18T15:00:00Z",
+      "summary": "PLYMOUTH, Minn. and WAUKESHA, Wis., Dec. 18, 2026 /PRNewswire/ -- FFBW, Inc. (\"FFBW\") (OTCQX: FFBW), the holding company for First Federal Bank of Wisconsin (\"First Federal Bank\"), First Federal Bank and TruStone Financial Credit Union (\"TruStone Financial\" or \"TruStone\") announced today...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "ed0977f00accc7ad",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "PHOENIX INVESTORS ACQUIRES FORMER TENNECO FACILITY IN HARTWELL, GEORGIA",
+      "url": "https://www.prnewswire.com/news-releases/phoenix-investors-acquires-former-tenneco-facility-in-hartwell-georgia-302971304.html",
+      "published": "2026-12-18T14:30:00Z",
+      "summary": "399,422-square-foot former Tenneco campus on nearly 60 acres to be reimagined as a modern, multi-tenant industrial destination HARTWELL, Ga., Dec. 18, 2026 /PRNewswire/ -- An affiliate of Phoenix Investors (\"Phoenix\"), a national commercial real estate investment firm based in Milwaukee,...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "7292b2c1a4fb586c",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "The Pinebrook Group Acquires Taconic Sport & Racquet in Hopewell Junction",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424422/0/en/the-pinebrook-group-acquires-taconic-sport-racquet-in-hopewell-junction.html",
+      "published": "2026-12-18T14:17:00Z",
+      "summary": "The Pinebrook Group acquired Taconic Sport & Racquet, the year-round tennis and pickleball club in Hopewell Junction, N.Y.; staff and programs continue.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "5f822b20c342f33e",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Progressive to acquire Fetch Pet Insurance for ~$1.2B",
+      "url": "https://seekingalpha.com/news/4684419-progressive-to-acquire-fetch-pet-insurance-for-12b?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-18T14:09:21Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "7ff1b6cc41432c52",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CenExel Expands South Florida Footprint with Acquisition of OptimusU, Establishing CenExel Miami",
+      "url": "https://www.prnewswire.com/news-releases/cenexel-expands-south-florida-footprint-with-acquisition-of-optimusu-establishing-cenexel-miami-302971146.html",
+      "published": "2026-12-18T14:02:00Z",
+      "summary": "DRAPER, Utah, Dec. 18, 2026 /PRNewswire/ -- CenExel Clinical Research, a leading, wholly owned clinical trial site network, today announced the acquisition of OptimusU Clinical Research, located in Miami, FL. Following the transaction, the site will operate as CenExel Miami. The...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "bf7182c390d7dbf4",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Integration Health Closes 2026 With National Growth Recognition, a Larger Perfusion Network, and Expanded ECMO Education",
+      "url": "https://www.prnewswire.com/news-releases/integration-health-closes-2026-with-national-growth-recognition-a-larger-perfusion-network-and-expanded-ecmo-education-302971483.html",
+      "published": "2026-12-18T14:00:00Z",
+      "summary": "Company growth accelerates as network grows to 1,700+ perfusionists as on-site ECMO training more than doubles DALLAS, Dec. 18, 2026 /PRNewswire/ -- Integration Health, which builds, staffs and supports ECMO, perfusion and NRP programs for hospitals and organ procurement organizations,...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5e226a88c02e21eb",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "F&F Decides Not to Exercise Right of First Refusal on TaylorMade",
+      "url": "https://www.prnewswire.com/news-releases/ff-decides-not-to-exercise-right-of-first-refusal-on-taylormade-302971662.html",
+      "published": "2026-12-18T14:00:00Z",
+      "summary": "Realizing Investment Returns to Secure Funding for Mid- to Long-Term Growth SEOUL, South Korea, Dec. 18, 2026 /PRNewswire/ -- F&F Co., Ltd. (KRX: 383220), led by CEO Chang-soo Kim, announced today that it has decided not to exercise its right of first refusal (ROFR) in connection with the...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a0c6b190f77a0ad1",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Serapha Bio Completes Closing of Merger with Boundless Bio and Previously Announced $230M Private Financings",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424384/0/en/serapha-bio-completes-closing-of-merger-with-boundless-bio-and-previously-announced-230m-private-financings.html",
+      "published": "2026-12-18T14:00:00Z",
+      "summary": "Serapha is advancing SERP-01, a potential best-in-class in vivo base editor for the treatment of alpha-1 antitrypsin deficiency (AATD)",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "012e0c5831e32f99",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Progressive Announces Agreement to Acquire Fetch Pet Insurance",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424365/0/en/progressive-announces-agreement-to-acquire-fetch-pet-insurance.html",
+      "published": "2026-12-18T13:59:00Z",
+      "summary": "MAYFIELD VILLAGE, Ohio, Dec. 18, 2026 (GLOBE NEWSWIRE) -- The Progressive Corporation (NYSE: PGR) today announced that it has entered into a definitive agreement to acquire Fetch Pet Insurance (“Fetch”), from Warburg Pincus, for approximately $1.2 billion in cash. The acquisition is subject to customary closing conditions, including receipt of certain required regulatory approvals.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition",
+        "definitive agreement"
+      ],
+      "tickers": [
+        "PGR"
+      ],
+      "id": "9561e15c898eac5d",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Data Storage Corporation Signs Definitive Agreement to Acquire Nodeware®, An AI-Driven Cybersecurity Company",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424362/0/en/data-storage-corporation-signs-definitive-agreement-to-acquire-nodeware-an-ai-driven-cybersecurity-company.html",
+      "published": "2026-12-18T13:45:00Z",
+      "summary": "Nodeware expected to extend DTST’s continuity and compliance heritage into cybersecurity; purchase consideration is primarily tied to post-closing performance Nodeware expected to extend DTST’s continuity and compliance heritage into cybersecurity; purchase consideration is primarily tied to post-closing performance",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "definitive agreement"
+      ],
+      "tickers": [],
+      "id": "a616456739de43a2",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - Irish Residential Properties REIT plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424360/0/en/form-8-3-irish-residential-properties-reit-plc.html",
+      "published": "2026-12-18T13:44:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ce40c60b0ce93969",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tilray to acquire Carlsberg’s Canadian business for C$100M",
+      "url": "https://seekingalpha.com/news/4684394-tilray-acquire-carlsbergs-canadian-business?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-18T13:38:56Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "16b4a9a484fa4794",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Lexxel Acquires MVN Associates, Expanding Marine and Power Generation Infrastructure Capabilities",
+      "url": "https://www.prnewswire.com/news-releases/lexxel-acquires-mvn-associates-expanding-marine-and-power-generation-infrastructure-capabilities-302971734.html",
+      "published": "2026-12-18T13:30:00Z",
+      "summary": "Adds marine and waterfront repair, restoration, and EPC expertise; Avance Investment Management supports acquisition with follow-on investment ROCHESTER, N.Y., Dec. 18, 2026 /PRNewswire/ -- Lexxel (\"Lexxel\" or the \"Company\"), a provider of specialty maintenance and repair services to...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "a65d19fd700930fd",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Brink’s offloads NoteMachine/TestLink UK to receive CMA approval for NCR Atleos",
+      "url": "https://seekingalpha.com/news/4684363-brinks-offloads-notemachinetestlink-uk-to-receive-cma-approval-for-ncr-atleos?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-18T13:19:03Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1b35eda3ffea6919",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": [
+        {
+          "category": "antitrust",
+          "label": "Antitrust / reglementare",
+          "severity": "medium",
+          "keyword": "CMA"
+        }
+      ]
+    },
+    {
+      "title": "Sterling Infrastructure to acquire Birdsong Construction for $405M",
+      "url": "https://seekingalpha.com/news/4684381-sterling-infrastructure-to-acquire-birdsong-construction-for-405m?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-18T13:12:37Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "7eb8c12c0a9e168c",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Addtronics Expands Packaging Automation Capabilities with Acquisition of Starview Packaging Machinery",
+      "url": "https://www.prnewswire.com/news-releases/addtronics-expands-packaging-automation-capabilities-with-acquisition-of-starview-packaging-machinery-302971348.html",
+      "published": "2026-12-18T13:07:00Z",
+      "summary": "LEBANON, Mo., Dec. 18, 2026 /PRNewswire/ -- Addtronics, LP (\"Addtronics\"), an aggregator of high-quality, niche automation technology and solution providers innovating for the life sciences and other industries, announced today that it has acquired Starview Packaging Machinery, Inc....",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "f0dc2a7238a6404e",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Wolters Kluwer acquires Dutch legal AI provider Zeno",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424341/0/en/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno.html",
+      "published": "2026-12-18T13:07:00Z",
+      "summary": "Wolters Kluwer Legal & Regulatory has today signed and completed an agreement to acquire Zeno, a Dutch legal AI startup, for up to €30 million.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "342ff7ab3f6dfbad",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Optimum Announces $19M Fiber Investment in Point Pleasant Borough and Brick Township as Optimum Fiber Goes Live in East Brunswick, New Jersey",
+      "url": "http://www.businesswire.com/news/home/20261217329702/en/Optimum-Announces-19M-Fiber-Investment-in-Point-Pleasant-Borough-and-Brick-Township-as-Optimum-Fiber-Goes-Live-in-East-Brunswick-New-Jersey/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T13:00:00Z",
+      "summary": "POINT PLEASANT, N.J. & BRICK TOWNSHIP, N.J.--(BUSINESS WIRE)--Optimum today announces the planned deployment of its 100% fiber-to-the-home network in Point Pleasant Borough and Brick Township, New Jersey, which will enable thousands of residents and businesses to enjoy the company’s fastest internet speeds, TV and phone services for the very first time. Optimum Mobile services are available to customers in these areas as well as across the Optimum footprint.Residents and businesses in Point Plea",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d8286e5e82ec8cf1",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "AGNICO EAGLE ANNOUNCES INVESTMENT IN W2 CRITICAL MINERALS CORP.",
+      "url": "https://www.prnewswire.com/news-releases/agnico-eagle-announces-investment-in-w2-critical-minerals-corp-302971714.html",
+      "published": "2026-12-18T13:00:00Z",
+      "summary": "Stock Symbol: AEM (NYSE and TSX) TORONTO, Dec. 18, 2026 /PRNewswire/ -- Agnico Eagle Mines Limited (NYSE: AEM) (TSX: AEM) (\"Agnico Eagle\") announced that, on December 17, 2026, it acquired 4,000,000 common shares (\"Common Shares\") of W2 Critical Minerals Corp. (\"W2\") upon the conversion...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "AEM"
+      ],
+      "id": "d31aed1b6e2dad5d",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Plamondon Hospitality Partners Expands Statewide Footprint With First Eastern Shore Acquisition",
+      "url": "https://www.prnewswire.com/news-releases/plamondon-hospitality-partners-expands-statewide-footprint-with-first-eastern-shore-acquisition-302971340.html",
+      "published": "2026-12-18T13:00:00Z",
+      "summary": "Frederick-Based Hotel Operator Adds the 74-Room Hampton Inn Easton to Its Growing Mid-Atlantic Portfolio FREDERICK, Md., Dec. 18, 2026 /PRNewswire/ -- Plamondon Hospitality Partners, headquartered in Frederick, Maryland, announces the acquisition of the Hampton Inn Easton, a Hilton...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "2621323bbecdffef",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
+      "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html",
+      "published": "2026-12-18T13:00:00Z",
+      "summary": "Merger Expected to Close Monday, January 4, 2027 Experienced 10-Member OlinHuntsman Board Named CLAYTON, Mo. and THE WOODLANDS, Texas, Dec. 18, 2026 /PRNewswire/ -- Olin Corporation (NYSE: OLN) and Huntsman Corporation (NYSE: HUN) today announced receipt of all required regulatory...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [
+        "HUN",
+        "OLN"
+      ],
+      "id": "371db580361d904e",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Sterling Announces Agreement to Acquire Birdsong Construction Company",
+      "url": "https://www.prnewswire.com/news-releases/sterling-announces-agreement-to-acquire-birdsong-construction-company-302971441.html",
+      "published": "2026-12-18T13:00:00Z",
+      "summary": "Acquisition Strengthens E-Infrastructure Site Development Capabilities Across Attractive Southern Markets THE WOODLANDS, Texas, Dec. 18, 2026 /PRNewswire/ -- Sterling Infrastructure, Inc. (NasdaqGS: STRL) (\"Sterling\" or \"the Company\") today announced that it has signed a definitive...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "868832d32f836e20",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tilray Brands to Acquire Carlsberg’s Canadian Business, Becoming Canada's Fourth-Largest Brewer and Growing Its Global Beverage Business to Over US$500 Million in Expected Annualized Revenue Across 25 Countries and Four Continents",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424310/0/en/tilray-brands-to-acquire-carlsberg-s-canadian-business-becoming-canada-s-fourth-largest-brewer-and-growing-its-global-beverage-business-to-over-us-500-million-in-expected-annualize.html",
+      "published": "2026-12-18T13:00:00Z",
+      "summary": "Acquisition Expands Tilray’s Beverage Portfolio with Established Canadian Brands Laker and Waterloo and Secures Canadian Licensing Rights to Iconic Global Brands Carlsberg, Tuborg, Kronenbourg 1664 Blanc, Somersby, Seth & Riley’s Garage and Holsten",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "29493633c58adef1",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "诺贝尔奖得主朱棣文博士联合创立的 Catharos 完成6800万美元融资并收购 Flux XII，以面向商业化部署打造碳捕集技术",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424316/0/zh-hans/%E8%AF%BA%E8%B4%9D%E5%B0%94%E5%A5%96%E5%BE%97%E4%B8%BB%E6%9C%B1%E6%A3%A3%E6%96%87%E5%8D%9A%E5%A3%AB%E8%81%94%E5%90%88%E5%88%9B%E7%AB%8B%E7%9A%84-catharos-%E5%AE%8C%E6%88%906800%E4%B8%87%E7%BE%8E%E5%85%83%E8%9E%8D%E8%B5%84%E5%B9%B6%E6%94%B6%E8%B4%AD-flux-xii-%E4%BB%A5%E9%9D%A2%E5%90%91%E5%95%86%E4%B8%9A%E5%8C%96%E9%83%A8%E7%BD%B2%E6%89%93%E9%80%A0%E7%A2%B3%E6%8D%95%E9%9B%86%E6%8A%80%E6%9C%AF.html",
+      "published": "2026-12-18T13:00:00Z",
+      "summary": "Catharos 将领导团队、电化学平台和制造能力汇集于一家公司，致力于让碳捕集具备商业可行性，而这是行业十年来一直难以做到的事 Catharos 将领导团队、电化学平台和制造能力汇集于一家公司，致力于让碳捕集具备商业可行性，而这是行业十年来一直难以做到的事",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1ff1aed28006ab49",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "AIFU Announces Proposed Acquisition of TY Management, Expanding into the Mobile Charging Robot Business",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424321/0/en/aifu-announces-proposed-acquisition-of-ty-management-expanding-into-the-mobile-charging-robot-business.html",
+      "published": "2026-12-18T13:00:00Z",
+      "summary": "SHENZHEN, China, Dec. 18, 2026 (GLOBE NEWSWIRE) -- AIFU Inc. (NASDAQ: AIFU) (“AIFU” or the “Company”), a technology-driven diversified business group, today announced that it has entered into a definitive agreement with EquiHorizon Management Limited and Flux Management Limited (collectively, the “Sellers”) to acquire 100% of the equity interests in TY Management Company Limited (the “Target Company”) in an all-stock transaction, expanding the Group’s presence in the intelligent manufacturing and robotics sectors.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition",
+        "definitive agreement"
+      ],
+      "tickers": [
+        "AIFU"
+      ],
+      "id": "89fe584b398f328b",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Rapala VMC Further Sharpens Its Focus on Its Global Strengths in the Recreational Fishing Business",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424333/0/en/rapala-vmc-further-sharpens-its-focus-on-its-global-strengths-in-the-recreational-fishing-business.html",
+      "published": "2026-12-18T13:00:00Z",
+      "summary": "Rapala VMC transfers its Peltonen winter sports business through a management buyout, securing ski production in Finland and focusing on fishing.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "buyout"
+      ],
+      "tickers": [],
+      "id": "2c21bc6a5fc3a7ef",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Rapala VMC keskittää toimintaansa entistä vahvemmin urheilukalastusliiketoiminnan globaaleihin vahvuuksiin",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424333/0/fi/rapala-vmc-keskitt%C3%A4%C3%A4-toimintaansa-entist%C3%A4-vahvemmin-urheilukalastusliiketoiminnan-globaaleihin-vahvuuksiin.html",
+      "published": "2026-12-18T13:00:00Z",
+      "summary": "Rapala VMC siirtää Peltonen-talviurheiluliiketoimintansa johdon yritysostolla, turvaten suksituotannon Suomessa ja keskittyen kalastusliiketoimintaan.",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a2fa9140fedc8e96",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - Vesuvius Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424291/0/en/man-group-plc-form-8-3-vesuvius-plc.html",
+      "published": "2026-12-18T12:07:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d4f1f28f0de5be4f",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - Gamma Communications Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424263/0/en/man-group-plc-form-8-3-gamma-communications-plc.html",
+      "published": "2026-12-18T11:34:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b409456d906f42e6",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - RHI Magnesita N.V.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424248/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html",
+      "published": "2026-12-18T11:32:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "05232fe0092ee13d",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Madison Air and ebm-papst Begin New Chapter Following Acquisition",
+      "url": "https://www.prnewswire.com/news-releases/madison-air-and-ebm-papst-begin-new-chapter-following-acquisition-302971684.html",
+      "published": "2026-12-18T11:24:00Z",
+      "summary": "Creates a stronger global company with expanded capabilities across airflow and air quality solutions, nearly doubling Madison Air's addressable market while expanding opportunities in commercial markets, aftermarket, and services. Transaction is expected to be accretive to adjusted...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "e5814642ed468343",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "emnify named a Major Player in the IDC MarketScape: Worldwide Managed IoT Connectivity Services 2026–2027 Vendor Assessment",
+      "url": "http://www.businesswire.com/news/home/20261218336841/en/emnify-named-a-Major-Player-in-the-IDC-MarketScape-Worldwide-Managed-IoT-Connectivity-Services-2026%E2%80%932027-Vendor-Assessment/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T11:00:00Z",
+      "summary": "BERLIN--(BUSINESS WIRE)--The first IDC MarketScape recognition for emnify comes as the company advances innovation in SGP.32, security, AI and automation.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9bcd3ff3bbc6d075",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - BODYCOTE PLC - Ordinary Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424217/0/en/dimensional-fund-advisors-ltd-form-8-3-bodycote-plc-ordinary-shares.html",
+      "published": "2026-12-18T09:54:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "11ee4e92d1dad4c0",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - [APTITUDE SOFTWARE GROUP PLC - 17 12 2026] - (CGAML)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424213/0/en/form-8-3-aptitude-software-group-plc-17-12-2026-cgaml.html",
+      "published": "2026-12-18T09:40:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d6d345fe3bb4f03c",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.5 (EPT/RI) - Pharos Energy Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424212/0/en/form-8-5-ept-ri-pharos-energy-plc.html",
+      "published": "2026-12-18T09:40:00Z",
+      "summary": "PUBLIC DEALING DISCLOSURE BY AN EXEMPT PRINCIPAL TRADER WITH RECOGNISED INTERMEDIARY STATUS DEALING IN A CLIENT-SERVING CAPACITY Rule 8.5 of the Takeover Code (the “Code”",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "173fa161cf50d610",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - PROLOGIS INC - Ordinary Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424201/0/en/dimensional-fund-advisors-ltd-form-8-3-prologis-inc-ordinary-shares.html",
+      "published": "2026-12-18T08:40:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "00cb1a2fef0dee2e",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TP-Link Systems Changes Its Name to Arqorem",
+      "url": "http://www.businesswire.com/news/home/20261218199578/en/TP-Link-Systems-Changes-Its-Name-to-Arqorem/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T08:01:00Z",
+      "summary": "IRVINE, Calif.--(BUSINESS WIRE)--TP-Link Systems Inc. today announced that it has changed its corporate name to Arqorem Inc. The new name reflects the company’s long-term commitment to the United States and its growth beyond consumer networking. TP-Link will remain the brand customers see on home networking products, including Archer routers and Deco mesh Wi-Fi systems. Investing in U.S. innovation and manufacturing Arqorem reaffirmed its commitment to invest $1 billion in U.S. research and dev",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "765259031ea9ff55",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "6K to go public in $550M merger with D. Boral Acquisition",
+      "url": "https://seekingalpha.com/news/4684206-6k-to-go-public-in-550m-merger-with-d-boral-acquisition?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-18T07:36:11Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "f228240c2c6850d3",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Byline Bancorp to buy F.N.B.C. of La Grange in $66.5M all-stock deal",
+      "url": "https://seekingalpha.com/news/4684200-byline-bancorp-to-buy-fnbc-of-la-grange-in-665m-all-stock-deal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-18T05:46:06Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2c5228b8021b1c44",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Renesas Electronics to acquire PLM software firm Aras for $2.25B in cash",
+      "url": "https://seekingalpha.com/news/4684199-renesas-electronics-to-acquire-plm-software-firm-aras-for-225b-in-cash?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-18T05:35:04Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "02de6471485349a9",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "GI Partners to Sell Aras to Renesas for $2.25 Billion",
+      "url": "https://www.prnewswire.com/news-releases/gi-partners-to-sell-aras-to-renesas-for-2-25-billion-302971420.html",
+      "published": "2026-12-18T03:01:00Z",
+      "summary": "SAN FRANCISCO, Dec. 17, 2026 /PRNewswire/ -- GI Partners, a leading private investment firm, today announced the signing of a definitive agreement to sell Aras, a provider of digital thread solutions for product lifecycle management (PLM) and engineering AI, to Renesas Electronics...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "definitive agreement"
+      ],
+      "tickers": [],
+      "id": "bfaeefb736dd9e21",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "HASA Inc. Acquires Recreational Water Mini-Bulk Business in North Texas from PVS Chemicals",
+      "url": "https://www.prnewswire.com/news-releases/hasa-inc-acquires-recreational-water-mini-bulk-business-in-north-texas-from-pvs-chemicals-302971358.html",
+      "published": "2026-12-18T01:14:00Z",
+      "summary": "VALENCIA, Calif., Dec. 17, 2026 /PRNewswire/ -- HASA Inc. (www.hasa.com), a leading producer and distributor of high-quality water treatment solutions, today announced that it has acquired the recreational water mini-bulk business serving North Texas from PVS DX, Inc. (\"PVS DX\") and PVS...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "81c26ea92a57fd2b",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
     {
       "title": "ProLogium and TDAC Provide Update on Proposed Business Combination",
       "url": "https://www.globenewswire.com/news-release/2026/12/18/3424153/0/en/prologium-and-tdac-provide-update-on-proposed-business-combination.html",
@@ -21,6 +1469,32 @@
       "tickers": [],
       "id": "b0558210d4efa34a",
       "fetched_at": "2026-12-18T01:02:05Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Arrcus Expands Footprint in Japan Through Collaboration With 1Finity, Welcoming APRESIA as a New Channel Partner",
+      "url": "http://www.businesswire.com/news/home/20261217988158/en/Arrcus-Expands-Footprint-in-Japan-Through-Collaboration-With-1Finity-Welcoming-APRESIA-as-a-New-Channel-Partner/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T01:00:00Z",
+      "summary": "SAN JOSE, Calif.--(BUSINESS WIRE)--Arrcus, the leader in networking infrastructure, today announced the continued expansion of its business in Japan with the signing of APRESIA Systems, Ltd. (APRESIA) as a new channel partner through 1Finity, a business partner for Arrcus solutions in Japan. APRESIA, an Arrcus technical partner since 2023, will resell and integrate the Arrcus ArcOS network operating system for Japanese carriers, cloud and AI operators, data center operators, enterprises and the",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1ed1276358b5719c",
+      "fetched_at": "2026-12-18T18:02:57Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Firms in Asia Pacific Increase Demands on Google Cloud",
+      "url": "http://www.businesswire.com/news/home/20261217200102/en/Firms-in-Asia-Pacific-Increase-Demands-on-Google-Cloud/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T01:00:00Z",
+      "summary": "SYDNEY--(BUSINESS WIRE)---- $III #AI--Firms in Asia Pacific adopting Google Cloud expect it to improve decision-making and shorten engineering cycles in AI-powered environments, ISG says.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1b64d329ed5e070b",
+      "fetched_at": "2026-12-18T18:02:57Z",
       "risk_tags": []
     },
     {
@@ -1282,6 +2756,21 @@
       ],
       "id": "e1ddc7ec782b9fcf",
       "fetched_at": "2026-12-17T22:26:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Thomasville Bancshares acquires Cypress Capital, terms undisclosed",
+      "url": "https://seekingalpha.com/news/4684075-thomasville-bancshares-acquires-cypress-capital-terms-undisclosed?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-17T20:32:41Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "67e951d17eed3755",
+      "fetched_at": "2026-12-18T18:02:57Z",
       "risk_tags": []
     },
     {

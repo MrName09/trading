@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T01:02:06Z",
+  "generated_at": "2026-12-18T18:02:58Z",
   "deals": {
     "PRTH-2026-09": {
       "ticker": "PRTH",
@@ -33,6 +33,20 @@
       "target_name": "RXO, Inc.",
       "aliases": [],
       "items": [
+        {
+          "id": "https://finnhub.io/api/news?id=a0783956e1a7d0a046d4b7ea27b9a686e257847a84ab783cb4f74399e42f9d91",
+          "title": "RXO (RXO) Stock Looks Above Fair Value On Cash Flow Estimates",
+          "source": "finnhub:Yahoo",
+          "published": "2026-12-17T14:11:51Z",
+          "url": "https://finnhub.io/api/news?id=a0783956e1a7d0a046d4b7ea27b9a686e257847a84ab783cb4f74399e42f9d91",
+          "summary": "RXO has delivered a very strong year so far, which puts fresh attention on whether the current share price lines up with what its cash flows can support. With that kind of run behind it and major corporate developments in play, the question now is how much of RXO’s future cash generation is already ",
+          "match_score": 7,
+          "match_reasons": [
+            "ticker în text",
+            "Finnhub (știri pe companie)"
+          ],
+          "risk_tags": []
+        },
         {
           "id": "https://finnhub.io/api/news?id=97f7349ce5ef905664aba51bf2334c4be3ff3bd2c6564a8a511cca54286bb9e5",
           "title": "RXO Recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Fourth-Party Logistics",
@@ -94,7 +108,7 @@
     }
   },
   "finnhub_last": {
-    "PRTH": "2026-12-18T00:26:00Z",
-    "RXO": "2026-12-18T00:26:00Z"
+    "PRTH": "2026-12-18T18:02:58Z",
+    "RXO": "2026-12-18T18:02:58Z"
   }
 }

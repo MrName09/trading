@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T01:02:06Z",
+  "generated_at": "2026-12-18T18:02:59Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,296 @@
     }
   },
   "alerts": [
+    {
+      "id": "ee98b9635414",
+      "key": "candidate:0001213900-26-130694",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Burtech Acquisition Corp II (BRKH)",
+      "message": "425 din 2026-12-18, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "BRKH",
+      "link": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026130694/0001213900-26-130694-index.htm",
+      "created_at": "2026-12-18T18:02:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "2355865161f7",
+      "key": "candidate:0001213900-26-130656",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Rising Dragon Acquisition Corp. (RDAC)",
+      "message": "8-K din 2026-12-18, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "RDAC",
+      "link": "https://www.sec.gov/Archives/edgar/data/2018145/000121390026130656/0001213900-26-130656-index.htm",
+      "created_at": "2026-12-18T18:02:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "b9bb0f9bbb98",
+      "key": "candidate:0001213900-26-130597",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: D. Boral Acquisition I Corp. (DBCA)",
+      "message": "425 din 2026-12-18, scor 5; cuvinte: agreement and plan of merger, hart-scott-rodino",
+      "ticker": "DBCA",
+      "link": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026130597/0001213900-26-130597-index.htm",
+      "created_at": "2026-12-18T18:02:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "425"
+    },
+    {
+      "id": "cddc8173839e",
+      "key": "candidate:0001213900-26-130594",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: D. Boral Acquisition I Corp. (DBCA)",
+      "message": "8-K din 2026-12-18, scor 5; cuvinte: agreement and plan of merger, hart-scott-rodino",
+      "ticker": "DBCA",
+      "link": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026130594/0001213900-26-130594-index.htm",
+      "created_at": "2026-12-18T18:02:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "217e284d2219",
+      "key": "candidate:0001193125-26-502206",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Werewolf Therapeutics, Inc. (HOWL)",
+      "message": "425 din 2026-12-18, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "HOWL",
+      "link": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526502206/0001193125-26-502206-index.htm",
+      "created_at": "2026-12-18T18:02:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "e1d19dfc0ce8",
+      "key": "candidate:0001193125-26-502197",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Werewolf Therapeutics, Inc. (HOWL)",
+      "message": "8-K din 2026-12-18, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "HOWL",
+      "link": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526502197/0001193125-26-502197-index.htm",
+      "created_at": "2026-12-18T18:02:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "2d1454edca2e",
+      "key": "candidate:0001193125-26-502195",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Intercontinental Exchange, Inc. (ICE)",
+      "message": "8-K din 2026-12-18, scor 5; cuvinte: merger agreement, agreement and plan of merger, exchange ratio",
+      "ticker": "ICE",
+      "link": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/0001193125-26-502195-index.htm",
+      "created_at": "2026-12-18T18:02:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "62c9bb364161",
+      "key": "candidate:0001193125-26-502190",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: MARKETAXESS HOLDINGS INC (MKTX)",
+      "message": "8-K din 2026-12-18, scor 12; cuvinte: merger agreement, per share in cash, agreement and plan of merger, in cash, without interest, exchange ratio",
+      "ticker": "MKTX",
+      "link": "https://www.sec.gov/Archives/edgar/data/1278021/000119312526502190/0001193125-26-502190-index.htm",
+      "created_at": "2026-12-18T18:02:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5,
+        "ntfy": true
+      },
+      "score": 12,
+      "form": "8-K"
+    },
+    {
+      "id": "315ba569a711",
+      "key": "candidate:0001193125-26-502188",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: BILL Holdings, Inc. (BILL)",
+      "message": "PREM14A din 2026-12-18, scor 19; cuvinte: merger agreement, tender offer, per share in cash, agreement and plan of merger, in cash, without interest, termination fee",
+      "ticker": "BILL",
+      "link": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526502188/0001193125-26-502188-index.htm",
+      "created_at": "2026-12-18T18:02:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5,
+        "ntfy": true
+      },
+      "score": 19,
+      "form": "PREM14A"
+    },
+    {
+      "id": "eb81d076b65a",
+      "key": "candidate:0001193125-26-501998",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: SEACOR Marine Holdings Inc. (SMHI)",
+      "message": "8-K din 2026-12-18, scor 11; cuvinte: merger agreement, agreement and plan of merger, in cash, without interest, termination fee",
+      "ticker": "SMHI",
+      "link": "https://www.sec.gov/Archives/edgar/data/1690334/000119312526501998/0001193125-26-501998-index.htm",
+      "created_at": "2026-12-18T18:02:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5,
+        "ntfy": true
+      },
+      "score": 11,
+      "form": "8-K"
+    },
+    {
+      "id": "0806227617e1",
+      "key": "candidate:0001193125-26-501836",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Array Technologies, Inc. (ARRY)",
+      "message": "S-4 din 2026-12-18, scor 10; cuvinte: merger agreement, tender offer, agreement and plan of merger, termination fee, hart-scott-rodino, exchange ratio",
+      "ticker": "ARRY",
+      "link": "https://www.sec.gov/Archives/edgar/data/1820721/000119312526501836/0001193125-26-501836-index.htm",
+      "created_at": "2026-12-18T18:02:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5
+      },
+      "score": 10,
+      "form": "S-4"
+    },
+    {
+      "id": "95bad7441433",
+      "key": "candidate:0001193125-26-501708",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: GRAN TIERRA ENERGY INC. (GTE)",
+      "message": "SC TO-C din 2026-12-18, scor 5; cuvinte: tender offer, offer to purchase",
+      "ticker": "GTE",
+      "link": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526501708/0001193125-26-501708-index.htm",
+      "created_at": "2026-12-18T18:02:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5
+      },
+      "score": 5,
+      "form": "SC TO-C"
+    },
+    {
+      "id": "57edc5c85836",
+      "key": "candidate:0001193125-26-501669",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: GRAN TIERRA ENERGY INC. (GTE)",
+      "message": "8-K din 2026-12-18, scor 5; cuvinte: tender offer, offer to purchase",
+      "ticker": "GTE",
+      "link": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526501669/0001193125-26-501669-index.htm",
+      "created_at": "2026-12-18T18:02:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "87df2fce6bbc",
+      "key": "candidate:0001140361-26-048511",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: SUNation Energy, Inc. (SUNE)",
+      "message": "8-K din 2026-12-17, scor 5; cuvinte: merger agreement, agreement and plan of merger, exchange ratio",
+      "ticker": "SUNE",
+      "link": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048511/0001140361-26-048511-index.htm",
+      "created_at": "2026-12-18T18:02:59Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 5
+      },
+      "score": 5,
+      "form": "8-K"
+    },
     {
       "id": "a6355bb367dc",
       "key": "candidate:0001628280-26-080064",
