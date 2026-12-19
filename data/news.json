@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T00:21:38Z",
+  "generated_at": "2026-12-19T00:55:25Z",
   "feeds": {
-    "businesswire-all": "ok (20)",
+    "businesswire-all": "ok (19)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
@@ -10,6 +10,167 @@
     "finnhub": "ok (22)"
   },
   "items": [
+    {
+      "title": "AUR Investigation Notice: Kessler Topaz Meltzer & Check, LLP Encourages Aurora Innovation, Inc. (AUR) Investors to Contact the Firm",
+      "url": "https://www.prnewswire.com/news-releases/aur-investigation-notice-kessler-topaz-meltzer--check-llp-encourages-aurora-innovation-inc-aur-investors-to-contact-the-firm-302972075.html",
+      "published": "2026-12-19T00:47:00Z",
+      "summary": "RADNOR, Pa., Dec. 18, 2026 /PRNewswire/ -- Kessler Topaz Meltzer & Check, LLP (www.ktmc.com), a nationally recognized securities litigation law firm, is investigating potential violations of the federal securities laws by Aurora Innovation, Inc. (\"Aurora Innovation\") (NASDAQ: AUR) on...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "AUR"
+      ],
+      "id": "fdc4c9f5f7d3c805",
+      "fetched_at": "2026-12-19T00:55:25Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "NASDAQ: SKHY Investigation: SK hynix Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP",
+      "url": "https://www.prnewswire.com/news-releases/nasdaq-skhy-investigation-sk-hynix-inc-investors-are-encouraged-to-contact-kessler-topaz-meltzer--check-llp-302972071.html",
+      "published": "2026-12-19T00:46:00Z",
+      "summary": "RADNOR, Pa., Dec. 18, 2026 /PRNewswire/ -- Kessler Topaz Meltzer & Check, LLP (www.ktmc.com), a nationally recognized securities litigation law firm, is investigating potential violations of the federal securities laws by SK hynix Inc. (\"SK hynix\") (NASDAQ: SKHY) on behalf of investors...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "SKHY"
+      ],
+      "id": "03a4a601fb9daf4b",
+      "fetched_at": "2026-12-19T00:55:25Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "GoodVision AI Rings the Nasdaq Closing Bell to Celebrate Its Listing",
+      "url": "http://www.businesswire.com/news/home/20261218423227/en/GoodVision-AI-Rings-the-Nasdaq-Closing-Bell-to-Celebrate-Its-Listing/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-19T00:44:00Z",
+      "summary": "REDWOOD CITY, Calif.--(BUSINESS WIRE)---- $GVAI #AI--Goodvision AI Holding Limited (Nasdaq: GVAI) (“GoodVision AI” or the “Company”) rang the Nasdaq Closing Bell to celebrate its listing on the exchange. GoodVision AI’s Class A ordinary shares began trading on Nasdaq under the symbol “GVAI” on December 11, 2026, following the completion of the business combination between GoodVision AI Inc. and Calisa Acquisition Corp. (the “Business Combination”). “Ringing the closing bell is a moment to thank the customers",
+      "source": "businesswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "GVAI"
+      ],
+      "id": "7a083201696b04a7",
+      "fetched_at": "2026-12-19T00:55:25Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NYSE: BIRK INVESTIGATION ALERT: Birkenstock Holding plc Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP",
+      "url": "https://www.prnewswire.com/news-releases/nyse-birk-investigation-alert-birkenstock-holding-plc-investors-are-encouraged-to-contact-kessler-topaz-meltzer--check-llp-302972067.html",
+      "published": "2026-12-19T00:43:00Z",
+      "summary": "RADNOR, Pa., Dec. 18, 2026 /PRNewswire/ -- Kessler Topaz Meltzer & Check, LLP (www.ktmc.com), a nationally recognized securities litigation law firm, is investigating potential violations of the federal securities laws by Birkenstock Holding plc (\"Birkenstock\") (NYSE: BIRK) on behalf of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BIRK"
+      ],
+      "id": "f5c5ae43010be484",
+      "fetched_at": "2026-12-19T00:55:25Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "LandConnect publishes a plain-language guide to the 2026 Farm Bill",
+      "url": "https://www.prnewswire.com/news-releases/landconnect-publishes-a-plain-language-guide-to-the-2026-farm-bill-302972082.html",
+      "published": "2026-12-19T00:41:00Z",
+      "summary": "The first farm bill in eight years just passed. LandConnect: Powered by GRO wants you to know what it changes. WASHINGTON, Dec. 18, 2026 /PRNewswire/ -- LandConnect: Powered by GRŌ today published \"The First Farm Bill in Eight Years: What Changes, Who Gains, and What to Do Before Spring,\"...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2f721c495f927be8",
+      "fetched_at": "2026-12-19T00:55:25Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hansa Biopharma announce successful EMA validation of application for full marketing authorization of Idefirix in Europe",
+      "url": "https://www.prnewswire.com/news-releases/hansa-biopharma-announce-successful-ema-validation-of-application-for-full-marketing-authorization-of-idefirix-in-europe-302972106.html",
+      "published": "2026-12-19T00:41:00Z",
+      "summary": "The European Medicines Agency (EMA) has validated the application to convert the conditional marketing authorization for Idefirix (imlifidase) to a standard marketing authorization. The regulatory review by the Committee for Medicinal Products for Human Use (CHMP) is scheduled to begin on...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9145b0ad48719f75",
+      "fetched_at": "2026-12-19T00:55:25Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cooper Heating & Cooling Donates $59,000 in Equipment to Three Denver-Area Trade Schools to Support the Future of Skilled Trades",
+      "url": "https://www.prnewswire.com/news-releases/cooper-heating--cooling-donates-59-000-in-equipment-to-three-denver-area-trade-schools-to-support-the-future-of-skilled-trades-302972105.html",
+      "published": "2026-12-19T00:38:00Z",
+      "summary": "Locally owned, family-owned and veteran-owned Colorado home services company invests in hands-on technical education, career development and the next generation of skilled trades professionals. DENVER, Dec. 18, 2026 /PRNewswire/ -- Cooper Heating & Cooling, also known as the Cooper Green...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d66a0ab42f75aff0",
+      "fetched_at": "2026-12-19T00:55:25Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Atlantic.Net CEO: 10 Tech Predictions That Will Shape AI, Cybersecurity and Infrastructure in 2027",
+      "url": "https://www.prnewswire.com/news-releases/atlanticnet-ceo-10-tech-predictions-that-will-shape-ai-cybersecurity-and-infrastructure-in-2027-302972104.html",
+      "published": "2026-12-19T00:37:00Z",
+      "summary": "Atlantic.net Founder and CEO Marty Puranik Forecasts Major Shifts in Artificial Intelligence, Data Center Investment, Cybersecurity and Emerging Technologies as the Industry Enters 2027 ORLANDO, Fla. and SAN FRANCISCO, Dec. 18, 2026 /PRNewswire/ -- As 2026 draws to a close, the technology...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8434b9f485a1ea2b",
+      "fetched_at": "2026-12-19T00:55:25Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Bahia Metals Announces Appointment of Director",
+      "url": "https://www.globenewswire.com/news-release/2026/12/19/3424758/0/en/bahia-metals-announces-appointment-of-director.html",
+      "published": "2026-12-19T00:25:00Z",
+      "summary": "Bahia Metals (CSE: BMT) appoints Jürgen Uhlmann, SVP of Appian Capital Advisory, as director, replacing Michael Li, who has resigned from the board.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "393bb75b9f8bbdb4",
+      "fetched_at": "2026-12-19T00:55:25Z",
+      "risk_tags": []
+    },
+    {
+      "title": "American Osteopathic Foundation and Osteopathic Heritage Foundation Launch $1 Million Osteopathic Research and Innovation Fund",
+      "url": "https://www.prnewswire.com/news-releases/american-osteopathic-foundation-and-osteopathic-heritage-foundation-launch-1-million-osteopathic-research-and-innovation-fund-302972103.html",
+      "published": "2026-12-19T00:24:00Z",
+      "summary": "This joint initiative will support early-career investigators and strengthen research capacity at colleges and schools of osteopathic medicine through competitive grants. CHICAGO, Dec. 18, 2026 /PRNewswire/ -- The American Osteopathic Foundation (AOF) and the Osteopathic Heritage...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9bdb0bc69572c013",
+      "fetched_at": "2026-12-19T00:55:25Z",
+      "risk_tags": []
+    },
     {
       "title": "Burke Law Group Clients Prevail as DEA Judge Rules Marijuana Remains a Schedule I Substance",
       "url": "https://www.prnewswire.com/news-releases/burke-law-group-clients-prevail-as-dea-judge-rules-marijuana-remains-a-schedule-i-substance-302972101.html",
