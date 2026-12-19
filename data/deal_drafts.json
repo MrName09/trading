@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T21:50:55Z",
+  "generated_at": "2026-12-19T00:21:33Z",
   "processed": {
     "0001213900-26-128465": {
       "status": "ok",
@@ -169,10 +169,221 @@
     "0001213900-26-130908": {
       "status": "ok",
       "at": "2026-12-18T21:50:55Z"
+    },
+    "0001493152-26-057454": {
+      "status": "ok",
+      "at": "2026-12-19T00:21:31Z"
+    },
+    "0001213900-26-130970": {
+      "status": "ok",
+      "at": "2026-12-19T00:21:31Z"
+    },
+    "0001140361-26-048888": {
+      "status": "ok",
+      "at": "2026-12-19T00:21:33Z"
     }
   },
   "extractor_version": 1,
   "drafts": [
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "JUPITER NEUROSCIENCES, INC.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226057454/0001493152-26-057454-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "JUNS",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226057454/0001493152-26-057454-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "JUPITER NEUROSCIENCES, INC.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226057454/0001493152-26-057454-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226057454/0001493152-26-057454-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226057454/0001493152-26-057454-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "stock",
+        "snippet": "to deliver potentially best-in-class treatments for autoimmune-driven conditions, in an all-stock transaction (together with Jupiter, the “Combined Company”). Concurrent with the acquisition,",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226057454/0001493152-26-057454-index.htm",
+        "note": null
+      },
+      "consideration_label": "acțiuni",
+      "announced_date": {
+        "value": "2026-12-18",
+        "snippet": "entirety by reference thereto. Item 7.01 - Regulation FD Disclosure. On December 18, 2026, the Company issued a press release related to the Merger and the Financing, and made available Vibes’",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226057454/0001493152-26-057454-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226057454/0001493152-26-057454-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226057454/0001493152-26-057454-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație acțiuni – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001493152-26-057454",
+      "form": "8-K",
+      "filed_date": "2026-12-18",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226057454/0001493152-26-057454-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1679628/0001493152-26-057454.txt",
+      "origin": "candidate",
+      "cik": 1679628,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-19T00:21:31Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "HeartSciences Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1468492/000121390026130970/0001213900-26-130970-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "HSCS",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1468492/000121390026130970/0001213900-26-130970-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "HeartSciences Inc.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1468492/000121390026130970/0001213900-26-130970-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1468492/000121390026130970/0001213900-26-130970-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1468492/000121390026130970/0001213900-26-130970-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1468492/000121390026130970/0001213900-26-130970-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": "2026-12-18",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1468492/000121390026130970/0001213900-26-130970-index.htm",
+        "note": "Estimată din data depunerii 8-K (Item 1.01)."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1468492/000121390026130970/0001213900-26-130970-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1468492/000121390026130970/0001213900-26-130970-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data anunțului: încredere mic – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001213900-26-130970",
+      "form": "8-K",
+      "filed_date": "2026-12-18",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1468492/000121390026130970/0001213900-26-130970-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1468492/0001213900-26-130970.txt",
+      "origin": "candidate",
+      "cik": 1468492,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-19T00:21:31Z"
+    },
     {
       "extractor_version": 1,
       "target_name": {
@@ -799,6 +1010,119 @@
       "is_amendment": false,
       "truncated": false,
       "created_at": "2026-12-18T18:02:53Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Research Solutions, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1386301/000114036126048888/0001140361-26-048888-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "RSSS",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1386301/000114036126048888/0001140361-26-048888-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Research Solutions, Inc.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1386301/000114036126048888/0001140361-26-048888-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1386301/000114036126048888/0001140361-26-048888-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": 3.25,
+        "snippet": "in connection with the Merger. If the Merger is completed, you will be entitled to receive $3.25 in cash, without interest, for each share of common stock that you own, which represents a",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1386301/000114036126048888/0001140361-26-048888-index.htm",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "in connection with the Merger. If the Merger is completed, you will be entitled to receive $3.25 in cash, without interest, for each share of common stock that you own, which represents a",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1386301/000114036126048888/0001140361-26-048888-index.htm",
+        "note": "Include CVR (drept de plată condiționat) – valoarea suplimentară nu este inclusă în preț."
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1386301/000114036126048888/0001140361-26-048888-index.htm",
+        "note": "Nu am găsit data anunțului."
+      },
+      "closing_period": {
+        "value": "first calendar quarter of 2027",
+        "snippet": "Commission (the “ SEC ”). We currently expect the Merger to be completed in the first calendar quarter of 2027, subject to satisfaction or waiver of the applicable closing conditions. For more",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1386301/000114036126048888/0001140361-26-048888-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-03-31",
+        "snippet": "Commission (the “ SEC ”). We currently expect the Merger to be completed in the first calendar quarter of 2027, subject to satisfaction or waiver of the applicable closing conditions. For more",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1386301/000114036126048888/0001140361-26-048888-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [],
+      "flags": [
+        "cvr"
+      ],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Include CVR – plată suplimentară condiționată, neinclusă în preț.",
+        "Data anunțului: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "RSSS-2026-12",
+        "target_ticker": "RSSS",
+        "target_name": "Research Solutions, Inc.",
+        "acquirer_name": "Research Solutions, Inc.",
+        "offer_price_cash": 3.25,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": null,
+        "expected_close_date": "2027-03-31",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1386301/000114036126048888/0001140361-26-048888-index.htm",
+        "notes": "Draft automat din PREM14A 0001140361-26-048888 – DE VERIFICAT: Include CVR – plată suplimentară condiționată, neinclusă în preț.; Data anunțului: negăsit – completează manual.; Cumpărătorul: încredere mic – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001140361-26-048888",
+      "form": "PREM14A",
+      "filed_date": "2026-12-18",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1386301/000114036126048888/0001140361-26-048888-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1386301/0001140361-26-048888.txt",
+      "origin": "candidate",
+      "cik": 1386301,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-19T00:21:33Z"
     },
     {
       "extractor_version": 1,

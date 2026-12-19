@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T21:50:59Z",
+  "generated_at": "2026-12-19T00:21:38Z",
   "feeds": {
-    "businesswire-all": "ok (23)",
+    "businesswire-all": "ok (20)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
@@ -10,6 +10,490 @@
     "finnhub": "ok (22)"
   },
   "items": [
+    {
+      "title": "Burke Law Group Clients Prevail as DEA Judge Rules Marijuana Remains a Schedule I Substance",
+      "url": "https://www.prnewswire.com/news-releases/burke-law-group-clients-prevail-as-dea-judge-rules-marijuana-remains-a-schedule-i-substance-302972101.html",
+      "published": "2026-12-19T00:13:00Z",
+      "summary": "Extensive federal review confirms marijuana's negative effects on public health and safety HOUSTON, Dec. 18, 2026 /PRNewswire/ -- The U.S. Drug Enforcement Administration's chief administrative law judge today recommended that marijuana remain a Schedule I drug, rejecting a proposal to...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3b5b0df9c899d548",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SHAREHOLDER ALERT: Levi & Korsinsky, LLP Notifies Shareholders of an Investigation Concerning Possible Breaches of Fiduciary Duties by Certain Officers and Directors of Stagwell Inc. (NASDAQ: STGW).",
+      "url": "https://www.prnewswire.com/news-releases/shareholder-alert-levi--korsinsky-llp-notifies-shareholders-of-an-investigation-concerning-possible-breaches-of-fiduciary-duties-by-certain-officers-and-directors-of-stagwell-inc-nasdaq-stgw-302972060.html",
+      "published": "2026-12-19T00:02:00Z",
+      "summary": "NEW YORK, Dec. 18, 2026 /PRNewswire/ -- Levi & Korsinsky announces that it has commenced an investigation of Stagwell Inc. (NASDAQ: STGW) concerning possible breaches of fiduciary duties. If you are a current shareholder of STGW, you can request additional information here:...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "STGW"
+      ],
+      "id": "b19a5d2c370a4ae4",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "Xmax AI Launches X2.2 Real-Time AI Video Model That Edits Reality Instead of Generating It",
+      "url": "https://www.prnewswire.com/news-releases/xmax-ai-launches-x2-2-real-time-ai-video-model-that-edits-reality-instead-of-generating-it-302971795.html",
+      "published": "2026-12-19T00:00:00Z",
+      "summary": "SINGAPORE, Dec. 18, 2026 /PRNewswire/ -- Xmax AI today announced Xmax X2.2, a next-level real-time AI video model that edits reality as it streams. Where AI video generation tools create new clips from a prompt and make users wait for them to render, X2.2 works on the live camera feed in...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "dc76708de4e11b6f",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "AdvisorShares Calls DEA Judge's Cannabis Rescheduling Recommendation a Delay in Bringing Responsible Regulation to an Important American Industry",
+      "url": "https://www.prnewswire.com/news-releases/advisorshares-calls-dea-judges-cannabis-rescheduling-recommendation-a-delay-in-bringing-responsible-regulation-to-an-important-american-industry-302972094.html",
+      "published": "2026-12-18T23:50:00Z",
+      "summary": "U.S. citizens have overwhelmingly supported cannabis legalization, with 40 states having legalized cannabis in some form and those states representing approximately 77% of the U.S. population. BETHESDA, Md., Dec. 18, 2026 /PRNewswire/ -- AdvisorShares, an investment management firm with...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "398096b5505675df",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "West Red Lake Gold Announces Filing of Integrated Pre-Feasibility Study Technical Report",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424757/0/en/west-red-lake-gold-announces-filing-of-integrated-pre-feasibility-study-technical-report.html",
+      "published": "2026-12-18T23:50:00Z",
+      "summary": "West Red Lake Gold Mines files the independent technical report for the Integrated Pre-Feasibility Study for its 100% owned Madsen Mine and Rowan Project",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "113c31ff5e184232",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IAQG Publishes IA9100:2026™",
+      "url": "https://www.prnewswire.com/news-releases/iaqg-publishes-ia91002026-302972091.html",
+      "published": "2026-12-18T23:25:00Z",
+      "summary": "BRUSSELS, Dec. 18, 2026 /PRNewswire/ -- The International Aerospace Quality Group (IAQG) today released IA9100:2026™, the first standard written, balloted and published entirely through the IAQG. Consistent with industry expectations, the IA9100:2026 release gives aviation, space and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "126dc6eeebbfd9db",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Barrick Files Technical Report for Fourmile Project",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424755/0/en/barrick-files-technical-report-for-fourmile-project.html",
+      "published": "2026-12-18T23:18:00Z",
+      "summary": "TORONTO, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Barrick Mining Corporation (NYSE:B)(TSX:ABX) today announced that it has filed a preliminary economic assessment technical report for the Fourmile Project in accordance with National Instrument 43-101 - Standards of Disclosure for Mineral Projects (the “Fourmile PEA Technical Report”).",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "B"
+      ],
+      "id": "2d8e9162ad8430aa",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IAQG Publishes IA9100:2026™",
+      "url": "https://www.prnewswire.com/news-releases/iaqg-publishes-ia91002026-302972088.html",
+      "published": "2026-12-18T23:08:00Z",
+      "summary": "BRUSSELS, Dec. 18, 2026 /PRNewswire/ -- The International Aerospace Quality Group (IAQG) today released IA9100:2026™, the first standard written, balloted and published entirely through the IAQG. The IAQG has released IA9100:2026™, the first standard written, balloted, and published...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2f1b6c953c471be8",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "A2GOLD GRANTS COMPENSATION SECURITIES",
+      "url": "https://www.prnewswire.com/news-releases/a2gold-grants-compensation-securities-302972061.html",
+      "published": "2026-12-18T23:00:00Z",
+      "summary": "TONOPAH, Nev., Dec. 18, 2026 /PRNewswire/ -- A2Gold Corp. (\"A2Gold\" or the \"Company\") (TSXV: AUAU) (OTCQX: AUXXF) wishes to announce the Company has granted 2,105,000 stock options to directors, officers and consultants of the Company. The stock options are exercisable at $0.28, vest over...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0aaf4113f572e830",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IHT FISCAL FIRST THREE QUARTER REVENUES AND PRE-DEPRECIATION INCOME JUMP",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424752/36211/en/iht-fiscal-first-three-quarter-revenues-and-pre-depreciation-income-jump.html",
+      "published": "2026-12-18T22:57:00Z",
+      "summary": "Phoenix, AZ, Dec. 18, 2026 (GLOBE NEWSWIRE) -- InnSuites Hospitality Trust (NYSE American: IHT) reported Three-Month Third Fiscal Quarter (August 1, 2026 through October 31, 2026), record Total Revenues of $2,104,416, which is an all-time record for IHT with their two current hotels. This is a substantial improvement of approximately $300,000 from the same three-month period last year.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "IHT"
+      ],
+      "id": "e1c2b7e1e19a16ef",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Association of Marshall Scholars Congratulates the 56 Winners of the 2027 Marshall Scholarship",
+      "url": "https://www.prnewswire.com/news-releases/association-of-marshall-scholars-congratulates-the-56-winners-of-the-2027-marshall-scholarship-302972084.html",
+      "published": "2026-12-18T22:50:00Z",
+      "summary": "BOSTON, Dec. 18, 2026 /PRNewswire/ -- The Association of Marshall Scholars (AMS) congratulates the 56 winners of the 2027 Marshall Scholarship announced today by the British Government. Selected from more than 1,000 applicants from across the United States, the newest Marshall Scholars...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6529a00db4c570a5",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Center for Creative Education Announces Transition to The Telesco Institute at Annual Thanks for Giving Luncheon",
+      "url": "https://www.prnewswire.com/news-releases/center-for-creative-education-announces-transition-to-the-telesco-institute-at-annual-thanks-for-giving-luncheon-302972081.html",
+      "published": "2026-12-18T22:39:00Z",
+      "summary": "WEST PALM BEACH, Fla., Dec. 18, 2026 /PRNewswire/ -- The Susan and Dom Telesco Center for Creative Education (CCE) announced its forthcoming transition to The Telesco Institute during its annual Thanks for Giving Luncheon on December 9, welcoming philanthropists, community leaders and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d9559376717c0305",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TryHard Holdings Limited Announces Pricing and Closing of the Public Offering of Ordinary Shares and Common Warrants",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424749/0/en/tryhard-holdings-limited-announces-pricing-and-closing-of-the-public-offering-of-ordinary-shares-and-common-warrants.html",
+      "published": "2026-12-18T22:38:00Z",
+      "summary": "TryHard Holdings Limited Announces Pricing and Closing of the Public Offering of Ordinary Shares and Common Warrants",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3c66036695048876",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "PharmAla Announces Termination of License Agreement with Jupiter Neurosciences and Return of U.S. Rights to ALA-002",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424748/0/en/pharmala-announces-termination-of-license-agreement-with-jupiter-neurosciences-and-return-of-u-s-rights-to-ala-002.html",
+      "published": "2026-12-18T22:28:00Z",
+      "summary": "PharmAla ends license to JUNS after the Vibes merger, regaining U.S. rights to ALA-002 and receiving US$250K cash plus US$350K in preferred shares.",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "2a4f0a3a0de9f1f6",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Robbins LLP Urges LEN Stockholders to Contact the Firm for Information About the Lennar Corporation Class Action Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-len-stockholders-to-contact-the-firm-for-information-about-the-lennar-corporation-class-action-lawsuit-302972027.html",
+      "published": "2026-12-18T22:26:00Z",
+      "summary": "SAN DIEGO, Dec. 18, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Lennar Corporation (NYSE: LEN) common stock between February 7, 2025 and October 2, 2026, inclusive...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "LEN"
+      ],
+      "id": "7aa67b4444b5acbe",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Gencom Acquires Sheraton Grand Chicago Riverwalk",
+      "url": "http://www.businesswire.com/news/home/20261218642398/en/Gencom-Acquires-Sheraton-Grand-Chicago-Riverwalk/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-18T22:25:00Z",
+      "summary": "MIAMI--(BUSINESS WIRE)--Gencom, a U.S.-based investment firm that owns and develops prized real estate around the world, announces the acquisition of the iconic 1,218-key Sheraton Grand Chicago Riverwalk, one of Chicago's largest convention and group hotels. The acquisition marks Gencom's second asset in Chicago, joining The St. Regis Chicago. Expanding the two companies’ relationship, Marriott International will continue to operate the hotel under the Sheraton brand. Chicago is one of the most",
+      "source": "finnhub:BusinessWire",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "80cb9892dbf13e77",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Moody's Affirms Ecopetrol's Global and Standalone Credit Ratings at Ba2 and b1, respectively",
+      "url": "https://www.prnewswire.com/news-releases/moodys-affirms-ecopetrols-global-and-standalone-credit-ratings-at-ba2-and-b1-respectively-302972074.html",
+      "published": "2026-12-18T22:21:00Z",
+      "summary": "BOGOTÁ, Dec. 18, 2026 /PRNewswire/ -- Ecopetrol S.A. (BVC: ECOPETROL; NYSE: EC) (\"Ecopetrol\" and together with its subsidiaries, the \"Ecopetrol Group\") announces that Moody's Ratings (\"Moody's\") has affirmed Ecopetrol's global credit rating at Ba2. Moody's also affirmed Ecopetrol's...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a782eba1c5bdc530",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "A. O. Smith Applauds Congressional Passage of Healthy H2O Act",
+      "url": "https://www.prnewswire.com/news-releases/a-o-smith-applauds-congressional-passage-of-healthy-h2o-act-302972073.html",
+      "published": "2026-12-18T22:20:00Z",
+      "summary": "Bipartisan legislation will expand access to affordable drinking water testing and treatment for rural and underserved communities MILWAUKEE, Dec. 18, 2026 /PRNewswire/ -- Global water technology company A. O. Smith Corporation (NYSE: AOS) (the \"Company\") applauds Congress for passing the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "AOS"
+      ],
+      "id": "e4dc77c6067b827b",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TTW Names Top 50 New Year Celebration Travel Destinations for 2027",
+      "url": "https://www.prnewswire.com/news-releases/ttw-names-top-50-new-year-celebration-travel-destinations-for-2027-302972072.html",
+      "published": "2026-12-18T22:19:00Z",
+      "summary": "Rio de Janeiro, New York City, London and Edinburgh round out the top five in TTW's annual selection of 50 destinations. NEW YORK, Dec. 18, 2026 /PRNewswire/ -- TTW 2027 New Year pantheon crowns Tokyo as its primus inter pares—an inamorata of festivities. Rio de Janeiro, New York, London,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3d58b99ba454fc8e",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Robbins LLP Urges INTC Stockholders to Contact the Firm for Information About the Intel Corporation Class Action Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-intc-stockholders-to-contact-the-firm-for-information-about-the-intel-corporation-class-action-lawsuit-302972012.html",
+      "published": "2026-12-18T22:18:00Z",
+      "summary": "SAN DIEGO, Dec. 18, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all purchasers of Intel Corporation (NASDAQ: INTC) common stock between July 23, 2026 and October 29, 2026, inclusive (the \"Class Period\"). Intel...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "INTC"
+      ],
+      "id": "6b393117d3d6239e",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Helios Final Offer for CAB Payments Holdings plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424744/0/en/helios-final-offer-for-cab-payments-holdings-plc.html",
+      "published": "2026-12-18T22:15:00Z",
+      "summary": "Helios Consortium holds or controls, or has received valid acceptances in excess of 75 per cent. and intends to delist the CAB Payments shares",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6a5225763c24240e",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Iovance Biotherapeutics Reports Inducement Grants under NASDAQ Listing Rule 5635(c)(4)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424745/0/en/iovance-biotherapeutics-reports-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
+      "published": "2026-12-18T22:15:00Z",
+      "summary": "PHILADELPHIA, Dec. 18, 2026 (GLOBE NEWSWIRE) -- Iovance Biotherapeutics, Inc. (NASDAQ: IOVA) (\"Iovance\" or the “Company”), a commercial biotechnology company focused on innovating, developing, and delivering novel polyclonal tumor infiltrating lymphocyte (“TIL”) therapies for patients with cancer, today announced that on December 17, 2026 (the “Date of Grant”), the Company approved the grant of inducement stock options covering an aggregate of 133,255 shares of Iovance’s common stock to fourteen new, non-executive employees.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "IOVA"
+      ],
+      "id": "b9c8079fad0af214",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Progress Software Investigation Notice: Levi & Korsinsky Notifies Investors of Pending Investigation Into Progress Software (PRGS)",
+      "url": "https://www.prnewswire.com/news-releases/progress-software-investigation-notice-levi--korsinsky-notifies-investors-of-pending-investigation-into-progress-software-prgs-302971997.html",
+      "published": "2026-12-18T22:11:00Z",
+      "summary": "Analysts expected $300.4 million in fiscal Q4 revenue from Progress Software. The Company's preliminary figure of about $288 million sent PRGS shares down roughly 11%, and an investigation is now examining potential claims on behalf of shareholders who absorbed those losses. NEW YORK, Dec....",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "27898498b4f6cf15",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "Association of Marshall Scholars Congratulates the 56 Winners of the 2027 Marshall Scholarship",
+      "url": "https://www.prnewswire.com/news-releases/association-of-marshall-scholars-congratulates-the-56-winners-of-the-2027-marshall-scholarship-302972066.html",
+      "published": "2026-12-18T22:06:00Z",
+      "summary": "BOSTON, Dec. 18, 2026 /PRNewswire/ -- The Association of Marshall Scholars (AMS) congratulates the 56 winners of the 2027 Marshall Scholarship announced today by the British Government. Selected from more than 1,000 applicants from across the United States, the newest Marshall Scholars...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d2bdc07b36348eb6",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Leafwell, Inc. Notifies Individuals of Data Security Incident",
+      "url": "https://www.prnewswire.com/news-releases/leafwell-inc-notifies-individuals-of-data-security-incident-302972065.html",
+      "published": "2026-12-18T22:02:00Z",
+      "summary": "MIAMI, Dec. 18, 2026 /PRNewswire/ -- Leafwell, Inc. (\"Leafwell\"), which provides administrative and technology services to Leafwell Providers, P.A., Leafwell Providers NJ, P.C., and Gavin Moreland MD, P.C. (the \"Practices\"), is notifying individuals, on behalf of the Practices, of a data...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "91409864a65831b6",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "J.F. Lehman & Company haalt vier miljard dollar op voor overtekend Fonds VII",
+      "url": "https://www.prnewswire.com/news-releases/jf-lehman--company-haalt-vier-miljard-dollar-op-voor-overtekend-fonds-vii-302972064.html",
+      "published": "2026-12-18T22:01:00Z",
+      "summary": "NEW YORK, 18 december 2026 /PRNewswire/ -- J.F. Lehman & Company (\"JFLCO\"), een toonaangevende beheerder van alternatieve beleggingen die zich uitsluitend richt op de sectoren lucht- en ruimtevaart, defensie, overheid, scheepvaart, milieu en infrastructuur, heeft vandaag bekendgemaakt dat...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8f4596286af2c5d7",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the SEC",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424738/0/en/hepsiburada-announces-intent-to-delist-american-depositary-shares-from-nasdaq-and-deregister-with-the-sec.html",
+      "published": "2026-12-18T22:00:00Z",
+      "summary": "ISTANBUL, Dec. 19, 2026 (GLOBE NEWSWIRE) -- D-MARKET Electronic Services & Trading (d/b/a “Hepsiburada”) (NASDAQ: HEPS), a leading Turkish e-commerce platform (the “Company”), today announces that its Board of Directors has approved the voluntary delisting of the Company’s American Depositary Shares (“ADSs”) from the NASDAQ Global Select Market (“NASDAQ”) and the subsequent deregistration with the U.S. Securities and Exchange Commission (the “SEC”).",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "HEPS"
+      ],
+      "id": "dbf0d0827b5b8816",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Navient announces additional $100 million share repurchase authority",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424739/30821/en/navient-announces-additional-100-million-share-repurchase-authority.html",
+      "published": "2026-12-18T22:00:00Z",
+      "summary": "HERNDON, Va., Dec. 18, 2026 (GLOBE NEWSWIRE) -- Navient (Nasdaq: NAVI) announced today that its Board of Directors approved the authorization of an additional $100 million for the repurchase of the company’s outstanding common stock under its existing share repurchase program.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NAVI"
+      ],
+      "id": "6cc291ce56f26bbe",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Lumine Group Inc. Announces New Appointment – President & COO",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424740/0/en/lumine-group-inc-announces-new-appointment-president-coo.html",
+      "published": "2026-12-18T22:00:00Z",
+      "summary": "Lumine Group appoints Tony Garcia as President and Chief Operating Officer, effective January 1, 2027.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0217e2c3a7eef38a",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Urbanfund Corp. Declares Dividend",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424741/0/en/urbanfund-corp-declares-dividend.html",
+      "published": "2026-12-18T22:00:00Z",
+      "summary": "NOT FOR DISTRIBUTION TO UNITED STATES NEWSWIRE SERVICES OR DISSEMINATION IN THE UNITED STATES",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "02e8ea3afaacc42f",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Opportunity Bancorp Announces Chief Executive Officer Laura F. Clark Retirement and Planned Leadership Succession",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424742/13070/en/opportunity-bancorp-announces-chief-executive-officer-laura-f-clark-retirement-and-planned-leadership-succession.html",
+      "published": "2026-12-18T22:00:00Z",
+      "summary": "HELENA, Mont., Dec. 18, 2026 (GLOBE NEWSWIRE) -- Opportunity Bancorp, Inc. (NASDAQ: OBMT), (the “Company,” “Opportunity”), the holding company of Opportunity Bank of Montana (the “Bank”), today announced Laura F. Clark will retire from her position as Chief Executive Officer (“CEO”) effective May 3, 2027, following a 50-year career in Montana community banking and over 13 years with the Company. In addition to her role as CEO, she demonstrates her commitment to leadership through community involvement. She serves on the boards of Exploration Works, Helena Rotary, Montana Independent Bankers As",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "OBMT"
+      ],
+      "id": "68bdd052ee47a5c9",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Azul kooperiert mit Air France und KLM zum Ausbau der Flugverbindungen mit Europa",
+      "url": "https://www.prnewswire.com/news-releases/azul-kooperiert-mit-air-france-und-klm-zum-ausbau-der-flugverbindungen-mit-europa-302972062.html",
+      "published": "2026-12-18T21:51:00Z",
+      "summary": "Das Interline-Abkommen mit den europäischen Fluggesellschaften bietet internationalen Reisenden mehr Möglichkeiten, von Azul angeflogene Ziele in Brasilien zu erreichen SÃO PAULO, 18. Dezember 2026 /PRNewswire/ -- Azul, gemessen an der Zahl der angeflogenen Städte sowie der...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "683c144b50501bf6",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
+    {
+      "title": "OXIO completa la adquisición de Movistar México",
+      "url": "http://www.businesswire.com/news/home/20261217793516/es/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-18T21:45:00Z",
+      "summary": "NUEVA YORK Y CIUDAD DE MÉXICO--(BUSINESS WIRE)--OXIO, una empresa tecnológica que ofrece servicios de telecomunicaciones como servicio (Telecom-as-a-Service), anunció hoy que completó la adquisición de Movistar México a Telefónica, tras obtener las autorizaciones regulatorias correspondientes. OXIO incorporará su red central y su plataforma de software nativas de la nube al negocio móvil de Movistar, que cuenta con más de 20 millones de clientes. La integración permitirá agilizar el desarrollo",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2babda2303c01e5e",
+      "fetched_at": "2026-12-19T00:21:37Z",
+      "risk_tags": []
+    },
     {
       "title": "Phoenix Energy Announces Distribution for Preferred Shares",
       "url": "https://www.globenewswire.com/news-release/2026/12/18/3424724/0/en/phoenix-energy-announces-distribution-for-preferred-shares.html",
@@ -196,6 +680,19 @@
       ],
       "id": "5c8f15a8cd728378",
       "fetched_at": "2026-12-18T21:50:58Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Activist investor Ancora is pushing Big Yellow to engage with potential bidders",
+      "url": "https://seekingalpha.com/news/4684763-activist-investor-ancora-is-pushing-big-yellow-to-engage-with-potential-bidders?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-18T21:23:56Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "84d7a930e95954f2",
+      "fetched_at": "2026-12-19T00:21:37Z",
       "risk_tags": []
     },
     {

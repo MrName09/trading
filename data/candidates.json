@@ -1,7 +1,76 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T21:50:54Z",
+  "generated_at": "2026-12-19T00:21:30Z",
   "candidates": [
+    {
+      "accession": "0001493152-26-057454",
+      "form": "8-K",
+      "filed_date": "2026-12-18",
+      "company_name": "JUPITER NEUROSCIENCES, INC.",
+      "cik": 1679628,
+      "ticker": "JUNS",
+      "all_tickers": [
+        "JUNS"
+      ],
+      "filer_name": "JUPITER NEUROSCIENCES, INC.",
+      "filer_cik": 1679628,
+      "filer_ticker": "JUNS",
+      "items": [
+        "1.01",
+        "1.02",
+        "2.01",
+        "3.02",
+        "5.02",
+        "5.03",
+        "7.01",
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of The Securities Exchange Act of 1934 Date of Report (Date of earliest event reported) December 17, 2026 JUPITER NEUROSCIENCES, INC. (Exact name of registrant as specified in its charter) Delaware 001-41265 47-4828381 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 11621 Kew Gardens Ave , Suite 210 , Palm Beach Gardens , FL 33410 (Address of principal executive offices) (Zip Code) (561) 406-6154 Registrant’s telephone number, including area code Check the appropriate box below if the Form 8-K is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share JUNS Nasdaq Capital Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging Growth Company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 - Entry into a Material Definitive Agreement. Agreement and Plan of Merger",
+      "context": "…ised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 - Entry into a Material Definitive Agreement. Agreement and Plan of Merger On December 17, 2026, Jupiter Neurosciences, Inc., a Delaware corporation (the “ Company ”), entered into an Agreement an…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226057454/0001493152-26-057454-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1679628/0001493152-26-057454.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-19T00:21:29Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-130970",
+      "form": "8-K",
+      "filed_date": "2026-12-18",
+      "company_name": "HeartSciences Inc.",
+      "cik": 1468492,
+      "ticker": "HSCS",
+      "all_tickers": [
+        "HSCS",
+        "HSCSW"
+      ],
+      "filer_name": "HeartSciences Inc.",
+      "filer_cik": 1468492,
+      "filer_ticker": "HSCS",
+      "items": [
+        "1.01",
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 16, 2026 HeartSciences Inc. (Exact name of Registrant as Specified in Its Charter) Texas 001-41422 26-1344466 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 550 Reserve Street , Suite 360 Southlake , Texas 76092 (Address of Principal Executive Offices) (Zip Code) Registrant’s Telephone Number, Including Area Code: ( 682 ) 237-7781 (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock HSCS The Nasdaq Stock Market LLC Warrants HSCSW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01. E",
+      "context": "…iences Inc. (the “Company”), Fortitude Mining Holdings, Inc. (“Fortitude”), Fortitude Mining HoldCo, LLC and Cordis Acquisition, LLC, entered into an Agreement and Plan of Merger (as amended, the “Merger Agreement”) relating to their proposed business combination (the “Proposed Transaction”). From a…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1468492/000121390026130970/0001213900-26-130970-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1468492/0001213900-26-130970.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-19T00:21:29Z",
+      "status": "new"
+    },
     {
       "accession": "0001213900-26-130908",
       "form": "8-K",
@@ -183,6 +252,48 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/2095161/0001213900-26-130594.txt",
       "source": "current-feed",
       "found_at": "2026-12-18T18:02:37Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-503413",
+      "form": "8-K",
+      "filed_date": "2026-12-18",
+      "company_name": "Fulcrum Therapeutics, Inc.",
+      "cik": 1680581,
+      "ticker": "SLTE",
+      "all_tickers": [
+        "SLTE",
+        "FULC"
+      ],
+      "filer_name": "Fulcrum Therapeutics, Inc.",
+      "filer_cik": 1680581,
+      "filer_ticker": "SLTE",
+      "items": [
+        "1.01",
+        "2.01",
+        "2.02",
+        "3.02",
+        "3.03",
+        "4.01",
+        "5.01",
+        "5.02",
+        "5.03",
+        "5.05",
+        "7.01",
+        "9.01"
+      ],
+      "score": 5,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "exchange ratio"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of The Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 14, 2026 Slate Medicines, Inc. (Exact name of Registrant as specified in its charter) Delaware 001-38978 47-4839948 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 4114 Center at North Hills Suite 250 Raleigh , NC 27609 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: ( 919 ) 431-8539 Fulcrum Therapeutics, Inc. 26 Landsdowne Street Cambridge , Massachusetts 02139 (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.001 par value per share SLTE The Nasdaq Capital Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standard",
+      "context": "…crum” and, after the Closing Date, the “Company”), consummated the previously announced business combination (the “Closing”) pursuant to that certain Agreement and Plan of Merger, dated as of August 16, 2026 (the “Merger Agreement”), by and among Fulcrum, Fusion Merger Sub I, Inc., a Delaware corpor…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526503413/0001193125-26-503413-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1680581/0001193125-26-503413.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-19T00:21:27Z",
       "status": "new"
     },
     {
@@ -468,6 +579,36 @@
       "status": "new"
     },
     {
+      "accession": "0001140361-26-048888",
+      "form": "PREM14A",
+      "filed_date": "2026-12-18",
+      "company_name": "Research Solutions, Inc.",
+      "cik": 1386301,
+      "ticker": "RSSS",
+      "all_tickers": [
+        "RSSS"
+      ],
+      "filer_name": "Research Solutions, Inc.",
+      "filer_cik": 1386301,
+      "filer_ticker": "RSSS",
+      "items": [],
+      "score": 15,
+      "matched_keywords": [
+        "merger agreement",
+        "per share in cash",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "termination fee"
+      ],
+      "snippet": "TABLE OF CONTENTS UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, DC 20549 SCHEDULE 14A Proxy Statement Pursuant to Section 14(a) of the Securities Exchange Act of 1934 Filed by the Registrant ☒ Filed by a Party other than the Registrant ☐ Check the appropriate box: ☒ Preliminary Proxy Statement ☐ Confidential, for Use of the Commission Only (as permitted by Rule 14a-6(e)(2)) ☐ Definitive Proxy Statement ☐ Definitive Additional Materials ☐ Soliciting Material Under §240.14a-12 RESEARCH SOLUTIONS, INC. (Name of Registrant as Specified In Its Charter) N/A (Name of Person(s) Filing Proxy Statement, if other than the Registrant) Payment of Filing Fee (Check the appropriate box): ☐ No fee required ☐ Fee paid previously with preliminary materials ☒ Fee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11 TABLE OF CONTENTS PRELIMINARY PROXY STATEMENT — SUBJECT TO COMPLETION Research Solutions, Inc. (310) 477-0354 [•], 2026 To the Stockholders of Research Solutions, Inc.: You are cordially invited to attend a special meeting of stockholders (the “ Special Meeting ”) of Research Solutions, Inc., a Nevada corporation (“ Research Solutions ,” the “ Company ,” “ we ,” “ us ,” or “ our ”), to be held on [•], 2027, at [•] [a.m./p.m.], Pacific time, virtually via a live webcast at http://www.virtualshareholdermeeting.com/RSSS2027SM. You will be able to listen to the Special Meeting live and vote online. We believe that a virtual meeting provides expanded access, improved communication, and cost savings for our stockholders. You will not be able to attend the Special Meeting physically in person. For purposes of attendance at the Special Meeting, all references in the accompanying proxy statement to “present in person” or “in person” will mean virtually present at the Special Meeting. At the Special Meeting, you will be asked to consider and vote on a proposal to approve and adopt the Agreement and Plan of Merger (as it may be",
+      "context": "…aries or any subsidiary of Research Solutions, which will be canceled without payment) will be canceled and converted into the right to receive $3.25 per share in cash, without interest and subject to any applicable withholding taxes (the “ Per Share Merger Consideration ” or “ Merger Consideration…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1386301/000114036126048888/0001140361-26-048888-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1386301/0001140361-26-048888.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-19T00:21:30Z",
+      "status": "new"
+    },
+    {
       "accession": "0001140361-26-048844",
       "form": "8-K",
       "filed_date": "2026-12-18",
@@ -495,6 +636,31 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1021561/0001140361-26-048844.txt",
       "source": "current-feed",
       "found_at": "2026-12-18T21:50:52Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-139194",
+      "form": "PREM14A",
+      "filed_date": "2026-12-18",
+      "company_name": "Summit Healthcare REIT, Inc",
+      "cik": 1310383,
+      "ticker": null,
+      "all_tickers": [],
+      "filer_name": "Summit Healthcare REIT, Inc",
+      "filer_cik": 1310383,
+      "filer_ticker": null,
+      "items": [],
+      "score": 4,
+      "matched_keywords": [
+        "merger agreement",
+        "termination fee"
+      ],
+      "snippet": "tm2631883-4_nonfiling - none - 14.4639965s Table of Contents PRELIMINARY PROXY STATEMENT — SUBJECT TO COMPLETION PRELIMINARY PROXY STATEMENT SUBJECT TO COMPLETION, DATED DECEMBER 18, 2026 ​ UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 SCHEDULE 14A Proxy Statement Pursuant to Section 14(a) of the Securities Exchange Act of 1934 (Amendment No. [ ]) Filed by the Registrant ☒ Filed by a Party other than the Registrant ☐ Check the appropriate box: ☒ Preliminary Proxy Statement ​ ☐ Confidential, for Use of the Commission Only (as permitted by Rule 14a-6(e)(2)) ​ ☐ Definitive Proxy Statement ​ ☐ Definitive Additional Materials ​ ☐ Soliciting Material under §240.14a-12 ​ SUMMIT HEALTHCARE REIT, INC. ​ (Name of Registrant as Specified In Its Charter) ​ (Name of Person(s) Filing Proxy Statement, if other than the Registrant) ​ Payment of Filing Fee (Check all boxes that apply): ☐ No fee required ​ ☐ Fee paid previously with preliminary materials ​ ☒ Fee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11 ​ Table of Contents SUMMIT HEALTHCARE REIT, INC. 27201 Puerta Real, Suite 300 Mission Viejo, California 92691 (800) 978-8136 [•], [•] Dear Stockholder: You are cordially invited to attend a special meeting of stockholders in lieu of the 2027 annual meeting of stockholders (the “ special meeting ”) of Summit Healthcare REIT, Inc. (the “ Company ,” “ Summit ,” “ we ,” “ us ” or “ our ”), to be held on March 23, 2027, at [•] [a.m./p.m.], Pacific Time, [at [•]]. At the special meeting, you will be asked to consider and vote on the following important matters: • a proposal to elect (“ Proposal No. 1 ” or the “ Director Election Proposal ”) Elizabeth A. Pagliarini, J. Steven Roush and Suzanne Koenig as directors; ​ • a proposal to approve (“ Proposal No. 2 ” or the “ Asset Sale Proposal ”) the sale of substantially all of the Company’s assets to Browns Ln Capital LLC, a New Jersey limited liability company (“ Bu",
+      "context": "…lity company, is a newly formed entity that has not previously completed an acquisition. Buyer was formed solely for the purpose of entering into the merger agreement and completing the transactions contemplated thereby, and has not engaged in any business activities other than those incidental to i…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1310383/000110465926139194/0001104659-26-139194-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1310383/0001104659-26-139194.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-19T00:21:30Z",
       "status": "new"
     },
     {

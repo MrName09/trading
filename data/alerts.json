@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T21:50:59Z",
+  "generated_at": "2026-12-19T00:21:39Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,111 @@
     }
   },
   "alerts": [
+    {
+      "id": "80b327962043",
+      "key": "candidate:0001493152-26-057454",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: JUPITER NEUROSCIENCES, INC. (JUNS)",
+      "message": "8-K din 2026-12-18, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "JUNS",
+      "link": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226057454/0001493152-26-057454-index.htm",
+      "created_at": "2026-12-19T00:21:39Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 6,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "b0253031c2db",
+      "key": "candidate:0001213900-26-130970",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: HeartSciences Inc. (HSCS)",
+      "message": "8-K din 2026-12-18, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "HSCS",
+      "link": "https://www.sec.gov/Archives/edgar/data/1468492/000121390026130970/0001213900-26-130970-index.htm",
+      "created_at": "2026-12-19T00:21:39Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 6,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "873987ee79e0",
+      "key": "candidate:0001193125-26-503413",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Fulcrum Therapeutics, Inc. (SLTE)",
+      "message": "8-K din 2026-12-18, scor 5; cuvinte: merger agreement, agreement and plan of merger, exchange ratio",
+      "ticker": "SLTE",
+      "link": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526503413/0001193125-26-503413-index.htm",
+      "created_at": "2026-12-19T00:21:39Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 6,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "68e83da72e32",
+      "key": "candidate:0001140361-26-048888",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Research Solutions, Inc. (RSSS)",
+      "message": "PREM14A din 2026-12-18, scor 15; cuvinte: merger agreement, per share in cash, agreement and plan of merger, in cash, without interest, termination fee",
+      "ticker": "RSSS",
+      "link": "https://www.sec.gov/Archives/edgar/data/1386301/000114036126048888/0001140361-26-048888-index.htm",
+      "created_at": "2026-12-19T00:21:39Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 6,
+        "ntfy": true
+      },
+      "score": 15,
+      "form": "PREM14A"
+    },
+    {
+      "id": "e295518ced7d",
+      "key": "candidate:0001104659-26-139194",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Summit Healthcare REIT, Inc",
+      "message": "PREM14A din 2026-12-18, scor 4; cuvinte: merger agreement, termination fee",
+      "ticker": null,
+      "link": "https://www.sec.gov/Archives/edgar/data/1310383/000110465926139194/0001104659-26-139194-index.htm",
+      "created_at": "2026-12-19T00:21:39Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 6,
+        "ntfy": true
+      },
+      "score": 4,
+      "form": "PREM14A"
+    },
     {
       "id": "1afac42383aa",
       "key": "candidate:0001213900-26-130908",
