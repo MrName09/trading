@@ -1,15 +1,1761 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T00:55:25Z",
+  "generated_at": "2026-12-21T21:38:42Z",
   "feeds": {
-    "businesswire-all": "ok (19)",
+    "businesswire-all": "ok (23)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
     "globenewswire-public": "ok (20)",
-    "finnhub": "ok (22)"
+    "finnhub": "ok (31)"
   },
   "items": [
+    {
+      "title": "Flow Capital Announces a US$7.5M Investment in Wrench",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425681/0/en/flow-capital-announces-a-us-7-5m-investment-in-wrench.html",
+      "published": "2026-12-21T21:36:00Z",
+      "summary": "TORONTO, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Flow Capital Corp. (“Flow Capital” or the “Company”) (CSE:FLOW), a leading provider of flexible growth capital, alternative debt solutions, and equity investments for high-growth companies, is pleased to announce a US$7.5 million senior secured note investment in Wrench, a technology-enabled automotive services company providing mobile vehicle maintenance, repair, and inspection to consumers and businesses across the United States.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3dd57a4a2dc8b5e2",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Are CART, PAG, RRC Obtaining Fair Deals for their Shareholders?",
+      "url": "https://www.prnewswire.com/news-releases/are-cart-pag-rrc-obtaining-fair-deals-for-their-shareholders-302973052.html",
+      "published": "2026-12-21T21:33:00Z",
+      "summary": "On behalf of shareholders, Halper Sadeh LLC may seek additional compensation, additional disclosures, or other relief and benefits. Insiders may stand to receive substantial financial benefits not available to ordinary shareholders. The proposed transactions may contain terms that could...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "de02bf5df4650eea",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "on behalf of shareholders"
+        }
+      ]
+    },
+    {
+      "title": "IGT Grows iGaming Capabilities in Michigan with Wheel of Fortune Frenzy Live Dealer Game",
+      "url": "https://www.prnewswire.com/news-releases/igt-grows-igaming-capabilities-in-michigan-with-wheel-of-fortune-frenzy-live-dealer-game-302972011.html",
+      "published": "2026-12-21T21:31:00Z",
+      "summary": "One Legendary Game, Even More Ways to Play: IGT Gives Players in Michigan a New Way to Enjoy Wheel of Fortune Slots LAS VEGAS, Dec. 21, 2026 /PRNewswire/ -- IGT announced today it is giving players in Michigan more ways to enjoy the Wheel of Fortune Slots brand with the launch of Wheel of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fbb9451ff9786e1d",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Energizer Holdings, Inc. Remembers Robert V. Vitale",
+      "url": "https://www.prnewswire.com/news-releases/energizer-holdings-inc-remembers-robert-v-vitale-302973081.html",
+      "published": "2026-12-21T21:30:00Z",
+      "summary": "ST. LOUIS, Dec. 21, 2026 /PRNewswire/ -- Energizer Holdings, Inc. (NYSE: ENR) (the \"Company\") expresses its profound sadness at the passing of Robert V. Vitale, a valued member of the Company's Board of Directors since 2017. \"Rob was a highly respected member of our Board whose...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ENR"
+      ],
+      "id": "7b67b7c345a190f1",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "AIB Data Centers Appoints Danion Fielding as Chief Financial Officer",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425677/0/en/aib-data-centers-appoints-danion-fielding-as-chief-financial-officer.html",
+      "published": "2026-12-21T21:30:00Z",
+      "summary": "Former Getty Realty CFO brings more than 20 years of public company finance and capital markets experience Former Getty Realty CFO brings more than 20 years of public company finance and capital markets experience",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "72b8c23f065af95f",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "EZCORP Announces Full Redemption of Its 3.75% Convertible Senior Notes due 2029",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425674/30055/en/ezcorp-announces-full-redemption-of-its-3-75-convertible-senior-notes-due-2029.html",
+      "published": "2026-12-21T21:26:00Z",
+      "summary": "AUSTIN, Texas, Dec. 21, 2026 (GLOBE NEWSWIRE) -- EZCORP, Inc. (the “Company” or “EZCORP”) (NASDAQ: EZPW) today announced that it will redeem all $230.0 million aggregate principal amount of its outstanding 3.75% Convertible Senior Notes due 2029 (the “Notes”) on January 5, 2027 (the “Redemption Date”). The redemption price will equal 100% of the principal amount of the Notes to be redeemed, plus accrued and unpaid interest, if any, to, but excluding, the Redemption Date (the “Redemption Price”). On and after the Redemption Date, the Notes will no longer be deemed outstanding, interest will cea",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "EZPW"
+      ],
+      "id": "009faf51ee79061b",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "What Are You Watching This Christmas?",
+      "url": "https://www.prnewswire.com/news-releases/what-are-you-watching-this-christmas-302973025.html",
+      "published": "2026-12-21T21:24:00Z",
+      "summary": "Turning Point with David Jeremiah Offers a Variety of Christmas Content for Individuals and Families This Season SAN DIEGO, Dec. 21, 2026 /PRNewswire/ -- This holiday season, Turning Point Ministries is releasing the following Christmas-related programming, content and resources: Why the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "172abdcc6f111868",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SambaNova SN50 Is the #1 Air-Cooled AI Chip",
+      "url": "http://www.businesswire.com/news/home/20261221839250/en/SambaNova-SN50-Is-the-1-Air-Cooled-AI-Chip/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T21:22:00Z",
+      "summary": "SAN JOSE, Calif.--(BUSINESS WIRE)-- #AI--SambaNova announces that the SN50 is the #1 air-cooled chip in the world:3X the performance of any other air cooled GPU;~200 tokens per second per user on Kimi 3.1, validated by leading analyst firms, Artificial Analysis and SemiAnalysis;20 kW a rack. Standard air cooling. Runs in the data centers you already have.“Artificial Analysis benchmarked SambaNova’s SN50 at over 200 output tokens per second per user on Kimi K3.1 Pro, in combination with B200 prefill. T",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ed7545e5266c00f1",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Waste Management Expert David Button Explores How Recycling Can Reduce Residential Garbage Cart Size",
+      "url": "https://www.prnewswire.com/news-releases/waste-management-expert-david-button-explores-how-recycling-can-reduce-residential-garbage-cart-size-302973144.html",
+      "published": "2026-12-21T21:20:00Z",
+      "summary": "Sorting recyclables and food scraps can help Brisbane households choose a garbage cart that fits their weekly waste and budget. KEY HIGHLIGHTS Brisbane households can choose from 20-, 32-, 64-, and 96-gallon garbage carts, with residential rates generally based on cart size. Separating...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d675eb450e79bba5",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Pew Funds 6 New Biomedical Research Collaborations",
+      "url": "https://www.prnewswire.com/news-releases/pew-funds-6-new-biomedical-research-collaborations-302973143.html",
+      "published": "2026-12-21T21:19:00Z",
+      "summary": "PHILADELPHIA, Dec. 21, 2026 /PRNewswire/ -- The Pew Charitable Trusts announced today six pairs of researchers who will make up its 2026 class of Innovation Fund investigators. These 12 acclaimed scientists—all alumni and advisers of Pew's biomedical programs—will collaborate on...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cb97227d6a87e19f",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "KLX Energy Services Announces $10.0 Million Share Repurchase Program",
+      "url": "https://www.prnewswire.com/news-releases/klx-energy-services-announces-10-0-million-share-repurchase-program-302973126.html",
+      "published": "2026-12-21T21:15:00Z",
+      "summary": "HOUSTON, Dec. 21, 2026 /PRNewswire/ -- KLX Energy Services Holdings, Inc. (NASDAQ: KLXE) (\"KLX\" or the \"Company\") announced today that, on December 21, 2026, the Company's Board of Directors (the \"Board\") authorized a new share repurchase program for the repurchase of up to $10.0 million...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "KLXE"
+      ],
+      "id": "43cc075d0f220b32",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "MacroGenics Discontinues Lorigerlimab Development in Clear Cell Gynecologic Cancer",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425655/0/en/macrogenics-discontinues-lorigerlimab-development-in-clear-cell-gynecologic-cancer.html",
+      "published": "2026-12-21T21:15:00Z",
+      "summary": "FDA has placed partial clinical hold on LINNET study of lorigerlimab FDA has placed partial clinical hold on LINNET study of lorigerlimab",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3543cc33e9b1bf65",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Par Pacific Announces 2027 Capital Expenditure Guidance",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425656/0/en/par-pacific-announces-2027-capital-expenditure-guidance.html",
+      "published": "2026-12-21T21:15:00Z",
+      "summary": "HOUSTON, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Par Pacific Holdings, Inc. (NYSE: PARR) (“Par Pacific”) today announced its 2027 capital expenditure and turnaround outlay guidance with a range of $270 million to $300 million.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "PARR"
+      ],
+      "id": "8f9e273daf5c940c",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FreightCar America Amends Term Loan Agreement to Enhance Financial Flexibility",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425657/0/en/freightcar-america-amends-term-loan-agreement-to-enhance-financial-flexibility.html",
+      "published": "2026-12-21T21:15:00Z",
+      "summary": "FreightCar America Amends Term Loan Agreement to Enhance Financial Flexibility",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1a44f724e3d9d95a",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Medline announces participation in the J.P. Morgan 2027 Healthcare Conference",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425658/0/en/medline-announces-participation-in-the-j-p-morgan-2027-healthcare-conference.html",
+      "published": "2026-12-21T21:15:00Z",
+      "summary": "NORTHFIELD, Ill., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Medline Inc. (“Medline”) (Nasdaq: MDLN) today announced that Jim Boyle, chief executive officer, and Mike Drazin, chief financial officer, are scheduled to present at the J.P. Morgan 2027 Healthcare Conference in San Francisco on Tuesday, January 12, 2027, at 9:45am Pacific Standard Time (PST).",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "MDLN"
+      ],
+      "id": "8d1df7714d30ae3f",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Stifel Reports November 2026 Operating Data",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425659/0/en/stifel-reports-november-2026-operating-data.html",
+      "published": "2026-12-21T21:15:00Z",
+      "summary": "ST. LOUIS, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Stifel Financial Corp. (NYSE: SF) today reported selected operating results for November 30, 2026, to provide timely information to investors on certain key performance metrics. Due to the limited nature of this data, a consistent correlation to earnings should not be assumed.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "SF"
+      ],
+      "id": "af5918e92b16e255",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Petrus Resources Announces Monthly Activity Update",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425660/0/en/petrus-resources-announces-monthly-activity-update.html",
+      "published": "2026-12-21T21:15:00Z",
+      "summary": "CALGARY, Alberta, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Petrus Resources Ltd. (“Petrus” or the “Company”) (TSX: PRQ) is pleased to announce the most recent version of the Company’s monthly activity update can be found on the Company's website at https://www.petrusresources.com/monthlyupdates .",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c828a5b2a7064e30",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ServisFirst Bancshares, Inc. Increases Quarterly Cash Dividend by 16%",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425661/0/en/servisfirst-bancshares-inc-increases-quarterly-cash-dividend-by-16.html",
+      "published": "2026-12-21T21:15:00Z",
+      "summary": "BIRMINGHAM, Ala., Dec. 21, 2026 (GLOBE NEWSWIRE) -- ServisFirst Bancshares, Inc., (NYSE: SFBS) (“ServisFirst”), the holding company for ServisFirst Bank, today announces: At a meeting held on December 21, 2026, its Board of Directors increased the company’s quarterly cash dividend from $0.19 per share to $0.22 per share. The dividend is payable on January 12, 2027 to stockholders of record as of January 4, 2027. ServisFirst has increased its dividend annually since the company went public in 2014.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "SFBS"
+      ],
+      "id": "c5f7fee9885aca8f",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Pathfinder Bancorp, Inc. Declares Dividend",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425662/0/en/pathfinder-bancorp-inc-declares-dividend.html",
+      "published": "2026-12-21T21:15:00Z",
+      "summary": "OSWEGO, N.Y., Dec. 21, 2026 (GLOBE NEWSWIRE) -- James A. Dowd, President and CEO of Pathfinder Bancorp, Inc., the bank holding company of Pathfinder Bank (NASDAQ: PBHC) (listing: PathBcp), has announced that the Company has declared a cash dividend of $0.10 per share on the Company's voting common and non-voting common stock relating to the fiscal quarter ending December 31, 2026. The fourth quarter 2026 dividend will be payable to all shareholders of record on January 15, 2027 and will be paid on February 5, 2027.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "PBHC"
+      ],
+      "id": "1512d6e9e772f133",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Phunware Announces Final Results of 2026 Annual Meeting of Stockholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425663/0/en/phunware-announces-final-results-of-2026-annual-meeting-of-stockholders.html",
+      "published": "2026-12-21T21:15:00Z",
+      "summary": "Phunware Announces Final Results of 2026 Annual Meeting of Stockholders",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "70c7a82ebe615c74",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Advantage Services Group Expands Mid-Atlantic Footprint with Acquisition of Cool Breeze",
+      "url": "https://www.prnewswire.com/news-releases/advantage-services-group-expands-mid-atlantic-footprint-with-acquisition-of-cool-breeze-302973095.html",
+      "published": "2026-12-21T21:10:00Z",
+      "summary": "Acquisition marks ASG's entry into Maryland and strengthens its growing presence in the Mid-Atlantic region. GAITHERSBURG, Md., Dec. 21, 2026 /PRNewswire/ -- Advantage Services Group (\"ASG\"), a growing residential services platform, announced its acquisition of Cool Breeze Heating & Air...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "e2e7cbf6d8faecc1",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "John Hancock Closed-End Fund Preferred Income Fund Declares Monthly Distribution",
+      "url": "https://www.prnewswire.com/news-releases/john-hancock-closed-end-fund-preferred-income-fund-declares-monthly-distribution-302973118.html",
+      "published": "2026-12-21T21:10:00Z",
+      "summary": "BOSTON, Dec. 21, 2026 /PRNewswire/ -- The John Hancock closed-end Preferred Income Fund declared its monthly distribution today as follows: Declaration Date: December 21, 2026 Ex Date: December 31, 2026 Record Date: December 31, 2026 Payment Date: January 29, 2027 Ticker Fund Name...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "71f77ea9784a2512",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "BOYD GAMING CORPORATION CLOSES OFFERING OF 6.750% SENIOR NOTES DUE 2034",
+      "url": "https://www.prnewswire.com/news-releases/boyd-gaming-corporation-closes-offering-of-6-750-senior-notes-due-2034--302972975.html",
+      "published": "2026-12-21T21:10:00Z",
+      "summary": "LAS VEGAS, Dec. 21, 2026 /PRNewswire/ -- Boyd Gaming Corporation (NYSE: BYD) (the \"Company\") today announced that it has closed its previously announced offering (the \"Notes Offering\") of $500.0 million aggregate principal amount of 6.750% senior notes due 2034 (the \"notes\"). The notes...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BYD"
+      ],
+      "id": "4caa1ae44cb88816",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "In HelloNation, Insurance Expert Kirk Goodnight Breaks Down Auto Insurance Rates",
+      "url": "https://www.prnewswire.com/news-releases/in-hellonation-insurance-expert-kirk-goodnight-breaks-down-auto-insurance-rates-302973140.html",
+      "published": "2026-12-21T21:10:00Z",
+      "summary": "The Article Looks at How Driving History and Coverage Limits Influence What Drivers Pay for a Policy. PAPILLION, Neb., Dec. 21, 2026 /PRNewswire/ -- What factors affect auto insurance rates? A HelloNation article answers that question and looks at what shapes the cost of a policy. The...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "150c76ee0c34204d",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Patelco Credit Union Launches Buy Now, Pay Later",
+      "url": "https://www.prnewswire.com/news-releases/patelco-credit-union-launches-buy-now-pay-later-302973139.html",
+      "published": "2026-12-21T21:10:00Z",
+      "summary": "Gives members smarter way to manage everyday cash flow DUBLIN, Calif., Dec. 21, 2026 /PRNewswire/ -- Patelco Credit Union, a member-owned, not-for-profit credit union serving more than 555,000 members across Northern California, today launched debit card-based Buy Now, Pay Later (BNPL)...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8ee661c9bcb3c0e1",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ReposiTrak, Inc. Declares Quarterly Cash Dividend",
+      "url": "http://www.businesswire.com/news/home/20261221382772/en/ReposiTrak-Inc.-Declares-Quarterly-Cash-Dividend/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T21:05:00Z",
+      "summary": "SALT LAKE CITY--(BUSINESS WIRE)--ReposiTrak, Inc. (NYSE: TRAK), the world's largest food traceability and regulatory compliance network, built upon its proven inventory management and out-of-stock reduction SaaS platform, today declared a quarterly dividend of $0.02 per quarter ($0.08 per share annually) to shareholders of record on December 31, 2026. The cash dividends will be paid to shareholders of record on or about February 12, 2027. Subsequent dividends will be paid within 45 days of each",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "TRAK"
+      ],
+      "id": "90ebb063adc9c617",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Powerfleet Announces Leadership Transition",
+      "url": "https://www.prnewswire.com/news-releases/powerfleet-announces-leadership-transition-302972990.html",
+      "published": "2026-12-21T21:05:00Z",
+      "summary": "Company Names Eddie Capel as Interim CEO WOODCLIFF LAKE, N.J., Dec. 21, 2026 /PRNewswire/ -- Powerfleet, Inc. (\"Powerfleet\") (Nasdaq: AIOT), a global leader in artificial intelligence of things (AIoT) solutions, today announced that Steve Towe has decided to step down as Chief Executive...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "AIOT"
+      ],
+      "id": "6c9a537cfec77d14",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Federal Realty Investment Trust Announces Fourth Quarter 2026 Earnings Release Date and Conference Call Information",
+      "url": "https://www.prnewswire.com/news-releases/federal-realty-investment-trust-announces-fourth-quarter-2026-earnings-release-date-and-conference-call-information-302973127.html",
+      "published": "2026-12-21T21:05:00Z",
+      "summary": "NORTH BETHESDA, Md., Dec. 21, 2026 /PRNewswire/ -- Federal Realty Investment Trust (NYSE:FRT) will announce its fourth quarter 2026 earnings results before market open on Friday, February 12, 2027. The Company will host a conference call on Friday, February 12 at 9:00 AM ET. Event:...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "FRT"
+      ],
+      "id": "a89289c8bebafdd6",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Rosen Law Firm Encourages Barclays PLC Investors to Inquire About Securities Class Action Investigation - BCS",
+      "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-barclays-plc-investors-to-inquire-about-securities-class-action-investigation--bcs-302973036.html",
+      "published": "2026-12-21T21:05:00Z",
+      "summary": "NEW YORK, Dec. 21, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of Barclays PLC (NYSE: BCS) resulting from allegations that Barclays may have issued materially misleading...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BCS"
+      ],
+      "id": "1e31501d621dcd99",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Jazz Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+      "url": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302973065.html",
+      "published": "2026-12-21T21:05:00Z",
+      "summary": "DUBLIN, Dec. 21, 2026 /PRNewswire/ -- Jazz Pharmaceuticals plc (NASDAQ: JAZZ) today announced that company management will participate in the 45th Annual J.P. Morgan Healthcare Conference. Renee Gala, president and chief executive officer of Jazz Pharmaceuticals, will provide an overview...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "JAZZ"
+      ],
+      "id": "2a6c6cdeca1b4725",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Fannie Mae Releases November 2026 Monthly Summary",
+      "url": "https://www.prnewswire.com/news-releases/fannie-mae-releases-november-2026-monthly-summary-302972914.html",
+      "published": "2026-12-21T21:05:00Z",
+      "summary": "WASHINGTON, Dec. 21, 2026 /PRNewswire/ -- Fannie Mae's (OTCQB: FNMA) November 2026 Monthly Summary is now available. The monthly summary report contains information about Fannie Mae's monthly and year-to-date activities for our gross mortgage portfolio, mortgage-backed securities and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4e40a43128cbaccc",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DIAMONDROCK HOSPITALITY ANNOUNCES FOURTH QUARTER AND FULL YEAR 2026 EARNINGS RELEASE AND CONFERENCE CALL",
+      "url": "https://www.prnewswire.com/news-releases/diamondrock-hospitality-announces-fourth-quarter-and-full-year-2026-earnings-release-and-conference-call-302973063.html",
+      "published": "2026-12-21T21:05:00Z",
+      "summary": "BETHESDA, Md., Dec. 21, 2026 /PRNewswire/ -- DiamondRock Hospitality Company (the \"Company\") will report financial results for the fourth quarter and full year 2026 after the market closes on Wednesday, February 24, 2027. The Company will hold a conference call to discuss its financial...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "699081c69a08ee10",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Starling Oncology™ Announces Internal Leadership Promotions",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425651/0/en/starling-oncology-announces-internal-leadership-promotions.html",
+      "published": "2026-12-21T21:05:00Z",
+      "summary": "New Enterprise President and COO roles to support value-based contract growth and pharmacy expansion New Enterprise President and COO roles to support value-based contract growth and pharmacy expansion",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4cd561f838b51666",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Silo Pharma, Inc. Announces Name Change to Silo Innovations, Inc. to Reflect Recent Expansion into Agentic AI and Enterprise Software",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425652/0/en/silo-pharma-inc-announces-name-change-to-silo-innovations-inc-to-reflect-recent-expansion-into-agentic-ai-and-enterprise-software.html",
+      "published": "2026-12-21T21:05:00Z",
+      "summary": "New strategic focus on high-growth markets in agentic and enterprise AI through QwikAgents and Kloneintel platforms",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "248f972102663348",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "AppTech Repurchases Warrants Covering 5.7 Million Shares for $125,000 and Extends Public Warrants",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425653/0/en/apptech-repurchases-warrants-covering-5-7-million-shares-for-125-000-and-extends-public-warrants.html",
+      "published": "2026-12-21T21:05:00Z",
+      "summary": "Repurchase reduces potential dilution. Public APCXW warrants now expire May 4, 2028. Repurchase reduces potential dilution. Public APCXW warrants now expire May 4, 2028.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9f0bb7bb41a87ea5",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "PCT Investors Have Opportunity to Lead PureCycle Technologies, Inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/pct-investors-have-opportunity-to-lead-purecycle-technologies-inc-securities-fraud-lawsuit-302973034.html",
+      "published": "2026-12-21T21:04:00Z",
+      "summary": "NEW YORK, Dec. 21, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, announces a class action lawsuit on behalf of purchasers of common stock of PureCycle Technologies, Inc. (NASDAQ: PCT) between May 6, 2026 and November 4, 2026, both dates inclusive (the \"Class...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "PCT"
+      ],
+      "id": "93c5fb7a563413fc",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Northern Virginia Housing Market Forecast Projects More Inventory and Modest Price Changes in 2027",
+      "url": "https://www.prnewswire.com/news-releases/northern-virginia-housing-market-forecast-projects-more-inventory-and-modest-price-changes-in-2027-302973131.html",
+      "published": "2026-12-21T21:03:00Z",
+      "summary": "Sales activity is expected to soften across most jurisdictions and housing types as inventory grows, offering buyers more options. FAIRFAX, Va., Dec. 21, 2026 /PRNewswire/ -- Northern Virginia's housing market is expected to see modest price adjustments, fewer monthly home sales and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "91d3cff0fd42421a",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Editas Medicine Enhances Board of Directors with Appointment of Amol Chaubal",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425648/0/en/editas-medicine-enhances-board-of-directors-with-appointment-of-amol-chaubal.html",
+      "published": "2026-12-21T21:01:00Z",
+      "summary": "Global finance leader across life sciences brings deep business strategy and transformation experience as Editas advances the EDIT-401 Phase 1/2 Strive™ clinical study Global finance leader across life sciences brings deep business strategy and transformation experience as Editas advances the EDIT-401 Phase 1/2 Strive™ clinical study",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a83da9966c5184b8",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cullinan Therapeutics to Host Webcast to Present Updated Clinical Results for CLN-978, a CD19 T Cell Engager, in Systemic Lupus Erythematosus, Rheumatoid Arthritis and Sjögrens Disease",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425649/0/en/cullinan-therapeutics-to-host-webcast-to-present-updated-clinical-results-for-cln-978-a-cd19-t-cell-engager-in-systemic-lupus-erythematosus-rheumatoid-arthritis-and-sj%C3%B6grens-diseas.html",
+      "published": "2026-12-21T21:01:00Z",
+      "summary": "CAMBRIDGE, Mass., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Cullinan Therapeutics, Inc. (Nasdaq: CGEM; “Cullinan”), a clinical-stage biopharmaceutical company accelerating potential first- or best-in-class, disease-modifying T cell engagers in autoimmune diseases and cancer, today announced that it will host a webcast for investors and analysts on Tuesday, December 22, 2026, at 7:30 a.m. ET to discuss updated clinical results for CLN-978.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "dfb47bfebca67c11",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Bitdeer Deepens Commitment to U.S. AI Infrastructure, Expands U.S. Power Portfolio by Approximately 0.6 GW to Approximately 2.5 GW with Texas Expansion",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425645/0/en/bitdeer-deepens-commitment-to-u-s-ai-infrastructure-expands-u-s-power-portfolio-by-approximately-0-6-gw-to-approximately-2-5-gw-with-texas-expansion.html",
+      "published": "2026-12-21T21:00:00Z",
+      "summary": "SINGAPORE, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Bitdeer Technologies Group (NASDAQ: BTDR) (“Bitdeer” or the “Company”), a world-leading technology company for AI neocloud services and Bitcoin mining infrastructure, today reinforced its long-term commitment to building U.S. AI infrastructure through a Texas site acquisition that expands its U.S. power portfolio by approximately 0.6 GW to approximately 2.5 GW. Following another year of expanding its U.S. footprint, Bitdeer’s growth continues to reflect its community-first development model, prioritizing local jobs, domestic manufacturing and long-t",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "BTDR"
+      ],
+      "id": "4c44fdb671d16f8d",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Mdxhealth Announces Positive Data from its First Prospective Multicenter Study of Exo mdx in Active Surveillance, Published in BJU International",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425647/0/en/mdxhealth-announces-positive-data-from-its-first-prospective-multicenter-study-of-exo-mdx-in-active-surveillance-published-in-bju-international.html",
+      "published": "2026-12-21T21:00:00Z",
+      "summary": "Mdxhealth announces positive Exo mdx active surveillance study results, showing 94% sensitivity and 90% NPV, published in BJUI.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "01351f8abe4fafd7",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Moody’s Affirms Ba3 Deposit Ratings of Freedom Holding’s Freedom Bank Kazakhstan",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425639/0/en/moody-s-affirms-ba3-deposit-ratings-of-freedom-holding-s-freedom-bank-kazakhstan.html",
+      "published": "2026-12-21T20:53:00Z",
+      "summary": "Moody’s Ratings has affirmed the long-term local and foreign currency bank deposit ratings of Freedom Bank Kazakhstan, a subsidiary of Freedom Holding C...",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2395c9b7d8116187",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "WOODWARD PARK PARTNERS ADVISES BLACKEAGLE ENERGY SERVICES, A DESCO CORPORATION AFFILIATE, IN ITS SALE TO NORRIS ENERGY GROUP",
+      "url": "https://www.prnewswire.com/news-releases/woodward-park-partners-advises-blackeagle-energy-services-a-desco-corporation-affiliate-in-its-sale-to-norris-energy-group-302973106.html",
+      "published": "2026-12-21T20:07:00Z",
+      "summary": "BLOOMFIELD HILLS, Mich., Dec. 21, 2026 /PRNewswire/ -- Woodward Park Partners is pleased to announce that Blackeagle Energy Services (\"Blackeagle\"), an affiliate of Desco Corporation (\"Desco\"), has been acquired by Norris Energy Group, Inc. (\"Norris\"). Blackeagle provides facilities...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "99661818b8492b97",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "PetMed Express jumps after SilverCape $1.50/share offer",
+      "url": "https://seekingalpha.com/news/4685395-petmed-express-jumps-after-silvercape-1_50-share-offer?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-21T19:36:09Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d1827861b5821436",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Global Cyberattacks Hit Banks, Governments and Manufacturers as Artificial Intelligence Raises the Stakes, TRWD Comments",
+      "url": "http://www.businesswire.com/news/home/20261221160023/en/Global-Cyberattacks-Hit-Banks-Governments-and-Manufacturers-as-Artificial-Intelligence-Raises-the-Stakes-TRWD-Comments/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T19:24:00Z",
+      "summary": "NEW YORK--(BUSINESS WIRE)---- $TRWD #AIOSolutions--As global cyberattacks intensify and AI accelerates emerging threats, TRWD comments and outlines its cybersecurity defense strategy.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6f84e50ad8be37bf",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Harbour Group's Symmons Acquires Seachrome",
+      "url": "https://www.prnewswire.com/news-releases/harbour-groups-symmons-acquires-seachrome-302972994.html",
+      "published": "2026-12-21T19:17:00Z",
+      "summary": "ST. LOUIS, Dec. 21, 2026 /PRNewswire/ -- Symmons Industries, LLC (\"Symmons\"), a Harbour Group Company, has acquired Seachrome, LLC (f/k/a Seachrome Corporation) (\"Seachrome\"), Jeff Fox, Harbour Group's chairman and chief executive officer, announced today. Seachrome will operate alongside...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "4dddbf33c1cab718",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Wrike Named a Leader in the IDC MarketScape: Worldwide Team Collaboration Applications 2026 - 2027 Vendor Assessment",
+      "url": "http://www.businesswire.com/news/home/20261221277488/en/Wrike-Named-a-Leader-in-the-IDC-MarketScape-Worldwide-Team-Collaboration-Applications-2026---2027-Vendor-Assessment/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T19:00:00Z",
+      "summary": "SAN DIEGO--(BUSINESS WIRE)--Wrike, the trusted work delivery platform for people and AI, today announced it has been named a Leader in the IDC MarketScape: Worldwide Team Collaboration Applications 2026–2027 Vendor Assessment (Doc #US54129226, December 2026). As enterprise software categories rapidly converge, the IDC MarketScape evaluates vendors across capabilities and strategies. We believe Wrike’s recognition as a Leader underscores growing enterprise demand for purpose-built platforms capa",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "611bf4aa3a007ea5",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Centroid to Sell TaylorMade to Group Led by Cynosure | Checketts Sports Capital, Entrada Legacy Partners, Main Street Advisors, and Bolt Ventures",
+      "url": "https://www.prnewswire.com/news-releases/centroid-to-sell-taylormade-to-group-led-by-cynosure--checketts-sports-capital-entrada-legacy-partners-main-street-advisors-and-bolt-ventures-302973045.html",
+      "published": "2026-12-21T18:29:00Z",
+      "summary": "SEOUL, South Korea, Dec. 21, 2026 /PRNewswire/ -- Centroid Investment Partners Co., Ltd. (\"Centroid\") today announced that it has entered into a definitive agreement to sell the TaylorMade Golf Company (\"TaylorMade\") to an influential and distinguished investment group led by Cynosure |...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "definitive agreement"
+      ],
+      "tickers": [],
+      "id": "c8e057f3383138c4",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FORTÉ firma un acuerdo para adquirir Niza y ampliar su presencia en México",
+      "url": "http://www.businesswire.com/news/home/20261214769485/es/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T18:08:00Z",
+      "summary": "MINNEAPOLIS Y CIUDAD DE MÉXICO--(BUSINESS WIRE)--FORTÉ, líder mundial en soluciones de comunicación y colaboración que transforman los entornos de trabajo modernos, anunció hoy que firmó un acuerdo para adquirir Niza. Con sede en Ciudad de México, Niza cuenta con más de 60 años de experiencia en el diseño, la instalación y el mantenimiento de sistemas audiovisuales, y mantiene relaciones comerciales de larga trayectoria con clientes de todo México. Maru Gaitán, directora general de Niza desde 2",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2603bfba88099529",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TRMK, ADT, CART and RRC Shareholders: Amparo Law Firm PLLC Is Investigating Whether Four Pending Sales Deliver the Best Value for Shareholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425553/0/en/trmk-adt-cart-and-rrc-shareholders-amparo-law-firm-pllc-is-investigating-whether-four-pending-sales-deliver-the-best-value-for-shareholders.html",
+      "published": "2026-12-21T18:08:00Z",
+      "summary": "Amparo Law Firm PLLC, through its Amparo Investor Rights practice, is investigating whether the announced prices are the best prices shareholders of Trustmark Corporation (Nasdaq: TRMK), ADT Inc. (NYSE: ADT), Instacart (Maplebear Inc., Nasdaq: CART) and Range Resources Corporation (RRC) could...",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ADT",
+        "TRMK"
+      ],
+      "id": "886a2b1a551daaff",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "BRZE, CCC, PAG and RXO Shareholders: Amparo Law Firm PLLC Is Investigating Whether Four Pending Sales Deliver the Best Value for Shareholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425551/0/en/brze-ccc-pag-and-rxo-shareholders-amparo-law-firm-pllc-is-investigating-whether-four-pending-sales-deliver-the-best-value-for-shareholders.html",
+      "published": "2026-12-21T18:04:00Z",
+      "summary": "Amparo Law Firm PLLC, through its Amparo Investor Rights practice, is investigating whether the announced prices are the best prices shareholders of Braze, Inc. (Nasdaq: BRZE), CCC Intelligent Solutions Holdings Inc. (Nasdaq: CCC), Penske Automotive Group, Inc. (NYSE: PAG) and RXO, Inc. (NYSE...",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BRZE",
+        "CCC",
+        "PAG"
+      ],
+      "id": "562949121f6a8211",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "Sunbelt Solomon Acquires IOM Components, Adding Systems Integration and Engineered Power Distribution Capabilities",
+      "url": "https://www.prnewswire.com/news-releases/sunbelt-solomon-acquires-iom-components-adding-systems-integration-and-engineered-power-distribution-capabilities-302973013.html",
+      "published": "2026-12-21T17:56:00Z",
+      "summary": "Acquisition diversifies Sunbelt Solomon's equipment portfolio and expands footprint in the Greater Houston area. SOLOMON, Kan., Dec. 21, 2026 /PRNewswire/ -- Sunbelt Solomon Services (\"Sunbelt Solomon\"), a leading provider of Complete Lifecycle Power Solutions, today announced the...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "3352caec515a19af",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "BKF Acquires Otak, Creating Premier Western AEC Firm and Anchoring Transformational Year of Strategic Growth",
+      "url": "https://www.prnewswire.com/news-releases/bkf-acquires-otak-creating-premier-western-aec-firm-and-anchoring-transformational-year-of-strategic-growth-302972979.html",
+      "published": "2026-12-21T17:13:00Z",
+      "summary": "OAKLAND, Calif. and PORTLAND, Ore., Dec. 21, 2026 /PRNewswire/ -- BKF today announced the strategic acquisition of Otak, an award-winning multidisciplinary design, architecture, planning, engineering, and project and construction management firm. As the largest in a strategic series of...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "da714431041c242e",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Valmet establishes new share-based incentive plans for key employees and acquires own shares",
+      "url": "https://www.prnewswire.com/news-releases/valmet-establishes-new-share-based-incentive-plans-for-key-employees-and-acquires-own-shares-302972974.html",
+      "published": "2026-12-21T17:08:00Z",
+      "summary": "ESPOO, Finland, Dec. 21, 2026 /PRNewswire/ -- The Board of Directors of Valmet has resolved to establish three new share-based incentive plans for key employees of the group: the Performance Share Plan 2027–2029, the Restricted Share Pool 2027–2029 and the temporary Demerger Incentive...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "9e8a8c51a95e27f6",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "micro1 Acquires OpenHands",
+      "url": "http://www.businesswire.com/news/home/20261221824553/en/micro1-Acquires-OpenHands/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-21T16:45:00Z",
+      "summary": "SAN FRANCISCO--(BUSINESS WIRE)--micro1 today announced that it has entered into an agreement to acquire OpenHands, an open-source platform for building and running AI agents. The deal is valued at more than $100 million, including retention packages. At the start of this year, micro1 wrote that human data will become a $1 trillion annual market. Since then, the company has continued to invest heavily in its research capabilities and expand how it leverages human expertise to create high-quality",
+      "source": "finnhub:BusinessWire",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "ded5026e5c85d0dc",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Dine Brands gains after report activist Engaged Capital pushes for sale",
+      "url": "https://seekingalpha.com/news/4685270-dine-brands-gains-after-report-activist-engaged-capital-pushes-for-sale?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-21T16:24:25Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c4b4e5a9b096e67d",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Sony ends talks to acquire lens maker Tamron: report",
+      "url": "https://seekingalpha.com/news/4685244-sony-ends-talks-to-acquire-lens-maker-tamron-report?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-21T15:51:19Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "6990f5f58df55a78",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Resumen: El crecimiento internacional y la expansión de la inteligencia artificial en 2027 exigirán redes empresariales más sólidas, según Expereo",
+      "url": "http://www.businesswire.com/news/home/20261221841359/es/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T15:31:00Z",
+      "summary": "ÁMSTERDAM--(BUSINESS WIRE)--Las empresas que aspiren a expandirse internacionalmente y extender el uso de la IA en 2027 deberán situar la infraestructura de red en el centro de sus estrategias de crecimiento. Esta es una de las principales conclusiones de las previsiones de Expereo, proveedor líder mundial de servicios gestionados de redes como servicio (Network-as-a-Service, NaaS). El estudio Enterprise Horizons, realizado por Expereo en colaboración con IDC, reveló que solo el 5 % de las empr",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5e46f42510c34bcf",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Speedball Art Products Announces Acquisition of Borden & Riley®, Clearprint®, Higgins®, Koh-I-Noor® USA, and Turpenoid® Brands and Related Assets",
+      "url": "https://www.prnewswire.com/news-releases/speedball-art-products-announces-acquisition-of-borden--riley-clearprint-higgins-koh-i-noor-usa-and-turpenoid-brands-and-related-assets-302972867.html",
+      "published": "2026-12-21T15:21:00Z",
+      "summary": "STATESVILLE, N.C., Dec. 21, 2026 /PRNewswire/ -- Speedball Art Products, a leading manufacturer of high-quality art materials, announced today the acquisition of the brands and related assets of Borden & Riley, Clearprint, Higgins, Koh-I-Noor USA, and Turpenoid. This strategic acquisition...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "8d71b2ef195404e5",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NexPoint Capital, Inc. Announces Tender Offer for Common Stock",
+      "url": "https://www.prnewswire.com/news-releases/nexpoint-capital-inc-announces-tender-offer-for-common-stock-302972866.html",
+      "published": "2026-12-21T15:21:00Z",
+      "summary": "DALLAS, Dec. 21, 2026 /PRNewswire/ -- NexPoint Capital, Inc. (the \"Company\"), a non-traded publicly registered business development company sponsored and managed by NexPoint Advisors, L.P., today announced the expiration and final results for its tender offer (the \"Tender Offer\") for up...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "tender offer"
+      ],
+      "tickers": [],
+      "id": "5c62488d7b84ae62",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "KNOT Offshore Partners surges after $12.50/unit buyout proposal",
+      "url": "https://seekingalpha.com/news/4685133-knot-offshore-partners-surges-after-12_50-unit-buyout-proposal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-21T15:20:06Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "buyout"
+      ],
+      "tickers": [],
+      "id": "3312e44d4fdb09ca",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Riassunto: La crescita globale e le ambizioni di intelligenza artificiale nel 2027 dipenderanno da reti aziendali più solide, secondo Expereo",
+      "url": "http://www.businesswire.com/news/home/20261221226742/it/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T15:20:00Z",
+      "summary": "AMSTERDAM--(BUSINESS WIRE)--Le aziende che intendono espandersi a livello internazionale e aumentare l'AI nel 2027 dovranno mettere l'infrastruttura di rete al centro delle proprie strategie di crescita, stando alle previsioni di Expereo, il principale fornitore globale di Network-as-a-Service (NaaS) gestito. Lo studio Enterprise Horizons con IDC di Expereo ha rilevato che solo il 5% delle aziende considera le proprie reti interamente pronte per il futuro. Mentre l'intelligenza artificiale dive",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "eec4ff99d2e5b853",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Samenvatting: Wereldwijde groei en AI-ambities in 2027 zullen van sterkere bedrijfsnetwerken afhangen, aldus Expereo",
+      "url": "http://www.businesswire.com/news/home/20261221943794/nl/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T15:20:00Z",
+      "summary": "AMSTERDAM--(BUSINESS WIRE)--Bedrijven die internationaal willen uitbreiden en AI op schaal brengen in 2027, zullen netwerkinfrastructuur centraal in hun groeistrategieën moeten stellen, volgens voorspellingen van Expereo, de toonaangevende aanbieder van wereldwijd beheerde NaaS (Network-as-a-Service). Expereo’s Enterprise Horizons-onderzoek met IDC stelde vast dat slechts 5% van de ondenemingen hun netwerken volledig klaar voor de toekomst beschouwen. Nu AI in kritieke activiteiten wordt ingebe",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "522e56f0a20b0373",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Davidson Kempner Capital Management LP : Form 8.3 - Tate & Lyle Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425361/0/en/davidson-kempner-capital-management-lp-form-8-3-tate-lyle-plc.html",
+      "published": "2026-12-21T15:20:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bee09e599c5368a3",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Mangoceuticals signs letter of intent to acquire ACON subsidiary",
+      "url": "https://seekingalpha.com/news/4685165-mangoceuticals-signs-letter-of-intent-to-acquire-acon-subsidiary?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-21T15:18:56Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "f8d9aa7322468c20",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Laut Expereo hängen das globale Wachstum und die Ambitionen im Bereich der künstlichen Intelligenz im Jahr 2027 von leistungsfähigeren Unternehmensnetzwerken ab",
+      "url": "http://www.businesswire.com/news/home/20261221105123/de/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T15:18:00Z",
+      "summary": "AMSTERDAM--(BUSINESS WIRE)--Unternehmen, die im Jahr 2027 international expandieren und den Einsatz von KI ausbauen wollen, müssen laut Prognosen des weltweit führenden Anbieters von Expereo, führender Anbieter von Managed Network-as-a-Service (NaaS), die Netzwerkinfrastruktur in den Mittelpunkt ihrer Wachstumsstrategien stellen. Die von Expereo gemeinsam mit IDC durchgeführte Studie „Enterprise Horizons“ ergab, dass nur 5 % der Unternehmen ihre Netzwerke als vollständig zukunftsfähig betrachte",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "954151c8d06ed689",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Selon Expereo, la croissance mondiale et les ambitions en matière d’IA en 2027 dépendront de réseaux d’entreprise plus performants",
+      "url": "http://www.businesswire.com/news/home/20261221581585/fr/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T15:18:00Z",
+      "summary": "AMSTERDAM--(BUSINESS WIRE)--Les entreprises qui souhaitent se développer à l’international et déployer l’IA à grande échelle en 2027 devront placer l’infrastructure réseau au cœur de leurs stratégies de croissance, selon les prévisions d’Expereo, l’un des principaux fournisseurs mondiaux de Network-as-a-Service (NaaS). L’étude Enterprise Horizons menée par Expereo en collaboration avec IDC a révélé que seuls 5 % des entreprises considèrent que leurs réseaux sont pleinement prêts pour l’avenir.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "17773507aa9cf9bd",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Mouser's Communications Resource Center Helps Engineers Enhance Connected Systems",
+      "url": "http://www.businesswire.com/news/home/20261221648592/en/Mousers-Communications-Resource-Center-Helps-Engineers-Enhance-Connected-Systems/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T15:12:00Z",
+      "summary": "DALLAS & FORT WORTH, Texas--(BUSINESS WIRE)--Mouser Electronics, Inc., the New Product Introduction (NPI) leader™ empowering innovation, is showcasing its Communications resource center, providing engineers with the latest products and technologies to support connected, intelligent, and reliable systems. This hub supports engineers developing the technologies that power real-world communication systems across IoT, smart infrastructure, and more. Readers will find in-depth guides for evaluating",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7308d48ce39110ce",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "&Truth Makes $1 Million Donation to Lean FRO to Advance Verification of Critical Software",
+      "url": "http://www.businesswire.com/news/home/20261216169633/en/Truth-Makes-1-Million-Donation-to-Lean-FRO-to-Advance-Verification-of-Critical-Software/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T15:00:00Z",
+      "summary": "PALO ALTO, Calif. & SINGAPORE--(BUSINESS WIRE)--&Truth, a public benefit corporation building the universal verification machine for code, today announced a $1 million donation to the Lean Focused Research Organization (Lean FRO). The donation supports Lean, the open-source programming language and proof assistant that enables correct, maintainable, and formally verified code. &Truth builds its own work on Lean, including &Atlas, its public map of progress toward provably verifying",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c84fdccc84fb0089",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - Gresham House Energy Storage Fund Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425292/0/en/form-8-3-gresham-house-energy-storage-fund-plc.html",
+      "published": "2026-12-21T14:52:00Z",
+      "summary": "8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a263bdf967c54ba3",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Boxwood Partners Advises HYVE Brand Concierge on its Sale to Concord, a Portfolio Company of Riverarch Equity Partners",
+      "url": "https://www.prnewswire.com/news-releases/boxwood-partners-advises-hyve-brand-concierge-on-its-sale-to-concord-a-portfolio-company-of-riverarch-equity-partners-302972837.html",
+      "published": "2026-12-21T14:49:00Z",
+      "summary": "Combination Brings HYVE's Brand Management, Print and Fulfillment Capabilities Together with Concord's Branded Merchandise Platform Serving Corporate, Franchise and Multi-Location Clients JUPITER, Fla., Dec. 21, 2026 /PRNewswire/ -- Boxwood Partners, a boutique investment bank...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ed08aeadcd867387",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LongueVue Capital Announces the Successful Exit of ECA Medical, a Pioneer in Single-Use Surgical Instrumentation and Procedural Kits",
+      "url": "https://www.prnewswire.com/news-releases/longuevue-capital-announces-the-successful-exit-of-eca-medical-a-pioneer-in-single-use-surgical-instrumentation-and-procedural-kits-302972836.html",
+      "published": "2026-12-21T14:49:00Z",
+      "summary": "NEW ORLEANS, Dec. 22, 2026 /PRNewswire/ -- LongueVue Capital (\"LVC\"), a New Orleans-based private equity firm, is pleased to announce the successful sale of ECA Medical Instruments (\"ECA\" or the \"Company\") to Curewell Capital (\"Curewell\"), a Los Angeles-based healthcare private equity...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "75285b16da77181f",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - Irish Residential Properties REIT plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425286/0/en/form-8-3-irish-residential-properties-reit-plc.html",
+      "published": "2026-12-21T14:48:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "aeaefa15e872ac55",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - Elixirr International Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425287/0/en/form-8-3-elixirr-international-plc.html",
+      "published": "2026-12-21T14:47:00Z",
+      "summary": "8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2a2c37b9b9f4785d",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Insight Enterprises Names Casey Wells President of North America",
+      "url": "http://www.businesswire.com/news/home/20261221898720/en/Insight-Enterprises-Names-Casey-Wells-President-of-North-America/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T14:45:00Z",
+      "summary": "CHANDLER, Ariz.--(BUSINESS WIRE)--Insight Enterprises (NASDAQ: NSIT) today announced the appointment of Casey Wells as president of North America, effective January 1, 2027. Wells will lead Insight's North American business, helping to deliver a more consistent, integrated experience for clients across regions. \"Casey brings deep industry experience and a strong understanding of what it takes to help clients navigate complex technology environments,\" said Jack Azagury, president and CEO of Insi",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NSIT"
+      ],
+      "id": "5c27a8c959faf815",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - DCC Energy plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425280/0/en/form-8-3-dcc-energy-plc.html",
+      "published": "2026-12-21T14:44:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f1e3d6604a7f40e9",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Viking Therapeutics plunges after AbbVie inks obesity pact with Raynovent",
+      "url": "https://seekingalpha.com/news/4685089-viking-therapeutics-plunges-after-abbvie-inks-obesity-pact-with-raynovent?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-21T14:28:29Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d215be96a66a7b5b",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Runway Growth Capital, BC Partners Credit, Mount Logan and Affiliated Purchasers Commence Tender Offer for Initially Up to 1,975,000 Shares of Runway Growth Finance Corp. (Nasdaq: RWAY) at $7.00 Per Share in Cash",
+      "url": "https://www.prnewswire.com/news-releases/runway-growth-capital-bc-partners-credit-mount-logan-and-affiliated-purchasers-commence-tender-offer-for-initially-up-to-1-975-000-shares-of-runway-growth-finance-corp-nasdaq-rway-at-7-00-per-share-in-cash-302972822.html",
+      "published": "2026-12-21T14:27:00Z",
+      "summary": "Purchasers Seek to Own Approximately 5% of RWAY's Outstanding Shares; Offer Size May Be Increased Offer Scheduled to Expire at 5:00 p.m., New York City Time, on March 11, 2027, Unless Extended NEW YORK and CHICAGO, Dec. 21, 2026 /PRNewswire/ -- Runway Growth Capital LLC (\"RGC\"), RGC Group...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "tender offer",
+        "per share in cash"
+      ],
+      "tickers": [
+        "RWAY"
+      ],
+      "id": "8359726e2ba49520",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "McEwen Copper: Rio Tinto Increases Interest to 35.4%",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425216/37420/en/mcewen-copper-rio-tinto-increases-interest-to-35-4.html",
+      "published": "2026-12-21T14:12:00Z",
+      "summary": "Price Implies $1.25 Billion Value for McEwen Copper, 27% Above Its Last Financing",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8a62ea9808966bc6",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ThreatDown Closes 2026 With Major AI & Ransomware Threat Discoveries and Consecutive Top Marks From MRG Effitas & AVLab",
+      "url": "http://www.businesswire.com/news/home/20261221348342/en/ThreatDown-Closes-2026-With-Major-AI-Ransomware-Threat-Discoveries-and-Consecutive-Top-Marks-From-MRG-Effitas-AVLab/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T14:00:00Z",
+      "summary": "SANTA CLARA, Calif.--(BUSINESS WIRE)--ThreatDown, a leader in elite Managed Detection and Response (MDR), today announced it has extended two independent testing streaks, earning 13 consecutive Level 1 certifications from MRG Effitas and 19 consecutive EXCELLENT certifications, each with a 100% malware block rate, from the AVLab Cybersecurity Foundation. Throughout 2026, ThreatDown researchers also published a series of threat discoveries, including 6,644 AI models advertised as guardrail-free",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "78517c062bd1fd32",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CyberSheath Named Best in Class in 2026 Cybersecurity Excellence Awards",
+      "url": "http://www.businesswire.com/news/home/20261221918080/en/CyberSheath-Named-Best-in-Class-in-2026-Cybersecurity-Excellence-Awards/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T14:00:00Z",
+      "summary": "RESTON, Va.--(BUSINESS WIRE)--CyberSheath, one of the most experienced and trusted IT security and compliance services partners for the U.S. defense industrial base, was named Best in Class for Cybersecurity Compliance Service Provider of the Year in the 2026 Cybersecurity Excellence Awards. Best in Class is the program’s highest distinction and is awarded to select Gold winners. CyberSheath won two Gold awards this year, one in the service provider category and another for its Managed Complian",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "76f43e92dd8b9ee9",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FORTÉ Signs Agreement to Acquire Niza, Expanding Its Presence Into Mexico",
+      "url": "http://www.businesswire.com/news/home/20261214497802/en/FORT%C3%89-Signs-Agreement-to-Acquire-Niza-Expanding-Its-Presence-Into-Mexico/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T14:00:00Z",
+      "summary": "MINNEAPOLIS & MEXICO CITY--(BUSINESS WIRE)--FORTÉ will acquire Mexico City-based Niza, an audiovisual systems integration design, installation and support business.",
+      "source": "businesswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "ebb34f0266df3e8b",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "K-12 Merger Provides Districts with a Seamless Connection Between Classroom Practice and College Readiness",
+      "url": "https://www.prnewswire.com/news-releases/k-12-merger-provides-districts-with-a-seamless-connection-between-classroom-practice-and-college-readiness-302972360.html",
+      "published": "2026-12-21T14:00:00Z",
+      "summary": "MasteryPrep, whose pioneering in-school programs have helped districts from Texas to Tennessee raise ACT scores and college-readiness rates, combines with Progress Learning, whose students outgained their peers on state tests in independent evaluations ATLANTA, Dec. 21, 2026 /PRNewswire/...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "aa66163413e0a670",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "PureStar Announces Acquisition of CORE Linen Services, Strengthening Healthcare Capabilities and Expanding Geographic Coverage",
+      "url": "https://www.prnewswire.com/news-releases/purestar-announces-acquisition-of-core-linen-services-strengthening-healthcare-capabilities-and-expanding-geographic-coverage-302972734.html",
+      "published": "2026-12-21T14:00:00Z",
+      "summary": "LAS VEGAS, Dec. 21, 2026 /PRNewswire/ -- December 21, 2026 – PureStar, the leading national hospitality and healthcare laundry services provider in the United States, today announced its acquisition of CORE Linen Services (\"CORE\"), a leading national linen management platform. The...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "6fbb0035e9dbf64a",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Northrim BanCorp, Inc. and PBCO Financial Corporation Announce Regulatory Approvals and Anticipated Merger Closing Date",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425178/8875/en/northrim-bancorp-inc-and-pbco-financial-corporation-announce-regulatory-approvals-and-anticipated-merger-closing-date.html",
+      "published": "2026-12-21T14:00:00Z",
+      "summary": "ANCHORAGE, Alaska, and MEDFORD, Ore., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Northrim BanCorp, Inc. (NASDAQ: NRIM) (“Northrim” or the “Company”), the holding company of Northrim Bank, and PBCO Financial Corporation (“PBCO”), the holding company of People’s Bank of Commerce (“People’s Bank”), an Oregon state-chartered bank, jointly announced today that they have received all required regulatory approvals related to the previously announced all-stock transaction pursuant to which Northrim will acquire PBCO. The transaction was announced July 22, 2026, and is expected to be completed on or around Janu",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "acquire"
+      ],
+      "tickers": [
+        "NRIM"
+      ],
+      "id": "44789785a7e44a5c",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Technology partnership Agreement gives Seiko Solutions access to Trust Stamp's full identity stack as the companies move their joint facial authentication service toward commercial rollout",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425186/0/en/technology-partnership-agreement-gives-seiko-solutions-access-to-trust-stamp-s-full-identity-stack-as-the-companies-move-their-joint-facial-authentication-service-toward-commercial.html",
+      "published": "2026-12-21T14:00:00Z",
+      "summary": "ATLANTA, GA, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Trust Stamp (NASDAQ:IDAI), the Privacy-First AI Infrastructure Company™, and Seiko Solutions Inc., a Seiko Group company, today announced that they have signed a technology partnership agreement. The agreement formalises the collaboration to bring Trust Stamp's Privacy-First AI Infrastructure to the Japanese market.",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "IDAI"
+      ],
+      "id": "de9ad07c1db1208c",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Arctic Wolf Announces Intent to Acquire RAD Security to Help Organizations Secure Agentic AI",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425164/0/en/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai.html",
+      "published": "2026-12-21T13:55:00Z",
+      "summary": "Planned acquisition builds on Arctic Wolf’s agentic security leadership, expanding the Aurora Superintelligence Platform to bring AI visibility, governance, and protection to organizations seeking to securely adopt AI Planned acquisition builds on Arctic Wolf’s agentic security leadership, expanding the Aurora Superintelligence Platform to bring AI visibility, governance, and protection to organizations seeking to securely adopt AI",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "c6e5d960910f773c",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form F-4 Declared Effective by the U.S. Securities and Exchange Commission and Neuphoria Stockholder Meeting Date Confirmed",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425153/0/en/form-f-4-declared-effective-by-the-u-s-securities-and-exchange-commission-and-neuphoria-stockholder-meeting-date-confirmed.html",
+      "published": "2026-12-21T13:38:00Z",
+      "summary": "OXFORD, United Kingdom and BURLINGTON, Mass., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Scancell Holdings plc (“Scancell” or the “Company”) (AIM: SCLP) , a late-stage clinical immuno-oncology company developing active immunotherapies designed to enhance anti-tumour immune responses in difficult-to-treat cancers, and Neuphoria Therapeutics Inc. (“Neuphoria”) (Nasdaq: NEUP) today announce that the Form F-4 Registration Statement, which included a preliminary proxy statement of Neuphoria and a preliminary prospectus of the Company (the “Form F-4”) in connection with the Company’s merger with Neuphoria ha",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [
+        "NEUP"
+      ],
+      "id": "42f5f967f5e0a28d",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TerraCap Management Acquires ~65k SF Industrial Property in Fort Lauderdale, FL",
+      "url": "https://www.prnewswire.com/news-releases/terracap-management-acquires-65k-sf-industrial-property-in-fort-lauderdale-fl-302972096.html",
+      "published": "2026-12-21T13:37:00Z",
+      "summary": "FORT LAUDERDALE, Fla., Dec. 21, 2026 /PRNewswire/ -- TerraCap Management LLC, a privately held investment firm headquartered in Naples, FL, announced today the acquisition of Fort Lauderdale Resource Center, a two-building, approximately 65,000 square foot multi-tenant industrial park...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "71cb9a1748915d8c",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Blackstone-Backed Safe Harbor Expands Jersey Shore Presence in MidCap-Advised Deal",
+      "url": "https://www.prnewswire.com/news-releases/blackstone-backed-safe-harbor-expands-jersey-shore-presence-in-midcap-advised-deal-302972779.html",
+      "published": "2026-12-21T13:31:00Z",
+      "summary": "NEW YORK, Dec. 21, 2026 /PRNewswire/ -- MidCap Advisors is pleased to announce the sale of Bayview Harbor Marina, an award-winning boating destination on New Jersey's Long Beach Island, to Safe Harbor Marinas, a Blackstone portfolio company and the nation's largest marina owner and...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2f3b6d8930cdf1ba",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Critical Metals Corp. Announces Velta (Titanium) Acquisition and Subsequently Executes a Letter of Intent for Its Proposed Divestment Involving US$31.5 Million Cash and Purchaser Equity",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425146/0/en/critical-metals-corp-announces-velta-titanium-acquisition-and-subsequently-executes-a-letter-of-intent-for-its-proposed-divestment-involving-us-31-5-million-cash-and-purchaser-equi.html",
+      "published": "2026-12-21T13:30:00Z",
+      "summary": "NEW YORK, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Critical Metals Corp. (Nasdaq: CRML) (“Critical Metals Corp” or the “Company”), a leading critical minerals company, today announced two transactions involving Velta Holding (“Velta”), a titanium company with mining, processing, and manufacturing assets in Ukraine. The Company has entered into a binding agreement to acquire 100% of Velta for approximately 8 million CRML ordinary shares, subject to adjustment as described below, and an additional US$13 million pre-closing loan to Velta (the “Acquisition”). In addition, the Company has separately execu",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [
+        "CRML"
+      ],
+      "id": "7dead4309e986b5c",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "BridgeBio Acquires Long-Term Interest in Uncapped Worldwide Acoramidis Royalty",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425115/0/en/bridgebio-acquires-long-term-interest-in-uncapped-worldwide-acoramidis-royalty.html",
+      "published": "2026-12-21T13:15:00Z",
+      "summary": "- BridgeBio is paying OMERS $25 million for the right to receive all payments on the royalty interest OMERS is purchasing, after OMERS has achieved a specified annual return in the high single digits",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "213190214dc18b91",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cars.com shares soar on report of $993M Capital One bid",
+      "url": "https://seekingalpha.com/news/4685024-carscom-shares-soar-on-report-of-993m-capital-one-bid?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-21T13:05:50Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2f2b5bd99a3d067e",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "BitGo Publishes Post-Quantum Security Roadmap and Sets 2027 Milestones",
+      "url": "http://www.businesswire.com/news/home/20261221917899/en/BitGo-Publishes-Post-Quantum-Security-Roadmap-and-Sets-2027-Milestones/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T13:00:00Z",
+      "summary": "NEW YORK--(BUSINESS WIRE)--BitGo Holdings, Inc. (NYSE: BTGO) (“BitGo”), the digital asset infrastructure company, today published its post-quantum security roadmap. BitGo plans to introduce automated migration in Q1 2027 to help clients move bitcoin away from addresses with exposed public keys. The company is also targeting production readiness for two post-quantum signing implementations by Q2 2027. The roadmap outlines additional upgrades to the cryptography BitGo uses for encryption, authent",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BTGO"
+      ],
+      "id": "1a59dab51fd9474a",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Antenna Research Associates Announces Merger with Cornet Technology to Extend Its Integrated RF Platform From Antenna to Network",
+      "url": "http://www.businesswire.com/news/home/20261221320491/en/Antenna-Research-Associates-Announces-Merger-with-Cornet-Technology-to-Extend-Its-Integrated-RF-Platform-From-Antenna-to-Network/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T13:00:00Z",
+      "summary": "LAUREL, Md. & SPRINGFIELD, Va.--(BUSINESS WIRE)-- #C5ISR--Antenna Research Associates announces a merger with Cornet Technology, Inc.",
+      "source": "businesswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "9ca854e7983ebc22",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Schouw & Co. share buy-back programme, week 51 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425071/0/en/schouw-co-share-buy-back-programme-week-51-2026.html",
+      "published": "2026-12-21T13:00:00Z",
+      "summary": "On 10 November 2026, Schouw & Co. initiated a share buy-back programme as outlined in Company Announcement no. 70 of 9 November 2026. Under the programme, Schouw & Co. will acquire shares for up to DKK 75 million during the period 10 November to 31 December 2026.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "a9f16ae2bd5c618b",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "MaxCyte Completes Acquisition of Akron Bio",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425080/0/en/maxcyte-completes-acquisition-of-akron-bio.html",
+      "published": "2026-12-21T13:00:00Z",
+      "summary": "ROCKVILLE, Md., Dec. 21, 2026 (GLOBE NEWSWIRE) -- MaxCyte, Inc. (NASDAQ: MXCT), a leading cell-engineering company providing enabling platform technologies to advance the discovery, development and commercialization of next-generation cell therapeutics, today announced that it has completed its previously announced acquisition of Akron BioProducts LLC (“Akron” or “Akron Bio”) from affiliates of Arcline Investment Management (“Arcline”). Akron, headquartered in Boca Raton, Florida, is a leading supplier of GMP-grade reagents and ancillary materials used throughout the cell therapy manufacturing",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "MXCT"
+      ],
+      "id": "0c11d10952574f19",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Volaris Group Acquires Digital Life Sciences, a Provider of Document and Quality Management Software for Regulated Industries",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425086/0/en/volaris-group-acquires-digital-life-sciences-a-provider-of-document-and-quality-management-software-for-regulated-industries.html",
+      "published": "2026-12-21T13:00:00Z",
+      "summary": "The acquisition expands Volaris Group’s German portfolio in regulated industries and supports DLS’s long-term investment in AI-enabled quality management The acquisition expands Volaris Group’s German portfolio in regulated industries and supports DLS’s long-term investment in AI-enabled quality management",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "2b5814261b1d69fa",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Datavault AI Provides Business Update and Outlines Strategic Priorities for 2027",
+      "url": "http://www.businesswire.com/news/home/20261221865267/en/Datavault-AI-Provides-Business-Update-and-Outlines-Strategic-Priorities-for-2027/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T12:55:00Z",
+      "summary": "PHILADELPHIA--(BUSINESS WIRE)--Datavault AI Inc. (“Datavault” or the “Company”) (OTC: DVLT), today announces a business update highlighting its cost reduction and operational efficiency initiatives and commercial execution strategy as the Company positions its business for 2027 and beyond. Conference call and webcast details are provided at the end of this announcement. “We believe Datavault has assembled a valuable portfolio of technologies, complementary businesses, and intellectual property.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f491d804291237e0",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Trane Technologies to buy Baltimore Aircoil in $6.75B deal",
+      "url": "https://seekingalpha.com/news/4685020-trane-technologies-to-buy-baltimore-aircoil-in-6_75b-deal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-21T12:54:08Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6474c65411e54511",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FMC Corporation and Crystal Crop Protection Complete the Sale of FMC's India Commercial Business",
+      "url": "https://www.prnewswire.com/news-releases/fmc-corporation-and-crystal-crop-protection-complete-the-sale-of-fmcs-india-commercial-business-302972743.html",
+      "published": "2026-12-21T12:40:00Z",
+      "summary": "PHILADELPHIA and NEW DELHI, Dec. 21, 2026 /PRNewswire/ -- FMC Corporation (NYSE:FMC), a leading global agricultural sciences company, and Crystal Crop Protection Limited (Crystal), a crop solutions company in India, today announced the successful completion of the sale of FMC India...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "FMC"
+      ],
+      "id": "9f0a6f040b070460",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Marex to acquire Brazil’s Nova Futura, expanding presence in South America",
+      "url": "https://seekingalpha.com/news/4685017-marex-to-acquire-brazils-nova-futura-expanding-presence-in-south-america?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-21T12:35:11Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "242b478ccf2b4334",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IM Cannabis Completes Acquisition of 51% of Space Defense Innovations for Approximately US$3.27 Million, Based on US$6.4 Million Valuation; SDI Operates in the European Tactical UAS Market",
+      "url": "https://www.prnewswire.com/news-releases/im-cannabis-completes-acquisition-of-51-of-space-defense-innovations-for-approximately-us3-27-million-based-on-us6-4-million-valuation-sdi-operates-in-the-european-tactical-uas-market-302972740.html",
+      "published": "2026-12-21T12:06:00Z",
+      "summary": "IM Cannabis Corp. paid a purchase price of approximately US$3.27 million for a 51% controlling interest in SDI, and is making available to SDI a line of credit of up to €2.3 million VANCOUVER, BC and GLIL YAM, Israel, Dec. 21, 2026 /PRNewswire/ -- IMC (\"IMC\" or the \"Company\") (Nasdaq:...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "66e3324f273d4be5",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Marex to acquire Brazilian execution and clearing provider Nova Futura, expanding South America presence",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425032/0/en/marex-to-acquire-brazilian-execution-and-clearing-provider-nova-futura-expanding-south-america-presence.html",
+      "published": "2026-12-21T12:00:00Z",
+      "summary": "Marex to acquire Brazilian execution and clearing provider Nova Futura, expanding South America presence",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "2ad63fe03801f7e0",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Definitive Healthcare Agrees to Be Acquired by Advent",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425002/0/en/definitive-healthcare-agrees-to-be-acquired-by-advent.html",
+      "published": "2026-12-21T11:55:00Z",
+      "summary": "Definitive stockholders to r eceive $1.15 per share in cash, a 27% pre mium to the unaffected share price and a 55% premium to the unaffected 30-day VWAP.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "to be acquired",
+        "per share in cash"
+      ],
+      "tickers": [],
+      "id": "cf85cedd3b6f6bec",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NorthStar Earth & Space Provides Update on Call-Ups from 3 Canadian Space Division",
+      "url": "http://www.businesswire.com/news/home/20261221419727/en/NorthStar-Earth-Space-Provides-Update-on-Call-Ups-from-3-Canadian-Space-Division/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T11:45:00Z",
+      "summary": "MONTRÉAL, Québec--(BUSINESS WIRE)---- $NSTR #NSTR--NorthStar Earth & Space Provides Update on Call-Ups from 3 Canadian Space Division",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "eb72cc8807c00d0b",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - PROLOGIS INC - Ordinary Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3424987/0/en/dimensional-fund-advisors-ltd-form-8-3-prologis-inc-ordinary-shares.html",
+      "published": "2026-12-21T11:39:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6202c1a117c2e53f",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DuPont to buy medical packaging firm Nelipak for $1.625B in all-cash deal",
+      "url": "https://seekingalpha.com/news/4684964-dupont-to-acquire-nelipak-healthcare-packaging-for-163b-from-kohlberg?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-21T11:07:55Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "63030d7438be0032",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FreeCast CEO William Mobley Joins Stocktwits’ Board Room Exclusives for Wide-Ranging Interview",
+      "url": "http://www.businesswire.com/news/home/20261221802963/en/FreeCast-CEO-William-Mobley-Joins-Stocktwits%E2%80%99-Board-Room-Exclusives-for-Wide-Ranging-Interview/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T11:00:00Z",
+      "summary": "ORLANDO, Fla.--(BUSINESS WIRE)---- $CAST--Investor relations remain a focus for FreeCast as its CEO joins Stocktwits’ Katie Perry to discuss a variety of the company’s recent announcements.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bf3c396f9b30b699",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DuPont to Acquire Nelipak® Healthcare Packaging",
+      "url": "https://www.prnewswire.com/news-releases/dupont-to-acquire-nelipak-healthcare-packaging-302972350.html",
+      "published": "2026-12-21T11:00:00Z",
+      "summary": "Represents another step forward in DuPont's ongoing transformation to a more differentiated, higher-growth portfolio Strengthens DuPont's position in attractive, higher-growth healthcare end markets and enhances offerings for medical packaging and medical devices Adds best-in-class...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "53019f87eed63b29",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hyperscale Data Announces Expiration of Exchange Offer",
+      "url": "https://www.prnewswire.com/news-releases/hyperscale-data-announces-expiration-of-exchange-offer-302972347.html",
+      "published": "2026-12-21T11:00:00Z",
+      "summary": "LAS VEGAS, Dec. 21, 2026 /PRNewswire/ -- Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company (\"Hyperscale Data\" or the \"Company\"), today announced that it terminated its previously announced exchange offer (the \"Exchange Offer\") for up to...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "GPUS"
+      ],
+      "id": "cbd13c85f6b42c0b",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Waterstones-owner Elliott reportedly weighs £1.5B bid for cinema chain Vue",
+      "url": "https://seekingalpha.com/news/4684951-waterstones-owner-elliott-reportedly-weighs-15b-bid-for-cinema-chain-vue?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-21T10:55:08Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d7272f6872fb8ed4",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Global Growth and AI Ambitions in 2027 Will Depend on Stronger Enterprise Networks, According to Expereo",
+      "url": "http://www.businesswire.com/news/home/20261221141774/en/Global-Growth-and-AI-Ambitions-in-2027-Will-Depend-on-Stronger-Enterprise-Networks-According-to-Expereo/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T09:00:00Z",
+      "summary": "AMSTERDAM--(BUSINESS WIRE)--Businesses looking to expand internationally and scale AI in 2027 will need to put network infrastructure at the heart of their growth strategies, according to predictions from leading global managed Network-as-a-Service (NaaS) provider Expereo. Expereo’s Enterprise Horizons research with IDC found that only 5% of enterprises consider their networks fully ready for the future. As AI becomes embedded in critical operations and businesses expand across new markets, Exp",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "31260dda3ac84cf7",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Foundever® Ranked as Global Leader in the 2026 ISG Provider Lens® Contact Center – Customer Experience Services Report for Intelligent CX Operations and CX Modernization Services",
+      "url": "http://www.businesswire.com/news/home/20261217525873/en/Foundever%C2%AE-Ranked-as-Global-Leader-in-the-2026-ISG-Provider-Lens%C2%AE-Contact-Center-%E2%80%93-Customer-Experience-Services-Report-for-Intelligent-CX-Operations-and-CX-Modernization-Services/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-21T09:00:00Z",
+      "summary": "MIAMI--(BUSINESS WIRE)--Foundever®, the next-generation service leader reinventing customer experience (CX), today announced that it has been ranked a Global Leader in both Intelligent CX Operations and CX Modernization Services in the 2026 ISG Provider Lens® Contact Center – Customer Experience Services report. This marks Foundever’s seventh consecutive year of Global Leader recognition. The advisory firm also designated Foundever as a Leader in both categories in regional rankings for Europe,",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "544cb10660c0cba5",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CaixaBank to buy BNP Paribas' personal finance business in Portugal for €620M",
+      "url": "https://seekingalpha.com/news/4684898-caixabank-to-buy-bnp-paribas-personal-finance-business-in-portugal-for-620m?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-21T07:53:22Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a5143b9c65c7612f",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Red Cat's €205M Steyr Motors acquisition clears key shareholder hurdle",
+      "url": "https://seekingalpha.com/news/4684896-red-cats-205m-steyr-motors-acquisition-clears-key-shareholder-hurdle?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-21T07:00:40Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "51572a9ade21a721",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Perion Network reaffirms $11.70/share Affle 3IL merger after competing proposal withdrawn",
+      "url": "https://seekingalpha.com/news/4684885-perion-network-reaffirms-1170share-affle-3il-merger-after-competing-proposal-withdrawn?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-21T06:13:19Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "bf8cc9eb077c9471",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": [
+        {
+          "category": "competing",
+          "label": "Ofertă concurentă",
+          "severity": "medium",
+          "keyword": "competing proposal"
+        }
+      ]
+    },
+    {
+      "title": "SA Asks: Which biotechs are most likely to be acquired near term?",
+      "url": "https://seekingalpha.com/news/4684875-sa-asks-which-biotechs-are-most-likely-to-be-acquired-near-term?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-20T20:06:36Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "to be acquired"
+      ],
+      "tickers": [],
+      "id": "e802418518061cf1",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Key deals this week: Endeavour Silver, CGI, AstraZeneca, GSK, and more",
+      "url": "https://seekingalpha.com/news/4684850-key-deals-this-week-endeavour-silver-cgi-astrazeneca-gsk-and-more?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-20T02:45:32Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "db5d1e6889165ca6",
+      "fetched_at": "2026-12-21T21:38:41Z",
+      "risk_tags": []
+    },
     {
       "title": "AUR Investigation Notice: Kessler Topaz Meltzer & Check, LLP Encourages Aurora Innovation, Inc. (AUR) Investors to Contact the Firm",
       "url": "https://www.prnewswire.com/news-releases/aur-investigation-notice-kessler-topaz-meltzer--check-llp-encourages-aurora-innovation-inc-aur-investors-to-contact-the-firm-302972075.html",

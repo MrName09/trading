@@ -1,7 +1,433 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T00:55:21Z",
+  "generated_at": "2026-12-21T21:38:33Z",
   "candidates": [
+    {
+      "accession": "0001999371-26-028037",
+      "form": "SC TO-C",
+      "filed_date": "2026-12-21",
+      "company_name": "DESTINATION XL GROUP, INC.",
+      "cik": 813298,
+      "ticker": "DXLG",
+      "all_tickers": [
+        "DXLG"
+      ],
+      "filer_name": "FBB Holdings I, Inc.",
+      "filer_cik": 1771792,
+      "filer_ticker": null,
+      "items": [],
+      "score": 16,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "per share in cash",
+        "agreement and plan of merger",
+        "offer to purchase"
+      ],
+      "snippet": "SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE TO Tender Offer Statement Under Section 14(d)(1) or 13(e)(1) of the Securities Exchange Act of 1934 DESTINATION XL GROUP, INC. (Name of Subject Company) FBB HOLDINGS I, INC., CHARLESBANK CAPITAL PARTNERS, LLC, CERBERUS CAPITAL MANAGEMENT, L.P., ARBOUR LANE CAPITAL MANAGEMENT, L.P. and OAKTREE CAPITAL MANAGEMENT, L.P. (Name of Filing Persons (Offerors)) Common Stock, par value $0.01 per share (Title of Class of Securities) 25065K104 (CUSIP Number of Class of Securities) Jim Fogarty FBB Holdings I, Inc. One New York Plaza New York, NY 10004 (212) 613-9500 (Name, Address and Telephone Number of Person Authorized to Receive Notices and Communications on Behalf of Filing Persons) Copy to: Benet J. O’Reilly, Esq. Helena K. Grannis, Esq. Timothy J. Saviola, Esq. Cleary Gottlieb Steen & Hamilton LLP One Liberty Plaza New York, New York 10006 (212) 225-2000 Brian Bolin, Esq. Thomas V. de la Bastide III, Esq. Christodoulos Kaoutzanis, Esq. Samita K. Ahmad, Esq. Paul, Weiss, Rifkind, Wharton & Garrison LLP 1345 Avenue of the Americas New York, New York 10105 (212) 373-3000 ☐ Check the box if any part of the fee is offset as provided by Rule 0-11(a)(2) and identify the filing with which the offsetting fee was previously paid. Identify the previous filing by registration statement number, or the Form or Schedule and date of its filing. Amount Previously Paid: N/A Filing Party: N/A Form or Registration No.: N/A Date Filed: N/A ☒ Check the box if the filing relates solely to preliminary communications made before the commencement of a tender offer. Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to Rule 13e-3. ☐ amendment to Schedule 13D under Rule 13d-2. Check the following box if the filing is a final amendment reporting the results of t",
+      "context": "…ommon stock, par value $0.01 per share (the “ Shares ”), of Destination XL Group, Inc., a Delaware corporation (the “ Company ”), at a price of $0.85 per Share in cash, with the number of Shares sought and the price per Share to be adjusted proportionately to reflect any reverse stock split effected…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/813298/000199937126028037/0001999371-26-028037-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/813298/0001999371-26-028037.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-21T21:38:27Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001750932-26-000008",
+      "form": "SC TO-T",
+      "filed_date": "2026-12-21",
+      "company_name": "Runway Growth Finance Corp.",
+      "cik": 1653384,
+      "ticker": "RWAY",
+      "all_tickers": [
+        "RWAY",
+        "RWAYM",
+        "RWAYI",
+        "RWAYL"
+      ],
+      "filer_name": "Runway Growth Capital LLC",
+      "filer_cik": 1750932,
+      "filer_ticker": null,
+      "items": [],
+      "score": 8,
+      "matched_keywords": [
+        "tender offer",
+        "in cash, without interest",
+        "offer to purchase"
+      ],
+      "snippet": "Document UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 Runway Growth Finance Corp. (Name of Subject Company (Issuer)) Runway Growth Capital LLC RGC Group Holdco LLC BCP Special Opportunities Fund III Holdings LP Opportunistic Credit Interval Fund BC Partners Lending Corp. BCP RWAY SPV, LLC Mount Logan Capital Inc. BC Partners Advisors L.P. Mount Logan Management, LLC (Names of Filing Persons (Offerors)) Common Stock, par value $0.01 per share (Title of Class of Securities) 78163D100 (CUSIP Number of Class of Securities) Carmela Thomson Runway Growth Capital LLC 205 N. Michigan Ave., Suite 4200 Chicago, IL 60601 (312) 698-6902 (Name, address and telephone number of person authorized to receive notices and communications on behalf of filing persons) With copies to: Harry S. Pangas, Esq. Darius I. Ravangard, Esq. Alexander Karampatsos, Esq. Dechert LLP 1900 K Street, NW Washington, D.C. 20006 Telephone: (202) 261-3300 ☐ Check the box if the filing relates solely to preliminary communications made before the commencement of a tender offer. Check the appropriate boxes below to designate any transactions to which the statement relates: ☒ third-party tender offer subject to Rule 14d-1. 1 ☐ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to Rule 13e-3. ☐ amendment to Schedule 13D under Rule 13d-2. Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: ☐ Rule 13e-4(i) (Cross-Border Issuer Tender Offer) ☐ Rule 14d-1(d) (Cross-Border Third-Party Tender Offer) 2 SCHEDULE TO This Tender Offer Statement on Schedule TO (together with any amendments and supplements, this “ Schedule TO ”) relates to the offer by Runway Growth Capital LLC, a Delaware limited liabi",
+      "context": "Document UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 Runway Growth Finance Corp. (Name of Subject Company (Issuer)) Runway Growth Capital LLC RGC Group Holdco LLC…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1653384/000175093226000008/0001750932-26-000008-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1653384/0001750932-26-000008.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-21T21:38:28Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001628280-26-080698",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "company_name": "TPG Mortgage Investment Trust, Inc.",
+      "cik": 1514281,
+      "ticker": "MITT",
+      "all_tickers": [
+        "MITT",
+        "MITN",
+        "MITP",
+        "MITT-PA",
+        "MITT-PB",
+        "MITT-PC"
+      ],
+      "filer_name": "TPG Mortgage Investment Trust, Inc.",
+      "filer_cik": 1514281,
+      "filer_ticker": "MITT",
+      "items": [
+        "2.01",
+        "3.03",
+        "5.02",
+        "5.03",
+        "5.07",
+        "7.01",
+        "8.01",
+        "9.01"
+      ],
+      "score": 10,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "in cash, without interest"
+      ],
+      "snippet": "mitt-20261217 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(D) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 17, 2026 TPG Mortgage Investment Trust, Inc. (Exact name of registrant as specified in its charter) Maryland 001-35151 27-5254382 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 245 Park Avenue , 26th floor New York , New York 10167 (Address of principal executive offices) Registrant's telephone number, including area code: ( 212 ) 692-2000 Not Applicable (Former Name or Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c) Securities registered pursuant to Section 12(b) of the Act: Title of each class: Trading Symbols: Name of each exchange on which registered: Common Stock, $0.01 par value per share MITT New York Stock Exchange (NYSE) 8.25% Series A Cumulative Redeemable Preferred Stock MITT PrA New York Stock Exchange (NYSE) 8.00% Series B Cumulative Redeemable Preferred Stock MITT PrB New York Stock Exchange (NYSE) 8.000% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock MITT PrC New York Stock Exchange (NYSE) 8.20% Series D Cumulative Redeemable Preferred Stock MITT PrD New York Stock Exchange (NYSE) Series E Floating Rate Cumulative Redeemable Preferred Stock MITT PrE New York Stock Exchange (NYSE) 9.500% Senior Notes due ",
+      "context": "…Form 8-K is being filed in connection with the completion on December 21, 2026 (the “Closing Date”), of the transactions contemplated by that certain Agreement and Plan of Merger, dated as of August 9, 2026 (the “Merger Agreement”), by and among TPG Mortgage Investment Trust, Inc., a Maryland corpor…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1514281/000162828026080698/0001628280-26-080698-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1514281/0001628280-26-080698.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-21T21:38:14Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001493152-26-057682",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "company_name": "APEX Tech Acquisition Inc.",
+      "cik": 2085485,
+      "ticker": "TRAD",
+      "all_tickers": [
+        "TRAD",
+        "TRAD-RI",
+        "TRAD-UN"
+      ],
+      "filer_name": "APEX Tech Acquisition Inc.",
+      "filer_cik": 2085485,
+      "filer_ticker": "TRAD",
+      "items": [
+        "1.01",
+        "1.02",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 15, 2026 APEX TECH ACQUISITION INC. (Exact name of registrant as specified in its charter) Cayman Islands 001-43164 N/A 00-0000000 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 13501 Katy Freeway Houston , Texas 77079 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (840) 244-9122 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Units, each consisting of one ordinary share, $0.0001 par value, and one right to receive one-fourth (1/4) of one ordinary share TRADU New York Stock Exchange Ordinary shares, par value $0.0001 per share TRAD New York Stock Exchange Rights, each entitling the holder to receive one-fourth (1/4) of one ordinary share TRADR New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12",
+      "context": "…nds exempted company (“APEX”), with the Securities and Exchange Commission (the “SEC”) on October 21, 2026, on October 20, 2026, APEX entered into an Agreement and Plan of Merger (the “Merger Agreement”) with APEX Tech Merger Sub Inc., a Delaware corporation and a wholly-owned subsidiary of APEX (“M…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2085485/000149315226057682/0001493152-26-057682-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2085485/0001493152-26-057682.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-21T21:38:14Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001493152-26-057681",
+      "form": "425",
+      "filed_date": "2026-12-21",
+      "company_name": "APEX Tech Acquisition Inc.",
+      "cik": 2085485,
+      "ticker": "TRAD",
+      "all_tickers": [
+        "TRAD",
+        "TRAD-RI",
+        "TRAD-UN"
+      ],
+      "filer_name": "APEX Tech Acquisition Inc.",
+      "filer_cik": 2085485,
+      "filer_ticker": "TRAD",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 15, 2026 APEX TECH ACQUISITION INC. (Exact name of registrant as specified in its charter) Cayman Islands 001-43164 N/A 00-0000000 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 13501 Katy Freeway Houston, Texas 77079 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (840) 244-9122 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Units, each consisting of one ordinary share, $0.0001 par value, and one right to receive one-fourth (1/4) of one ordinary share TRADU New York Stock Exchange Ordinary shares, par value $0.0001 per share TRAD New York Stock Exchange Rights, each entitling the holder to receive one-fourth (1/4) of one ordinary share TRADR New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b",
+      "context": "…nds exempted company (“APEX”), with the Securities and Exchange Commission (the “SEC”) on October 21, 2026, on October 20, 2026, APEX entered into an Agreement and Plan of Merger (the “Merger Agreement”) with APEX Tech Merger Sub Inc., a Delaware corporation and a wholly-owned subsidiary of APEX (“M…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2085485/000149315226057681/0001493152-26-057681-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2085485/0001493152-26-057681.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-21T21:38:11Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-131354",
+      "form": "425",
+      "filed_date": "2026-12-21",
+      "company_name": "RANGE RESOURCES CORP",
+      "cik": 315852,
+      "ticker": "RRC",
+      "all_tickers": [
+        "RRC"
+      ],
+      "filer_name": "EQT Corp",
+      "filer_cik": 33213,
+      "filer_ticker": "EQT",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "Filed by EQT Corporation (Commission File No. 001-3551) Pursuant to Rule 425 under the Securities Act of 1933 and deemed filed pursuant to Rule 14a-12 of the Securities Exchange Act of 1934 Subject Company: Range Resources Corporation (Commission File No. 001-12209) On December 21, 2026, Range Resources Corporation (“Range”) distributed on behalf of EQT Corporation (“EQT”) the following email to all Range employees, which relates to EQT’s proposed acquisition (the “proposed transaction”) of Range pursuant to the Agreement and Plan of Merger, dated as of October 25, 2026 (the “Merger Agreement”), by and among EQT, EQT Holdings LLC, Rhino Merger Sub Inc., Rhino Merger Sub LLC and Range: Subject: Update from EQT Leadership Team Good afternoon, We are sharing the note below on behalf of EQT’s leadership team. Our goal is to make sure you continue to receive information as it becomes available throughout this process, and we felt this was a good opportunity for you to hear directly from their team about the months ahead. You can expect to hear from Range’s leadership team in early January with the next update on the transaction. Range Team, Thank you for your patience, professionalism and continued dedication. As the transaction process continues to move forward, we felt this was the right time to introduce ourselves and share an update on where things stand. When we announced this transaction, we spoke about the tremendous opportunity to bring together two of the highest-quality natural gas asset bases in North America and create America’s undisputed natural gas champion. For more than 20 years, we have watched Range pioneer the development of the Marcellus Shale and establish itself as a world-class operator. That is a testament to the talent, innovation and hard work of your team. We have tremendous respect for what you have built and are excited about what we can accomplish together. As we move closer to the anticipated closing of the transaction between EQT and Rang",
+      "context": "…(“EQT”) the following email to all Range employees, which relates to EQT’s proposed acquisition (the “proposed transaction”) of Range pursuant to the Agreement and Plan of Merger, dated as of October 25, 2026 (the “Merger Agreement”), by and among EQT, EQT Holdings LLC, Rhino Merger Sub Inc., Rhino…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/0001213900-26-131354-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/315852/0001213900-26-131354.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-21T21:38:11Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-504464",
+      "form": "425",
+      "filed_date": "2026-12-21",
+      "company_name": "Werewolf Therapeutics, Inc.",
+      "cik": 1785530,
+      "ticker": "HOWL",
+      "all_tickers": [
+        "HOWL"
+      ],
+      "filer_name": "Werewolf Therapeutics, Inc.",
+      "filer_cik": 1785530,
+      "filer_ticker": "HOWL",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "425 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of The Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 18, 2026 WEREWOLF THERAPEUTICS, INC. (Exact name of registrant as specified in its charter) Delaware 001-40366 82-3523180 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 303 Wyman Street, Suite 300 Waltham MA 02451 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: (617) 952-0555 (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.0001 par value per share HOWL The Nasdaq Capital Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exch",
+      "context": "…rporation and a wholly owned subsidiary of Werewolf (“Merger Sub”), and Ambros Therapeutics, Inc., a Delaware corporation (“Ambros”), entered into an Agreement and Plan of Merger (the “Merger Agreement”), pursuant to which, upon the terms and subject to the conditions set forth therein, Merger Sub w…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504464/0001193125-26-504464-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1785530/0001193125-26-504464.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-21T21:38:12Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-504398",
+      "form": "SC TO-C",
+      "filed_date": "2026-12-21",
+      "company_name": "Cars.com Inc.",
+      "cik": 1683606,
+      "ticker": "CARS",
+      "all_tickers": [
+        "CARS"
+      ],
+      "filer_name": "CAPITAL ONE FINANCIAL CORP",
+      "filer_cik": 927628,
+      "filer_ticker": "COF",
+      "items": [],
+      "score": 17,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger",
+        "all-cash transaction",
+        "offer to purchase",
+        "termination fee",
+        "hart-scott-rodino"
+      ],
+      "snippet": "SC TO-C UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of The Securities Exchange Act of 1934 December 20, 2026 Date of Report (Date of earliest event reported) CAPITAL ONE FINANCIAL CORPORATION (Exact name of registrant as specified in its charter) Delaware 001-13300 54-1719854 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 1680 Capital One Drive, McLean, Virginia 22102 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (703) 720-1000 (Not applicable) (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below): ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☒ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock (par value $.01 per share) COF New York Stock Exchange Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series I COF PRI New York Stock Exchange Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series J COF PRJ New York Stock Exchange Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series K COF PRK New York Stock Exch",
+      "context": "…the Exchange Act. ☐ Item 8.01 Other Events. On December 20, 2026, Capital One Financial Corporation (the “Company” or “Capital One”) entered into an Agreement and Plan of Merger (the “Agreement”) with Cars.com Inc., a Delaware corporation (“Cars.com”), and Monaco Merger Sub, Inc., a Delaware corpor…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504398/0001193125-26-504398-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1683606/0001193125-26-504398.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-21T21:38:27Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-503767",
+      "form": "425",
+      "filed_date": "2026-12-21",
+      "company_name": "Targa Resources Corp.",
+      "cik": 1389170,
+      "ticker": "TRGP",
+      "all_tickers": [
+        "TRGP"
+      ],
+      "filer_name": "Targa Resources Corp.",
+      "filer_cik": 1389170,
+      "filer_ticker": "TRGP",
+      "items": [],
+      "score": 8,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee"
+      ],
+      "snippet": "425 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(D) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of report (Date of earliest event reported): December 17, 2026 TARGA RESOURCES CORP. (Exact name of registrant as specified in its charter) Delaware 001-34991 20-3701075 (State or other jurisdiction of incorporation or organization) (Commission File Number) (IRS Employer Identification No.) 811 Louisiana St., Suite 2100 Houston, TX 77002 (Address of principal executive office and Zip Code) (713) 584-1000 (Registrant’s telephone number, including area code) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading symbol(s) Name of each exchange on which registered Common stock TRGP New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreement. Revolving Credit Facility Amendment On December 17, 2026, Targa Reso",
+      "context": "…Targa consummates its previously announced acquisition of Kinetik Holdings Inc. (“Kinetik”) and Kinetik Holdings LP (“Kinetik Opco”) pursuant to the Agreement and Plan of Merger, dated as of November 29, 2026 (the “Merger Agreement”), among Targa, Takeout Merger Sub I Inc., Takeout Merger Sub II LL…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526503767/0001193125-26-503767-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1389170/0001193125-26-503767.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-21T21:38:12Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001185185-26-006170",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-21",
+      "company_name": "Newbury Street II Acquisition Corp",
+      "cik": 2028027,
+      "ticker": "NTWO",
+      "all_tickers": [
+        "NTWO",
+        "NTWOW",
+        "NTWOU"
+      ],
+      "filer_name": "Newbury Street II Acquisition Corp",
+      "filer_cik": 2028027,
+      "filer_ticker": "NTWO",
+      "items": [],
+      "score": 10,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger"
+      ],
+      "snippet": "Table of Contents UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 _____________________________________ SCHEDULE 14A _____________________________________ Proxy Statement Pursuant to Section 14(a) of the Securities Exchange Act of 1934 (Amendment No. ) Filed by the Registrant ☒ Filed by a party other than the Registrant ☐ Check the appropriate box: ☐ Preliminary Proxy Statement ☐ Confidential, for Use of the Commission Only (as permitted by Rule 14a-6(e)(2)) ☒ Definitive Proxy Statement ☐ Definitive Additional Materials ☐ Soliciting Material under §240.14a-12 Newbury Street II Acquisition Corp (Name of Registrant as Specified In Its Charter) _______________________________________________________ (Name of Person(s) Filing Proxy Statement, if other than the Registrant) Payment of Filing Fee (Check all boxes that apply): ☒ No fee required. ☐ Fee paid previously with preliminary materials. ☐ Fee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11. Table of Contents PROXY STATEMENT FOR EXTRAORDINARY GENERAL MEETING OF SHAREHOLDERS OF NEWBURY STREET II ACQUISITION CORP AND PROSPECTUS FOR UP TO 61,814,299 SHARES OF COMMON STOCK UP TO 8,949,188 SHARES OF COMMON STOCK UNDERLYING WARRANTS OF NEWBURY STREET II ACQUISITION CORP AND UP TO 8,949,188 WARRANTS OF NEWBURY STREET II ACQUISITION CORP To the Shareholders of Newbury Street II Acquisition Corp: You are cordially invited to attend the extraordinary general meeting of shareholders (the “ Newbury Street II Extraordinary General Meeting ”) of Newbury Street II Acquisition Corp (“ Newbury Street II ”), which will be held at 9:00 a.m. , Eastern Time, on January 11, 2027. The board of directors of Newbury Street II (the “ Board ” or “ Newbury Street II Board ”) has determined to convene and conduct the Newbury Street II Extraordinary General Meeting in a virtual meeting format at https://www.cstproxy.com/newburystreetiiacquisition/2027. For the purposes of New",
+      "context": "…ow the instructions applicable to them provided in the accompanying proxy statement/prospectus. On August 17, 2026, Newbury Street II entered into an Agreement and Plan of Merger (as amended by First Amendment to the Merger Agreement, dated December 7, 2026, and as may be further amended or suppleme…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006170/0001185185-26-006170-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2028027/0001185185-26-006170.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-21T21:38:24Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001163370-26-000038",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "company_name": "NORTHRIM BANCORP INC",
+      "cik": 1163370,
+      "ticker": "NRIM",
+      "all_tickers": [
+        "NRIM"
+      ],
+      "filer_name": "NORTHRIM BANCORP INC",
+      "filer_cik": 1163370,
+      "filer_ticker": "NRIM",
+      "items": [
+        "7.01",
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "nrim-20261221 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of Earliest Event Reported): December 21, 2026 Northrim BanCorp, Inc. __________________________________________ (Exact name of registrant as specified in its charter) Alaska 0-33501 92-0175752 ________________________ (State or other jurisdiction _____________ (Commission _________________ (I.R.S. Employer of incorporation) File Number) Identification No.) 3111 C Street, Anchorage, Alaska 99503 ___________________________________ (Address of principal executive offices) ___________ (Zip Code) Registrant’s telephone number, including area code: 907- 562-0062 Not Applicable ___________________________________________________ Former name or former address, if changed since last report Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ý Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4 (c)) Securities registered pursuant to Section 12(b) of the Act: None TITLE OF EACH CLASS TRADING SYMBOL NAME OF EXCHANGE Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.126-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised ",
+      "context": "…obtained for the previously announced all-stock transaction in which Northrim will acquire PBCO in a series of mergers (the “Merger”) pursuant to the Agreement and Plan of Merger (the “Merger Agreement”), dated as of July 22, 2026, by and among Northrim, PBCO and Whitewater Sub, Inc. (“Merger Sub”).…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1163370/000116337026000038/0001163370-26-000038-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1163370/0001163370-26-000038.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-21T21:38:21Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001140361-26-048934",
+      "form": "425",
+      "filed_date": "2026-12-21",
+      "company_name": "Corebridge Financial, Inc.",
+      "cik": 1889539,
+      "ticker": "CRBG",
+      "all_tickers": [
+        "CRBG",
+        "CRBD"
+      ],
+      "filer_name": "Corebridge Financial, Inc.",
+      "filer_cik": 1889539,
+      "filer_ticker": "CRBG",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 21 , 2026 Corebridge Financial, Inc. (Exact name of registrant as specified in its charter) Delaware 001-41504 95-4715639 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 2919 Allen Parkway, Woodson Tower, Houston, Texas 77019 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: 1-877 375-2422 Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock CRBG New York Stock Exchange 6.375% Junior Subordinated Notes CRBD New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01 O",
+      "context": "…tem 8.01 Other Events. As previously announced, on March 26, 2026, Corebridge Financial, Inc., a Delaware corporation (“Corebridge”), entered into an Agreement and Plan of Merger (the “Merger Agreement”), by and among Corebridge, Equitable Holdings, Inc., a Delaware corporation (“Equitable Holdings”…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1889539/000114036126048934/0001140361-26-048934-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1889539/0001140361-26-048934.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-21T21:38:12Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-139312",
+      "form": "425",
+      "filed_date": "2026-12-21",
+      "company_name": "Spark I Acquisition Corp",
+      "cik": 1884046,
+      "ticker": "SPKLF",
+      "all_tickers": [
+        "SPKLF",
+        "SPKUF",
+        "SPKWF"
+      ],
+      "filer_name": "Spark I Acquisition Corp",
+      "filer_cik": 1884046,
+      "filer_ticker": "SPKLF",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 21, 2026 SPARK I ACQUISITION CORPORATION (Exact name of registrant as specified in its charter) Cayman Islands 001-41825 87-1738866 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 3790 El Camino Real, Unit #570 Palo Alto, CA 94306 (Address of principal executive offices, including zip code) Registrant’s telephone number, including area code: (650 ) 353-7082 Not Applicable (Former name or former address, if changed since last report) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Units, each consisting of one Class A ordinary share, $0.0001 par value, and one-half of one redeemable warrant SPKUF N/A* Class A ordinary shares, $0.0001 par value SPKLF N/A* Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share SPKWF N/A* * On September 30, 2026, the Company received a written notice from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) that the Company’s securities would be delisted from Nasdaq because the Company did not complete its initial business combination by September 29, 2026, as required by Nasdaq IM-5101- 2. Trading of the Company’s units, Class A ordinary shares and warrants on Nasdaq was suspended at the opening of business on October 7, 2026. On December 11, 2026, Nasdaq filed a Form 25-NSE with the Securities and Exchange Commission (the “SEC”) to delist the Company’s securities from Nasdaq, and the delisting will become effective on December 21, 2026. The deregistration of the Company’s securities under Section 12(b) of the Securities Exchange Act of 1934, as amended, will be effective 90 days, or",
+      "context": "…in connection with its extraordinary general meeting of shareholders to be held on December 28, 2026 to consider and approve, among other things, the Agreement and Plan of Merger and Reorganization, dated as of June 11, 2026 (as amended, supplemented or otherwise modified from time to time, the “Mer…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926139312/0001104659-26-139312-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1884046/0001104659-26-139312.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-21T21:38:13Z",
+      "status": "new"
+    },
+    {
+      "accession": "0000950142-26-003344",
+      "form": "425",
+      "filed_date": "2026-12-21",
+      "company_name": "Equitable Holdings, Inc.",
+      "cik": 1333986,
+      "ticker": "EQH",
+      "all_tickers": [
+        "EQH",
+        "EQH-PA",
+        "EQH-PC"
+      ],
+      "filer_name": "Equitable Holdings, Inc.",
+      "filer_cik": 1333986,
+      "filer_ticker": "EQH",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "FORM 8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 21, 2026 Equitable Holdings, Inc. (Exact name of registrant as specified in its charter) Delaware 001-38469 90-0226248 (State or other jurisdiction of incorporation or organization) (Commission File Number) (I.R.S. Employer Identification No.) 1345 Avenue of the Americas, New York, New York 10105 (Address of principal executive offices) (Zip Code) (212) 554-1234 (Registrant’s telephone number, including area code) Not Applicable (Former name or address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol Name of Exchange on which registered Common Stock EQH New York Stock Exchange Depositary Shares, each representing a 1/1,000th interest in a share of Fixed Rate Noncumulative Perpetual Preferred Stock, Series A EQH PR A New York Stock Exchange Depositary Shares, each representing a 1/1,000th interest in a share of Fixed Rate Noncumulative Perpetual Preferred Stock, Series C EQH PR C New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§24",
+      "context": "…01 Other Events. As previously announced, on March 26, 2026, Equitable Holdings, Inc., a Delaware corporation (“Equitable Holdings”), entered into an Agreement and Plan of Merger (the “Merger Agreement”), by and among Equitable Holdings, Corebridge Financial, Inc., a Delaware corporation (“Corebridg…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/0000950142-26-003344-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1333986/0000950142-26-003344.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-21T21:38:12Z",
+      "status": "new"
+    },
     {
       "accession": "0001493152-26-057454",
       "form": "8-K",

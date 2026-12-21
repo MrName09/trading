@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T00:55:25Z",
+  "generated_at": "2026-12-21T21:38:43Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,337 @@
     }
   },
   "alerts": [
+    {
+      "id": "776f256f98ac",
+      "key": "candidate:0001999371-26-028037",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: DESTINATION XL GROUP, INC. (DXLG)",
+      "message": "SC TO-C din 2026-12-21, scor 16; cuvinte: merger agreement, tender offer, per share in cash, agreement and plan of merger, offer to purchase",
+      "ticker": "DXLG",
+      "link": "https://www.sec.gov/Archives/edgar/data/813298/000199937126028037/0001999371-26-028037-index.htm",
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 7,
+        "ntfy": true
+      },
+      "score": 16,
+      "form": "SC TO-C"
+    },
+    {
+      "id": "7e8cde8d4957",
+      "key": "candidate:0001750932-26-000008",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Runway Growth Finance Corp. (RWAY)",
+      "message": "SC TO-T din 2026-12-21, scor 8; cuvinte: tender offer, in cash, without interest, offer to purchase",
+      "ticker": "RWAY",
+      "link": "https://www.sec.gov/Archives/edgar/data/1653384/000175093226000008/0001750932-26-000008-index.htm",
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 7,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "SC TO-T"
+    },
+    {
+      "id": "3ad1657f124e",
+      "key": "candidate:0001628280-26-080698",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: TPG Mortgage Investment Trust, Inc. (MITT)",
+      "message": "8-K din 2026-12-21, scor 10; cuvinte: merger agreement, agreement and plan of merger, in cash, without interest",
+      "ticker": "MITT",
+      "link": "https://www.sec.gov/Archives/edgar/data/1514281/000162828026080698/0001628280-26-080698-index.htm",
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 7,
+        "ntfy": true
+      },
+      "score": 10,
+      "form": "8-K"
+    },
+    {
+      "id": "c4b898779174",
+      "key": "candidate:0001493152-26-057682",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: APEX Tech Acquisition Inc. (TRAD)",
+      "message": "8-K din 2026-12-21, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "TRAD",
+      "link": "https://www.sec.gov/Archives/edgar/data/2085485/000149315226057682/0001493152-26-057682-index.htm",
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 7,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "7ae64db381a0",
+      "key": "candidate:0001493152-26-057681",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: APEX Tech Acquisition Inc. (TRAD)",
+      "message": "425 din 2026-12-21, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "TRAD",
+      "link": "https://www.sec.gov/Archives/edgar/data/2085485/000149315226057681/0001493152-26-057681-index.htm",
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 7,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "9a05c8ef0232",
+      "key": "candidate:0001213900-26-131354",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: RANGE RESOURCES CORP (RRC)",
+      "message": "425 din 2026-12-21, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "RRC",
+      "link": "https://www.sec.gov/Archives/edgar/data/315852/000121390026131354/0001213900-26-131354-index.htm",
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 7,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "51a5a0ca063f",
+      "key": "candidate:0001193125-26-504464",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Werewolf Therapeutics, Inc. (HOWL)",
+      "message": "425 din 2026-12-21, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "HOWL",
+      "link": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504464/0001193125-26-504464-index.htm",
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 7,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "9b1093271014",
+      "key": "candidate:0001193125-26-504398",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Cars.com Inc. (CARS)",
+      "message": "SC TO-C din 2026-12-21, scor 17; cuvinte: merger agreement, tender offer, agreement and plan of merger, all-cash transaction, offer to purchase, termination fee",
+      "ticker": "CARS",
+      "link": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504398/0001193125-26-504398-index.htm",
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 7,
+        "ntfy": true
+      },
+      "score": 17,
+      "form": "SC TO-C"
+    },
+    {
+      "id": "65fe59c9f8c7",
+      "key": "candidate:0001193125-26-503767",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Targa Resources Corp. (TRGP)",
+      "message": "425 din 2026-12-21, scor 8; cuvinte: merger agreement, agreement and plan of merger, termination fee",
+      "ticker": "TRGP",
+      "link": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526503767/0001193125-26-503767-index.htm",
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 7,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "425"
+    },
+    {
+      "id": "a63923966bf1",
+      "key": "candidate:0001185185-26-006170",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Newbury Street II Acquisition Corp (NTWO)",
+      "message": "DEFM14A din 2026-12-21, scor 10; cuvinte: merger agreement, tender offer, agreement and plan of merger",
+      "ticker": "NTWO",
+      "link": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006170/0001185185-26-006170-index.htm",
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 7,
+        "ntfy": true
+      },
+      "score": 10,
+      "form": "DEFM14A"
+    },
+    {
+      "id": "03f8efcdc1e4",
+      "key": "candidate:0001163370-26-000038",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: NORTHRIM BANCORP INC (NRIM)",
+      "message": "8-K din 2026-12-21, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "NRIM",
+      "link": "https://www.sec.gov/Archives/edgar/data/1163370/000116337026000038/0001163370-26-000038-index.htm",
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 7
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "7ae82e286c07",
+      "key": "candidate:0001140361-26-048934",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Corebridge Financial, Inc. (CRBG)",
+      "message": "425 din 2026-12-21, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "CRBG",
+      "link": "https://www.sec.gov/Archives/edgar/data/1889539/000114036126048934/0001140361-26-048934-index.htm",
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 7
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "783d5fa33421",
+      "key": "candidate:0001104659-26-139312",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Spark I Acquisition Corp (SPKLF)",
+      "message": "425 din 2026-12-21, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "SPKLF",
+      "link": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926139312/0001104659-26-139312-index.htm",
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 7
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "af5c59607c26",
+      "key": "candidate:0000950142-26-003344",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Equitable Holdings, Inc. (EQH)",
+      "message": "425 din 2026-12-21, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "EQH",
+      "link": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003344/0000950142-26-003344-index.htm",
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 7
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "f69e39d3fb53",
+      "key": "spread_negative:PRTH-2026-09:2026-12-21",
+      "type": "spread_negative",
+      "severity": "warning",
+      "title": "PRTH: spread negativ (-0.25%)",
+      "message": "Prețul a depășit oferta – piața poate anticipa o ofertă mai mare sau datele sunt greșite.",
+      "ticker": "PRTH",
+      "link": null,
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [
+        "ntfy"
+      ],
+      "notified": {}
+    },
+    {
+      "id": "dbed4582bf9c",
+      "key": "news:8359726e2ba49520",
+      "type": "news",
+      "severity": "info",
+      "title": "Știre despre RWAY",
+      "message": "Runway Growth Capital, BC Partners Credit, Mount Logan and Affiliated Purchasers Commence Tender Offer for Initially Up to 1,975,000 Shares of Runway Growth Finance Corp. (Nasdaq: RWAY) at $7.00 Per Share in Cash",
+      "ticker": "RWAY",
+      "link": "https://www.prnewswire.com/news-releases/runway-growth-capital-bc-partners-credit-mount-logan-and-affiliated-purchasers-commence-tender-offer-for-initially-up-to-1-975-000-shares-of-runway-growth-finance-corp-nasdaq-rway-at-7-00-per-share-in-cash-302972822.html",
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [],
+      "notified": {}
+    },
+    {
+      "id": "818302772b25",
+      "key": "news:44789785a7e44a5c",
+      "type": "news",
+      "severity": "info",
+      "title": "Știre despre NRIM",
+      "message": "Northrim BanCorp, Inc. and PBCO Financial Corporation Announce Regulatory Approvals and Anticipated Merger Closing Date",
+      "ticker": "NRIM",
+      "link": "https://www.globenewswire.com/news-release/2026/12/21/3425178/8875/en/northrim-bancorp-inc-and-pbco-financial-corporation-announce-regulatory-approvals-and-anticipated-merger-closing-date.html",
+      "created_at": "2026-12-21T21:38:43Z",
+      "notify": [],
+      "notified": {}
+    },
     {
       "id": "80b327962043",
       "key": "candidate:0001493152-26-057454",
