@@ -6,29 +6,29 @@ feeds:
   name: Business Wire – toate știrile
   url: https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeGVtRWA==
   enabled: true
-  last_checked: '2026-12-14T09:06:18Z'
-  last_status: ok (5 elemente)
+  last_checked: '2026-12-21T15:36:45Z'
+  last_status: ok (18 elemente)
 - id: prnewswire-ma
   name: PR Newswire – Acquisitions, Mergers and Takeovers
   url: https://www.prnewswire.com/rss/financial-services-latest-news/acquisitions-mergers-and-takeovers-list.rss
   enabled: true
-  last_checked: '2026-12-14T09:06:19Z'
+  last_checked: '2026-12-21T15:36:46Z'
   last_status: ok (20 elemente)
 - id: prnewswire-all
   name: PR Newswire – toate știrile
   url: https://www.prnewswire.com/rss/news-releases-list.rss
   enabled: true
-  last_checked: '2026-12-14T09:06:20Z'
+  last_checked: '2026-12-21T15:36:47Z'
   last_status: ok (20 elemente)
 - id: globenewswire-ma
   name: GlobeNewswire – Mergers and Acquisitions
   url: https://www.globenewswire.com/RssFeed/subjectcode/27-Mergers%20and%20Acquisitions/feedTitle/GlobeNewswire%20-%20Mergers%20and%20Acquisitions
   enabled: true
-  last_checked: '2026-12-14T09:06:21Z'
+  last_checked: '2026-12-21T15:36:48Z'
   last_status: ok (20 elemente)
 - id: globenewswire-public
   name: GlobeNewswire – companii publice
   url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies
   enabled: true
-  last_checked: '2026-12-14T09:06:22Z'
+  last_checked: '2026-12-21T15:36:49Z'
   last_status: ok (20 elemente)
