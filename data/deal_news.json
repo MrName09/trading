@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T02:54:00Z",
+  "generated_at": "2026-12-22T19:54:01Z",
   "deals": {
     "PRTH-2026-09": {
       "ticker": "PRTH",
@@ -33,6 +33,19 @@
       "target_name": "RXO, Inc.",
       "aliases": [],
       "items": [
+        {
+          "id": "https://finnhub.io/api/news?id=486e551ec4a894556589a39a19cf586729091a9c601407b248aa3b96b33824a5",
+          "title": "CKX Lands Stock Rises After Brad Jacobs' JXO Prices $1.5 Billion Private Placement",
+          "source": "finnhub:Benzinga",
+          "published": "2026-12-21T16:52:59Z",
+          "url": "https://finnhub.io/api/news?id=486e551ec4a894556589a39a19cf586729091a9c601407b248aa3b96b33824a5",
+          "summary": "CKX and Brad Jacobs’ firm plan a $1.5B private placement for JXO, following a $1B equity commitment to build an acquisition platform in 2027.",
+          "match_score": 3,
+          "match_reasons": [
+            "Finnhub (știri pe companie)"
+          ],
+          "risk_tags": []
+        },
         {
           "id": "https://finnhub.io/api/news?id=a0783956e1a7d0a046d4b7ea27b9a686e257847a84ab783cb4f74399e42f9d91",
           "title": "RXO (RXO) Stock Looks Above Fair Value On Cash Flow Estimates",
@@ -108,7 +121,7 @@
     }
   },
   "finnhub_last": {
-    "PRTH": "2026-12-21T21:38:42Z",
-    "RXO": "2026-12-21T21:38:42Z"
+    "PRTH": "2026-12-22T19:54:01Z",
+    "RXO": "2026-12-22T19:54:01Z"
   }
 }

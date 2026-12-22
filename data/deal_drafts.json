@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T02:53:55Z",
+  "generated_at": "2026-12-22T19:53:57Z",
   "processed": {
     "0001213900-26-128465": {
       "status": "ok",
@@ -209,10 +209,341 @@
     "0001104659-26-139663": {
       "status": "ok",
       "at": "2026-12-22T02:39:07Z"
+    },
+    "0001628280-26-080771": {
+      "status": "ok",
+      "at": "2026-12-22T19:53:56Z"
+    },
+    "0001493152-26-057781": {
+      "status": "ok",
+      "at": "2026-12-22T19:53:56Z"
+    },
+    "0001193125-26-506077": {
+      "status": "ok",
+      "at": "2026-12-22T19:53:56Z"
+    },
+    "0001193125-26-504460": {
+      "status": "ok",
+      "at": "2026-12-22T19:53:56Z"
+    },
+    "0001193125-26-504393": {
+      "status": "ok",
+      "at": "2026-12-22T19:53:56Z"
+    },
+    "0001193125-26-504359": {
+      "status": "ok",
+      "at": "2026-12-22T19:53:57Z"
     }
   },
   "extractor_version": 1,
   "drafts": [
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "SIFCO INDUSTRIES INC",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/0001628280-26-080771-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "SIF",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/0001628280-26-080771-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Arcline Investment Management",
+        "snippet": "Officer (Principal Financial Officer) \n Document Exhibit 99.1 SIFCO to Be Acquired by Arcline Investment Management for Approximately $230 Million ~ SIFCO Stockholders to Receive $32.34 Per",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/0001628280-26-080771-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/0001628280-26-080771-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": 32.34,
+        "snippet": "1701.84 and 1701.85 of the OGCL, will be automatically converted into the right to receive $32.34 per share of Common Stock in cash, without interest (the “Merger Consideration”). If the Merger",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/0001628280-26-080771-index.htm",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "1701.84 and 1701.85 of the OGCL, will be automatically converted into the right to receive $32.34 per share of Common Stock in cash, without interest (the “Merger Consideration”). If the Merger",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/0001628280-26-080771-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-12-22",
+        "snippet": "herein by reference. Item 7.01 Regulation FD Disclosure On December 22, 2026, the Company and Parent issued a joint press release announcing the execution of the Merger Agreement. A copy of",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/0001628280-26-080771-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": "March 2027",
+        "snippet": "and certain value to its stockholders. The transaction is expected to close by the end of March 2027, subject to the satisfaction of customary closing conditions, including approval by SIFCO",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/0001628280-26-080771-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-03-31",
+        "snippet": "and certain value to its stockholders. The transaction is expected to close by the end of March 2027, subject to the satisfaction of customary closing conditions, including approval by SIFCO",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/0001628280-26-080771-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Cumpărătorul: încredere mediu – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "SIF-2026-12",
+        "target_ticker": "SIF",
+        "target_name": "SIFCO INDUSTRIES INC",
+        "acquirer_name": "Arcline Investment Management",
+        "offer_price_cash": 32.34,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-12-22",
+        "expected_close_date": "2027-03-31",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/0001628280-26-080771-index.htm",
+        "notes": "Draft automat din 8-K 0001628280-26-080771 – DE VERIFICAT: Cumpărătorul: încredere mediu – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001628280-26-080771",
+      "form": "8-K",
+      "filed_date": "2026-12-22",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/0001628280-26-080771-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/90168/0001628280-26-080771.txt",
+      "origin": "candidate",
+      "cik": 90168,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-22T19:53:56Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Future Money Acquisition Corp",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057781/0001493152-26-057781-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "FMAC",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057781/0001493152-26-057781-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "FMAC",
+        "snippet": "AI Holdings Limited, a Cayman Islands exempted company and wholly-owned subsidiary of FMAC (the “Purchaser”), Anima AI Merger Sub Inc., a Cayman Islands exempted company and wholly-owned",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057781/0001493152-26-057781-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057781/0001493152-26-057781-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057781/0001493152-26-057781-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057781/0001493152-26-057781-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": "2026-12-22",
+        "snippet": "into this Item 2.03. Item 7.01. Regulation FD Disclosure. On December 22, 2026, Parent and the Company issued a joint press release announcing the execution of the Merger Agreement. A copy of",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057781/0001493152-26-057781-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057781/0001493152-26-057781-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057781/0001493152-26-057781-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001493152-26-057781",
+      "form": "8-K",
+      "filed_date": "2026-12-22",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057781/0001493152-26-057781-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2099232/0001493152-26-057781.txt",
+      "origin": "candidate",
+      "cik": 2099232,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-22T19:53:56Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "CCC Intelligent Solutions Holdings Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1818201/000119312526506077/0001193125-26-506077-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "CCC",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1818201/000119312526506077/0001193125-26-506077-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Elliott",
+        "snippet": "not provided financial advisory or financing services for Elliott or certain controlled affiliates of Elliott (collectively, the “Elliott Related Entities”) , nor has Morgan Stanley received fees",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1818201/000119312526506077/0001193125-26-506077-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1818201/000119312526506077/0001193125-26-506077-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1818201/000119312526506077/0001193125-26-506077-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1818201/000119312526506077/0001193125-26-506077-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1818201/000119312526506077/0001193125-26-506077-index.htm",
+        "note": "Nu am găsit data anunțului."
+      },
+      "closing_period": {
+        "value": "first quarter of 2027",
+        "snippet": "Merger Agreement. The closing of the transaction is currently expected to occur in the first quarter of 2027. Capitalized terms used but not otherwise defined herein have the meanings set forth in",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1818201/000119312526506077/0001193125-26-506077-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-03-31",
+        "snippet": "Merger Agreement. The closing of the transaction is currently expected to occur in the first quarter of 2027. Capitalized terms used but not otherwise defined herein have the meanings set forth in",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1818201/000119312526506077/0001193125-26-506077-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data anunțului: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001193125-26-506077",
+      "form": "8-K",
+      "filed_date": "2026-12-22",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1818201/000119312526506077/0001193125-26-506077-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1818201/0001193125-26-506077.txt",
+      "origin": "candidate",
+      "cik": 1818201,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-22T19:53:56Z"
+    },
     {
       "extractor_version": 1,
       "target_name": {
@@ -626,6 +957,329 @@
       "is_amendment": false,
       "truncated": false,
       "created_at": "2026-12-22T02:39:07Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Werewolf Therapeutics, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/0001193125-26-504460-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "HOWL",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/0001193125-26-504460-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Werewolf Therapeutics, Inc.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/0001193125-26-504460-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/0001193125-26-504460-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/0001193125-26-504460-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/0001193125-26-504460-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/0001193125-26-504460-index.htm",
+        "note": "Nu am găsit data anunțului."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/0001193125-26-504460-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/0001193125-26-504460-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data anunțului: negăsit – completează manual.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001193125-26-504460",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/0001193125-26-504460-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1785530/0001193125-26-504460.txt",
+      "origin": "candidate",
+      "cik": 1785530,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-22T19:53:56Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "CAPITAL ONE FINANCIAL CORP",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/0001193125-26-504393-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "COF",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/0001193125-26-504393-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Monaco Merger Sub, Inc.",
+        "snippet": "Inc. (“Cars.com”) by Capital One Financial Corporation (“Capital One”), Monaco Merger Sub, Inc. (“Purchaser”) will commence a tender offer for all of the outstanding shares of Cars.com. The",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/0001193125-26-504393-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/0001193125-26-504393-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/0001193125-26-504393-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": null,
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/0001193125-26-504393-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-12-20",
+        "snippet": "Act. ☐ Item 8.01 Other Events. On December 20, 2026, Capital One Financial Corporation (the “Company” or “Capital One”) entered into an Agreement and Plan of Merger (the “Agreement”) with Cars.com",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/0001193125-26-504393-index.htm",
+        "note": "Data semnării acordului; anunțul public poate fi în ziua lucrătoare următoare."
+      },
+      "closing_period": {
+        "value": "first quarter of 2027",
+        "snippet": "has recommended that its shareholders tender their shares. Closing is expected in the first quarter of 2027, subject to customary closing conditions, including the expiration or termination of",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/0001193125-26-504393-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-03-31",
+        "snippet": "has recommended that its shareholders tender their shares. Closing is expected in the first quarter of 2027, subject to customary closing conditions, including the expiration or termination of",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/0001193125-26-504393-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Data anunțului: încredere mediu – verifică.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "COF-2026-12",
+        "target_ticker": "COF",
+        "target_name": "CAPITAL ONE FINANCIAL CORP",
+        "acquirer_name": "Monaco Merger Sub, Inc.",
+        "offer_price_cash": null,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-12-20",
+        "expected_close_date": "2027-03-31",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/0001193125-26-504393-index.htm",
+        "notes": "Draft automat din 8-K 0001193125-26-504393 – DE VERIFICAT: Prețul ofertei: negăsit – completează manual.; Tipul contraprestației: încredere mediu – verifică.; Data anunțului: încredere mediu – verifică.; Cumpărătorul: încredere mic – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001193125-26-504393",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/0001193125-26-504393-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/927628/0001193125-26-504393.txt",
+      "origin": "candidate",
+      "cik": 927628,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-22T19:53:56Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Cars.com Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "CARS",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Monaco Merger Sub, Inc.",
+        "snippet": "Inc. (“Cars.com”) by Capital One Financial Corporation (“Capital One”), Monaco Merger Sub, Inc. (“Purchaser”) will commence a tender offer for all of the outstanding shares of Cars.com. The",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": null,
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-12-21",
+        "snippet": "public disclosures. Item 7.01 Regulation FD Disclosure. On December 21, 2026, the Company and Parent issued a joint press release announcing the execution of the Merger Agreement. A copy of",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": "first quarter of 2027",
+        "snippet": "has recommended that its shareholders tender their shares. Closing is expected in the first quarter of 2027, subject to customary closing conditions, including the expiration or termination of",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-03-31",
+        "snippet": "has recommended that its shareholders tender their shares. Closing is expected in the first quarter of 2027, subject to customary closing conditions, including the expiration or termination of",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "CARS-2026-12",
+        "target_ticker": "CARS",
+        "target_name": "Cars.com Inc.",
+        "acquirer_name": "Monaco Merger Sub, Inc.",
+        "offer_price_cash": null,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-12-21",
+        "expected_close_date": "2027-03-31",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
+        "notes": "Draft automat din 8-K 0001193125-26-504359 – DE VERIFICAT: Prețul ofertei: negăsit – completează manual.; Tipul contraprestației: încredere mediu – verifică.; Cumpărătorul: încredere mic – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001193125-26-504359",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1683606/0001193125-26-504359.txt",
+      "origin": "candidate",
+      "cik": 1683606,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-22T19:53:57Z"
     },
     {
       "extractor_version": 1,

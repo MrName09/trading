@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T02:54:00Z",
+  "generated_at": "2026-12-22T19:54:02Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,276 @@
     }
   },
   "alerts": [
+    {
+      "id": "2b81b6d350b9",
+      "key": "candidate:0001628280-26-080771",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: SIFCO INDUSTRIES INC (SIF)",
+      "message": "8-K din 2026-12-22, scor 11; cuvinte: merger agreement, agreement and plan of merger, in cash, without interest, termination fee",
+      "ticker": "SIF",
+      "link": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/0001628280-26-080771-index.htm",
+      "created_at": "2026-12-22T19:54:02Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 8,
+        "ntfy": true
+      },
+      "score": 11,
+      "form": "8-K"
+    },
+    {
+      "id": "818e7cbd2135",
+      "key": "candidate:0001493152-26-057783",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Future Money Acquisition Corp (FMAC)",
+      "message": "425 din 2026-12-22, scor 9; cuvinte: merger agreement, agreement and plan of merger, termination fee, hart-scott-rodino",
+      "ticker": "FMAC",
+      "link": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/0001493152-26-057783-index.htm",
+      "created_at": "2026-12-22T19:54:02Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 8,
+        "ntfy": true
+      },
+      "score": 9,
+      "form": "425"
+    },
+    {
+      "id": "bbc92538352c",
+      "key": "candidate:0001493152-26-057781",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Future Money Acquisition Corp (FMAC)",
+      "message": "8-K din 2026-12-22, scor 9; cuvinte: merger agreement, agreement and plan of merger, termination fee, hart-scott-rodino",
+      "ticker": "FMAC",
+      "link": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057781/0001493152-26-057781-index.htm",
+      "created_at": "2026-12-22T19:54:02Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 8,
+        "ntfy": true
+      },
+      "score": 9,
+      "form": "8-K"
+    },
+    {
+      "id": "08003e3367e5",
+      "key": "candidate:0001213900-26-131660",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Air Water Ventures Ltd (WATR)",
+      "message": "425 din 2026-12-22, scor 4; cuvinte: agreement and plan of merger",
+      "ticker": "WATR",
+      "link": "https://www.sec.gov/Archives/edgar/data/2092314/000121390026131660/0001213900-26-131660-index.htm",
+      "created_at": "2026-12-22T19:54:02Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 8,
+        "ntfy": true
+      },
+      "score": 4,
+      "form": "425"
+    },
+    {
+      "id": "b8fe684e6077",
+      "key": "candidate:0001193125-26-506077",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: CCC Intelligent Solutions Holdings Inc. (CCC)",
+      "message": "8-K din 2026-12-22, scor 8; cuvinte: merger agreement, agreement and plan of merger, termination fee",
+      "ticker": "CCC",
+      "link": "https://www.sec.gov/Archives/edgar/data/1818201/000119312526506077/0001193125-26-506077-index.htm",
+      "created_at": "2026-12-22T19:54:02Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 8,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "8-K"
+    },
+    {
+      "id": "560e910ecc5a",
+      "key": "candidate:0001193125-26-504460",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Werewolf Therapeutics, Inc. (HOWL)",
+      "message": "8-K din 2026-12-21, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "HOWL",
+      "link": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/0001193125-26-504460-index.htm",
+      "created_at": "2026-12-22T19:54:02Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 8,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "9a4f96c0b812",
+      "key": "candidate:0001193125-26-504393",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: CAPITAL ONE FINANCIAL CORP (COF)",
+      "message": "8-K din 2026-12-21, scor 11; cuvinte: tender offer, agreement and plan of merger, offer to purchase, termination fee, hart-scott-rodino",
+      "ticker": "COF",
+      "link": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/0001193125-26-504393-index.htm",
+      "created_at": "2026-12-22T19:54:02Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 8,
+        "ntfy": true
+      },
+      "score": 11,
+      "form": "8-K"
+    },
+    {
+      "id": "2cbb49458cab",
+      "key": "candidate:0001193125-26-504359",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Cars.com Inc. (CARS)",
+      "message": "8-K din 2026-12-21, scor 17; cuvinte: merger agreement, tender offer, agreement and plan of merger, in cash, without interest, offer to purchase, termination fee",
+      "ticker": "CARS",
+      "link": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
+      "created_at": "2026-12-22T19:54:02Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 8,
+        "ntfy": true
+      },
+      "score": 17,
+      "form": "8-K"
+    },
+    {
+      "id": "4d9aa6121cb3",
+      "key": "candidate:0001193125-26-503982",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Definitive Healthcare Corp. (DH)",
+      "message": "8-K din 2026-12-21, scor 8; cuvinte: merger agreement, agreement and plan of merger, termination fee",
+      "ticker": "DH",
+      "link": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526503982/0001193125-26-503982-index.htm",
+      "created_at": "2026-12-22T19:54:02Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 8,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "8-K"
+    },
+    {
+      "id": "f49d2e640512",
+      "key": "candidate:0001193125-26-503758",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Targa Resources Corp. (TRGP)",
+      "message": "8-K din 2026-12-21, scor 8; cuvinte: merger agreement, agreement and plan of merger, termination fee",
+      "ticker": "TRGP",
+      "link": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526503758/0001193125-26-503758-index.htm",
+      "created_at": "2026-12-22T19:54:02Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 8,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "8-K"
+    },
+    {
+      "id": "296e74f65257",
+      "key": "candidate:0001140361-26-048932",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Corebridge Financial, Inc. (CRBG)",
+      "message": "8-K din 2026-12-21, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "CRBG",
+      "link": "https://www.sec.gov/Archives/edgar/data/1889539/000114036126048932/0001140361-26-048932-index.htm",
+      "created_at": "2026-12-22T19:54:02Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 8
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "c2645a0ad8ec",
+      "key": "candidate:0001104659-26-139308",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Spark I Acquisition Corp (SPKLF)",
+      "message": "8-K din 2026-12-21, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "SPKLF",
+      "link": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926139308/0001104659-26-139308-index.htm",
+      "created_at": "2026-12-22T19:54:02Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 8
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "4934a929ffb4",
+      "key": "candidate:0000950142-26-003343",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Equitable Holdings, Inc. (EQH)",
+      "message": "8-K din 2026-12-21, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "EQH",
+      "link": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003343/0000950142-26-003343-index.htm",
+      "created_at": "2026-12-22T19:54:02Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 8
+      },
+      "score": 7,
+      "form": "8-K"
+    },
     {
       "id": "cf073dad93cf",
       "key": "candidate:0001193125-26-505713",

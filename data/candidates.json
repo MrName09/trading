@@ -1,7 +1,164 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T02:53:55Z",
+  "generated_at": "2026-12-22T19:53:55Z",
   "candidates": [
+    {
+      "accession": "0001628280-26-080771",
+      "form": "8-K",
+      "filed_date": "2026-12-22",
+      "company_name": "SIFCO INDUSTRIES INC",
+      "cik": 90168,
+      "ticker": "SIF",
+      "all_tickers": [
+        "SIF"
+      ],
+      "filer_name": "SIFCO INDUSTRIES INC",
+      "filer_cik": 90168,
+      "filer_ticker": "SIF",
+      "items": [
+        "1.01",
+        "7.01",
+        "9.01"
+      ],
+      "score": 11,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "termination fee"
+      ],
+      "snippet": "sif-20261221 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported) – December 21, 2026 SIFCO Industries, Inc. (Exact name of registrant as specified in its charter) Ohio 1-5978 34-0553950 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 970 East 64th Street, Cleveland Ohio 44103 (Address of principal executive offices) (ZIP Code) Registrant’s telephone number, including area code: ( 216 ) 881-8600 N.A. (Former name or former address, if changed since last report.) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Shares SIF NYSE American Item 1.01 Entry into a Ma",
+      "context": "…ass Trading Symbol(s) Name of each exchange on which registered Common Shares SIF NYSE American Item 1.01 Entry into a Material Definitive Agreement. Agreement and Plan of Merger. On December 21, 2026 (the “Agreement Date”), SIFCO Industries, Inc., an Ohio corporation (the “Company”), entered into a…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/90168/000162828026080771/0001628280-26-080771-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/90168/0001628280-26-080771.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-22T19:53:35Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001493152-26-057783",
+      "form": "425",
+      "filed_date": "2026-12-22",
+      "company_name": "Future Money Acquisition Corp",
+      "cik": 2099232,
+      "ticker": "FMAC",
+      "all_tickers": [
+        "FMAC",
+        "FMACR",
+        "FMACU"
+      ],
+      "filer_name": "Future Money Acquisition Corp",
+      "filer_cik": 2099232,
+      "filer_ticker": "FMAC",
+      "items": [],
+      "score": 9,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee",
+        "hart-scott-rodino"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 Form 8-K Current Report Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 17, 2026 Future Money Acquisition Corporation (Exact Name of Registrant as Specified in Charter) Cayman Islands 001-43197 N/A 00-0000000 (State or Other Jurisdiction of Incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 475 Brannan St, San Francisco, CA 94107 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (647) 986-0980 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communication pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communication pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communication pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Units, each consisting of one ordinary share and one right FMACU The Nasdaq Stock Market LLC Ordinary shares, par value $0.0001 per share FMAC The Nasdaq Stock Market LLC Rights, each right entitling the holder to receive one-fifth (1/5) of one ordinary share FMACR The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☒ If an emerging growth company, indicate by check mark i",
+      "context": "…Purchaser”), and Anima AI Merger Sub Inc., a Cayman Islands exempted company and wholly-owned subsidiary of Purchaser (“Merger Sub”), entered into an Agreement and Plan of Merger (the “Merger Agreement”). The Company, through its wholly-owned subsidiaries, including Infinitemind Tech Pte. Ltd., a Si…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057783/0001493152-26-057783-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2099232/0001493152-26-057783.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-22T19:53:29Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001493152-26-057781",
+      "form": "8-K",
+      "filed_date": "2026-12-22",
+      "company_name": "Future Money Acquisition Corp",
+      "cik": 2099232,
+      "ticker": "FMAC",
+      "all_tickers": [
+        "FMAC",
+        "FMACR",
+        "FMACU"
+      ],
+      "filer_name": "Future Money Acquisition Corp",
+      "filer_cik": 2099232,
+      "filer_ticker": "FMAC",
+      "items": [
+        "1.01",
+        "2.03",
+        "7.01",
+        "9.01"
+      ],
+      "score": 9,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee",
+        "hart-scott-rodino"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 Form 8-K Current Report Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 17, 2026 Future Money Acquisition Corporation (Exact Name of Registrant as Specified in Charter) Cayman Islands 001-43197 N/A 00-0000000 (State or Other Jurisdiction of Incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 475 Brannan St , San Francisco , CA 94107 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (647) 986-0980 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communication pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communication pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communication pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Units, each consisting of one ordinary share and one right FMACU The Nasdaq Stock Market LLC Ordinary shares, par value $0.0001 per share FMAC The Nasdaq Stock Market LLC Rights, each right entitling the holder to receive one-fifth (1/5) of one ordinary share FMACR The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☒ If an emerging growth company, indicate by check mark",
+      "context": "…Purchaser”), and Anima AI Merger Sub Inc., a Cayman Islands exempted company and wholly-owned subsidiary of Purchaser (“Merger Sub”), entered into an Agreement and Plan of Merger (the “Merger Agreement”). The Company, through its wholly-owned subsidiaries, including Infinitemind Tech Pte. Ltd., a Si…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226057781/0001493152-26-057781-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2099232/0001493152-26-057781.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-22T19:53:35Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-131660",
+      "form": "425",
+      "filed_date": "2026-12-22",
+      "company_name": "Air Water Ventures Ltd",
+      "cik": 2092314,
+      "ticker": "WATR",
+      "all_tickers": [
+        "WATR"
+      ],
+      "filer_name": "Air Water Ventures Ltd",
+      "filer_cik": 2092314,
+      "filer_ticker": "WATR",
+      "items": [],
+      "score": 4,
+      "matched_keywords": [
+        "agreement and plan of merger"
+      ],
+      "snippet": "Filed by Air Water Ventures Limited pursuant to Rule 425 of the Securities Act of 1933, as amended Subject Company: Air Water Ventures Limited (Commission File No.: 001-43448) Date: December 22, 2026 Air Water Ventures Launches Industrial & Commercial Division, Expanding Applications of Its Atmospheric Water Technology Led by Paul Felder, the new division is intended to open additional revenue opportunities across industrial, commercial and government markets throughout the Americas, complementing Air Water Ventures’ existing consumer water brand MIAMI, Dec. 22, 2026 /PRNewswire/ -- Air Water Ventures Limited (“Air Water Ventures” or the “Company”) (Nasdaq: WATR), which develops and manufactures air-to-water systems that turn atmospheric humidity into clean water, today announced the launch of its Industrial & Commercial Division, which is expected to begin operations in January 2027, initially targeting customers in the United States, Mexico, Central and South America and the Caribbean. Paul Felder, who most recently served as the Company’s Vice President of Retail Sales, has been appointed to lead the new division as Vice President, General Manager, Industrial & Commercial Division, effective at the time of the division’s launch. The division’s initial portfolio is expected to consist of three atmospheric water generation systems designed to produce 30, 100, and 3,000 liters of water daily, depending on relative humidity and atmospheric temperature. Configurations are designed for both potable and non-potable applications. The lineup is expected to also include the A1R3000, now in final production, which features patented second-generation technology designed to deliver higher water yields with lower energy use. Through direct equipment sales and leasing options, the division intends to serve customers seeking reliable, on-site water generation across industrial, commercial and government applications. Air Water Ventures first commercialized its atmospheric water ",
+      "context": "…rtunities, projected market size, customer demand, the proposed merger with Second Spring Water, Inc., and the other transactions contemplated by the Agreement and Plan of Merger dated as of November 16, 2026 (the “Proposed Transactions”), and the Company’s business strategy and growth objectives, a…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2092314/000121390026131660/0001213900-26-131660-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2092314/0001213900-26-131660.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-22T19:53:28Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-506077",
+      "form": "8-K",
+      "filed_date": "2026-12-22",
+      "company_name": "CCC Intelligent Solutions Holdings Inc.",
+      "cik": 1818201,
+      "ticker": "CCC",
+      "all_tickers": [
+        "CCC"
+      ],
+      "filer_name": "CCC Intelligent Solutions Holdings Inc.",
+      "filer_cik": 1818201,
+      "filer_ticker": "CCC",
+      "items": [
+        "5.02",
+        "8.01"
+      ],
+      "score": 8,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 16, 2026 CCC Intelligent Solutions Holdings Inc. (Exact name of Registrant as Specified in Its Charter) Delaware 001-39447 98-1546280 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 167 N. Green Street , 9th Floor Chicago , Illinois 60607 (Address of Principal Executive Offices) (Zip Code) Registrant’s Telephone Number, Including Area Code: (800) 621-8070 Not Applicable (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock, par value $0.0001 per share CCC The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the ",
+      "context": "…Note As previously reported, on October 14, 2026, CCC Intelligent Solutions Holdings Inc., a Delaware corporation (the “ Company ”), entered into an Agreement and Plan of Merger, as amended by the First Amendment to the Agreement and Plan of Merger dated as of November 20, 2026 (and as it may be fu…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1818201/000119312526506077/0001193125-26-506077-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1818201/0001193125-26-506077.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-22T19:53:38Z",
+      "status": "new"
+    },
     {
       "accession": "0001999371-26-028037",
       "form": "SC TO-C",
@@ -254,6 +411,35 @@
       "status": "new"
     },
     {
+      "accession": "0001193125-26-504460",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "company_name": "Werewolf Therapeutics, Inc.",
+      "cik": 1785530,
+      "ticker": "HOWL",
+      "all_tickers": [
+        "HOWL"
+      ],
+      "filer_name": "Werewolf Therapeutics, Inc.",
+      "filer_cik": 1785530,
+      "filer_ticker": "HOWL",
+      "items": [
+        "8.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of The Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 18, 2026 WEREWOLF THERAPEUTICS, INC. (Exact name of registrant as specified in its charter) Delaware 001-40366 82-3523180 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 303 Wyman Street , Suite 300 Waltham MA 02451 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: (617) 952-0555 (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.0001 par value per share HOWL The Nasdaq Capital Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exc",
+      "context": "…rporation and a wholly owned subsidiary of Werewolf (“Merger Sub”), and Ambros Therapeutics, Inc., a Delaware corporation (“Ambros”), entered into an Agreement and Plan of Merger (the “Merger Agreement”), pursuant to which, upon the terms and subject to the conditions set forth therein, Merger Sub w…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/0001193125-26-504460-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1785530/0001193125-26-504460.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-22T19:53:55Z",
+      "status": "new"
+    },
+    {
       "accession": "0001193125-26-504398",
       "form": "SC TO-C",
       "filed_date": "2026-12-21",
@@ -286,6 +472,111 @@
       "status": "new"
     },
     {
+      "accession": "0001193125-26-504393",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "company_name": "CAPITAL ONE FINANCIAL CORP",
+      "cik": 927628,
+      "ticker": "COF",
+      "all_tickers": [
+        "COF",
+        "COF-PI",
+        "COF-PJ",
+        "COF-PK",
+        "COF-PL",
+        "COF-PN"
+      ],
+      "filer_name": "CAPITAL ONE FINANCIAL CORP",
+      "filer_cik": 927628,
+      "filer_ticker": "COF",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 11,
+      "matched_keywords": [
+        "tender offer",
+        "agreement and plan of merger",
+        "offer to purchase",
+        "termination fee",
+        "hart-scott-rodino"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of The Securities Exchange Act of 1934 December 20, 2026 Date of Report (Date of earliest event reported) CAPITAL ONE FINANCIAL CORPORATION (Exact name of registrant as specified in its charter) Delaware 001-13300 54-1719854 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 1680 Capital One Drive , McLean , Virginia 22102 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (703) 720-1000 (Not applicable) (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below): ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☒ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock (par value $.01 per share) COF New York Stock Exchange Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series I COF PRI New York Stock Exchange Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series J COF PRJ New York Stock Exchange Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series K COF PRK New York Stock Exchan",
+      "context": "…the Exchange Act. ☐ Item 8.01 Other Events. On December 20, 2026, Capital One Financial Corporation (the “Company” or “Capital One”) entered into an Agreement and Plan of Merger (the “Agreement”) with Cars.com Inc., a Delaware corporation (“Cars.com”), and Monaco Merger Sub, Inc., a Delaware corpor…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/0001193125-26-504393-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/927628/0001193125-26-504393.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-22T19:53:43Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-504359",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "company_name": "Cars.com Inc.",
+      "cik": 1683606,
+      "ticker": "CARS",
+      "all_tickers": [
+        "CARS"
+      ],
+      "filer_name": "Cars.com Inc.",
+      "filer_cik": 1683606,
+      "filer_ticker": "CARS",
+      "items": [
+        "1.01",
+        "7.01",
+        "9.01"
+      ],
+      "score": 17,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "offer to purchase",
+        "termination fee",
+        "hart-scott-rodino"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 20, 2026 Cars.com Inc. (Exact name of Registrant as Specified in Its Charter) Delaware 001-37869 81-3693660 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 300 S. Riverside Plaza Suite 1100 Chicago , Illinois 60606 (Address of Principal Executive Offices) (Zip Code) Registrant’s Telephone Number, Including Area Code: (312) 601-5000 (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☒ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock CARS The New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreemen",
+      "context": "…evised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreement. Agreement and Plan of Merger On December 20, 2026, Cars.com Inc., a Delaware corporation (the “Company”), entered into an Agreement and Plan of Merger…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1683606/0001193125-26-504359.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-22T19:53:44Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-503982",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "company_name": "Definitive Healthcare Corp.",
+      "cik": 1861795,
+      "ticker": "DH",
+      "all_tickers": [
+        "DH"
+      ],
+      "filer_name": "Definitive Healthcare Corp.",
+      "filer_cik": 1861795,
+      "filer_ticker": "DH",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 8,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K Current Report Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 21, 2026 Definitive Healthcare Corp. (Exact name of Registrant as Specified in Its Charter) Commission File Number 001-40815 492 Old Connecticut Path , Suite 401 Delaware Framingham , Massachusetts 01701 86-3988281 (State of Incorporation) (Address of Principal Executive Offices) (IRS Employer Identification No.) Registrant’s telephone number, including area code: (508) 720-4224 (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☒ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbol Name of Each Exchange on Which Registered Class A Common Stock, $0.001 par value DH The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01 Other Events. On December 21, ",
+      "context": "…th its subsidiaries, “ we ,” “ us ” or “ our ”), and its subsidiary AIDH TopCo, LLC, a Delaware limited liability company (“ OpCo ”), entered into an Agreement and Plan of Merger (the “ Merger Agreement ”) with Diamond Holdings Parent, LP, a Delaware limited partnership (“ Parent ”), Diamond Merger…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526503982/0001193125-26-503982-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1861795/0001193125-26-503982.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-22T19:53:46Z",
+      "status": "new"
+    },
+    {
       "accession": "0001193125-26-503767",
       "form": "425",
       "filed_date": "2026-12-21",
@@ -311,6 +602,37 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1389170/0001193125-26-503767.txt",
       "source": "current-feed",
       "found_at": "2026-12-21T21:38:12Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-503758",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "company_name": "Targa Resources Corp.",
+      "cik": 1389170,
+      "ticker": "TRGP",
+      "all_tickers": [
+        "TRGP"
+      ],
+      "filer_name": "Targa Resources Corp.",
+      "filer_cik": 1389170,
+      "filer_ticker": "TRGP",
+      "items": [
+        "1.01",
+        "9.01"
+      ],
+      "score": 8,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(D) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of report (Date of earliest event reported): December 17, 2026 TARGA RESOURCES CORP. (Exact name of registrant as specified in its charter) Delaware 001-34991 20-3701075 (State or other jurisdiction of incorporation or organization) (Commission File Number) (IRS Employer Identification No.) 811 Louisiana St. , Suite 2100 Houston , TX 77002 (Address of principal executive office and Zip Code) (713) 584-1000 (Registrant’s telephone number, including area code) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading symbol(s) Name of each exchange on which registered Common stock TRGP New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreement. Revolving Credit Facility Amendment On December 17, 2026, Targa Re",
+      "context": "…Targa consummates its previously announced acquisition of Kinetik Holdings Inc. (“Kinetik”) and Kinetik Holdings LP (“Kinetik Opco”) pursuant to the Agreement and Plan of Merger, dated as of November 29, 2026 (the “Merger Agreement”), among Targa, Takeout Merger Sub I Inc., Takeout Merger Sub II LL…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526503758/0001193125-26-503758-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1389170/0001193125-26-503758.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-22T19:53:54Z",
       "status": "new"
     },
     {
@@ -403,6 +725,37 @@
       "status": "new"
     },
     {
+      "accession": "0001140361-26-048932",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "company_name": "Corebridge Financial, Inc.",
+      "cik": 1889539,
+      "ticker": "CRBG",
+      "all_tickers": [
+        "CRBG",
+        "CRBD"
+      ],
+      "filer_name": "Corebridge Financial, Inc.",
+      "filer_cik": 1889539,
+      "filer_ticker": "CRBG",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 21 , 2026 Corebridge Financial, Inc. (Exact name of registrant as specified in its charter) Delaware 001-41504 95-4715639 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 2919 Allen Parkway , Woodson Tower , Houston , Texas 77019 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: 1- 877 375-2422 Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock CRBG New York Stock Exchange 6.375% Junior Subordinated Notes CRBD New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.",
+      "context": "…tem 8.01 Other Events. As previously announced, on March 26, 2026, Corebridge Financial, Inc., a Delaware corporation (“Corebridge”), entered into an Agreement and Plan of Merger (the “Merger Agreement”), by and among Corebridge, Equitable Holdings, Inc., a Delaware corporation (“Equitable Holdings”…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1889539/000114036126048932/0001140361-26-048932-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1889539/0001140361-26-048932.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-22T19:53:45Z",
+      "status": "new"
+    },
+    {
       "accession": "0001104659-26-139663",
       "form": "SC 14D9",
       "filed_date": "2026-12-21",
@@ -463,6 +816,37 @@
       "status": "new"
     },
     {
+      "accession": "0001104659-26-139308",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "company_name": "Spark I Acquisition Corp",
+      "cik": 1884046,
+      "ticker": "SPKLF",
+      "all_tickers": [
+        "SPKLF",
+        "SPKUF",
+        "SPKWF"
+      ],
+      "filer_name": "Spark I Acquisition Corp",
+      "filer_cik": 1884046,
+      "filer_ticker": "SPKLF",
+      "items": [
+        "8.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 21, 2026 SPARK I ACQUISITION CORPORATION (Exact name of registrant as specified in its charter) Cayman Islands 001-41825 87-1738866 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 3790 El Camino Real , Unit #570 Palo Alto , CA 94306 (Address of principal executive offices, including zip code) Registrant’s telephone number, including area code: ( 650 ) 353-7082 Not Applicable (Former name or former address, if changed since last report) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Units, each consisting of one Class A ordinary share, $0.0001 par value, and one-half of one redeemable warrant SPKUF N/A* Class A ordinary shares, $0.0001 par value SPKLF N/A* Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share SPKWF N/A* * On September 30, 2026, the Company received a written notice from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) that the Company’s securities would be delisted from Nasdaq because the Company did not complete its initial business combination by September 29, 2026, as required by Nasdaq IM-5101- 2. Trading of the Company’s units, Class A ordinary shares and warrants on Nasdaq was suspended at the opening of business on October 7, 2026. On December 11, 2026, Nasdaq filed a Form 25-NSE with the Securities and Exchange Commission (the “SEC”) to delist the Company’s securities from Nasdaq, and the delisting will become effective on December 21, 2026. The deregistration of the Company’s securities under Section 12(b) of the Securities Exchange Act of 1934, as amended, will be effective 90 days,",
+      "context": "…in connection with its extraordinary general meeting of shareholders to be held on December 28, 2026 to consider and approve, among other things, the Agreement and Plan of Merger and Reorganization, dated as of June 11, 2026 (as amended, supplemented or otherwise modified from time to time, the “Mer…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926139308/0001104659-26-139308-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1884046/0001104659-26-139308.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-22T19:53:52Z",
+      "status": "new"
+    },
+    {
       "accession": "0000950142-26-003344",
       "form": "425",
       "filed_date": "2026-12-21",
@@ -489,6 +873,38 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1333986/0000950142-26-003344.txt",
       "source": "current-feed",
       "found_at": "2026-12-21T21:38:12Z",
+      "status": "new"
+    },
+    {
+      "accession": "0000950142-26-003343",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "company_name": "Equitable Holdings, Inc.",
+      "cik": 1333986,
+      "ticker": "EQH",
+      "all_tickers": [
+        "EQH",
+        "EQH-PA",
+        "EQH-PC"
+      ],
+      "filer_name": "Equitable Holdings, Inc.",
+      "filer_cik": 1333986,
+      "filer_ticker": "EQH",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "FORM 8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 21, 2026 Equitable Holdings, Inc. (Exact name of registrant as specified in its charter) Delaware 001-38469 90-0226248 (State or other jurisdiction of incorporation or organization) (Commission File Number) (I.R.S. Employer Identification No.) 1345 Avenue of the Americas , New York , New York 10105 (Address of principal executive offices) (Zip Code) ( 212 ) 554-1234 (Registrant’s telephone number, including area code) Not Applicable (Former name or address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol Name of Exchange on which registered Common Stock EQH New York Stock Exchange Depositary Shares, each representing a 1/1,000th interest in a share of Fixed Rate Noncumulative Perpetual Preferred Stock, Series A EQH PR A New York Stock Exchange Depositary Shares, each representing a 1/1,000th interest in a share of Fixed Rate Noncumulative Perpetual Preferred Stock, Series C EQH PR C New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 ",
+      "context": "…01 Other Events. As previously announced, on March 26, 2026, Equitable Holdings, Inc., a Delaware corporation (“Equitable Holdings”), entered into an Agreement and Plan of Merger (the “Merger Agreement”), by and among Equitable Holdings, Corebridge Financial, Inc., a Delaware corporation (“Corebridg…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003343/0000950142-26-003343-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1333986/0000950142-26-003343.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-22T19:53:47Z",
       "status": "new"
     },
     {
