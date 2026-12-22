@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T21:38:37Z",
+  "generated_at": "2026-12-22T02:39:07Z",
   "processed": {
     "0001213900-26-128465": {
       "status": "ok",
@@ -201,6 +201,14 @@
     "0001163370-26-000038": {
       "status": "ok",
       "at": "2026-12-21T21:38:37Z"
+    },
+    "0001193125-26-505713": {
+      "status": "ok",
+      "at": "2026-12-22T02:39:07Z"
+    },
+    "0001104659-26-139663": {
+      "status": "ok",
+      "at": "2026-12-22T02:39:07Z"
     }
   },
   "extractor_version": 1,
@@ -519,6 +527,109 @@
     {
       "extractor_version": 1,
       "target_name": {
+        "value": "Definitive Healthcare Corp.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526505713/0001193125-26-505713-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "DH",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526505713/0001193125-26-505713-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Advent International, L.P.",
+        "snippet": "Parent and OpCo will be a subsidiary of the Surviving Corporation. Parent is an affiliate of Advent International, L.P., a Delaware limited partnership (f/k/a Advent International Corporation) (“",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526505713/0001193125-26-505713-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526505713/0001193125-26-505713-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526505713/0001193125-26-505713-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526505713/0001193125-26-505713-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": "2026-12-21",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526505713/0001193125-26-505713-index.htm",
+        "note": "Estimată din data depunerii 8-K (Item 1.01)."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526505713/0001193125-26-505713-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526505713/0001193125-26-505713-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [
+        "multiple_classes"
+      ],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Există mai multe clase de acțiuni – verifică prețul pentru clasa listată.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data anunțului: încredere mic – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001193125-26-505713",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526505713/0001193125-26-505713-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1861795/0001193125-26-505713.txt",
+      "origin": "candidate",
+      "cik": 1861795,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-22T02:39:07Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
         "value": "Newbury Street II Acquisition Corp",
         "snippet": null,
         "confidence": "mare",
@@ -718,6 +829,129 @@
       "is_amendment": false,
       "truncated": false,
       "created_at": "2026-12-21T21:38:37Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Runway Growth Finance Corp.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653384/000110465926139663/0001104659-26-139663-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "RWAY",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653384/000110465926139663/0001104659-26-139663-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "MLCI and MLM. The Adviser’s",
+        "snippet": "management personnel. These relationships may cause BC Partners to be deemed an affiliate of MLCI and MLM. The Adviser’s participation as a Purchaser and the relationships described herein create",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653384/000110465926139663/0001104659-26-139663-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653384/000110465926139663/0001104659-26-139663-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": 11.94,
+        "snippet": "through that date. The Offer Price is approximately 41.4% below the Company’s reported NAV of $11.94 per Share as of September 30, 2026. NAV may change and is not necessarily a realizable sale",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653384/000110465926139663/0001104659-26-139663-index.htm",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "through that date. The Offer Price is approximately 41.4% below the Company’s reported NAV of $11.94 per Share as of September 30, 2026. NAV may change and is not necessarily a realizable sale",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653384/000110465926139663/0001104659-26-139663-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-07-14",
+        "snippet": "advisers. Background of the Offer and the Company Board’s Consideration On July 14, 2026, the Company issued a press release stating that RGC and its affiliates intended to acquire up to 10% of the",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653384/000110465926139663/0001104659-26-139663-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653384/000110465926139663/0001104659-26-139663-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1653384/000110465926139663/0001104659-26-139663-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [
+        {
+          "snippet": "Madison Avenue, 3rd Floor, New York, New York 10022. The Offer is scheduled to expire at 5:00 P.M., New York City time, on March 11, 2027, unless extended or earlier terminated (the “ Expiration",
+          "confidence": "mare",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1653384/000110465926139663/0001104659-26-139663-index.htm",
+          "note": null,
+          "type": "tender_expiry",
+          "label": "Expirarea ofertei publice (tender offer)",
+          "date": "2027-03-11"
+        }
+      ],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: încredere mediu – verifică.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "RWAY-2026-07",
+        "target_ticker": "RWAY",
+        "target_name": "Runway Growth Finance Corp.",
+        "acquirer_name": "MLCI and MLM. The Adviser’s",
+        "offer_price_cash": 11.94,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-07-14",
+        "expected_close_date": null,
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1653384/000110465926139663/0001104659-26-139663-index.htm",
+        "notes": "Draft automat din SC 14D9 0001104659-26-139663 – DE VERIFICAT: Prețul ofertei: încredere mediu – verifică.; Tipul contraprestației: încredere mediu – verifică.; Data de închidere propusă: negăsit – completează manual.; Cumpărătorul: încredere mic – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001104659-26-139663",
+      "form": "SC 14D9",
+      "filed_date": "2026-12-21",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1653384/000110465926139663/0001104659-26-139663-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1653384/0001104659-26-139663.txt",
+      "origin": "candidate",
+      "cik": 1653384,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-22T02:39:07Z"
     },
     {
       "extractor_version": 1,

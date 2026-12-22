@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T21:38:33Z",
+  "generated_at": "2026-12-22T02:39:06Z",
   "candidates": [
     {
       "accession": "0001999371-26-028037",
@@ -195,6 +195,38 @@
       "status": "new"
     },
     {
+      "accession": "0001193125-26-505713",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "company_name": "Definitive Healthcare Corp.",
+      "cik": 1861795,
+      "ticker": "DH",
+      "all_tickers": [
+        "DH"
+      ],
+      "filer_name": "Definitive Healthcare Corp.",
+      "filer_cik": 1861795,
+      "filer_ticker": "DH",
+      "items": [
+        "1.01",
+        "9.01"
+      ],
+      "score": 11,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "termination fee"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K Current Report Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 21, 2026 Definitive Healthcare Corp. (Exact name of Registrant as Specified in Its Charter) Commission File Number 001-40815 Delaware 86-3988281 (State of Incorporation) (IRS Employer Identification No.) 492 Old Connecticut Path , Suite 401 Framingham , Massachusetts 01701 (Address of Principal Executive Offices) Registrant’s telephone number, including area code: (508) 720-4224 (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☒ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbol Name of Each Exchange on Which Registered Class A Common Stock, $0.001 par value DH The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Material Definiti",
+      "context": "…evised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreement. Agreement and Plan of Merger Overview On December 21, 2026, Definitive Healthcare Corp., a Delaware corporation (the “ Company ” or “ Definitive Healt…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526505713/0001193125-26-505713-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1861795/0001193125-26-505713.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-22T02:39:03Z",
+      "status": "new"
+    },
+    {
       "accession": "0001193125-26-504464",
       "form": "425",
       "filed_date": "2026-12-21",
@@ -368,6 +400,37 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1889539/0001140361-26-048934.txt",
       "source": "current-feed",
       "found_at": "2026-12-21T21:38:12Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-139663",
+      "form": "SC 14D9",
+      "filed_date": "2026-12-21",
+      "company_name": "Runway Growth Finance Corp.",
+      "cik": 1653384,
+      "ticker": "RWAY",
+      "all_tickers": [
+        "RWAY",
+        "RWAYM",
+        "RWAYI",
+        "RWAYL"
+      ],
+      "filer_name": "Runway Growth Finance Corp.",
+      "filer_cik": 1653384,
+      "filer_ticker": "RWAY",
+      "items": [],
+      "score": 8,
+      "matched_keywords": [
+        "tender offer",
+        "in cash, without interest",
+        "offer to purchase"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE 14D-9 SOLICITATION/RECOMMENDATION STATEMENT UNDER SECTION 14(d)(4) OF THE SECURITIES EXCHANGE ACT OF 1934 RUNWAY GROWTH FINANCE CORP. (Name of Subject Company) RUNWAY GROWTH FINANCE CORP. (Name of Person Filing Statement) Common Stock, par value $0.01 per share (Title of Class of Securities) 78163D100 (CUSIP Number of Class of Securities) Carmela Thomson Chief Financial Officer Runway Growth Finance Corp. 205 N. Michigan Avenue, Suite 4200 Chicago, Illinois 60601 (312) 698-6902 (Name, address, and telephone number of person authorized to receive notices and communications on behalf of the person filing statement) With copies to: Darius I. Ravangard, Esq. Dechert LLP 1900 K Street, NW Washington, DC 20006 Telephone: (202) 261-3300 ¨ Check the box if the filing relates solely to preliminary communications made before the commencement of a tender offer. ITEM 1. SUBJECT COMPANY INFORMATION Runway Growth Finance Corp., a Maryland corporation (the “ Company ”), is the subject company to which this Solicitation/Recommendation Statement on Schedule 14D-9 (this “Schedule 14D-9”) relates. Its principal executive offices are at 205 N. Michigan Avenue, Suite 4200, Chicago, Illinois 60601; telephone (312) 698-6902. The title of the class of equity securities to which this Schedule 14D-9 relates is the Company’s common stock, par value $0.01 per share (the “ Shares ”). As of December 18, 2026, there were 40,741,106 Shares outstanding. The Shares are listed on the Nasdaq Global Select Market (“ Nasdaq ”) under the symbol “RWAY.” ITEM 2. IDENTITY AND BACKGROUND OF FILING PERSON The Company is the person filing this Schedule 14D-9. Its name, address, and telephone number are set forth above in Item 1 and incorporated herein by reference. This Schedule 14D-9 relates to the offer commenced on December 21, 2026 by Runway Growth Capital LLC (“RGC” or the “Adviser”), RGC Group Holdco LLC (“RGC Group”), BCP S",
+      "context": "…gton, DC 20006 Telephone: (202) 261-3300 ¨ Check the box if the filing relates solely to preliminary communications made before the commencement of a tender offer. ITEM 1. SUBJECT COMPANY INFORMATION Runway Growth Finance Corp., a Maryland corporation (the “ Company ”), is the subject company to whi…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1653384/000110465926139663/0001104659-26-139663-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1653384/0001104659-26-139663.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-22T02:39:06Z",
       "status": "new"
     },
     {

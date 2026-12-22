@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T21:38:42Z",
+  "generated_at": "2026-12-22T02:39:11Z",
   "feeds": {
-    "businesswire-all": "ok (23)",
+    "businesswire-all": "ok (26)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
@@ -10,6 +10,577 @@
     "finnhub": "ok (31)"
   },
   "items": [
+    {
+      "title": "Shenzhen Power Supply Bureau OTN Network Synergy",
+      "url": "https://www.prnewswire.com/news-releases/shenzhen-power-supply-bureau-otn-network-synergy-302973257.html",
+      "published": "2026-12-22T02:34:00Z",
+      "summary": "SHENZHEN, China, Dec. 22, 2026 /PRNewswire/ -- As one of China's largest and most prestigious multi‑sport events, the National Games sets extremely high standards for event operations. The 15th National Games, hosted jointly by Guangdong, Hong Kong, and Macao in 2025, was no exception,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "192a476375c7860c",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Arrcus ArcOS Powers NPCI’s Data Center Fabric for UPI, India’s Digital Payment System",
+      "url": "http://www.businesswire.com/news/home/20261221631481/en/Arrcus-ArcOS-Powers-NPCI%E2%80%99s-Data-Center-Fabric-for-UPI-India%E2%80%99s-Digital-Payment-System/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-22T02:30:00Z",
+      "summary": "SAN JOSE, Calif. & MUMBAI, India--(BUSINESS WIRE)--Arrcus, the leader in networking infrastructure, today announced that its ArcOS network operating system now powers a new data center fabric for the Unified Payments Interface (UPI), operated by the National Payments Corporation of India (NPCI). UPI, the world's largest real-time payment system, is at the center of India's fintech ecosystem, enabling real-time fast payments and playing an instrumental role in driving financial inclusion across",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2c5c24a9f2822043",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Total Metals Announces Closing of Second Tranche of Non-Brokered Private Placement, Adoption of 2026 Equity Incentive Plan and Renewal of Marketing Agreement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425723/0/en/total-metals-announces-closing-of-second-tranche-of-non-brokered-private-placement-adoption-of-2026-equity-incentive-plan-and-renewal-of-marketing-agreement.html",
+      "published": "2026-12-22T02:25:00Z",
+      "summary": "TORONTO, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Total Metals Corp. (“ Total Metals ” or the “ Company ”) ( TSX-V: TT ) (OTCQB: TTTMF) (FSE: O4N) is pleased to announce that it has closed the second tranche (the “ Second Tranche ”) of its previously announced non-brokered private placement (the “ Offering ”) (see news releases dated December 2, 2026 and December 11, 2026). Under the Second Tranche, the Company issued 3,600,000 critical minerals flow-through units (each, a “ CMFT Unit ”) at a price of C$0.25 per CMFT Unit, 2,142,500 flow-through units (each, a “ FT Unit ”) at a price of C$0.24 per FT",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ed1aab3e9884dbca",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Trident Maritime Systems Announces Strategic Divestiture of Lake Shore Systems",
+      "url": "https://www.prnewswire.com/news-releases/trident-maritime-systems-announces-strategic-divestiture-of-lake-shore-systems-302973250.html",
+      "published": "2026-12-22T02:16:00Z",
+      "summary": "ARLINGTON, Va., Dec. 22, 2026 /PRNewswire/ -- Trident Maritime Systems (\"Trident\"), a leading maritime systems and solutions provider and portfolio company of investment affiliates of J.F. Lehman & Company (\"JFLCO\"), announced the divestiture of Lake Shore Systems Holdings, LLC (\"Lake...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d609b823ac75c44a",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Toshiba Starts Mass Production of TXZ+™ Family Entry-Class M4V Group, Standard Microcontrollers with Arm® Cortex®‑M4 Core for System Control Applications",
+      "url": "http://www.businesswire.com/news/home/20261221238682/en/Toshiba-Starts-Mass-Production-of-TXZ%E2%84%A2-Family-Entry-Class-M4V-Group-Standard-Microcontrollers-with-Arm%C2%AE-Cortex%C2%AE%E2%80%91M4-Core-for-System-Control-Applications/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-22T02:00:00Z",
+      "summary": "KAWASAKI, Japan--(BUSINESS WIRE)--Toshiba’s TXZ+™ Family Entry-Class M4V Group microcontrollers feature an Arm® Cortex®-M4 core and enhanced security for system control applications.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2ddb36ff3b475129",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "東芝：Arm® Cortex®-M4搭載システム制御向けスタンダードマイコン 「TXZ+™ファミリー エントリークラス M4Vグループ」の量産開始について",
+      "url": "http://www.businesswire.com/news/home/20261221347885/ja/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-22T02:00:00Z",
+      "summary": "川崎--(BUSINESS WIRE)--（ビジネスワイヤ） -- 東芝デバイス&ストレージ株式会社は、IoT[注1]機器や産業用機器向けに、セキュリティー機能とデータ管理機能を強化した、Arm® Cortex®-M4 (FPU機能搭載) コア採用のスタンダードマイコン[注2]「TXZ+™ファミリー エントリークラス M4Vグループ」の量産を開始しました。当社は2026年8月6日に本製品のエンジニアリングサンプル提供開始を発表し、評価・検討を支援する開発環境とともに提供してきました。このたび、4品種の量産開始により、IoT機器や産業用機器などへの本格的な導入を支援します。 近年、民生用機器や産業用機器では、ネットワーク接続や遠隔更新 (OTA[注3]) の普及により利便性が高まる一方、不正アクセスやプログラム改ざんへの対策がより重要になっています。また、機器の開発から運用に至るまで、ソフトウェア資産の保護、設定データやログデータの管理、安定したシステム動作の確保が求められており、システム制御向けマイコンにもこれらの要求への対応が求められています。このような背景から、当社は従来",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "793acda96433f357",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Point32Health Notifies Individuals of Privacy Incident",
+      "url": "https://www.prnewswire.com/news-releases/point32health-notifies-individuals-of-privacy-incident-302973058.html",
+      "published": "2026-12-22T02:00:00Z",
+      "summary": "CANTON, Mass., Dec. 21, 2026 /PRNewswire/ -- On or about April 15, 2026, Point32Health became aware of a vulnerability in its Salesforce enrollment tool. The Salesforce tool enables individuals to apply for certain Point32Health health insurance plans and stores certain information from...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e9e5762809f2d941",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Trident Maritime Systems Announces Strategic Divestiture of Lake Shore Systems",
+      "url": "https://www.prnewswire.com/news-releases/trident-maritime-systems-announces-strategic-divestiture-of-lake-shore-systems-302973245.html",
+      "published": "2026-12-22T01:58:00Z",
+      "summary": "ARLINGTON, Va., Dec. 21, 2026 /PRNewswire/ -- Trident Maritime Systems (\"Trident\"), a leading maritime systems and solutions provider and portfolio company of investment affiliates of J.F. Lehman & Company (\"JFLCO\"), announced the divestiture of Lake Shore Systems Holdings, LLC (\"Lake...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fc877f8d509f8452",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Galileo C1--W Robot Dog Brings Reliable Verification Inside Europe's Luxury Building Sites",
+      "url": "https://www.prnewswire.com/news-releases/galileo-c1w-robot-dog-brings-reliable-verification-inside-europes-luxury-building-sites-302973239.html",
+      "published": "2026-12-22T01:50:00Z",
+      "summary": "MARBELLA, Spain, Dec. 22, 2026 /PRNewswire/ -- Galileo C1—W, a wheel-legged robot from Galileo Robotics, has begun deployment at luxury real estate developments in Marbella, working with a Spanish construction-inspection software partner to bring neutral, objective data collection inside...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "349985a24d1eea22",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Portillo's Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - PTLO",
+      "url": "https://www.prnewswire.com/news-releases/portillos-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--ptlo-302972488.html",
+      "published": "2026-12-22T01:18:00Z",
+      "summary": "NEW YORK, Dec. 21, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Portillo's Inc. (\"Portillo's\" or \"the Company\") (NASDAQ: PTLO) for violations of §§10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder by...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "PTLO"
+      ],
+      "id": "16ff885f3d992275",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "EIG's MidOcean Energy Completes Acquisition of Additional Gorgon LNG Interest from JERA",
+      "url": "http://www.businesswire.com/news/home/20261217833402/en/EIGs-MidOcean-Energy-Completes-Acquisition-of-Additional-Gorgon-LNG-Interest-from-JERA/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-22T01:18:00Z",
+      "summary": "LONDON & WASHINGTON--(BUSINESS WIRE)--MidOcean Energy (“MidOcean”), a liquefied natural gas (LNG) company formed and managed by EIG, today confirmed that it has completed its previously announced acquisition of JERA Gorgon Pty Ltd from JERA Co., Inc. (“JERA”). The acquired entity holds a 0.417% interest in the Gorgon LNG project. MidOcean has been a participant in the Gorgon LNG project since 2024, and this transaction increases its interest in Gorgon to 1.417%. The acquisition is consistent wi",
+      "source": "finnhub:BusinessWire",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "cc9684dbbb0e5330",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Arbor Realty Trust, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - ABR",
+      "url": "https://www.prnewswire.com/news-releases/arbor-realty-trust-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--abr-302972483.html",
+      "published": "2026-12-22T01:14:00Z",
+      "summary": "NEW YORK, Dec. 21, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Arbor Realty Trust, Inc. (\"Arbor\" or \"the Company\") (NYSE: ABR) for violations of §§10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder by...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ABR"
+      ],
+      "id": "5d03f02d994c88a5",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "VT Cosmetics Brings K-Beauty Actives and Free Skin Analysis to NYC Pharmacies",
+      "url": "https://www.prnewswire.com/news-releases/vt-cosmetics-brings-k-beauty-actives-and-free-skin-analysis-to-nyc-pharmacies-302972165.html",
+      "published": "2026-12-22T01:07:00Z",
+      "summary": "The brand chose pharmacies for the first U.S. brick-and-mortar debut of its retinal, azelaic acid and Glucamune lines; three locations across Manhattan and Staten Island mark the first phase of a growing pharmacy network, with a launch giveaway Dec. 21–21. NEW YORK, Dec. 21, 2026...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f3fecfed1956d83d",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Coway Introduces Award-Winning Wellness Technology to Global Markets Under the BEREX Brand",
+      "url": "https://www.prnewswire.com/news-releases/coway-introduces-award-winning-wellness-technology-to-global-markets-under-the-berex-brand-302972601.html",
+      "published": "2026-12-22T01:00:00Z",
+      "summary": "BEREX's consolidated revenue reached 720.6 billion KRW in 2025, with domestic bed sales rising 15.4% year-over-year, solidifying its leadership in the domestic bed industry. BEREX products have consistently secured top-tier global design accolades, including Red Dot, iF, and CES...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "21a88e4ee4b96c01",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LG ELECTRONICS EXPANDS AUTOMOTIVE SOFTWARE COLLABORATION WITH GOOGLE",
+      "url": "https://www.prnewswire.com/news-releases/lg-electronics-expands-automotive-software-collaboration-with-google-302972556.html",
+      "published": "2026-12-22T01:00:00Z",
+      "summary": "Collaboration Brings In-Vehicle Capabilities to LG's Automotive Platforms, with Plans to Present Results to Automakers at CES 2027 News Summary LG Electronics is expanding its strategic collaboration with Google to bring software capabilities to LG's automotive platforms. Leveraging its...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "96bcf15e7bf402f3",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LG Display to Unveil World's Largest 97-inch OLED TV Panel with Enhanced Brightness at CES 2027",
+      "url": "https://www.prnewswire.com/news-releases/lg-display-to-unveil-worlds-largest-97-inch-oled-tv-panel-with-enhanced-brightness-at-ces-2027-302972723.html",
+      "published": "2026-12-22T01:00:00Z",
+      "summary": "SEOUL, South Korea, Dec. 21, 2026 /PRNewswire/ -- LG Display, the world's leading innovator of display technologies, announced today that it will unveil its new, world's largest 97-inch OLED TV panel at CES 2027, leading the way in bringing ultra-large OLED TVs to a wider audience. At an...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9b654f489de7be5c",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LG ELECTRONICS EXPANDS AUTOMOTIVE SOFTWARE COLLABORATION WITH GOOGLE",
+      "url": "https://www.prnewswire.com/news-releases/lg-electronics-expands-automotive-software-collaboration-with-google-302972453.html",
+      "published": "2026-12-22T01:00:00Z",
+      "summary": "Collaboration Brings In-Vehicle Capabilities to LG's Automotive Platforms, with Plans to Present Results to Automakers at CES 2027 News Summary LG Electronics is expanding its strategic collaboration with Google to bring software capabilities to LG's automotive platforms. Leveraging its...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b88daa4d63ceb562",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NIP Group Announces Second Closing of Third-Tranche Mining Assets",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425716/0/en/nip-group-announces-second-closing-of-third-tranche-mining-assets.html",
+      "published": "2026-12-22T01:00:00Z",
+      "summary": "Third-tranche Second Closing Adds 3.03 EH/s Third-tranche Second Closing Adds 3.03 EH/s",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3d21abecd35835a8",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "60 Degrees Pharmaceuticals Announces Pricing of Up to $3.6 Million Public Offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425718/0/en/60-degrees-pharmaceuticals-announces-pricing-of-up-to-3-6-million-public-offering.html",
+      "published": "2026-12-22T01:00:00Z",
+      "summary": "60 Degrees Pharmaceuticals announces pricing of a public offering of common stock and warrants to fund operations and strategic initiatives.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b390ba881485ff38",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "KOITO to Exhibit at CES 2027",
+      "url": "https://www.prnewswire.com/news-releases/koito-to-exhibit-at-ces-2027-302973221.html",
+      "published": "2026-12-22T00:57:00Z",
+      "summary": "\"Communicating Through Light\": Light Becomes a Language Connecting AI, People, Vehicles and Infrastructure LAS VEGAS and NEW YORK and DETROIT, Dec. 21, 2026 /PRNewswire/ -- KOITO MANUFACTURING CO., LTD. (\"KOITO\"; Head Office: Shinagawa-ku, Tokyo; President: Michiaki Kato), together with...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7c155718e7a78a4f",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Canadian Goldfields Closes Upsized Private Placement Financing",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425713/0/en/canadian-goldfields-closes-upsized-private-placement-financing.html",
+      "published": "2026-12-22T00:43:00Z",
+      "summary": "VANCOUVER, British Columbia, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Canadian Goldfields Discovery Corp. (TSX-V: CGM, OTCQB: CGMXF) (“Canadian Goldfields” or the “Company”) is pleased to announce that it has closed its previously announced non-brokered private placement (see news release dated November 24, 2026), further upsized from gross proceeds of $6,000,000, by issuing 33,903,872 flow-through shares (“ FT Shares ”) at a price of $0.155 per FT Share for gross proceeds of $5,255,100.16 and 14,606,434 hard-dollar units (“ HD Units ”) at a price of $0.14 per HD Unit for gross proceeds of $2,044,900",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b8da0b5e02a0b026",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Red Cat to Participate in the Needham Growth Conference",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425712/0/en/red-cat-to-participate-in-the-needham-growth-conference.html",
+      "published": "2026-12-22T00:42:00Z",
+      "summary": "SALT LAKE CITY, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Red Cat Holdings, Inc. (Nasdaq: RCAT) (“Red Cat” or the “Company”), a U.S.-based provider of advanced all-domain drone and robotic solutions for defense and national security, today announced that Jeff Thompson, Chief Executive Officer, will participate in a fireside chat at the Needham Growth Conference on Tuesday, January 12, 2027, at the Lotte NY Palace Hotel in New York, NY. The fireside chat is scheduled to begin at 11:00 a.m. ET.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "RCAT"
+      ],
+      "id": "fe5bad4fbbc430af",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Jetway Information Reports 37.83% Growth in Operating Profit for the First Three Quarters of 2026 and 12.66% Revenue Growth Through October, Accelerating Global Edge AI Expansion",
+      "url": "https://www.prnewswire.com/news-releases/jetway-information-reports-37-83-growth-in-operating-profit-for-the-first-three-quarters-of-2026-and-12-66-revenue-growth-through-october-accelerating-global-edge-ai-expansion-302973210.html",
+      "published": "2026-12-22T00:32:00Z",
+      "summary": "Celebrating its 40th anniversary, Jetway is growing both revenue and profit on an optimized product mix and the pressing need for smart factory upgrades, and is targeting high-margin industrial computing opportunities in Europe, the Americas and Asia-Pacific. TAIPEI, Dec. 21, 2026...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4ebab052aebd56ad",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Innovent Announces NMPA Acceptance of a New Indication Application for SINTBILO® as First-Line Monotherapy for Hyperlipidemia",
+      "url": "https://www.prnewswire.com/news-releases/innovent-announces-nmpa-acceptance-of-a-new-indication-application-for-sintbilo-as-first-line-monotherapy-for-hyperlipidemia-302972703.html",
+      "published": "2026-12-22T00:00:00Z",
+      "summary": "PALO ALTO, Calif. and SUZHOU, China, Dec. 21, 2026 /PRNewswire/ -- Innovent Biologics, Inc. (\"Innovent\") (HKEX: 01801), a world-class biopharmaceutical company that develops, manufactures and commercializes high-quality medicines for the treatment of oncologic, autoimmune, cardiovascular...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "16a21f828445d3cf",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Futronic to Unveil the Next Generation Humanoid Robot Actuator Lineup for the First Time at CES 2027",
+      "url": "https://www.prnewswire.com/news-releases/futronic-to-unveil-the-next-generation-humanoid-robot-actuator-lineup-for-the-first-time-at-ces-2027-302972621.html",
+      "published": "2026-12-22T00:00:00Z",
+      "summary": "Building on its proven automotive engineering capabilities, Futronic accelerates expansion into the global robotics market SEOUL, South Korea, Dec. 21, 2026 /PRNewswire/ -- Futronic (\"Futronic\" or the \"Company\"), a leading supplier of high-precision actuators serving the global automotive...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5a02c6e0ca0ba892",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Frederick seminar will help Chamber members get found in Google and AI search",
+      "url": "https://www.prnewswire.com/news-releases/frederick-seminar-will-help-chamber-members-get-found-in-google-and-ai-search-302969809.html",
+      "published": "2026-12-21T23:57:00Z",
+      "summary": "Rob Strawley will cover 17 areas of website visibility and show business owners what to fix first. FREDERICK, Md., Dec. 21, 2026 /PRNewswire/ -- Rob Strawley, owner of City Publications Maryland, will lead a members-only seminar for the Frederick County Chamber of Commerce from 11 a.m. to...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "384bec7851688cf2",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hon Hai Technology Group (Foxconn) präsentiert sich auf der CES 2027 mit den Schwerpunkten Automobiltechnik, KI, Robotik und digitale Gesundheit",
+      "url": "https://www.prnewswire.com/news-releases/hon-hai-technology-group-foxconn-prasentiert-sich-auf-der-ces-2027-mit-den-schwerpunkten-automobiltechnik-ki-robotik-und-digitale-gesundheit-302973200.html",
+      "published": "2026-12-21T23:55:00Z",
+      "summary": "Zum ersten Mal betreibt Foxconn zwei Stände, um Technologien auf verschiedenen intelligenten Plattformen vorzustellen In der LVCC North Hall, Stand Nr. 10715, werden KI-Infrastruktur, Robotik und digitale Gesundheit präsentiert In der LVCC West Hall, Stand Nr. 5761, wird die...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8dfbb782cf7d749a",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CTA Construction Managers Celebrates Steel Topping-Off at New Burlington Police Station",
+      "url": "https://www.prnewswire.com/news-releases/cta-construction-managers-celebrates-steel-topping-off-at-new-burlington-police-station-302973056.html",
+      "published": "2026-12-21T23:55:00Z",
+      "summary": "Major construction milestone highlights progress on Burlington's new public safety facility BURLINGTON, Mass., Dec. 21, 2026 /PRNewswire/ -- CTA Construction Managers recently announced the steel topping-off of the new Burlington Police Station, marking the completion of the building's...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "04f9615b56a5c3a0",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Encore Technologies Announces Appointment of New Chief Financial Officer",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425709/0/en/encore-technologies-announces-appointment-of-new-chief-financial-officer.html",
+      "published": "2026-12-21T23:52:00Z",
+      "summary": "ENCORE TECHNOLOGIES ANNOUNCES APPOINTMENT OF NEW CHIEF FINANCIAL OFFICER",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a600eb88f834d3c6",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hisense oživuje svoju víziu kuchyne ako spoločenského centra globálnym debutom PureSmart Duo v Dubaji",
+      "url": "https://www.prnewswire.com/news-releases/hisense-oivuje-svoju-viziu-kuchyne-ako-spoloenskeho-centra-globalnym-debutom-puresmart-duo-v-dubaji-302973199.html",
+      "published": "2026-12-21T23:46:00Z",
+      "summary": "QINGDAO, Čína, 22. december 2026 /PRNewswire/ -- Spoločnosť Hisense, popredná globálna značka spotrebnej elektroniky a domácich spotrebičov, predstavila v Dubaji svoju novú chladničku PureSmart Duo. Ide o jej svetovú premiéru, ktorá zároveň predstavuje ďalší míľnik vo vízii značky...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4a5cd0dcd636131f",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Angle Advisors announces VersiCare Group, a portfolio company of Seven Hills Capital, has acquired M&R Home Assistance and 3 Doves Home Assistance",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425707/0/en/angle-advisors-announces-versicare-group-a-portfolio-company-of-seven-hills-capital-has-acquired-m-r-home-assistance-and-3-doves-home-assistance.html",
+      "published": "2026-12-21T23:33:00Z",
+      "summary": "Birmingham, MI, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Angle Advisors is pleased to announce that M&R Home Assistance, LLC (“M&R”) and 3 Doves Home Assistance, LLC (“3 Doves”), providers of in-home personal care and home and community-based support services in Southeast Michigan, have been acquired by VersiCare Group (“VersiCare”), a portfolio company of Seven Hills Capital. The transaction closed on December 16, 2026. Angle Advisors acted as the exclusive investment banking advisor to M&R and 3 Doves in completing the transaction.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "32e3c3d4ded86143",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Resouro Announces the Proposed Appointment of Clovis Torres as Independent Non-Executive Director",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425705/0/en/resouro-announces-the-proposed-appointment-of-clovis-torres-as-independent-non-executive-director.html",
+      "published": "2026-12-21T23:12:00Z",
+      "summary": "Torres brings more than 30 years of Brazilian mining, legal, regulatory and project development experience to the Board Torres brings more than 30 years of Brazilian mining, legal, regulatory and project development experience to the Board",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "333cd0241cb66508",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Laris Growth Acquisition Corp. Announces the Closing of $150 Million Initial Public Offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425704/0/en/laris-growth-acquisition-corp-announces-the-closing-of-150-million-initial-public-offering.html",
+      "published": "2026-12-21T23:08:00Z",
+      "summary": "New York, New York, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Laris Growth Acquisition Corp. (the “Company”), a newly organized special purpose acquisition company formed as a Cayman Islands exempted company, today announced the closing of its initial public offering of 15,000,000 units, at an offering price of $10.00 per unit, resulting in gross proceeds of $150,000,000.",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "a13a516f6e187b9b",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "K92 Mining Names Saurabh Handa to Succeed John Lewins as Chair and Promotes Stanley Komunt to Executive Vice President, Government and External Relations",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425703/0/en/k92-mining-names-saurabh-handa-to-succeed-john-lewins-as-chair-and-promotes-stanley-komunt-to-executive-vice-president-government-and-external-relations.html",
+      "published": "2026-12-21T22:57:00Z",
+      "summary": "K92 Mining names Saurabh Handa to succeed John Lewins as Chair and promotes Stanley Komunt to Executive Vice President, Government and External Relations",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bb6a271917637cec",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NOV Announces Key Leadership Changes",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425700/0/en/nov-announces-key-leadership-changes.html",
+      "published": "2026-12-21T22:30:00Z",
+      "summary": "HOUSTON, Dec. 21, 2026 (GLOBE NEWSWIRE) -- NOV Inc. (NYSE: NOV) (“ NOV ” or the “ Company ”) announced today that Craig Weinstock, its Senior Vice President, General Counsel, and Secretary, will retire from his current roles effective December 31, 2026, and Brent A. Benoit, NOV’s current Deputy General Counsel and Chief Compliance Officer, will succeed him and serve as NOV’s Senior Vice President, General Counsel, and Secretary, effective January 1, 2027. This plan reflects NOV Board of Directors’ (the “ Board ”) ongoing commitment to long-term succession planning and leadership continuity.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NOV"
+      ],
+      "id": "20bf0d7232a8451e",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Plato Gold Corp. Announces Critical-Mineral Flow-Through Private Placement to Advance Good Hope and Ruffle Lake Exploration",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425697/0/en/plato-gold-corp-announces-critical-mineral-flow-through-private-placement-to-advance-good-hope-and-ruffle-lake-exploration.html",
+      "published": "2026-12-21T22:27:00Z",
+      "summary": "/ NOT FOR DISTRIBUTION TO UNITED STATES NEWS WIRE SERVICES OR FOR DISSEMINATION IN THE UNITED STATES / / NOT FOR DISTRIBUTION TO UNITED STATES NEWS WIRE SERVICES OR FOR DISSEMINATION IN THE UNITED STATES /",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "73129c87e2da278e",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Infrastructure works underway as part of plan to reduce production re-start timeline",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425696/0/en/infrastructure-works-underway-as-part-of-plan-to-reduce-production-re-start-timeline.html",
+      "published": "2026-12-21T22:23:00Z",
+      "summary": "The early start to water, camp, safety and power upgrades will de-risk the project and shorten the time between a Final Investment Decision and the start of production The early start to water, camp, safety and power upgrades will de-risk the project and shorten the time between a Final Investment Decision and the start of production",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "087378ecb9caa0d0",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tenable Demonstrates the Power of Anthropic’s Claude Opus 5.6 to Prioritize Critical Cyber Attack Paths",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425695/0/en/tenable-demonstrates-the-power-of-anthropic-s-claude-opus-5-6-to-prioritize-critical-cyber-attack-paths.html",
+      "published": "2026-12-21T22:19:00Z",
+      "summary": "In Tenable’s early testing, Claude Opus 5.6 ranked dangerous attack paths more accurately and in a fraction of the steps than other Anthropic models evaluated In Tenable’s early testing, Claude Opus 5.6 ranked dangerous attack paths more accurately and in a fraction of the steps than other Anthropic models evaluated",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "945a8ebef879954e",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Orca Announces Cash Distribution to Shareholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425694/0/en/orca-announces-cash-distribution-to-shareholders.html",
+      "published": "2026-12-21T22:15:00Z",
+      "summary": "TORTOLA, British Virgin Islands, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Orca Energy Group Inc. (\"Orca\" or the \"Company\") today announced that its Board of Directors has declared a cash distribution (the \"Special Distribution\") of $0.15 (Cdn) per Class A Common Voting Share (the \"Class A Shares\") of the Company and $0.15 (Cdn) per Class B Subordinate Voting Share (the \"Class B Shares\", and together with the Class A Shares, the \"Common Shares\") of the Company. The Special Distribution will be payable on December 31, 2026 to holders of Common Shares of record at the close of business on December 21, 2",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1d8df2b09855415e",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Home BancShares, Inc. Announces Fourth Quarter Earnings Release Date and Conference Call",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425693/6997/en/home-bancshares-inc-announces-fourth-quarter-earnings-release-date-and-conference-call.html",
+      "published": "2026-12-21T22:15:00Z",
+      "summary": "CONWAY, Ark., Dec. 21, 2026 (GLOBE NEWSWIRE) -- Home BancShares, Inc. (NYSE: HOMB), parent company of Centennial Bank, today announced it expects to release Fourth Quarter 2026 earnings after the market closes on January 20, 2027. Following this release, management will conduct a conference call to review these earnings at 1:00 p.m. CT (2:00 p.m. ET) on Thursday, January 21, 2027.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "HOMB"
+      ],
+      "id": "00d7ed808e46517b",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Firm Capital Mortgage Investment Corporation Announces Normal Course Issuer Bid",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425691/0/en/firm-capital-mortgage-investment-corporation-announces-normal-course-issuer-bid.html",
+      "published": "2026-12-21T22:01:00Z",
+      "summary": "FIRM CAPITAL MORTGAGE INVESTMENT CORPORATION ANNOUNCES NORMAL COURSE ISSUER BID",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bbd31b348d010f6c",
+      "fetched_at": "2026-12-22T02:39:10Z",
+      "risk_tags": []
+    },
     {
       "title": "Flow Capital Announces a US$7.5M Investment in Wrench",
       "url": "https://www.globenewswire.com/news-release/2026/12/21/3425681/0/en/flow-capital-announces-a-us-7-5m-investment-in-wrench.html",
