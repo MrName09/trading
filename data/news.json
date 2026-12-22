@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T02:39:11Z",
+  "generated_at": "2026-12-22T02:54:00Z",
   "feeds": {
     "businesswire-all": "ok (26)",
     "prnewswire-ma": "ok (20)",
@@ -10,6 +10,32 @@
     "finnhub": "ok (31)"
   },
   "items": [
+    {
+      "title": "Corgi Named Y Combinator's 18th Most Valuable Private Company",
+      "url": "https://www.prnewswire.com/news-releases/corgi-named-y-combinators-18th-most-valuable-private-company-302973263.html",
+      "published": "2026-12-22T02:49:00Z",
+      "summary": "The AI-native financial infrastructure company ranks among Y Combinator's most valuable private companies just over two years after graduating from its Summer 2024 batch. SAN FRANCISCO, Dec. 21, 2026 /PRNewswire/ -- Y Combinator has ranked Corgi as its 18th most valuable private company...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e5a2d35616361c6a",
+      "fetched_at": "2026-12-22T02:53:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "\"Chaos Zero Nightmare\" Holds 2027 Roadmap Showcase: Galactic Disaster Season 6 \"Immortality: A Hypothesis\" and 2027 Update Direction Revealed",
+      "url": "https://www.prnewswire.com/news-releases/chaos-zero-nightmare-holds-2027-roadmap-showcase-galactic-disaster-season-6-immortality-a-hypothesis-and-2027-update-direction-revealed-302973260.html",
+      "published": "2026-12-22T02:41:00Z",
+      "summary": "Galactic Disaster Season 6 \"Immortality: A Hypothesis\" Begins December 23, with Eight New Combatants and Partners Joining Throughout the Season New Seasonal Power \"Cooking\" and New Chaos Difficulty \"Disaster\" Revealed Overhauls to Nebula Distortion, Sortie, and More, Plus a Range of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a887d877015741fe",
+      "fetched_at": "2026-12-22T02:53:59Z",
+      "risk_tags": []
+    },
     {
       "title": "Shenzhen Power Supply Bureau OTN Network Synergy",
       "url": "https://www.prnewswire.com/news-releases/shenzhen-power-supply-bureau-otn-network-synergy-302973257.html",
