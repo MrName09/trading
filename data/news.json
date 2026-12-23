@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T01:15:09Z",
+  "generated_at": "2026-12-23T01:49:30Z",
   "feeds": {
-    "businesswire-all": "ok (27)",
+    "businesswire-all": "ok (26)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
@@ -10,6 +10,214 @@
     "finnhub": "ok (33)"
   },
   "items": [
+    {
+      "title": "CORRECTING and REPLACING Zero Networks Reports Surging Demand for Automated Microsegmentation as Cybercriminals Target Global Law Firms",
+      "url": "http://www.businesswire.com/news/home/20261222008240/en/CORRECTING-and-REPLACING-Zero-Networks-Reports-Surging-Demand-for-Automated-Microsegmentation-as-Cybercriminals-Target-Global-Law-Firms/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T01:45:00Z",
+      "summary": "CHARLOTTE, N.C.--(BUSINESS WIRE)--Third paragraph, second and third sentences of release should be removed. The updated release reads: ZERO NETWORKS REPORTS SURGING DEMAND FOR AUTOMATED MICROSEGMENTATION AS CYBERCRIMINALS TARGET GLOBAL LAW FIRMS Legal industry customer base grows 5x and contracted annual recurring revenue grows nearly 18x as escalating cyberattacks drive demand for breach containment and client confidentiality. Zero Networks, the leader in automated microsegmentation for the en",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c621a3aaecfb077c",
+      "fetched_at": "2026-12-23T01:49:29Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Robbins LLP Urges GOF Stockholders Who Lost Money Investing in Guggenheim Strategic Opportunities Fund to Contact the Firm for Information About Leading the Class Action",
+      "url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-gof-stockholders-who-lost-money-investing-in-guggenheim-strategic-opportunities-fund-to-contact-the-firm-for-information-about-leading-the-class-action-302974020.html",
+      "published": "2026-12-23T01:43:00Z",
+      "summary": "SAN DIEGO, Dec. 22, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons and entities that purchased or otherwise acquired Guggenheim Strategic Opportunities Fund (NYSE: GOF): (a) common stock in connection...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "GOF"
+      ],
+      "id": "866218e71eba1563",
+      "fetched_at": "2026-12-23T01:49:29Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Huawei e State Grid Shaanxi sviluppano l'Impiegato IA Qin Xiaozhi, ridefinendo la gestione della rete elettrica",
+      "url": "https://www.prnewswire.com/news-releases/huawei-e-state-grid-shaanxi-sviluppano-limpiegato-ia-qin-xiaozhi-ridefinendo-la-gestione-della-rete-elettrica-302974101.html",
+      "published": "2026-12-23T01:32:00Z",
+      "summary": "SHENZHEN, Cina, 23 dicembre 2026 /PRNewswire/ -- Il 24 giugno 2026, Huawei e State Grid Shaanxi Information and Communication Company hanno rilasciato ufficialmente la versione 1.0.0 di Qin Xiaozhi. Implementato sulla rete interna dell'azienda elettrica e alimentato dal cluster di calcolo...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9c577977a67c238b",
+      "fetched_at": "2026-12-23T01:49:29Z",
+      "risk_tags": []
+    },
+    {
+      "title": "China and Fiji Begin Filming \"Voyage of a Leaf\"",
+      "url": "https://www.prnewswire.com/news-releases/china-and-fiji-begin-filming-voyage-of-a-leaf-302974100.html",
+      "published": "2026-12-23T01:29:00Z",
+      "summary": "JINAN, China, Dec. 22, 2026 /PRNewswire/ -- Filming has begun on Voyage of a Leaf, a documentary about Dionisia Koroi, the first Fijian student at Liaocheng University in Shandong Province, China. Koroi's Chinese name, Yezi, means \"leaf.\" Through Koroi's story of personal growth in...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a404085e017b602f",
+      "fetched_at": "2026-12-23T01:49:29Z",
+      "risk_tags": []
+    },
+    {
+      "title": "OTN-netwerksynergie van Shenzhen Power Supply Bureau",
+      "url": "https://www.prnewswire.com/news-releases/otn-netwerksynergie-van-shenzhen-power-supply-bureau-302974097.html",
+      "published": "2026-12-23T01:24:00Z",
+      "summary": "SHENZHEN, China, 23 december 2026 /PRNewswire/ -- De Nationale Spelen, een van China's grootste en meest prestigieuze multisportevenementen, stellen extreem hoge eisen aan de organisatie ervan. De 15e Nationale Spelen, die in 2025 gezamenlijk door Guangdong, Hongkong en Macau werden...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e0ab70d6887f7a81",
+      "fetched_at": "2026-12-23T01:49:29Z",
+      "risk_tags": []
+    },
+    {
+      "title": "MNTN Stockholders Have Rights - If You Lost Money Investing in MNTN, Inc. Contact Robbins LLP for Information About Recovering Your Losses",
+      "url": "https://www.prnewswire.com/news-releases/mntn-stockholders-have-rights--if-you-lost-money-investing-in-mntn-inc-contact-robbins-llp-for-information-about-recovering-your-losses-302974017.html",
+      "published": "2026-12-23T01:22:00Z",
+      "summary": "SAN DIEGO, Dec. 22, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons or entities who purchased or otherwise acquired MNTN, Inc. (NYSE: MNTN) securities between August 5, 2026 and November 4, 2026,...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "MNTN"
+      ],
+      "id": "25473a7573a617b4",
+      "fetched_at": "2026-12-23T01:49:29Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Are SIF, ZS, RSSS, SHLS Obtaining Fair Deals for their Shareholders?",
+      "url": "https://www.prnewswire.com/news-releases/are-sif-zs-rsss-shls-obtaining-fair-deals-for-their-shareholders-302974016.html",
+      "published": "2026-12-23T01:21:00Z",
+      "summary": "On behalf of shareholders, Halper Sadeh LLC may seek additional compensation, additional disclosures, or other relief and benefits. Insiders may stand to receive substantial financial benefits not available to ordinary shareholders. The proposed transactions may contain terms that could...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "47ed30e8e9d433db",
+      "fetched_at": "2026-12-23T01:49:29Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "on behalf of shareholders"
+        }
+      ]
+    },
+    {
+      "title": "Ribo Submits EU Phase 2 CTA for FXI siRNA RBD1119 in Secondary Stroke Prevention (ORBIT-XI-Stroke)",
+      "url": "https://www.prnewswire.com/news-releases/ribo-submits-eu-phase-2-cta-for-fxi-sirna-rbd1119-in-secondary-stroke-prevention-orbit-xi-stroke-302974092.html",
+      "published": "2026-12-23T01:19:00Z",
+      "summary": "SUZHOU, China and MÖLNDAL, Sweden, Dec. 23, 2026 /PRNewswire/ -- Suzhou Ribo Life Science (06938.HK) and its subsidiary Ribocure Pharmaceuticals AB (together \"Ribo\") today announced the submission of a Clinical Trial Application (CTA) to the European Medicines Agency (EMA) for a Phase 2...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e6c04cfdbdaa50dc",
+      "fetched_at": "2026-12-23T01:49:29Z",
+      "risk_tags": []
+    },
+    {
+      "title": "PRU Quarterly Report Investor Webinar",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426547/0/en/pru-quarterly-report-investor-webinar.html",
+      "published": "2026-12-23T01:16:00Z",
+      "summary": "Perth, Western Australia, Dec. 23, 2026 (GLOBE NEWSWIRE) -- QUARTERLY REPORT INVESTOR WEBINAR / CALL",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7d5dfcc00f13130a",
+      "fetched_at": "2026-12-23T01:49:29Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Greenberg Traurig Represents MRO Holdings in AAR's $1.7B Controlling Interest Acquisition",
+      "url": "https://www.prnewswire.com/news-releases/greenberg-traurig-represents-mro-holdings-in-aars-1-7b-controlling-interest-acquisition-302974026.html",
+      "published": "2026-12-23T01:15:00Z",
+      "summary": "MIAMI, Dec. 22, 2026 /PRNewswire/ -- Global law firm Greenberg Traurig, P.A. advised MRO Holdings, a global provider of aircraft maintenance, repair, and overhaul, in connection with AAR CORP.'s (NYSE: AIR) $1.7 billion acquisition of a controlling interest in MRO Holdings. AAR acquired a...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [
+        "AIR"
+      ],
+      "id": "4e1b4257c4db0cbf",
+      "fetched_at": "2026-12-23T01:49:29Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "law firm"
+        }
+      ]
+    },
+    {
+      "title": "Interested in Leading the TENX Class Action? Contact Robbins LLP Before the December 28, 2026, Deadline About Serving as Lead Plaintiff in the Tenax Therapeutics, Inc. Securities Litigation",
+      "url": "https://www.prnewswire.com/news-releases/interested-in-leading-the-tenx-class-action-contact-robbins-llp-before-the-december-28-2026-deadline-about-serving-as-lead-plaintiff-in-the-tenax-therapeutics-inc-securities-litigation-302974007.html",
+      "published": "2026-12-23T01:15:00Z",
+      "summary": "SAN DIEGO, Dec. 22, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons and entities who purchased or otherwise acquired Tenax Therapeutics, Inc. (NASDAQ: TENX) securities between November 13, 2023 and...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "TENX"
+      ],
+      "id": "683214407c79c035",
+      "fetched_at": "2026-12-23T01:49:29Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Huawei en State Grid Shaanxi ontwikkelen de Qin Xiaozhi AI-werknemer en hervormen de netoperaties",
+      "url": "https://www.prnewswire.com/news-releases/huawei-en-state-grid-shaanxi-ontwikkelen-de-qin-xiaozhi-ai-werknemer-en-hervormen-de-netoperaties-302974089.html",
+      "published": "2026-12-23T01:15:00Z",
+      "summary": "SHENZHEN, China, 23 december 2026 /PRNewswire/ -- Op 24 juni 2026 hebben Huawei en State Grid Shaanxi Information and Communication Company officieel versie 1.0.0 van Qin Xiaozhi uitgebracht. Deze digitale medewerker, die wordt ingezet op het interne netwerk van het nutsbedrijf en wordt...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4b7217181929a687",
+      "fetched_at": "2026-12-23T01:49:29Z",
+      "risk_tags": []
+    },
     {
       "title": "Shenzhen Power Supply Bureau: integrazione delle tecnologie nella rete OTN",
       "url": "https://www.prnewswire.com/news-releases/shenzhen-power-supply-bureau-integrazione-delle-tecnologie-nella-rete-otn-302974087.html",
