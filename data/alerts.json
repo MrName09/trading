@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T19:54:02Z",
+  "generated_at": "2026-12-23T00:20:41Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,145 @@
     }
   },
   "alerts": [
+    {
+      "id": "03aa37eb3c20",
+      "key": "candidate:0001437749-26-040599",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: FIRST COMMUNITY BANKSHARES INC /VA/ (FCBC)",
+      "message": "S-4 din 2026-12-22, scor 9; cuvinte: merger agreement, tender offer, agreement and plan of merger, termination fee, exchange ratio",
+      "ticker": "FCBC",
+      "link": "https://www.sec.gov/Archives/edgar/data/859070/000143774926040599/0001437749-26-040599-index.htm",
+      "created_at": "2026-12-23T00:20:41Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 9,
+      "form": "S-4"
+    },
+    {
+      "id": "0e933a4a991f",
+      "key": "candidate:0001193125-26-507016",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Serapha Bio, Inc. (BOLD)",
+      "message": "8-K din 2026-12-22, scor 5; cuvinte: merger agreement, agreement and plan of merger, exchange ratio",
+      "ticker": "BOLD",
+      "link": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/0001193125-26-507016-index.htm",
+      "created_at": "2026-12-23T00:20:41Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "c710353ee0ca",
+      "key": "candidate:0001193125-26-506963",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: KLX Energy Services Holdings, Inc. (KLXE)",
+      "message": "8-K din 2026-12-22, scor 4; cuvinte: per share in cash",
+      "ticker": "KLXE",
+      "link": "https://www.sec.gov/Archives/edgar/data/1738827/000119312526506963/0001193125-26-506963-index.htm",
+      "created_at": "2026-12-23T00:20:41Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 4,
+      "form": "8-K"
+    },
+    {
+      "id": "4d8395033e4b",
+      "key": "candidate:0001104659-26-140173",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: LINDBLAD EXPEDITIONS HOLDINGS, INC. (LIND)",
+      "message": "PREM14A din 2026-12-22, scor 16; cuvinte: merger agreement, per share in cash, agreement and plan of merger, in cash, without interest, termination fee, hart-scott-rodino",
+      "ticker": "LIND",
+      "link": "https://www.sec.gov/Archives/edgar/data/1512499/000110465926140173/0001104659-26-140173-index.htm",
+      "created_at": "2026-12-23T00:20:41Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 16,
+      "form": "PREM14A"
+    },
+    {
+      "id": "26decebe92e4",
+      "key": "candidate:0001104659-26-140133",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Lumentum Holdings Inc. (LITE)",
+      "message": "DEFM14A din 2026-12-22, scor 6; cuvinte: merger agreement, agreement and plan of merger, termination fee, exchange ratio",
+      "ticker": "LITE",
+      "link": "https://www.sec.gov/Archives/edgar/data/1633978/000110465926140133/0001104659-26-140133-index.htm",
+      "created_at": "2026-12-23T00:20:41Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 6,
+      "form": "DEFM14A"
+    },
+    {
+      "id": "43c13e5e2627",
+      "key": "candidate:0000950103-26-019676",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Penumbra Inc (PEN)",
+      "message": "425 din 2026-12-22, scor 10; cuvinte: merger agreement, agreement and plan of merger, in cash, without interest",
+      "ticker": "PEN",
+      "link": "https://www.sec.gov/Archives/edgar/data/1321732/000095010326019676/0000950103-26-019676-index.htm",
+      "created_at": "2026-12-23T00:20:41Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 10,
+      "form": "425"
+    },
+    {
+      "id": "ac215eec6b6f",
+      "key": "news:a11aaac9f8590ec8",
+      "type": "news",
+      "severity": "info",
+      "title": "Știre despre DXLG",
+      "message": "Destination XL (NASDAQ: DXLG) Shareholders to Have Greater Access to $0.85 Per Share Tender Offer as FullBeauty Brands Investors Raise Non-Tender Commitments to 99%",
+      "ticker": "DXLG",
+      "link": "http://www.businesswire.com/news/home/20261222355750/en/Destination-XL-NASDAQ-DXLG-Shareholders-to-Have-Greater-Access-to-0.85-Per-Share-Tender-Offer-as-FullBeauty-Brands-Investors-Raise-Non-Tender-Commitments-to-99/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "created_at": "2026-12-23T00:20:41Z",
+      "notify": [],
+      "notified": {}
+    },
     {
       "id": "2b81b6d350b9",
       "key": "candidate:0001628280-26-080771",

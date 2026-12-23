@@ -1,15 +1,780 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T19:54:01Z",
+  "generated_at": "2026-12-23T00:20:41Z",
   "feeds": {
     "businesswire-all": "ok (27)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
     "globenewswire-public": "ok (20)",
-    "finnhub": "ok (32)"
+    "finnhub": "ok (33)"
   },
   "items": [
+    {
+      "title": "Greenberg Traurig Senior VP Nikki Lewis Simon Reelected to Florida Bar Board of Governors",
+      "url": "https://www.prnewswire.com/news-releases/greenberg-traurig-senior-vp-nikki-lewis-simon-reelected-to-florida-bar-board-of-governors-302973988.html",
+      "published": "2026-12-23T00:11:00Z",
+      "summary": "MIAMI, Dec. 22, 2026 /PRNewswire/ -- Greenberg Traurig, P.A. Senior Vice President and Chief Engagement, Culture, and Opportunity (ECO) Officer Nikki Lewis Simon was reelected to The Florida Bar Board of Governors. Her two-year term will begin in June 2027, following a swearing-in...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5b08457725b0dd57",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Nona Biosciences Announces License Agreement with AstraZeneca to Advance Next-Generation T-Cell Engagers",
+      "url": "https://www.prnewswire.com/news-releases/nona-biosciences-announces-license-agreement-with-astrazeneca-to-advance-next-generation-t-cell-engagers-302974044.html",
+      "published": "2026-12-23T00:00:00Z",
+      "summary": "CAMBRIDGE, Mass., Dec. 22, 2026 /PRNewswire/ -- Nona Biosciences (\"Nona\"), a global biotechnology company advancing biologics discovery and development through innovative technology platforms, today announced that it has entered into a license agreement with AstraZeneca for the use of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6fc83d92db405571",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CAT INVESTOR ALERT: Caterpillar Inc. Investors with Substantial Losses May Seek to Lead the Caterpillar Class Action Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/cat-investor-alert-caterpillar-inc-investors-with-substantial-losses-may-seek-to-lead-the-caterpillar-class-action-lawsuit-302973984.html",
+      "published": "2026-12-23T00:00:00Z",
+      "summary": "SAN DIEGO, Dec. 22, 2026 /PRNewswire/ -- Robbins Geller Rudman & Dowd LLP announces that purchasers or acquirers of Caterpillar Inc. (NYSE: CAT) securities between January 29, 2026 and December 9, 2026, inclusive (the \"Class Period\"), have until February 19, 2027 to seek appointment as...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "CAT"
+      ],
+      "id": "e3040af044973f9b",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "NOW SHAREHOLDER NOTICE: ServiceNow, Inc. Investors with Substantial Losses Have Opportunity to Lead the ServiceNow Class Action Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/now-shareholder-notice-servicenow-inc-investors-with-substantial-losses-have-opportunity-to-lead-the-servicenow-class-action-lawsuit-302973987.html",
+      "published": "2026-12-22T23:58:00Z",
+      "summary": "SAN FRANCISCO, Dec. 22, 2026 /PRNewswire/ -- ServiceNow (NYSE: NOW) and certain executives face a securities class action in the wake of a massive 27% fall in the price of the stock on October 29, 2026. The move lower wiped out roughly $42 billion of the company's market value in a single...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NOW"
+      ],
+      "id": "271dd6ccab855afa",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Mesoblast to Integrate New Manufacturing Processes to Enhance Rexlemestrocel-L Production",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426537/0/en/mesoblast-to-integrate-new-manufacturing-processes-to-enhance-rexlemestrocel-l-production.html",
+      "published": "2026-12-22T23:58:00Z",
+      "summary": "NEW YORK, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Mesoblast Limited (Nasdaq:MESO; ASX:MSB), global leader in allogeneic cellular medicines for inflammatory diseases, today announced plans to integrate various media and serum-free supplements into its manufacturing processes for rexlemestrocel-L, its allogeneic mesenchymal lineage cell therapy candidate for chronic low back pain (CLBP) and cardiopulmonary disease, in order to enhance product yields and reduce cost of goods.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3cb9d5c27da4b7a4",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "MDLN SHAREHOLDER NOTICE: Medline Inc. Investors with Substantial Losses Have Opportunity to Lead the Medline Class Action Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/mdln-shareholder-notice-medline-inc-investors-with-substantial-losses-have-opportunity-to-lead-the-medline-class-action-lawsuit-302973934.html",
+      "published": "2026-12-22T23:56:00Z",
+      "summary": "Investors who suffered losses in Medline (MDLN) stock between December 16, 2025 and August 4, 2026 are encouraged to contact Hagens Berman regarding the pending MDLN class action. SAN FRANCISCO, Dec. 22, 2026 /PRNewswire/ -- Hagens Berman, a national trial law firm specializing in...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ed435d4b192990cc",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "FRVO SHAREHOLDER NOTICE: Fervo Energy Company Investors with Substantial Losses Have Opportunity to Lead the Fervo Class Action Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/frvo-shareholder-notice-fervo-energy-company-investors-with-substantial-losses-have-opportunity-to-lead-the-fervo-class-action-lawsuit-302973932.html",
+      "published": "2026-12-22T23:54:00Z",
+      "summary": "SAN FRANCISCO, Dec. 22, 2026 /PRNewswire/ -- National shareholder rights law firm Hagens Berman reminds investors of the pending Fervo Energy Company (NASDAQ: FRVO) securities class action and urges FRVO investors who suffered substantial losses to submit your losses to Hagens Berman...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "FRVO"
+      ],
+      "id": "7dfb90fabd0404a9",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Интеллектуальный агент Huawei обеспечивает безопасность энергопотребления в домохозяйствах Сянтаня",
+      "url": "https://www.prnewswire.com/news-releases/--huawei-------302974034.html",
+      "published": "2026-12-22T23:43:00Z",
+      "summary": "СЯНТАНЬ, Китай, 23 декабря 2026 г. /PRNewswire/ -- Промышленный город в провинции Хунань, Сянтань характеризуется значительным объемом промышленной нагрузки и существенным перепадом между пиковыми и минимальными уровнями энергопотребления. В связи с подключением к городским и сельским...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "405041ade2153ee7",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Huawei и State Grid Shaanxi разработали ИИ-сотрудника Qin Xiaozhi, преобразующего процессы управления энергосетью.",
+      "url": "https://www.prnewswire.com/news-releases/huawei--state-grid-shaanxi----qin-xiaozhi-----302974030.html",
+      "published": "2026-12-22T23:40:00Z",
+      "summary": "ШЭНЬЧЖЭНЬ, Китай, 23 декабря 2026 г. /PRNewswire/ — 24 июня 2026 года компании Huawei и State Grid Shaanxi Information and Communication Company официально выпустили Qin Xiaozhi версии 1.0.0. Этот цифровой сотрудник, развернутый во внутренней сети энергокомпании и работающий на базе...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d8f9acc42bb0d6ee",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "German Federal Patent Court Invalidates Key Infineon Patent Claims Underlying Infringement Judgment Against Innoscience; Munich Court Rejects Additional Infringement Claims",
+      "url": "https://www.prnewswire.com/news-releases/german-federal-patent-court-invalidates-key-infineon-patent-claims-underlying-infringement-judgment-against-innoscience-munich-court-rejects-additional-infringement-claims-302974031.html",
+      "published": "2026-12-22T23:40:00Z",
+      "summary": "SHANGHAI, Dec. 22, 2026 /PRNewswire/ -- Innoscience reports two significant favorable developments in its German dispute over Infineon's GaN patent DE 10 2017 103 054 B4 (DE'054). Together, the rulings sharply narrow the patent rights Infineon can rely on and fundamentally undermine the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f8ba426ae0be9f23",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Ready to make a move? Atmos™ Rewards will match your status",
+      "url": "https://www.prnewswire.com/news-releases/ready-to-make-a-move-atmos-rewards-will-match-your-status-302974027.html",
+      "published": "2026-12-22T23:31:00Z",
+      "summary": "Eligible Southwest, Delta and United flyers can match their status with Atmos™ Rewards for six months to start experiencing more of what Alaska Airlines and Hawaiian Airlines have to offer. Members who complete 4, 8 or 20 qualifying flights within six months of receiving matched status...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7f6c5636870d4d4b",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Resouro significantly advances Tiros towards 2027 PFS completion",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426532/0/en/resouro-significantly-advances-tiros-towards-2027-pfs-completion.html",
+      "published": "2026-12-22T23:22:00Z",
+      "summary": "2026 achievements include metallurgical planning, extensive environmental fieldwork, engineering optimization, and infrastructure development 2026 achievements include metallurgical planning, extensive environmental fieldwork, engineering optimization, and infrastructure development",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1a4f4aac23cd7381",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Destination XL (NASDAQ: DXLG) Shareholders to Have Greater Access to $0.85 Per Share Tender Offer as FullBeauty Brands Investors Raise Non-Tender Commitments to 99%",
+      "url": "http://www.businesswire.com/news/home/20261222355750/en/Destination-XL-NASDAQ-DXLG-Shareholders-to-Have-Greater-Access-to-0.85-Per-Share-Tender-Offer-as-FullBeauty-Brands-Investors-Raise-Non-Tender-Commitments-to-99/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-22T23:18:00Z",
+      "summary": "NEW YORK--(BUSINESS WIRE)--FBB Holdings I, Inc. (“FullBeauty”) today announced that recipients of 99% of the shares to be issued to FullBeauty investors in the merger with Destination XL Group, Inc. (NASDAQ: DXLG) (“DXL”) have now agreed not to tender, up from 86% announced on December 20. The increased commitments further maximize the opportunity for existing DXL shareholders to participate in the previously announced tender offer. If all eligible DXL shareholders tender all of their shares, e",
+      "source": "finnhub:BusinessWire",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "tender offer"
+      ],
+      "tickers": [
+        "DXLG"
+      ],
+      "id": "a11aaac9f8590ec8",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Talen Energy Reports PJM Auction Results for the 2029/2030 Planning Year",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426527/0/en/talen-energy-reports-pjm-auction-results-for-the-2029-2030-planning-year.html",
+      "published": "2026-12-22T23:05:00Z",
+      "summary": "HOUSTON, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Talen Energy Corporation (“Talen,” the “Company,” “we” or “our”) ( NASDAQ: TLN ), a leading independent power producer, today reported its results from the PJM Base Residual Auction for the 2029/2030 planning year. Talen cleared a total of 7,827 megawatts at a clearing price of $337.83 per megawatt-day across the PJM Interconnection Regional Transmission Organization, equating to approximately $965 million in capacity revenues for the 2029/2030 planning year. The planning year runs from June 1, 2029 through May 31, 2030. These results exclude the prev",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "44592dd0cd4d2448",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hablemos de lo que nadie quiere hablar: morir en EE.UU. es caro, y volver a casa, todavía más",
+      "url": "https://www.prnewswire.com/news-releases/hablemos-de-lo-que-nadie-quiere-hablar-morir-en-ee-uu-es-caro-y-volver-a-casa-todavia-mas-861980139.html",
+      "published": "2026-12-22T23:00:00Z",
+      "summary": "Exaltta ofrece a familias latinas en EE.UU. un plan de repatriación de hasta $20,000 con toda la logística AUSTIN, Texas, 22 de diciembre de 2026 /PRNewswire-HISPANIC PR WIRE/ -- Cuando un inmigrante latino fallece en Estados Unidos, su familia suele enfrentar en pocos días una factura de...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bd11717699e2a4d8",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Holiday Travel Checklist: 5 Steps to Take Before Bad Weather Disrupts Your Plans",
+      "url": "https://www.prnewswire.com/news-releases/holiday-travel-checklist-5-steps-to-take-before-bad-weather-disrupts-your-plans-302973104.html",
+      "published": "2026-12-22T23:00:00Z",
+      "summary": "WARWICK, R.I., Dec. 22, 2026 /PRNewswire/ -- More than 305,000 flights are forecast during the seven-day Christmas travel period, according to the Federal Aviation Administration (FAA), with nearly 50,000 expected Wednesday, December 23 — the busiest day of the week. That busy travel day...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "940fde368319c292",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Let's talk about what no one wants to talk about: dying in the U.S. is expensive, and going home is even harder",
+      "url": "https://www.prnewswire.com/news-releases/lets-talk-about-what-no-one-wants-to-talk-about-dying-in-the-us-is-expensive-and-going-home-is-even-harder-302973603.html",
+      "published": "2026-12-22T23:00:00Z",
+      "summary": "Exaltta offers Latino families in the U.S. a repatriation plan of up to USD 20,000, with all logistics handled AUSTIN, Texas, Dec. 22, 2026 /PRNewswire/ -- When a Latino immigrant dies in the United States, the family often faces, within days, a bill of several thousand dollars and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f57b4e2601fd0b7f",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "MIMEDX and Sanara MedTech Announce Termination of FTC Waiting Period in Connection with MIMEDX’s Proposed Acquisition of Sanara MedTech",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426524/0/en/mimedx-and-sanara-medtech-announce-termination-of-ftc-waiting-period-in-connection-with-mimedx-s-proposed-acquisition-of-sanara-medtech.html",
+      "published": "2026-12-22T23:00:00Z",
+      "summary": "Combination Expected to Create One of the Largest Surgical Regenerative Medicine Companies Combination Expected to Create One of the Largest Surgical Regenerative Medicine Companies",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "078f829d6063ef43",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": [
+        {
+          "category": "antitrust",
+          "label": "Antitrust / reglementare",
+          "severity": "medium",
+          "keyword": "FTC"
+        }
+      ]
+    },
+    {
+      "title": "CPSC Orders Manufacturers, Importers and Retailers of Immersion Water Heaters to Stop Sale and Provide Notice Due to Risk of Serious Injury and Death from Fire Hazard; Consumers Urged to Stop Use Immediately; One Death Reported",
+      "url": "https://www.prnewswire.com/news-releases/cpsc-orders-manufacturers-importers-and-retailers-of-immersion-water-heaters-to-stop-sale-and-provide-notice-due-to-risk-of-serious-injury-and-death-from-fire-hazard-consumers-urged-to-stop-use-immediately-one-death-reported-302974022.html",
+      "published": "2026-12-22T22:59:00Z",
+      "summary": "Name of Products: GYPNS, HAIYEATBNB, Haster, HeavenBird, Laboomkey, Lakkzoom, LOYCEGUO, Melvyfiore, NJ FOREVER, ODAUSI and YIBEICO immersion water heaters. WASHINGTON, Dec. 22, 2026 /PRNewswire/ -- Today, the U.S. Consumer Product Safety Commission (CPSC) is announcing that it has...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fb7d8b5f35d19e30",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "INTC INVESTOR ALERT: Intel Corporation Investors with Substantial Losses Encouraged to Contact Hagens Berman Before Jan. 12th Deadline in Securities Class Action",
+      "url": "https://www.prnewswire.com/news-releases/intc-investor-alert-intel-corporation-investors-with-substantial-losses-encouraged-to-contact-hagens-berman-before-jan-12th-deadline-in-securities-class-action-302973930.html",
+      "published": "2026-12-22T22:57:00Z",
+      "summary": "SAN FRANCISCO, Dec. 22, 2026 /PRNewswire/ -- National securities litigation firm Hagens Berman is alerting investors in Intel Corporation (NASDAQ: INTC) to another federal securities class action filed against Intel and certain executives, expanding the Class Period. The new action is...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "INTC"
+      ],
+      "id": "618e93b6e0ee68b3",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "NVDA INVESTOR ALERT: NVIDIA Corporation Investors with Substantial Losses Encouraged to Contact Hagens Berman Before Jan. 8th Deadline in Securities Class Action",
+      "url": "https://www.prnewswire.com/news-releases/nvda-investor-alert-nvidia-corporation-investors-with-substantial-losses-encouraged-to-contact-hagens-berman-before-jan-8th-deadline-in-securities-class-action-302973938.html",
+      "published": "2026-12-22T22:55:00Z",
+      "summary": "SAN FRANCISCO, Dec. 22, 2026 /PRNewswire/ -- Hagens Berman alerts investors in NVIDIA Corporation (NASDAQ: NVDA) to new reporting examining Nvidia's use of extended payment terms—including agreements giving major customers up to 364 days to pay for high-end AI chips—as the firm continues...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NVDA"
+      ],
+      "id": "5f8dd4dca1584233",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Bitmine Immersion Technologies (BMNR) annonce la Post-Quantum Institutional Alliance avec Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks et Kraken (de Payward) pour sécuriser l'avenir d'Ethereum",
+      "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-la-post-quantum-institutional-alliance-avec-anchorage-digital-bitgo-bny-coinbase-ethereum-institutional-ethlabs-fireblocks-et-kraken-de-payward-pour-securiser-lavenir-dethere-302974021.html",
+      "published": "2026-12-22T22:54:00Z",
+      "summary": "NORWALK, Connecticut, 22 décembre 2026 /PRNewswire/ -- (NYSE : BMNR) Bitmine Immersion Technologies, Inc. (« Bitmine » ou la « société »), une société du réseau Ethereum, annonce aujourd'hui la création de la Post-Quantum Institutional Alliance (l'« alliance »). L'alliance réunit Bitmine,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BMNR"
+      ],
+      "id": "432cf1237241710c",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cohen & Steers Closed-End Opportunity Fund, Inc. (FOF) Notification of Sources of Distribution Under Section 19(a)",
+      "url": "https://www.prnewswire.com/news-releases/cohen--steers-closed-end-opportunity-fund-inc-fof-notification-of-sources-of-distribution-under-section-19a-302974019.html",
+      "published": "2026-12-22T22:51:00Z",
+      "summary": "NEW YORK, Dec. 22, 2026 /PRNewswire/ -- This press release provides shareholders of Cohen & Steers Closed-End Opportunity Fund, Inc. (NYSE: FOF) (the \"Fund\") with information regarding the sources of the distribution to be paid on December 31, 2026 and cumulative distributions paid fiscal...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "FOF"
+      ],
+      "id": "127701e457a1d587",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cohen & Steers Infrastructure Fund, Inc. (UTF) Notification of Sources of Distribution Under Section 19(a)",
+      "url": "https://www.prnewswire.com/news-releases/cohen--steers-infrastructure-fund-inc-utf-notification-of-sources-of-distribution-under-section-19a-302974018.html",
+      "published": "2026-12-22T22:50:00Z",
+      "summary": "NEW YORK, Dec. 22, 2026 /PRNewswire/ -- This press release provides shareholders of Cohen & Steers Infrastructure Fund, Inc. (NYSE: UTF) (the \"Fund\") with information regarding the sources of the distribution to be paid on December 31, 2026 and cumulative distributions paid fiscal...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "UTF"
+      ],
+      "id": "6ffd0bf1f5cd17f7",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Huawei признана лидером в отчете Gartner® Magic Quadrant™ 2026 года в категории решений сетевой инфраструктуры 5G-Advanced для CSP.",
+      "url": "https://www.prnewswire.com/news-releases/huawei-----gartner-magic-quadrant-2026-------5g-advanced--csp-302974014.html",
+      "published": "2026-12-22T22:45:00Z",
+      "summary": "ШЭНЬЧЖЭНЬ, Китай, 23 декабря 2026 г. /PRNewswire/ — Компания Huawei вошла в число лидеров в в отчете Gartner® Magic Quadrant™ 2026 года в категории решений сетевой инфраструктуры 5G-Advanced, заняв лидирующие позиции за полноту видения и способность выполнять поставленные задачи благодаря...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5f8972b0a3eaf3ab",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Endeavour Silver Files Feasibility Study Technical Report for the Pitarrilla Project in Durango, Mexico",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426514/0/en/endeavour-silver-files-feasibility-study-technical-report-for-the-pitarrilla-project-in-durango-mexico.html",
+      "published": "2026-12-22T22:25:00Z",
+      "summary": "VANCOUVER, British Columbia, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Endeavour Silver Corp. (“ Endeavour ” or the “ Company ”) is pleased to announce that further to its news release dated November 19, 2026, the Company has filed a National Instrument 43-101 – Standards of Disclosure for Mineral Projects technical report titled “Technical Report on the Feasibility Study for the Pitarrilla Ag-Pb-Zn Project, Durango State, Mexico”, with an effective date of November 17, 2026 under the Company’s profile on SEDAR+ at www.sedarplus.ca .",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4688e777b85044ad",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IRG and PREP Funds Acquire 55-Acre Industrial Park in Columbus, Ohio MSA",
+      "url": "https://www.prnewswire.com/news-releases/irg-and-prep-funds-acquire-55-acre-industrial-park-in-columbus-ohio-msa-302973999.html",
+      "published": "2026-12-22T22:05:00Z",
+      "summary": "225,000-Square-Foot Building on Courtright Road to be Redeveloped to Flexible Manufacturing and Distribution Suites COLUMBUS, Ohio, Dec. 22, 2026 /PRNewswire/ -- Industrial Realty Group, LLC (\"IRG\"), one of the country's largest owners of commercial and industrial properties, and PREP...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "f06d746172edf11c",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Intuitive Machines Appoints David Keffer to Board of Directors",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426503/0/en/intuitive-machines-appoints-david-keffer-to-board-of-directors.html",
+      "published": "2026-12-22T22:05:00Z",
+      "summary": "Intuitive Machines today announced the appointment of David Keffer to its Board of Directors, effective December 22, 2026.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8da3f0358934e149",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ArcLight and North Carolina Investment Authority Acquire 65% Interest in $3.4 Billion U.S. Hydroelectric Portfolio",
+      "url": "https://www.prnewswire.com/news-releases/arclight-and-north-carolina-investment-authority-acquire-65-interest-in-3-4-billion-us-hydroelectric-portfolio-302973896.html",
+      "published": "2026-12-22T22:00:00Z",
+      "summary": "714 MW U.S. hydroelectric portfolio provides exposure to scarce, long-lived power infrastructure, supported by 20-year agreements with a hyperscaler and positioned to benefit from growing demand for reliable electricity Transaction values the full hydroelectric portfolio at an implied...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "e66348af5ef53390",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ArcLight and North Carolina Investment Authority Acquire 65% Interest in $3.4 Billion U.S. Hydroelectric Portfolio",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426500/0/en/arclight-and-north-carolina-investment-authority-acquire-65-interest-in-3-4-billion-u-s-hydroelectric-portfolio.html",
+      "published": "2026-12-22T22:00:00Z",
+      "summary": "714 MW U.S. hydroelectric portfolio provides exposure to scarce, long-lived power infrastructure, supported by 20-year agreements with a hyperscaler and positioned to benefit from growing demand for reliable electricity",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "dcbe3c31d0f5f60f",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Enlivex Announces 1-for-5 Reverse Share Split to be Effective December 28, 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426494/0/en/enlivex-announces-1-for-5-reverse-share-split-to-be-effective-december-28-2026.html",
+      "published": "2026-12-22T22:00:00Z",
+      "summary": "Nes-Ziona, Israel, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Enlivex Ltd. (Nasdaq: ENLV) (“Enlivex” or the “Company”), a quality longevity company powered by a prediction markets treasury, today announced a 1-for-5 reverse split (the “Reverse Split”) of its ordinary shares, which will become effective on December 28, 2026, on which date the Company’s ordinary shares will trade on The Nasdaq Capital Market on a split-adjusted basis.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ENLV"
+      ],
+      "id": "ca449ef089d44d89",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Spectral Medical Corrects Statements Regarding Vantive 510(k) Submission Made on December 10, 2026 Corporate Update Call",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426495/0/en/spectral-medical-corrects-statements-regarding-vantive-510-k-submission-made-on-december-10-2026-corporate-update-call.html",
+      "published": "2026-12-22T22:00:00Z",
+      "summary": "TORONTO, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Spectral Medical Inc. (“ Spectral ” or the “ Company ”) (TSX: EDT), a Phase 3 company seeking U.S. FDA approval for its unique product for the treatment of patients with septic shock, Toraymyxin™ (“ PMX ”), is issuing this correction to statements made during its December 10, 2026, corporate update call regarding a 510(k) submission by Vantive US Healthcare LLC (“ Vantive ”), the Company's distribution partner for PMX.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "736582765d03bd78",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Trident Announces 100-for-1 Share Consolidation",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426496/0/en/trident-announces-100-for-1-share-consolidation.html",
+      "published": "2026-12-22T22:00:00Z",
+      "summary": "Trident Announces 100-for-1 Share Consolidation",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c0ff6ac27eea8071",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Statement From MariMed CEO And President Jon Levine Regarding The Administrative Law Judge’s Recommendation On Adult-Use Cannabis Rescheduling",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426497/0/en/statement-from-marimed-ceo-and-president-jon-levine-regarding-the-administrative-law-judge-s-recommendation-on-adult-use-cannabis-rescheduling.html",
+      "published": "2026-12-22T22:00:00Z",
+      "summary": "Statement from MariMed CEO Jon Levine The Administrative Law Judge’s Recommendation On Adult-Use Cannabis Rescheduling",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e21f37443a8f702f",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Canoe Financial announces an estimated special non-cash distribution for Canoe EIT Income Fund",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426499/0/en/canoe-financial-announces-an-estimated-special-non-cash-distribution-for-canoe-eit-income-fund.html",
+      "published": "2026-12-22T22:00:00Z",
+      "summary": "CALGARY, Alberta, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Canoe Financial LP (the “Manager”) today announced an estimated special non-cash distribution for Canoe EIT Income Fund (the “Fund”) (TSX: EIT.UN) as indicated in the table below. The special non-cash distribution is separate from the previously declared cash distributions.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "16bc977acc1aa89a",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "La Financière Canoe annonce une distribution spéciale autre qu’en espèces estimative pour le Fonds de revenu Canoe EIT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426499/0/fr/la-financi%C3%A8re-canoe-annonce-une-distribution-sp%C3%A9ciale-autre-qu-en-esp%C3%A8ces-estimative-pour-le-fonds-de-revenu-canoe-eit.html",
+      "published": "2026-12-22T22:00:00Z",
+      "summary": "CALGARY, Alberta, 22 déc. 2026 (GLOBE NEWSWIRE) -- Canoe Financial LP (le « Gestionnaire ») a annoncé aujourd’hui une distribution spéciale autre qu’en espèces estimative pour le Fonds de revenu Canoe EIT (Le « Fonds ») (TSX – EIT.UN) comme indique dans le tableau ci-dessous. La distribution spéciale autre qu’en espèces est distincte des distributions versées en espèces précédemment déclarées.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7d83163338e88806",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Secomea accueille Eurazeo en tant que nouveau partenaire de croissance",
+      "url": "https://www.prnewswire.com/news-releases/secomea-accueille-eurazeo-en-tant-que-nouveau-partenaire-de-croissance-302973979.html",
+      "published": "2026-12-22T21:33:00Z",
+      "summary": "Eurazeo a signé un accord pour acquérir une participation majoritaire dans la société danoise. Le cofondateur et PDG Michael Ferdinandsen réinvestira aux côtés d'Eurazeo. COPENHAGUE, Danemark, 22 décembre 2026 /PRNewswire/ -- Secomea, fournisseur mondial d'accès à distance sécurisé pour...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "59116c946011a375",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Masco buys Liquid Nails, Homax, Mulco for $725M, sells BrassCraft",
+      "url": "https://seekingalpha.com/news/4685951-masco-buys-liquid-nails-homax-mulco-for-725m-sells-brasscraft?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-22T21:32:35Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a16453ea3119d579",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Freddie Mac Issues Monthly Volume Summary for November 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426473/0/en/freddie-mac-issues-monthly-volume-summary-for-november-2026.html",
+      "published": "2026-12-22T21:30:00Z",
+      "summary": "MCLEAN, Va., Dec. 22, 2026 (GLOBE NEWSWIRE) -- Freddie Mac (OTCQB: FMCC) today posted to its website its Monthly Volume Summary for November 2026, which provides information on Freddie Mac’s mortgage-related portfolios, securities issuance, risk management, delinquencies, debt activities and other investments.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d426dc3dc29de384",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cerence Announces Repurchase of $10 Million of 1.50% Convertible Senior Notes Due 2028",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426467/0/en/cerence-announces-repurchase-of-10-million-of-1-50-convertible-senior-notes-due-2028.html",
+      "published": "2026-12-22T21:30:00Z",
+      "summary": "Cerence entered into a privately negotiated transaction to repurchase $10 million aggregate principal amount of its 1.50% Convertible Senior Notes Due 2028",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8b8ead6da5775a4a",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Northmark Metals Closes Acquisition of Four Saskatchewan Properties Totalling Approximately 23,208 Hectares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426468/0/en/northmark-metals-closes-acquisition-of-four-saskatchewan-properties-totalling-approximately-23-208-hectares.html",
+      "published": "2026-12-22T21:30:00Z",
+      "summary": "Vancouver, British Columbia, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Northmark Metals Corp. (“Northmark” or the “Company”) (TSXV: NMRK) is pleased to announce that it has closed its previously announced acquisition of a 100% interest in 39 mineral claims covering approximately 23,208 hectares in Saskatchewan. The claims comprise the Twigge Lake, Saskoba Lake, Curved Lake and McKenzie Bay properties (collectively, the “Properties”). The acquisition closed on December 21, 2026 following acceptance by the TSX Venture Exchange (the “Exchange”).",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "fe1c6aaf817fab35",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Vera Therapeutics to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426470/0/en/vera-therapeutics-to-participate-in-the-45th-annual-j-p-morgan-healthcare-conference.html",
+      "published": "2026-12-22T21:30:00Z",
+      "summary": "Vera Therapeutics to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "50fd8d02d63ad1ad",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Aspen Aerogels, Inc. Repays Senior Secured Credit Facility in Full",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426471/0/en/aspen-aerogels-inc-repays-senior-secured-credit-facility-in-full.html",
+      "published": "2026-12-22T21:30:00Z",
+      "summary": "Eliminates all outstanding senior secured debt following completion of public equity offering Eliminates all outstanding senior secured debt following completion of public equity offering",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b7f8c19eb775beb6",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Abcourt Closes First Tranche of Non-Brokered Private Placement for Gross Proceeds of $3M",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426472/0/en/abcourt-closes-first-tranche-of-non-brokered-private-placement-for-gross-proceeds-of-3m.html",
+      "published": "2026-12-22T21:30:00Z",
+      "summary": "NOT FOR DISTRIBUTION TO U.S. NEWS WIRE SERVICES OR DISSEMINATION IN THE UNITED STATES.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d212d747feeabb06",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Abcourt annonce la clôture d'une première tranche de son placement privé sans courtier pour un montant brut de 3M $",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426472/0/fr/abcourt-annonce-la-cl%C3%B4ture-d-une-premi%C3%A8re-tranche-de-son-placement-priv%C3%A9-sans-courtier-pour-un-montant-brut-de-3m.html",
+      "published": "2026-12-22T21:30:00Z",
+      "summary": "NE PAS DISTRIBUER AUX SERVICES DE NOUVELLES AMÉRICAINS NI DIFFUSER AUX ÉTATS-UNIS",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2c8c506fab29a5f5",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SIF, RSSS, ZS and SHLS Shareholders: Amparo Law Firm PLLC Is Investigating Whether Four Pending Sales Deliver the Best Value for Shareholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426452/0/en/sif-rsss-zs-and-shls-shareholders-amparo-law-firm-pllc-is-investigating-whether-four-pending-sales-deliver-the-best-value-for-shareholders.html",
+      "published": "2026-12-22T21:13:00Z",
+      "summary": "Amparo Law Firm PLLC, through its Amparo Investor Rights practice, is investigating whether the announced prices are the best prices shareholders of SIFCO Industries, Inc. (NYSE: SIF), Research Solutions, Inc. (Nasdaq: RSSS), Zscaler, Inc. (Nasdaq: ZS) and Shoals Technologies Group, Inc....",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "RSSS",
+        "SIF",
+        "ZS"
+      ],
+      "id": "74106581708908b0",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "Belay Investment Group and Birtcher Anderson & Davis Acquire Roosevelt Park Industrial Center in Clearwater, Florida",
+      "url": "https://www.prnewswire.com/news-releases/belay-investment-group-and-birtcher-anderson--davis-acquire-roosevelt-park-industrial-center-in-clearwater-florida-302973968.html",
+      "published": "2026-12-22T21:09:00Z",
+      "summary": "SAN JUAN CAPISTRANO, Calif., Dec. 22, 2026 /PRNewswire/ -- Birtcher Anderson & Davis (\"Birtcher\") and Belay Investment Group (\"Belay\") announced the acquisition of Roosevelt Park, a 112,000-square-foot, multi-tenant industrial property located in Clearwater, Florida within Tampa Bay's...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "88af6ee3d917c4dc",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "WWT Used Horizon3’s NodeZero® to Compromise an AI Account 2 Minutes, 10 Seconds After First Exploit",
+      "url": "http://www.businesswire.com/news/home/20261222654240/en/WWT-Used-Horizon3%E2%80%99s-NodeZero%C2%AE-to-Compromise-an-AI-Account-2-Minutes-10-Seconds-After-First-Exploit/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-22T21:07:00Z",
+      "summary": "SAN FRANCISCO--(BUSINESS WIRE)--Horizon3, the AI-Native Proactive Security Company behind NodeZero®, today announced that its strategic partner and global technology solutions provider, World Wide Technology (WWT), used NodeZero in a real autonomous pentest that confirmed AI account compromise 2 minutes, 10 seconds after the first exploit of a vulnerable web application. NodeZero recovered an OpenAI API key stored on the application’s server and used the key to access the client’s OpenAI account",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "beda05d4bd0c167a",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Boost Run Appoints CME Group Director, Former Deloitte Partner Kathryn Benesh and Chief Financial Officer Erik Guckel to Board of Directors",
+      "url": "http://www.businesswire.com/news/home/20261222706120/en/Boost-Run-Appoints-CME-Group-Director-Former-Deloitte-Partner-Kathryn-Benesh-and-Chief-Financial-Officer-Erik-Guckel-to-Board-of-Directors/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-22T21:05:00Z",
+      "summary": "NORTHBROOK, Ill.--(BUSINESS WIRE)--Boost Run, Inc. (Nasdaq: BRUN) (“Boost Run” or the “Company”), an NVIDIA Preferred Cloud Provider operating in adherence with NVIDIA Reference Architecture standards, today announced the appointment of Kathryn (“Kay”) Benesh as an independent director and Chair of the Audit Committee, and of Erik Guckel, Chief Financial Officer, to its Board of Directors, effective December 18, 2026.Ms. Benesh brings more than 40 years of audit, assurance and advisory leadershi",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BRUN"
+      ],
+      "id": "e08febfc6ce43d91",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Flō Networks Issues Statement Regarding Axtel Tender Offers",
+      "url": "https://www.prnewswire.com/news-releases/fl-networks-issues-statement-regarding-axtel-tender-offers-302973940.html",
+      "published": "2026-12-22T20:29:00Z",
+      "summary": "EL PASO, Texas and MEXICO CITY, Dec. 22, 2026 /PRNewswire/ -- After meeting with multiple shareholders and board members of Axtel and Controladora Axtel, it was made exceedingly clear to us through our conversations with insiders that, even with a nearly 10% superior economic proposal and...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "tender offer"
+      ],
+      "tickers": [],
+      "id": "22499555c7447665",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cross Keys Capital Advises Highlands Oncology on Strategic Relationship",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426419/0/en/cross-keys-capital-advises-highlands-oncology-on-strategic-relationship.html",
+      "published": "2026-12-22T20:15:00Z",
+      "summary": "Cross Keys Capital advises Highlands Oncology in its strategic relationship with The US Oncology Network.",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8e4671ddd3cf623c",
+      "fetched_at": "2026-12-23T00:20:40Z",
+      "risk_tags": []
+    },
     {
       "title": "L'agent intelligent de Huawei protège la consommation d'électricité des ménages à Xiangtan",
       "url": "https://www.prnewswire.com/news-releases/lagent-intelligent-de-huawei-protege-la-consommation-delectricite-des-menages-a-xiangtan-302973912.html",

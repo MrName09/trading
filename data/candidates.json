@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T19:53:55Z",
+  "generated_at": "2026-12-23T00:20:32Z",
   "candidates": [
     {
       "accession": "0001628280-26-080771",
@@ -103,6 +103,36 @@
       "status": "new"
     },
     {
+      "accession": "0001437749-26-040599",
+      "form": "S-4",
+      "filed_date": "2026-12-22",
+      "company_name": "FIRST COMMUNITY BANKSHARES INC /VA/",
+      "cik": 859070,
+      "ticker": "FCBC",
+      "all_tickers": [
+        "FCBC"
+      ],
+      "filer_name": "FIRST COMMUNITY BANKSHARES INC /VA/",
+      "filer_cik": 859070,
+      "filer_ticker": "FCBC",
+      "items": [],
+      "score": 9,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger",
+        "termination fee",
+        "exchange ratio"
+      ],
+      "snippet": "fcbc20261215_s4.htm Table of Contents As filed with the Securities and Exchange Commission on December 22 , 2026. Registration No. 333-______ UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM S-4 REGISTRATION STATEMENT UNDER THE SECURITIES ACT OF 1933 FIRST COMMUNITY BANKSHARES, INC. (Exact Name of Registrant as Specified in Its Charter) Virginia 6022 55-0694814 (State or Other Jurisdiction of Incorporation or Organization) (Primary Standard Industrial Classification Code Number) (I. R. S. Employer Identification Number) P.O. Box 989 Bluefield, Virginia 26405-0989 (276) 326-9000 (Address, Including Zip Code, and Telephone Number, Including Area Code, of Registrant ’ s Principal Executive Offices) William P. Stafford, II First Community Bankshares, Inc. 29 College Drive Bluefield, Virginia 26405 (276) 326-9000 (Name, Address, Including Zip Code, and Telephone Number, Including Area Code, of Agent for Service) with copies to: Amy J. Tawney, Esq. Benjamin R. Thomas, Esq. Bowles Rice LLP 600 Quarrier Street P.O. Box 1386 Charleston, West Virginia 25325 (304) 347-1123 Michael G. Dailey, Esq. Dinsmore & Shohl LLP 255 E. Fifth Street Suite 1900 Cincinnati, Ohio 45202 (513) 977-8644 Approximate date of commencement of proposed sale to the public: as soon as practicable after this registration statement becomes effective. If the securities being registered on this Form are being offered in connection with the formation of a holding company and there is compliance with General Instruction G, check the following box. ☐ If this Form is filed to register additional securities for an offering pursuant to Rule 462(b) under the Securities Act, check the following box and list the Securities Act registration statement number of the earlier effective registration statement for the same offering. ☐ If this Form is a post effective amendment filed pursuant to Rule 462(d) under the Securities Act, check the following box and list the Securities Act registratio",
+      "context": "…r: On October 27, 2026, Main Street Financial Services Corp. (“Main Street”) and First Community Bankshares, Inc. (“First Community”) entered into an Agreement and Plan of Merger (which, as it may be amended, supplemented or modified from time to time, we refer to as the “merger agreement”). Under t…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/859070/000143774926040599/0001437749-26-040599-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/859070/0001437749-26-040599.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-23T00:20:32Z",
+      "status": "new"
+    },
+    {
       "accession": "0001213900-26-131660",
       "form": "425",
       "filed_date": "2026-12-22",
@@ -126,6 +156,75 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/2092314/0001213900-26-131660.txt",
       "source": "current-feed",
       "found_at": "2026-12-22T19:53:28Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-507016",
+      "form": "8-K",
+      "filed_date": "2026-12-22",
+      "company_name": "Serapha Bio, Inc.",
+      "cik": 1782303,
+      "ticker": "BOLD",
+      "all_tickers": [
+        "BOLD"
+      ],
+      "filer_name": "Serapha Bio, Inc.",
+      "filer_cik": 1782303,
+      "filer_ticker": "BOLD",
+      "items": [
+        "1.01",
+        "1.02",
+        "2.01",
+        "2.02",
+        "3.02",
+        "3.03",
+        "5.01",
+        "5.02",
+        "5.03",
+        "5.05",
+        "7.01",
+        "9.01"
+      ],
+      "score": 5,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "exchange ratio"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 18, 2026 Serapha Bio, Inc. (Exact Name of Registrant as Specified in its Charter) Delaware 001-41989 83-0751369 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 40 10th Avenue , Floor 7 , New York , NY 10014 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: ( 240 ) 288-1426 Boundless Bio, Inc. 11099 North Torrey Pines Road , Suite 150 La Jolla , CA 92037 (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading symbol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share AATD The Nasdaq Capital Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided",
+      "context": "…riod for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ INTRODUCTORY NOTE Agreement and Plan of Merger and Reorganization On December 18, 2026 (the “Closing Date”), Serapha Bio, Inc., a Delaware corporation (formerly known a…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/0001193125-26-507016-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1782303/0001193125-26-507016.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-23T00:20:21Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-506963",
+      "form": "8-K",
+      "filed_date": "2026-12-22",
+      "company_name": "KLX Energy Services Holdings, Inc.",
+      "cik": 1738827,
+      "ticker": "KLXE",
+      "all_tickers": [
+        "KLXE"
+      ],
+      "filer_name": "KLX Energy Services Holdings, Inc.",
+      "filer_cik": 1738827,
+      "filer_ticker": "KLXE",
+      "items": [
+        "8.01"
+      ],
+      "score": 4,
+      "matched_keywords": [
+        "per share in cash"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 22, 2026 KLX ENERGY SERVICES HOLDINGS, INC. (Exact name of registrant as specified in its charter) Delaware 001-38609 36-4904146 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 3040 Post Oak Boulevard , 15th Floor Houston , Texas 77056 (Address of Principal Executive Offices) (832) 844-1015 (Registrant’s Telephone Number, Including Area Code) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading symbol(s) Name of each exchange on which registered Common Stock, $0.01 Par Value KLXE The Nasdaq Global Select Market Preferred Stock Purchase Rights N/A The Nasdaq Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01 Other",
+      "context": "…L.P. (together with its affiliates, “Steel”) to acquire the outstanding shares of common stock of the Company that it does not already own for $1.25 per share in cash. The Company’s Board of Directors (the “Board”), consistent with its fiduciary duties, will carefully review and evaluate the propos…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1738827/000119312526506963/0001193125-26-506963-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1738827/0001193125-26-506963.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-23T00:20:22Z",
       "status": "new"
     },
     {
@@ -157,6 +256,94 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1818201/0001193125-26-506077.txt",
       "source": "current-feed",
       "found_at": "2026-12-22T19:53:38Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-140173",
+      "form": "PREM14A",
+      "filed_date": "2026-12-22",
+      "company_name": "LINDBLAD EXPEDITIONS HOLDINGS, INC.",
+      "cik": 1512499,
+      "ticker": "LIND",
+      "all_tickers": [
+        "LIND"
+      ],
+      "filer_name": "LINDBLAD EXPEDITIONS HOLDINGS, INC.",
+      "filer_cik": 1512499,
+      "filer_ticker": "LIND",
+      "items": [],
+      "score": 16,
+      "matched_keywords": [
+        "merger agreement",
+        "per share in cash",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "termination fee",
+        "hart-scott-rodino"
+      ],
+      "snippet": "tm2632075-1_prem14a - none - 14.9100792s Table of Contents UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 ​ ​ SCHEDULE 14A Proxy Statement Pursuant to Section 14(a) of the Securities Exchange Act of 1934 ​ Filed by the Registrant ☒ Filed by a Party other than the Registrant ☐ Check the appropriate box: ☒ Preliminary Proxy Statement ​ ☐ Confidential, for Use of the Commission Only (as permitted by Rule 14a-6(e)(2)) ​ ☐ Definitive Proxy Statement ​ ☐ Definitive Additional Materials ​ ☐ Soliciting Material Pursuant to §240.14a-12 ​ LINDBLAD EXPEDITIONS HOLDINGS, INC. ​ (Name of Registrant as Specified In Its Charter) ​ (Name of Person(s) Filing Proxy Statement, if other than the Registrant) ​ Payment of Filing Fee (Check the appropriate box): ☐ No fee required. ​ ☐ Fee paid previously with preliminary materials. ​ ☒ Fee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11. ​ Table of Contents PRELIMINARY PROXY STATEMENT — SUBJECT TO COMPLETION DATED DECEMBER 22, 2026 11 West 42nd Street, Suite 22 B3 New York, New York 10036 MERGER PROPOSED — YOUR VOTE IS VERY IMPORTANT , 2027 Dear Fellow Stockholders: You are cordially invited to attend a special meeting of stockholders of Lindblad Expeditions Holdings, Inc., a Delaware corporation (“ Lindblad, ” the “ Company, ” “ we ” or “ us ”), to be held on , 2027, at 10:00 a.m., Eastern Time. The meeting will be held virtually only, by live webcast. Stockholders of record at the close of business on , the record date for the special meeting, will be able to attend the special meeting by first registering at https://web.viewproxy.com/lindblad/2027 . After you have registered, you will receive a meeting invitation by e-mail with your unique join link prior to the meeting date. Stockholders will be able to listen, vote and submit questions during the special meeting. The enclosed proxy card contains the secure control number you will need to participate electronical",
+      "context": "…d in all respects with, Section 262 of the General Corporation Law of the State of Delaware and such demand is not effectively withdrawn). The $41.00 per share in cash payable in the Merger represents a premium of approximately 26% over the closing price of Lindblad common stock on November 27, 2026…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1512499/000110465926140173/0001104659-26-140173-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1512499/0001104659-26-140173.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-23T00:20:32Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-140133",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-22",
+      "company_name": "Lumentum Holdings Inc.",
+      "cik": 1633978,
+      "ticker": "LITE",
+      "all_tickers": [
+        "LITE"
+      ],
+      "filer_name": "Lumentum Holdings Inc.",
+      "filer_cik": 1633978,
+      "filer_ticker": "LITE",
+      "items": [],
+      "score": 6,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee",
+        "exchange ratio"
+      ],
+      "snippet": "tm2632407-1_defm14a - none - 28.2003951s Table of Contents UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE 14A INFORMATION Proxy Statement Pursuant to Section 14(a) of the Securities Exchange Act of 1934 ​ Filed by the Registrant ☒ Filed by a Party other than the Registrant ☐ Check the appropriate box: ☐ Preliminary Proxy Statement ​ ☐ Confidential, for Use of the Commission Only (as permitted by Rule 14a-6(e)(2)) ​ ☒ Definitive Proxy Statement ​ ☐ Definitive Additional Materials ​ ☐ Soliciting Material under §240.14a-12 ​ Lumentum Holdings Inc. ​ (Name of Registrant as Specified in Its Charter) ​ (Name of Person(s) Filing Proxy Statement, if other than the Registrant) Payment of Filing Fee (Check all boxes that apply): ☒ No fee required. ​ ☐ Fee paid previously with preliminary materials. ​ ☐ Fee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11. ​ Table of Contents ​ ​ ​ ​ TRANSACTION PROPOSED — YOUR VOTE IS VERY IMPORTANT Dear Stockholders of Marvell and Lumentum: On behalf of the board of directors of each of Marvell Technology, Inc. (“Marvell”) and Lumentum Holdings Inc. (“Lumentum”), we are pleased to enclose the accompanying joint proxy statement/prospectus relating to the proposed acquisition of Lumentum by Marvell. We are requesting that you take certain actions as a stockholder of Marvell and/or Lumentum, as more fully described in the accompanying joint proxy statement/prospectus. Each of the boards of directors of Marvell and Lumentum has unanimously approved and declared advisable the Agreement and Plan of Merger, dated as of November 1, 2026 (as may be amended, restated, supplemented or otherwise modified from time to time, the “Merger Agreement”), by and among Marvell, Java Merger Sub, Inc. (“Merger Sub I”), Java Merger Sub II, Inc. (“Merger Sub II”) and Lumentum. Upon the terms and subject to the conditions of the Merger Agreement, which are more fully described in the acc",
+      "context": "…panying joint proxy statement/prospectus. Each of the boards of directors of Marvell and Lumentum has unanimously approved and declared advisable the Agreement and Plan of Merger, dated as of November 1, 2026 (as may be amended, restated, supplemented or otherwise modified from time to time, the “Me…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1633978/000110465926140133/0001104659-26-140133-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1633978/0001104659-26-140133.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-23T00:20:32Z",
+      "status": "new"
+    },
+    {
+      "accession": "0000950103-26-019676",
+      "form": "425",
+      "filed_date": "2026-12-22",
+      "company_name": "Penumbra Inc",
+      "cik": 1321732,
+      "ticker": "PEN",
+      "all_tickers": [
+        "PEN"
+      ],
+      "filer_name": "Penumbra Inc",
+      "filer_cik": 1321732,
+      "filer_ticker": "PEN",
+      "items": [],
+      "score": 10,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "in cash, without interest"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 22, 2026 Penumbra, Inc. (Exact Name of Registrant as Specified in Its Charter) Delaware 001-37557 05-0605598 (State or Other Jurisdiction of Incorporation) (Commission File Number) (I.R.S. Employer Identification Number) One Penumbra Place Alameda, CA 94502 (Address of Principal Executive Offices) (510) 748-3200 Registrant’s Telephone Number, Including Area Code Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, Par value $0.001 per share PEN The New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01. Other Events. Mailing of Election Materials As previously disclosed, on January 14, 2026, Penumbra, Inc., a ",
+      "context": "…. Mailing of Election Materials As previously disclosed, on January 14, 2026, Penumbra, Inc., a Delaware corporation (the “Company”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) among the Company, Boston Scientific Corporation, a Delaware corporation (“Parent”), and Pinehur…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1321732/000095010326019676/0000950103-26-019676-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1321732/0000950103-26-019676.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-23T00:20:20Z",
       "status": "new"
     },
     {
