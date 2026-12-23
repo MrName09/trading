@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T01:49:25Z",
+  "generated_at": "2026-12-23T19:32:51Z",
   "processed": {
     "0001213900-26-128465": {
       "status": "ok",
@@ -261,10 +261,259 @@
     "0000950142-26-003343": {
       "status": "ok",
       "at": "2026-12-23T01:15:05Z"
+    },
+    "0001140361-26-049341": {
+      "status": "ok",
+      "at": "2026-12-23T19:32:50Z"
+    },
+    "0001104659-26-140315": {
+      "status": "ok",
+      "at": "2026-12-23T19:32:51Z"
+    },
+    "0000950103-26-019675": {
+      "status": "ok",
+      "at": "2026-12-23T19:32:51Z"
     }
   },
   "extractor_version": 1,
   "drafts": [
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Baldwin Insurance Group, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1781755/000114036126049341/0001140361-26-049341-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "BWIN",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1781755/000114036126049341/0001140361-26-049341-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Baldwin Insurance Group, Inc.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1781755/000114036126049341/0001140361-26-049341-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1781755/000114036126049341/0001140361-26-049341-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1781755/000114036126049341/0001140361-26-049341-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1781755/000114036126049341/0001140361-26-049341-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": "2026-12-23",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1781755/000114036126049341/0001140361-26-049341-index.htm",
+        "note": "Estimată din data depunerii 8-K (Item 1.01)."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1781755/000114036126049341/0001140361-26-049341-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1781755/000114036126049341/0001140361-26-049341-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data anunțului: încredere mic – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001140361-26-049341",
+      "form": "8-K",
+      "filed_date": "2026-12-23",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1781755/000114036126049341/0001140361-26-049341-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1781755/0001140361-26-049341.txt",
+      "origin": "candidate",
+      "cik": 1781755,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-23T19:32:50Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Surgery Partners, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "SGRY",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Bain Capital, LP",
+        "snippet": "of, or other extraordinary transaction involving the Company, on the one hand, and affiliates of Bain Capital, LP (“ Bain ”), on the other hand (a “ Potential Transaction ”) and any strategic",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": "with interest thereon, as described in the accompanying proxy statement) in lieu of receiving $25.00 per share in cash and any additional payments pursuant to the Merger Agreement if the Merger is",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm",
+        "note": "Valoare nesigură (cel mai probabil $25) – lăsată goală. Atenție: range, up_to."
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "with interest thereon, as described in the accompanying proxy statement) in lieu of receiving $25.00 per share in cash and any additional payments pursuant to the Merger Agreement if the Merger is",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-10-26",
+        "snippet": "terminated their access to the virtual data room. On October 26, 2026, before the opening of trading on Nasdaq, the Company issued a press release announcing the transaction. On November 3, 2026, a",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": "first calendar quarter of 2027",
+        "snippet": "be completed? ​ A: Surgery Partners currently expects to complete the Merger by the first calendar quarter of 2027. However, the exact timing of completion of the Merger, and whether it will be",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-03-31",
+        "snippet": "be completed? ​ A: Surgery Partners currently expects to complete the Merger by the first calendar quarter of 2027. However, the exact timing of completion of the Merger, and whether it will be",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [
+        {
+          "snippet": "a Delaware corporation (“ Surgery Partners ” or the “ Company ”). The Special Meeting will be held on January 25, 2027 at 10:00 a.m., Central Time. You may attend the Special Meeting via a live",
+          "confidence": "mare",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm",
+          "note": null,
+          "type": "shareholder_meeting",
+          "label": "Adunarea acționarilor",
+          "date": "2027-01-25"
+        },
+        {
+          "snippet": "to a formal, in-depth antitrust investigation issued by the DOJ or FTC (also known as a “second request”), burdensome divestiture and mitigation requirements, thus leading to a longer period from",
+          "confidence": "mic",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm",
+          "note": "Menționat fără dată – poate fi doar un risc descris, nu un fapt.",
+          "type": "second_request",
+          "label": "„Second request” (cerere suplimentară antitrust)",
+          "date": null
+        }
+      ],
+      "flags": [
+        "range",
+        "up_to"
+      ],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Documentul conține un interval de preț (ex. „$6.00 – $6.15”) – de obicei o propunere, nu oferta finală.",
+        "Formulare „up to $X” – prețul final poate fi mai mic.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "SGRY-2026-10",
+        "target_ticker": "SGRY",
+        "target_name": "Surgery Partners, Inc.",
+        "acquirer_name": "Bain Capital, LP",
+        "offer_price_cash": null,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-10-26",
+        "expected_close_date": "2027-03-31",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm",
+        "notes": "Draft automat din DEFM14A 0001104659-26-140315 – DE VERIFICAT: Documentul conține un interval de preț (ex. „$6.00 – $6.15”) – de obicei o propunere, nu oferta finală.; Formulare „up to $X” – prețul final poate fi mai mic.; Prețul ofertei: negăsit – completează manual.; Tipul contraprestației: încredere mediu – verifică.; Cumpărătorul: încredere mic – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001104659-26-140315",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-23",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1638833/0001104659-26-140315.txt",
+      "origin": "candidate",
+      "cik": 1638833,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-23T19:32:51Z"
+    },
     {
       "extractor_version": 1,
       "target_name": {
@@ -830,6 +1079,109 @@
       "is_amendment": false,
       "truncated": true,
       "created_at": "2026-12-23T00:20:35Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Penumbra Inc",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1321732/000095010326019675/0000950103-26-019675-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "PEN",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1321732/000095010326019675/0000950103-26-019675-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Penumbra Inc",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1321732/000095010326019675/0000950103-26-019675-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1321732/000095010326019675/0000950103-26-019675-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1321732/000095010326019675/0000950103-26-019675-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "mixed",
+        "snippet": "and chairman of the Company’s board of directors, previously indicated his intention to elect to receive the Stock Consideration for all his Common Shares. Mr. Elsesser has now disclosed to the",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1321732/000095010326019675/0000950103-26-019675-index.htm",
+        "note": null
+      },
+      "consideration_label": "mixt",
+      "announced_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1321732/000095010326019675/0000950103-26-019675-index.htm",
+        "note": "Nu am găsit data anunțului."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1321732/000095010326019675/0000950103-26-019675-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1321732/000095010326019675/0000950103-26-019675-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [
+        "election"
+      ],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Acționarii pot alege între cash și acțiuni (posibil cu proporționare).",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Data anunțului: negăsit – completează manual.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație mixt – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0000950103-26-019675",
+      "form": "8-K",
+      "filed_date": "2026-12-22",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1321732/000095010326019675/0000950103-26-019675-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1321732/0000950103-26-019675.txt",
+      "origin": "candidate",
+      "cik": 1321732,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-23T19:32:51Z"
     },
     {
       "extractor_version": 1,

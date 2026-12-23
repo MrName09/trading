@@ -1,15 +1,1372 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T01:49:30Z",
+  "generated_at": "2026-12-23T19:32:56Z",
   "feeds": {
-    "businesswire-all": "ok (26)",
+    "businesswire-all": "ok (25)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
     "globenewswire-public": "ok (20)",
-    "finnhub": "ok (33)"
+    "finnhub": "ok (31)"
   },
   "items": [
+    {
+      "title": "The Inner Circle acknowledges Jessica R. Page, MSW, as a Pinnacle Professional Member Inner Circle of Excellence",
+      "url": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-jessica-r-page-msw-as-a-pinnacle-professional-member-inner-circle-of-excellence-302974463.html",
+      "published": "2026-12-23T19:27:00Z",
+      "summary": "TRUMBULL, Conn., Dec. 23, 2026 /PRNewswire/ -- Prominently featured in The Inner Circle, Jessica R. Page, MSW is acknowledged as a Pinnacle Professional Member Inner Circle of Excellence for her contributions to Psychedelic-Assisted Psychotherapy and Integrative Mental Health. Ms. Page is...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "231a6c4ee37c2436",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Wilentz Attorneys Samantha Stillo and Edward A. Malanda Admitted to Practice Before the U.S. Supreme Court",
+      "url": "https://www.prnewswire.com/news-releases/wilentz-attorneys-samantha-stillo-and-edward-a-malanda-admitted-to-practice-before-the-us-supreme-court-302974532.html",
+      "published": "2026-12-23T19:27:00Z",
+      "summary": "WOODBRIDGE, N.J., Dec. 23, 2026 /PRNewswire/ -- Wilentz, Goldman & Spitzer, P.A. attorneys Samantha Stillo and Edward A. Malanda, both members of the firm's Business and Commercial Litigation group, have been admitted to practice before the Supreme Court of the United States. Their...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8ae8ff202270b4e6",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tulip Innovation reicht in Deutschland drei Klagen wegen Patentverletzung gegen EVE Energy ein",
+      "url": "https://www.prnewswire.com/news-releases/tulip-innovation-reicht-in-deutschland-drei-klagen-wegen-patentverletzung-gegen-eve-energy-ein-302974531.html",
+      "published": "2026-12-23T19:23:00Z",
+      "summary": "BUDAPEST, Ungarn, 23. Dezember 2026 /PRNewswire/ -- Tulip Innovation hat vor dem Landgericht München drei Klagen wegen Patentverletzung gegen EVE Energy und einen Kunden eingereicht, der Batterien von EVE Energy in seinen Produkten verwendet In den Klagen wird eine Verletzung von Patenten...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a80fcadfa11f1ba0",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Berger Montague PC Investigating Potential Claims on Behalf of Investors in Freedom Holding Corp. (NASDAQ: FRHC)",
+      "url": "https://www.prnewswire.com/news-releases/berger-montague-pc-investigating-potential-claims-on-behalf-of-investors-in-freedom-holding-corp-nasdaq-frhc-302974458.html",
+      "published": "2026-12-23T19:19:00Z",
+      "summary": "PHILADELPHIA, Dec. 23, 2026 /PRNewswire/ -- National plaintiffs' law firm Berger Montague PC announces it is investigating potential claims on behalf of investors in Freedom Holding Corp. (NASDAQ: FRHC) (\"Freedom\" or the \"Company\"). The investigation concerns potential violations of the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "FRHC"
+      ],
+      "id": "d07f5587b3f8cb0a",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "EQUITY ALERT - The M&A Class Action Firm Continues to Investigate the Mergers - SIF, LITE, LIND and CARS - IS IT A FAIR DEAL FOR YOU?",
+      "url": "https://www.prnewswire.com/news-releases/equity-alert---the-ma-class-action-firm-continues-to-investigate-the-mergers--sif-lite-lind-and-cars---is-it-a-fair-deal-for-you-302974488.html",
+      "published": "2026-12-23T19:04:00Z",
+      "summary": "NEW YORK, Dec. 23, 2026 /PRNewswire/ -- Class Action Attorney Juan Monteverde with Monteverde & Associates PC (the \"M&A Class Action Firm\"), has recovered millions of dollars for shareholders, including $27.5 million in Aimmune Therapeutics and $17.5 million in American Capital, and is...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "275910738cd0d3a0",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "WAYNE COUNTY COMMUNITY COLLEGE DISTRICT IS FIRST IN MICHIGAN APPROVED TO OFFER WORKFORCE PELL GRANTS",
+      "url": "https://www.prnewswire.com/news-releases/wayne-county-community-college-district-is-first-in-michigan-approved-to-offer-workforce-pell-grants-302974523.html",
+      "published": "2026-12-23T19:02:00Z",
+      "summary": "DETROIT, Dec. 23, 2026 /PRNewswire/ -- Wayne County Community College District (WCCCD) announced today that it is the first institution in Michigan approved by the U.S. Department of Education to offer Workforce Pell Grants, a new form of federal aid that helps students pay for short-term...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bef5e9d20cdceda8",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "MV Transportation Congratulates Mark Aesch on Confirmation as FTA Administrator",
+      "url": "https://www.prnewswire.com/news-releases/mv-transportation-congratulates-mark-aesch-on-confirmation-as-fta-administrator-302974447.html",
+      "published": "2026-12-23T19:00:00Z",
+      "summary": "DALLAS, Dec. 23, 2026 /PRNewswire/ -- MV Transportation heartily congratulates Mark Aesch on his confirmation by the U.S. Senate as the 17th Administrator of the Federal Transit Administration (FTA) on December 20, 2026. We very much look forward to working with him and the FTA to address...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d8f57c258c94477c",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "The Inner Circle acknowledges Celine Ferland, DNP, APRN, ANP-C as a Pinnacle Professional Member Inner Circle of Excellence",
+      "url": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-celine-ferland-dnp-aprn-anp-c-as-a-pinnacle-professional-member-inner-circle-of-excellence-302974454.html",
+      "published": "2026-12-23T19:00:00Z",
+      "summary": "OLD TOWN, Maine, Dec. 23, 2026 /PRNewswire/ -- Prominently featured in The Inner Circle, Celine Ferland, DNP, APRN, ANP-C is acknowledged as a 3 Year Pinnacle for her contributions to Nursing and Healthcare. Celine Ferland, DNP, APRN, ANP-C, has devoted 50 years to nursing and healthcare,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9e76d04b9391b7b8",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Eightco Holdings hebt die rasanten Fortschritte von OpenAI im Bereich der KI, die weltweit zunehmende Verbreitung sowie die prognostizierten Forschungs- und Entwicklungsinvestitionen in Höhe von 212 Milliarden US-Dollar hervor",
+      "url": "https://www.prnewswire.com/news-releases/eightco-holdings-hebt-die-rasanten-fortschritte-von-openai-im-bereich-der-ki-die-weltweit-zunehmende-verbreitung-sowie-die-prognostizierten-forschungs--und-entwicklungsinvestitionen-in-hohe-von-212-milliarden-us-dollar-hervor-302974517.html",
+      "published": "2026-12-23T18:46:00Z",
+      "summary": "ARK schätzt, dass ChatGPT 1,4 Milliarden aktive Nutzer pro Woche erreicht hat, während OpenAI die KI-Intelligenz, die Automatisierung und die Entwicklung der nächsten Generation vorantreibt Eightco bietet ein indirektes Engagement in einigen der innovativsten Privatunternehmen, darunter...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9b49e35cba4244a0",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Lancement officiel du programme GAC CARE+ en Thaïlande pour redéfinir la mobilité sans souci à toutes les étapes du cycle de vie du véhicule",
+      "url": "https://www.prnewswire.com/news-releases/lancement-officiel-du-programme-gac-care-en-thailande-pour-redefinir-la-mobilite-sans-souci-a-toutes-les-etapes-du-cycle-de-vie-du-vehicule-302974516.html",
+      "published": "2026-12-23T18:46:00Z",
+      "summary": "BANGKOK, 22 décembre 2026 /PRNewswire/ -- En 2026, le 43e Salon international de l'automobile de Thaïlande a ouvert ses portes à Bangkok. Au cours de cet événement, Andrew Wang, directeur général de GAC Thaïlande, a prononcé un discours marquant le lancement officiel en Thaïlande de la...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b4e6aa5cef6fbe2a",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "RiverStreet Receives Court Approval for Sale of Assets to Novacap Portfolio Company All West Fiber, Positioning Company for Long-Term Growth Under New Ownership",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427083/0/en/riverstreet-receives-court-approval-for-sale-of-assets-to-novacap-portfolio-company-all-west-fiber-positioning-company-for-long-term-growth-under-new-ownership.html",
+      "published": "2026-12-23T18:41:00Z",
+      "summary": "Court Approval Follows Successful Completion of Competitive Auction Process",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "acfffc6447c6612f",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Christian Dior : Proposed tender offer for Christian Dior shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427082/0/en/christian-dior-proposed-tender-offer-for-christian-dior-shares.html",
+      "published": "2026-12-23T18:40:00Z",
+      "summary": "THIS PRESS RELEASE MAY NOT BE DISSEMINATED, DIRECTLY OR INDIRECTLY, IN ANY JURISDICTION WHERE ITS DISTRIBUTION, PUBLICATION, OR DISSEMINATION WOULD BE ILLEGAL",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "tender offer"
+      ],
+      "tickers": [],
+      "id": "8a4a0b794da03f9e",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Christian Dior : Projet d’offre publique du groupe familial Arnault sur les actions Christian Dior",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427082/0/fr/christian-dior-projet-d-offre-publique-du-groupe-familial-arnault-sur-les-actions-christian-dior.html",
+      "published": "2026-12-23T18:40:00Z",
+      "summary": "CE COMMUNIQUÉ NE PEUT PAS ÊTRE DIFFUSÉ, DIRECTEMENT OU INDIRECTEMENT, DANS TOUTE JURIDICTION DANS LAQUELLE LA DISTRIBUTION, LA PUBLICATION OU LA DIFFUSION SERAIT ILLÉGALE",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6d7ddd178f5883fa",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tulip Innovation Files Three Patent Infringement Actions in Germany Against EVE Energy",
+      "url": "https://www.prnewswire.com/news-releases/tulip-innovation-files-three-patent-infringement-actions-in-germany-against-eve-energy-302974511.html",
+      "published": "2026-12-23T18:32:00Z",
+      "summary": "BUDAPEST, Hungary, DECEMBER 23, 2026 /PRNewswire/ -- Tulip Innovation has filed three patent infringement actions before the Munich District Court against EVE Energy and a customer that uses EVE Energy batteries in its products. The actions allege infringement of patents covering...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "667d2f0f60c320ea",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "OREF's Kelly Fellowship Program Guides Early Career Orthopaedic Surgeons Toward Becoming the Next Generation of Leaders",
+      "url": "https://www.prnewswire.com/news-releases/orefs-kelly-fellowship-program-guides-early-career-orthopaedic-surgeons-toward-becoming-the-next-generation-of-leaders-302974484.html",
+      "published": "2026-12-23T18:30:00Z",
+      "summary": "ROSEMONT, Ill., Dec. 23, 2026 /PRNewswire/ -- Four early-career orthopaedic surgeons recently completed the Orthopaedic Research and Education Foundation (OREF)'s Michael P. Kelly Sr. Leadership Development Fellowship Program. The Kelly Fellowship Program is a mentorship program designed...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "17a7ba29b6f2bb7f",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tulip Innovation Files Three Patent Infringement Actions in Germany Against EVE Energy",
+      "url": "https://www.prnewswire.com/news-releases/tulip-innovation-files-three-patent-infringement-actions-in-germany-against-eve-energy-302974510.html",
+      "published": "2026-12-23T18:24:00Z",
+      "summary": "BUDAPEST, Hungary, DECEMBER 23, 2026 /PRNewswire/ -- Tulip Innovation has filed three patent infringement actions before the Munich District Court against EVE Energy and a customer that uses EVE Energy batteries in its products. The actions allege infringement of patents covering...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a1cef42c09e8ade3",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Standard Communities Surpasses $8 Billion AUM With $800M Multifamily Portfolio Acquisition",
+      "url": "http://www.businesswire.com/news/home/20261223240260/en/Standard-Communities-Surpasses-8-Billion-AUM-With-800M-Multifamily-Portfolio-Acquisition/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-23T18:22:00Z",
+      "summary": "LOS ANGELES--(BUSINESS WIRE)--Standard Communities, one of the nation's largest and fastest-growing affordable housing investors, developers and operators, today announced the acquisition of 26 affordable housing communities across 8 states, comprising 3,870 multifamily homes, with a total deal capitalization of $808.9 million. The purchase marks Standard’s first investments in New Hampshire and Maine, expanding its footprint to 26 states and Washington, D.C. Each of the properties will remain a",
+      "source": "finnhub:BusinessWire",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "003c729d3679c423",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "What Does Trip.com Group Limited's 17% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/what-does-tripcom-group-limiteds-17-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302974001.html",
+      "published": "2026-12-23T18:20:00Z",
+      "summary": "Suit alleges Trip.com Group Limited failed to disclose key facts to investors from April 30, 2024 through June 24, 2026; lead plaintiff deadline is January 29, 2027 BENSALEM TOWNSHIP, Pa., Dec. 23, 2026 /PRNewswire/ -- The Law Offices of Howard G. Smith today reported that a securities...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "65bff870f326d5b6",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "The Andrew McDonough B+ Foundation Awards $2.25M in Childhood Cancer Research Grants Following Record-Breaking Application Cycle",
+      "url": "https://www.prnewswire.com/news-releases/the-andrew-mcdonough-b-foundation-awards-2-25m-in-childhood-cancer-research-grants-following-record-breaking-application-cycle-302974507.html",
+      "published": "2026-12-23T18:20:00Z",
+      "summary": "WILMINGTON, Del., Dec. 23, 2026 /PRNewswire/ -- The Andrew McDonough B+ (Be Positive) Foundation announces the recipients of its Fall 2026 research grant cycle. Following a record-breaking 103 research proposals submitted, The B+ Foundation's Scientific Advisory Board selected 15...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ccd0bb9a49ae67be",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "What Does Medline, Inc.'s 17.9% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/what-does-medline-incs-17-9-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302974000.html",
+      "published": "2026-12-23T18:10:00Z",
+      "summary": "Suit alleges Medline, Inc. failed to disclose key facts to investors from December 16, 2025 through August 4, 2026; lead plaintiff deadline is January 25, 2027 BENSALEM TOWNSHIP, Pa., Dec. 23, 2026 /PRNewswire/ -- The Law Offices of Howard G. Smith today reported that a securities class...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "280ce0fee4bf017d",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "EDF: Orano and EDF secure the nuclear fuel cycle beyond 2040",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427072/0/en/edf-orano-and-edf-secure-the-nuclear-fuel-cycle-beyond-2040.html",
+      "published": "2026-12-23T18:10:00Z",
+      "summary": "Orano and EDF secure the nuclear fuel cycle beyond 2040",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f40c16a683431272",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "EDF : Orano et EDF sécurisent le cycle du combustible nucléaire au-delà de 2040",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427072/0/fr/edf-orano-et-edf-s%C3%A9curisent-le-cycle-du-combustible-nucl%C3%A9aire-au-del%C3%A0-de-2040.html",
+      "published": "2026-12-23T18:10:00Z",
+      "summary": "Orano et EDF sécurisent le cycle du combustible nucléaire au-delà de 2040",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "756f5041b67ce632",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FLORIDA SOUTHERN COLLEGE CELEBRATES DECEMBER 2026 COMMENCEMENT",
+      "url": "https://www.prnewswire.com/news-releases/florida-southern-college-celebrates-december-2026-commencement-302974504.html",
+      "published": "2026-12-23T18:05:00Z",
+      "summary": "LAKELAND, Fla., Dec. 23, 2026 /PRNewswire/ -- Florida Southern College celebrated the accomplishments of the Class of 2026 during its December Commencement ceremony on Saturday, Dec. 19, marking the College's 137th year of commencement ceremonies. Florida Southern College President Dr....",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4200b989b0624ad4",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Mangrove Partners Calls on Compass Diversified Holdings' Board to Let Shareholders Vote on ADW Capital's Nominees",
+      "url": "https://www.prnewswire.com/news-releases/mangrove-partners-calls-on-compass-diversified-holdings-board-to-let-shareholders-vote-on-adw-capitals-nominees-302974501.html",
+      "published": "2026-12-23T18:01:00Z",
+      "summary": "Urges Board not to use recently amended nomination rules or other defensive measures to prevent a contested election GREENWICH, Conn., Dec. 23, 2026 /PRNewswire/ -- Mangrove Partners (\"Mangrove\") today issued the following statement regarding the recent announcement made by ADW Capital...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9abf79bcce63cdb3",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Southeastern Tile Connection Helps ABCCM Bring Christmas to Local Families",
+      "url": "https://www.prnewswire.com/news-releases/southeastern-tile-connection-helps-abccm-bring-christmas-to-local-families-302974412.html",
+      "published": "2026-12-23T18:00:00Z",
+      "summary": "Southeastern Tile Connection's Mills River team volunteered with ABCCM's Christmas Angel program to pack holiday gifts for Buncombe County families. MILLS RIVER, N.C., Dec. 23, 2026 /PRNewswire/ -- Southeastern Tile Connection's Mills River team is helping make the holidays brighter for...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "041dc73cea595619",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "What Does ServiceNow, Inc.'s 27% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/what-does-servicenow-incs-27-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302973998.html",
+      "published": "2026-12-23T18:00:00Z",
+      "summary": "Suit alleges ServiceNow, Inc. failed to disclose key facts to investors from July 22, 2026 through October 28, 2026; lead plaintiff deadline is February 9, 2027 BENSALEM TOWNSHIP, Pa., Dec. 23, 2026 /PRNewswire/ -- The Law Offices of Howard G. Smith today reported that a securities class...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6a3674cdd4766c79",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "COMMUNIQUE DE PRESSE: BIGBEN: Mise à disposition du Rapport Financier Semestriel 2026-2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427066/0/fr/communique-de-presse-bigben-mise-%C3%A0-disposition-du-rapport-financier-semestriel-2026-2027.html",
+      "published": "2026-12-23T17:55:00Z",
+      "summary": "",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "77133939f8236b6b",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Epsilon Energy Ltd. Announces Borrowing Base Redetermination",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427065/0/en/epsilon-energy-ltd-announces-borrowing-base-redetermination.html",
+      "published": "2026-12-23T17:38:00Z",
+      "summary": "HOUSTON, Dec. 23, 2026 (GLOBE NEWSWIRE) -- Epsilon Energy Ltd. (“ Epsilon ” or the “ Company ”) (NASDAQ: EPSN) today announced the results of a borrowing base redetermination under the Company’s senior secured revolving credit facility (the “ Credit Facility ”), dated October 10, 2025, with Frost Bank and Texas Capital Bank (“ Lenders ”). Effective on December 23, 2026, the Lenders redetermined the borrowing base at $100 million and increased commitments to $100 million. The next redetermination is scheduled for the second quarter of 2027. There is currently $47.5 million outstanding on the Cr",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "EPSN"
+      ],
+      "id": "125f7d6916823a5a",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Admission of Further Securities to Trading",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427061/0/en/admission-of-further-securities-to-trading.html",
+      "published": "2026-12-23T17:30:00Z",
+      "summary": "Octopus Future Generations VCT plc",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cbc4082dffa8cb8b",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Admission of Further Securities to Trading",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427062/0/en/admission-of-further-securities-to-trading.html",
+      "published": "2026-12-23T17:30:00Z",
+      "summary": "Octopus Future Generations VCT plc",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b0a1be91a8e67147",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Protext Mobility, Inc. Announces Verification Milestone In Chairman-Led Equity Tokenisation Pilot And Details Vestascan’s Role",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427056/0/en/protext-mobility-inc-announces-verification-milestone-in-chairman-led-equity-tokenisation-pilot-and-details-vestascan-s-role.html",
+      "published": "2026-12-23T17:24:00Z",
+      "summary": "ProText Mobility completes its Chairman-funded equity token verification on Polygon Mainnet with VestaScan, without shareholder dilution",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "431c51c15d27a3e6",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Weekly share repurchase program transaction details",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427054/0/en/weekly-share-repurchase-program-transaction-details.html",
+      "published": "2026-12-23T17:23:00Z",
+      "summary": "Amsterdam, December 23, 2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4b399bcd7ceb4626",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "COMMUNIQUE DE PRESSE: NACON: Mise à disposition du Rapport Financier Semestriel 2026-2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427052/0/fr/communique-de-presse-nacon-mise-%C3%A0-disposition-du-rapport-financier-semestriel-2026-2027.html",
+      "published": "2026-12-23T17:18:00Z",
+      "summary": "",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b5e45833bb59140c",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Arcline-Backed Continental Aerospace Technologies Announces Acquisition of Aircraft Specialties Services",
+      "url": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aircraft-specialties-services-302974433.html",
+      "published": "2026-12-23T17:00:00Z",
+      "summary": "MOBILE, Ala., Dec. 23, 2026 /PRNewswire/ -- Continental Aerospace Technologies (\"Continental\") today announced the acquisition of Aircraft Specialties Services, Inc. (\"Aircraft Specialties\" or the \"Company\"). Continental was acquired by Arcline Investment Management (\"Arcline\") earlier...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "d5e6f0ad7eb7741b",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Vivoryon Therapeutics N.V. Extraordinary General Meeting Being Held on February 4, 2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427034/0/en/vivoryon-therapeutics-n-v-extraordinary-general-meeting-being-held-on-february-4-2027.html",
+      "published": "2026-12-23T17:00:00Z",
+      "summary": "Vivoryon Therapeutics N.V. Extraordinary General Meeting Being Held on February 4, 2027",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "59a12aa11f843f7b",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Mise à disposition du Rapport semestriel - Exercice intermédiaire au 30 septembre 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427035/0/fr/mise-%C3%A0-disposition-du-rapport-semestriel-exercice-interm%C3%A9diaire-au-30-septembre-2026.html",
+      "published": "2026-12-23T17:00:00Z",
+      "summary": "Vitry-le-François, France – 23 décembre 2026 à 18h00 (CET)",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bea38c52ebe71d40",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Transactions by persons discharging managerial responsibilities",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427036/0/en/transactions-by-persons-discharging-managerial-responsibilities.html",
+      "published": "2026-12-23T17:00:00Z",
+      "summary": "1. Details of the person discharging managerial responsibilities/person closely associated",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ca95a518129e0f41",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Transactions by persons discharging managerial responsibilities",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427037/0/en/transactions-by-persons-discharging-managerial-responsibilities.html",
+      "published": "2026-12-23T17:00:00Z",
+      "summary": "1. Details of the person discharging managerial responsibilities/person closely associated",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "237125869527c8ff",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Nexity enters into exclusive negociations for the sale of Studéa",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427038/0/en/nexity-enters-into-exclusive-negociations-for-the-sale-of-stud%C3%A9a.html",
+      "published": "2026-12-23T17:00:00Z",
+      "summary": "Nexity enters into exclusive negociations for the sale of Studéa",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b4786377333603c9",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Nexity entre en négociations exclusives en vue de la cession de Studéa",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427038/0/fr/nexity-entre-en-n%C3%A9gociations-exclusives-en-vue-de-la-cession-de-stud%C3%A9a.html",
+      "published": "2026-12-23T17:00:00Z",
+      "summary": "NEXITY ENTRE EN NÉGOCIATIONS EXCLUSIVES EN VUE DE LA CESSION DE STUDÉA, L’UN DES LEADERS DES RÉSIDENCES ÉTUDIANTES, AU GROUPE VALORITY",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "43f9d41f8b082227",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Transactions by persons discharging managerial responsibilities",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427039/0/en/transactions-by-persons-discharging-managerial-responsibilities.html",
+      "published": "2026-12-23T17:00:00Z",
+      "summary": "1. Details of the person discharging managerial responsibilities/person closely associated",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e69f6488800e6805",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Net Asset Value",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427040/0/en/net-asset-value.html",
+      "published": "2026-12-23T17:00:00Z",
+      "summary": "Octopus AIM VCT 2 plc",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3079ebb6fae868f9",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Transactions by persons discharging managerial responsibilities",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427041/0/en/transactions-by-persons-discharging-managerial-responsibilities.html",
+      "published": "2026-12-23T17:00:00Z",
+      "summary": "1. Details of the person discharging managerial responsibilities/person closely associated",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "78d4042ecfa086f8",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Michelin to acquire IMPREG Group, continuing its growth in Polymer Composite Solutions",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427013/0/en/michelin-to-acquire-impreg-group-continuing-its-growth-in-polymer-composite-solutions.html",
+      "published": "2026-12-23T16:45:00Z",
+      "summary": "Clermont-Ferrand, December 23, 2026",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "206ac54a9e60dbf4",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Michelin annonce l’acquisition d’IMPREG Group et poursuit le développement de son activité Polymer Composite Solutions",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427013/0/fr/michelin-annonce-l-acquisition-d-impreg-group-et-poursuit-le-d%C3%A9veloppement-de-son-activit%C3%A9-polymer-composite-solutions.html",
+      "published": "2026-12-23T16:45:00Z",
+      "summary": "Clermont-Ferrand, 23 décembre 2026",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "99f84746e2e9a507",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Eurobio Scientific: mise en oeuvre du retrait obligatoire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426998/0/fr/eurobio-scientific-mise-en-oeuvre-du-retrait-obligatoire.html",
+      "published": "2026-12-23T16:35:00Z",
+      "summary": "COMMUNIQUÉ DE PRESSE DU 23 DÉCEMBRE 2026",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "52180a1ca08d844b",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Surgery Partners gains as UnitedHealth adds ticking fee to offer",
+      "url": "https://seekingalpha.com/news/4686245-surgery-partners-gains-as-unitedhealth-adds-ticking-fee-to-offer?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-23T16:08:39Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2a7f19cd4470a43f",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Veeam Appoints Randhir Kalsi as Chief Customer Officer to Bring Customer-Facing Teams Together",
+      "url": "http://www.businesswire.com/news/home/20261223251009/en/Veeam-Appoints-Randhir-Kalsi-as-Chief-Customer-Officer-to-Bring-Customer-Facing-Teams-Together/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T16:05:00Z",
+      "summary": "SEATTLE--(BUSINESS WIRE)-- #AITrust--Veeam appoints Randhir Kalsi as CCO to lead Veeam’s post-sales organization bringing customer success, services and support together.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7bcc694ab47b38b9",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LTM推出BlueVerse™ QuantumAssure™以因應AI與量子時代的密碼學風險",
+      "url": "http://www.businesswire.com/news/home/20261222130868/zh-HK/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T16:00:00Z",
+      "summary": "印度孟買--(BUSINESS WIRE)--(美國商業資訊)-- 全球最大規模企業的商業創意合作夥伴LTM日前推出BlueVerse™ QuantumAssure™。這是一項量子安全轉型服務，旨在協助企業辨識密碼學風險、為採用後量子標準做好準備，並建立持久的密碼敏捷性。 隨著AI技術推動密碼分析能力的提升，以及量子運算對長期沿用的加密演算法構成威脅，各國安全機構與頂尖科技公司正不斷強調向後量子密碼學(PQC)移轉的緊迫性。由於惡意行為者目前已在竊取加密資料，以待在未來進行解密，量子安全現已成為董事會層級的優先事項。企業當下亟需更全面地瞭解其應用程式、基礎架構和網路中存在的各類密碼學風險。 BlueVerse QuantumAssure採用以風險為導向的方法來填補這一缺口，在以下三個時間層面優先推進後量子就緒工作： 立即保護：LTM透過核查密碼物料清單(CBOM)辨識高風險資料與網路路徑，並在全面移轉推進期間，透過部署量子安全VPN以及針對舊有系統的自我調整代理等戰術性解決方案提供保護。 中期移轉：LTM利用企業現有工具實現密碼資產清單的自動化管理，根據曝露程度和複雜性對修復工作進行優",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "40e338f797aa3765",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LTM、AI・量子時代の暗号リスクに対応する「BlueVerse™ QuantumAssure™」を発表",
+      "url": "http://www.businesswire.com/news/home/20261222421864/ja/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T16:00:00Z",
+      "summary": "インド・ムンバイ--(BUSINESS WIRE)--（ビジネスワイヤ） -- 世界の大手企業のビジネス・クリエイティビティ・パートナーであるLTMは、企業の耐量子化に向けた変革を支援するオファリング「BlueVerse™ QuantumAssure™」の提供を開始しました。暗号リスクの特定や、耐量子計算機暗号（PQC）標準への備えに加え、クリプト・アジリティ（暗号方式を迅速に切り替えられる能力）の長期的な確立を支援します。 AIによって暗号解読技術が高度化し、長年使われてきた暗号アルゴリズムが量子コンピューティングの脅威にさらされるなか、セキュリティ当局や大手テクノロジー企業は、PQCへの移行が急務であると訴えています。悪意のある攻撃者は、将来の解読を見据えて、暗号化されたデータをすでに収集し始めており、耐量子セキュリティは今や取締役会レベルの優先課題です。企業には、アプリケーション、インフラ、ネットワーク全体にわたる暗号リスクを、より包括的に把握することが求められています。 こうした課題に対し、BlueVerse QuantumAssureは、リスク主導のアプローチに基づき、PQ",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "245dbd9c5cae76a3",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LTM推出BlueVerse™ QuantumAssure™以应对AI与量子时代的密码学风险",
+      "url": "http://www.businesswire.com/news/home/20261222979920/zh-CN/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T16:00:00Z",
+      "summary": "印度孟买--(BUSINESS WIRE)--(美国商业资讯)-- 全球最大规模企业的商业创意合作伙伴LTM日前推出BlueVerse™ QuantumAssure™。这是一项量子安全转型服务，旨在帮助企业识别密码学风险、为采用后量子标准做好准备，并建立持久的密码敏捷性。 随着AI技术推动密码分析能力的提升，以及量子计算对长期沿用的加密算法构成威胁，各国安全机构与领先科技公司正不断强调向后量子密码学(PQC)迁移的紧迫性。由于恶意行为者目前已在窃取加密数据，以待在未来进行解密，量子安全现已成为董事会层面的优先事项。企业当下亟需更全面地了解其应用程序、基础设施和网络中存在的各类密码学风险。 BlueVerse QuantumAssure采用以风险为导向的方法来填补这一缺口，在以下三个时间维度内优先推进后量子就绪工作： 立即保护：LTM通过核查密码物料清单(CBOM)识别高风险数据与网络路径，并在全面迁移推进期间，通过部署量子安全VPN以及针对老旧系统的自适应代理等战术性解决方案提供保护。 中期迁移：LTM利用企业现有工具实现密码资产清单的自动化管理，根据暴露程度和复杂性对修复工作进行优先",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "96532b1aae0b67d8",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "شركة LTM تُطلق حل BlueVerse™ QuantumAssure™‎ لمجابهة المخاطر التشفيرية في عصر الذكاء الاصطناعي والكم",
+      "url": "http://www.businesswire.com/news/home/20261222378972/ar/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T15:59:00Z",
+      "summary": "مومباي، الهند--(BUSINESS WIRE)--أطلقت شركة LTM، شريك الابتكار التجاري لأكبر المؤسسات العالمية، BlueVerse™ QuantumAssure™‎، وهو حل التحول المقاوم للهجمات الكمومية، الذي يساعد المؤسسات على تحديد المخاطر التشفيرية، والاستعداد لمعايير ما بعد الكم، وبناء مرونة تشفيرية مستدامة.مع تعزيز الذكاء الاصطناعي لقدرات تحليل الشفرات، وما تشكّله الحوسبة الكمومية من تهديد لخوارزميات التشفير الراسخة منذ زمن طويل، تشدد الوكالات الأمنية وشركات التكنولوجيا الرائدة على ضرورة الإسراع بالانتقال إلى تقنيات التشفير ما بعد",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3de489d1c31ba76f",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "A LTM lança o BlueVerse™ QuantumAssure™ para enfrentar os riscos criptográficos na era da IA e da computação quântica",
+      "url": "http://www.businesswire.com/news/home/20261222364902/pt/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T15:50:00Z",
+      "summary": "MUMBAI, Índia--(BUSINESS WIRE)--A LTM, parceira estratégica em criatividade empresarial de algumas das maiores empresas do mundo, lançou o BlueVerse™ QuantumAssure™, uma solução de transformação com segurança quântica que ajuda as empresas a identificar riscos criptográficos, adequar-se aos padrões pós-quânticos e desenvolver agilidade criptográfica sustentável. À medida que a inteligência artificial avança na criptoanálise e a computação quântica ameaça algoritmos de criptografia consagrados,",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "34469944b803e8c6",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Samenvatting: LTM lanceert BlueVerse™ QuantumAssure™ om cryptografische risico’s in het AI- en kwantumtijdperk aan te pakken",
+      "url": "http://www.businesswire.com/news/home/20261222215106/nl/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T15:49:00Z",
+      "summary": "MUMBAI, India--(BUSINESS WIRE)--LTM, de Business Creativity-partner van ’s werelds grootste ondernemingen, heeft BlueVerse™ QuantumAssure™ gelanceerd. Dit kwantumveilige transformatieaanbod helpt bedrijven cryptografische risico’s in kaart te brengen, zich voor te bereiden op post-kwantumstandaarden en duurzame crypto-flexibiliteit op te bouwen. Nu AI de cryptanalyse vooruit helpt en kwantumcomputers een bedreiging vormen voor al lang bestaande versleutelingsalgoritmen, benadrukken beveiligings",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d1cce37b033fb87f",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LTM lance BlueVerse™ QuantumAssure™ pour faire face aux risques cryptographiques à l’ère de l’IA et de l’informatique quantique",
+      "url": "http://www.businesswire.com/news/home/20261222482252/fr/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T15:49:00Z",
+      "summary": "MUMBAI, Inde--(BUSINESS WIRE)--LTM, partenaire en matière de créativité d’entreprise des plus grandes sociétés mondiales, a lancé BlueVerse™ QuantumAssure™, une offre de transformation quantique sécurisée qui aide les entreprises à identifier les risques cryptographiques, à se préparer aux normes post-quantiques et à développer une agilité cryptographique durable. Alors que l’IA fait progresser la cryptanalyse et que l’informatique quantique menace les algorithmes de chiffrement établis de long",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1f47a218e320d1f5",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LTM lanza BlueVerse™ QuantumAssure™ para hacer frente a los riesgos criptográficos en la era de la IA y la computación cuántica",
+      "url": "http://www.businesswire.com/news/home/20261222677909/es/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T15:49:00Z",
+      "summary": "BOMBAY, India--(BUSINESS WIRE)--LTM, el socio de Creatividad Empresarial de las empresas más grandes del mundo, acaba de lanzar BlueVerse™ QuantumAssure™, una solución de transformación a prueba de cuántica que ayuda a las empresas a identificar riesgos criptográficos, prepararse para los estándares poscuánticos y desarrollar una agilidad criptográfica duradera. A medida que la IA avanza en el criptoanálisis y la computación cuántica amenaza los algoritmos de cifrado tradicionales, las agencias",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3f6a78d908bd9629",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Riassunto: LTM lancia BlueVerse™ QuantumAssure™ per affrontare il rischio crittografico nell'era quantistica e dell'intelligenza artificiale",
+      "url": "http://www.businesswire.com/news/home/20261222980356/it/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T15:49:00Z",
+      "summary": "MUMBAI, India--(BUSINESS WIRE)--LTM, il partner di Business Creativity per le più grandi aziende al mondo, ha lanciato BlueVerse™ QuantumAssure™, una soluzione di trasformazioni sicure contro i computer quantistici che aiuta le aziende a identificare i rischi, prepararsi per gli standard post-quantistici e realizzare un'agilità crittografica duratura. Mentre l'AI fa avanzare la crittoanalisi e il calcolo quantistico minaccia gli algoritmi di crittografia consolidati, le agenzie di sicurezza e l",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "10f5bfc4e4352376",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LTM stellt BlueVerse™ QuantumAssure™ vor: Schutz vor kryptografischen Risiken im Zeitalter von KI und Quantencomputing",
+      "url": "http://www.businesswire.com/news/home/20261222406804/de/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T15:48:00Z",
+      "summary": "MUMBAI, Indien--(BUSINESS WIRE)--LTM, Business Creativity-Partner der weltweit größten Unternehmen, bringt mit BlueVerse™ QuantumAssure™ ein Angebot für die quantensichere Transformation auf den Markt. Es unterstützt Unternehmen dabei, kryptografische Risiken zu erkennen, sich auf Post-Quanten-Standards vorzubereiten und dauerhafte Kryptoagilität aufzubauen – also die Fähigkeit, kryptografische Verfahren flexibel auszutauschen. KI macht die Kryptoanalyse immer leistungsfähiger, und Quantencompu",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "339a7d31809769be",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "حصول Expereo على شهادة Great Place to Work®‎ في المملكة المتحدة والإمارات العربية المتحدة والفلبين لعام 2026",
+      "url": "http://www.businesswire.com/news/home/20261222147573/ar/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T15:45:00Z",
+      "summary": "لندن--(BUSINESS WIRE)--حصلت شركة Expereo، العالمية الرائدة في تقديم خدمات الشبكات المُدارة الخدمية، على شهادة Great Place to Work®‎ في كل من الإمارات العربية المتحدة والمملكة المتحدة والفلبين لعام 2026، تقديرًا لالتزامها بترسيخ ثقافة عمل إيجابية وداعمة في كل عملياتها على مستوى العالم.تستند هذه الشهادات إلى استطلاعات رأي سرية للموظفين تُجريها Great Place to Work®‎، إذ تقيّم تجارب الموظفين في مجالات مختلفة، تشمل الثقة والشمول والقيادة والابتكار، ومدى انعكاس قيم الشركة على الحياة العملية اليومية. و",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "967fd04be03a1d42",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Century Living Acquires Former Regal Continental Theater Site in Denver, Begins Construction on Two-Building, 333-Unit Apartment Community",
+      "url": "https://www.prnewswire.com/news-releases/century-living-acquires-former-regal-continental-theater-site-in-denver-begins-construction-on-two-building-333-unit-apartment-community-302973344.html",
+      "published": "2026-12-23T14:56:00Z",
+      "summary": "Four-story apartment project near I-25 and Hampden Avenue will add studio, one- and two-bedroom units, along with community amenities and nearly 5,000 square feet of retail, with the first building expected in 2028 KEY TAKEAWAYS Century Living completes acquisition of former Regal...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "5134a1143bbe29c2",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "H.I.G. Capital Completes the Sale of CORE Linen Services",
+      "url": "https://www.prnewswire.com/news-releases/hig-capital-completes-the-sale-of-core-linen-services-302973262.html",
+      "published": "2026-12-23T14:30:00Z",
+      "summary": "MIAMI, Dec. 23, 2026 /PRNewswire/ -- H.I.G. Capital (\"H.I.G.\"), a leading global private capital firm, is pleased to announce the sale of its portfolio company, CORE Linen Services (\"CORE\" or the \"Company\"), to PureStar Linen Group, a portfolio company of Cornell Capital. Terms of the...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8c856dfd3746fcc7",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TransDigm's Extant Aerospace Completes Acquisition of Woodward Product Lines",
+      "url": "https://www.prnewswire.com/news-releases/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines-302974392.html",
+      "published": "2026-12-23T14:21:00Z",
+      "summary": "CLEVELAND, Dec. 23, 2026 /PRNewswire/ -- TransDigm Group Incorporated (NYSE: TDG) today announced that its wholly owned operating unit, Extant Aerospace, has successfully completed its acquisition of certain hydraulic actuation and motion control product lines and related assets from...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "TDG"
+      ],
+      "id": "17cd0303ae18f168",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completed its acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security",
+      "url": "https://seekingalpha.com/news/4686142-palo-alto-networks-to-acquire-terra-security?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-23T14:05:25Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "9e8797f35407aca7",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TransDigm's Extant Aerospace Completes Acquisition of Woodward Product Lines",
+      "url": "https://www.prnewswire.com/news-releases/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines-302974384.html",
+      "published": "2026-12-23T14:02:00Z",
+      "summary": "CLEVELAND, Dec. 23, 2026 /PRNewswire/ -- TransDigm Group Incorporated (NYSE: TDG) today announced that its wholly owned operating unit, Extant Aerospace, has successfully completed its acquisition of certain hydraulic actuation and motion control product lines and related assets from...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "TDG"
+      ],
+      "id": "cf329cc5bff99660",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completed its acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare Publishes Sixth Annual Impact Report",
+      "url": "http://www.businesswire.com/news/home/20261223351378/en/Cloudflare-Publishes-Sixth-Annual-Impact-Report/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T14:00:00Z",
+      "summary": "SAN FRANCISCO--(BUSINESS WIRE)--Cloudflare, Inc. (NYSE: NET), the leading connectivity cloud company, today published its sixth annual Impact Report showcasing its commitment to building a faster, more secure, and more sustainable Internet for everyone. Highlights include defending the United States midterm elections and civil society organizations worldwide from cyberthreats, equipping non-profits, startups, and students to build and thrive in the AI era, as well as accelerating the transition",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NET"
+      ],
+      "id": "8df5113d0a7e5386",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Boxlight Symphony 1.6 Helps Districts Reach Every School at Once and Gives Time Back to School Staff",
+      "url": "http://www.businesswire.com/news/home/20261223543564/en/Boxlight-Symphony-1.6-Helps-Districts-Reach-Every-School-at-Once-and-Gives-Time-Back-to-School-Staff/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T14:00:00Z",
+      "summary": "DULUTH, Ga.--(BUSINESS WIRE)--Boxlight Corporation (Nasdaq: BOXL), a leading provider of educational technology, campus communication, and safety solutions, today announced the release of Symphony 1.6, the latest update to its unified campus communication platform. The update tackles two challenges districts face every day: getting the right message to every school quickly when it matters most, and keeping communication systems running without adding to the workload of busy school staff.When an",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BOXL"
+      ],
+      "id": "b303551365a1c681",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+      "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
+      "published": "2026-12-23T14:00:00Z",
+      "summary": "Organizations will be able to continuously identify exposures, reveal real-world risk and remediate attack paths at machine speed. SANTA CLARA, Calif., Dec. 23, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "PANW"
+      ],
+      "id": "270ac51d5b4b3ef8",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "StoneOne Acquires EMCI and Com-Tech, Further Strengthening Its Security and Critical Communications Capabilities in Florida",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426770/0/en/stoneone-acquires-emci-and-com-tech-further-strengthening-its-security-and-critical-communications-capabilities-in-florida.html",
+      "published": "2026-12-23T14:00:00Z",
+      "summary": "Addition of Established Local Businesses Expands Customer Relationships and Service Network in a Key Growth Market Addition of Established Local Businesses Expands Customer Relationships and Service Network in a Key Growth Market",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "ebe0ef42a7acdb23",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Altria, Japan Tobacco make ‘final’ £40/share cash offer to buy Imperial",
+      "url": "https://seekingalpha.com/news/4686115-altria-japan-tobacco-make-final-40-share-cash-offer-to-buy-imperial?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-23T13:56:21Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "104593a71868b4d8",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "First Principles Tech Acquires PAIRIN, Strengthening Its AI-Native Workforce Development Offerings",
+      "url": "https://www.prnewswire.com/news-releases/first-principles-tech-acquires-pairin-strengthening-its-ai-native-workforce-development-offerings-302974061.html",
+      "published": "2026-12-23T13:47:00Z",
+      "summary": "The acquisition combines PAIRIN's established workforce development technology with First Principles Tech's AI-native products to help government agencies deliver personalized support that reflects the real lives of the people they serve. POTOMAC, Md., Dec. 23, 2026 /PRNewswire/ -- First...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "f45e8bfb4bf48785",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hometown Financial Group and Primary Bank Announce Mailing of Election Materials to and Election Deadline for Primary Bank Shareholders",
+      "url": "https://www.prnewswire.com/news-releases/hometown-financial-group-and-primary-bank-announce-mailing-of-election-materials-to-and-election-deadline-for-primary-bank-shareholders-302974068.html",
+      "published": "2026-12-23T13:45:00Z",
+      "summary": "EASTHAMPTON, Mass., Dec. 23, 2026 /PRNewswire/ -- Hometown Financial Group, Inc. (a Maryland corporation) (\"Hometown Financial Group\") and Primary Bank (OTCID: PRMY) announced today the mailing of the election materials and the deadline for shareholders of Primary Bank to elect the form...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bed2124e4635bb64",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - Irish Residential Properties REIT plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426755/0/en/form-8-3-irish-residential-properties-reit-plc.html",
+      "published": "2026-12-23T13:41:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "82900f5e7a49e08c",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "RapidAPI, the API Marketplace, Becomes an Independent Company",
+      "url": "https://www.prnewswire.com/news-releases/rapidapi-the-api-marketplace-becomes-an-independent-company-302974187.html",
+      "published": "2026-12-23T13:30:00Z",
+      "summary": "The API marketplace home to millions of registered developers begins its next chapter, recommitting to its community while building for a future where AI agents discover, access and pay for APIs Jumeau Capital LLC has acquired the Public API Marketplace business from Nokia and will...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "c6f5f63aea887ea0",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "QuSecure Crypto-Agility Platform Now Available Through GovSmart as Agencies Must Answer NSA Call to Accelerate PQC Migration",
+      "url": "http://www.businesswire.com/news/home/20261223248249/en/QuSecure-Crypto-Agility-Platform-Now-Available-Through-GovSmart-as-Agencies-Must-Answer-NSA-Call-to-Accelerate-PQC-Migration/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T13:00:00Z",
+      "summary": "SAN MATEO, Calif.--(BUSINESS WIRE)-- #GovSmart--QuSecure crypto-agility platform now available through GovSmart as agencies must answer NSA call to accelerate PQC migration.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a31606463dbe6db9",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LTM Launches BlueVerse™ QuantumAssure™ to Address Cryptographic Risk in the AI and Quantum Era",
+      "url": "http://www.businesswire.com/news/home/20261222728926/en/LTM-Launches-BlueVerse%E2%84%A2-QuantumAssure%E2%84%A2-to-Address-Cryptographic-Risk-in-the-AI-and-Quantum-Era/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T13:00:00Z",
+      "summary": "MUMBAI, India--(BUSINESS WIRE)---- $LTM #AI--LTM has launched BlueVerse™ QuantumAssure™, a quantum-safe transformation offering that helps enterprises identify cryptographic risks.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a87c2b1f798aa486",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Viking Mergers & Acquisitions Advises EMCI Wireless and Com-Tech on Their Sale to StoneOne",
+      "url": "https://www.prnewswire.com/news-releases/viking-mergers--acquisitions-advises-emci-wireless-and-com-tech-on-their-sale-to-stoneone-302973924.html",
+      "published": "2026-12-23T13:00:00Z",
+      "summary": "TAMPA, Fla. and SEBRING, Fla., Dec. 23, 2026 /PRNewswire/ -- Viking Mergers & Acquisitions today announced that it served as the M&A advisor to EMCI Wireless (\"EMCI\") and Com-Tech Telecommunications (\"Com-Tech\"), two complementary Florida-based providers of critical communications and...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "27384496cef85fd7",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Clairvest Agrees to Acquire Terre Haute and del Lago from Churchill Downs",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426689/0/en/clairvest-agrees-to-acquire-terre-haute-and-del-lago-from-churchill-downs.html",
+      "published": "2026-12-23T12:30:00Z",
+      "summary": "TORONTO, Dec. 23, 2026 (GLOBE NEWSWIRE) -- Clairvest Group Inc. (TSX: CVG) (“CVG”) today announced that it, together with Clairvest-managed funds (collectively “Clairvest”), has entered into agreements to acquire Terre Haute Casino Resort (“Terre Haute”) and del Lago Resort & Casino (“del Lago”) from Churchill Downs Incorporated (NASDAQ: CHDN) (“Churchill Downs”) in two separate transactions.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "CHDN"
+      ],
+      "id": "35de7b2bbb375b55",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Qnity Electronics invests $38M to expand semiconductor manufacturing and R&D in Taiwan",
+      "url": "https://seekingalpha.com/news/4686054-qnity-electronics-invests-38m-to-expand-semiconductor-manufacturing-and-rd-in-taiwan?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-23T12:03:21Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a8564fbe0148d858",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Pulmatrix, Inc. Announces Reverse Stock Split in Connection with the Proposed Merger with Eos SENOLYTIX",
+      "url": "https://www.prnewswire.com/news-releases/pulmatrix-inc-announces-reverse-stock-split-in-connection-with-the-proposed-merger-with-eos-senolytix-302974167.html",
+      "published": "2026-12-23T12:00:00Z",
+      "summary": "Common Stock Will Begin Trading on Split-Adjusted Basis on Monday, December 28, 2026 FRAMINGHAM, Mass., Dec. 23, 2026 /PRNewswire/ -- Pulmatrix, Inc. (Nasdaq: PULM) (\"Pulmatrix\" or the \"Company\"), a biopharmaceutical company that has focused on the development of novel inhaled therapeutic...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [
+        "PULM"
+      ],
+      "id": "35873ad468430655",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Highway Holdings Projects Adding US$8.5 Million in Annual Revenue from German Acquisition",
+      "url": "https://www.prnewswire.com/news-releases/highway-holdings-projects-adding-us8-5-million-in-annual-revenue-from-german-acquisition-302974309.html",
+      "published": "2026-12-23T12:00:00Z",
+      "summary": "Proposed transaction expands Tier 1 automotive business, with profitability projected from 2027 HONG KONG, Dec. 23, 2026 /PRNewswire/ -- Highway Holdings Limited (Nasdaq: HIHO) (the \"Company\" or \"Highway Holdings\") today announced that its 51%-owned subsidiary, Regent-Feinbau Adermann...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "HIHO"
+      ],
+      "id": "4b84c08bffbb7a66",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Qnity Enters Agreement to Acquire Taiwan Campus to Meet Accelerating AI Demand for Advanced Chips and Advanced Packaging",
+      "url": "http://www.businesswire.com/news/home/20261223903021/en/Qnity-Enters-Agreement-to-Acquire-Taiwan-Campus-to-Meet-Accelerating-AI-Demand-for-Advanced-Chips-and-Advanced-Packaging/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T11:45:00Z",
+      "summary": "WILMINGTON, Del.--(BUSINESS WIRE)--Qnity Electronics, Inc. (“Qnity”) (NYSE: Q), a premier technology solutions leader across the semiconductor value chain, today announced a $38 million strategic investment to expand its advanced semiconductor manufacturing and research and development (R&D) capabilities in Hsinchu Science Park, Taiwan. The acquisition is expected to close in the first half of 2027, subject to receipt of required regulatory approvals and other customary closing conditions.",
+      "source": "businesswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [
+        "Q"
+      ],
+      "id": "463ee7ad6df11f51",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Solidion Technology (NASDAQ: STI) Completes All-Cash Acquisition of Expion Energy's (NASDAQ: ENGY) Lithium Iron Phosphate Battery Business, Accelerating Commercialization Strategy",
+      "url": "https://www.prnewswire.com/news-releases/solidion-technology-nasdaq-sti-completes-all-cash-acquisition-of-expion-energys-nasdaq-engy-lithium-iron-phosphate-battery-business-accelerating-commercialization-strategy-302974052.html",
+      "published": "2026-12-23T11:00:00Z",
+      "summary": "DALLAS, Dec. 23, 2026 /PRNewswire/ -- Solidion Technology, Inc. (NASDAQ: STI) (\"Solidion Technology\" or \"the Company\"), an advanced battery technology solutions provider, today announced that it has completed its previously announced all-cash acquisition of Expion Energy's (NASDAQ: ENGY)...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "ENGY",
+        "STI"
+      ],
+      "id": "fe4dcb82ee3aa754",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - Gresham House Energy Storage Fund Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426611/0/en/form-8-3-gresham-house-energy-storage-fund-plc.html",
+      "published": "2026-12-23T10:13:00Z",
+      "summary": "8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "37753ad22cdebadf",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - Gamma Communications Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426608/0/en/man-group-plc-form-8-3-gamma-communications-plc.html",
+      "published": "2026-12-23T10:01:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a841f000cc68c843",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FreeCast CEO Issues 2026 Year-End Letter to Shareholders",
+      "url": "http://www.businesswire.com/news/home/20261223195826/en/FreeCast-CEO-Issues-2026-Year-End-Letter-to-Shareholders/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T10:00:00Z",
+      "summary": "ORLANDO, Fla.--(BUSINESS WIRE)---- $CAST--A Reflection on Our First Year as a Public Company",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "499f96bd366af15d",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - RHI Magnesita N.V.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426607/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html",
+      "published": "2026-12-23T10:00:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4063977346a194ab",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - Vesuvius Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426606/0/en/man-group-plc-form-8-3-vesuvius-plc.html",
+      "published": "2026-12-23T09:58:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8e7ef23aabd11968",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - PROLOGIS INC - Ordinary Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426604/0/en/dimensional-fund-advisors-ltd-form-8-3-prologis-inc-ordinary-shares.html",
+      "published": "2026-12-23T09:48:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c2699587167cb72e",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - Ramsdens Holdings Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426591/0/en/form-8-3-ramsdens-holdings-plc.html",
+      "published": "2026-12-23T09:16:00Z",
+      "summary": "Downing LLP LEI: 213800G3X76VBG9SB504 23 December 2026 Form 8.3 re. Ramsdens Holdings Plc",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7a5d0317f08d4630",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.5 (EPT/RI) - Pharos Energy Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426590/0/en/form-8-5-ept-ri-pharos-energy-plc.html",
+      "published": "2026-12-23T09:05:00Z",
+      "summary": "PUBLIC DEALING DISCLOSURE BY AN EXEMPT PRINCIPAL TRADER WITH RECOGNISED INTERMEDIARY STATUS DEALING IN A CLIENT-SERVING CAPACITY Rule 8.5 of the Takeover Code (the “Code”",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fb0bbc06f8a2c0e6",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "MiMedx, Sanara MedTech announce termination of FTC waiting period",
+      "url": "https://seekingalpha.com/news/4685996-mimedx-sanara-medtech-announce-termination-of-ftc-waiting-period?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-23T07:16:36Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f4cbdfe95107b466",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": [
+        {
+          "category": "antitrust",
+          "label": "Antitrust / reglementare",
+          "severity": "medium",
+          "keyword": "FTC"
+        }
+      ]
+    },
+    {
+      "title": "Secomea begrüßt Eurazeo als neuen Wachstumspartner",
+      "url": "https://www.prnewswire.com/news-releases/secomea-begruWt-eurazeo-als-neuen-wachstumspartner-302974219.html",
+      "published": "2026-12-23T06:51:00Z",
+      "summary": "Eurazeo hat einen Vertrag zum Erwerb einer Mehrheitsbeteiligung am dänischen Unternehmen unterzeichnet. Mitgründer und Geschäftsführer Michael Ferdinandsen wird gemeinsam mit Eurazeo reinvestieren. KOPENHAGEN, Dänemark, 23. Dezember 2026 /PRNewswire/ -- Secomea, ein weltweit tätiger...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7da978a1380ac602",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "US Healthcare Giant Care Holdings Enters India via LOI with Spice Lounge Food Works",
+      "url": "https://www.prnewswire.com/news-releases/us-healthcare-giant-care-holdings-enters-india-via-loi-with-spice-lounge-food-works-302974220.html",
+      "published": "2026-12-23T06:51:00Z",
+      "summary": "HYDERABAD, India and WOODBRIDGE, N.J., Dec. 23, 2026 /PRNewswire/ -- Aviexa Solutions, a U.S. entity owned by New Jersey-based healthcare technology holding company Care Holdings Inc., is the focus of a proposed acquisition by Spice Lounge Food Works Limited (BSE: 539895). The proposed...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "b237651a1530a812",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Munters signs an agreement to divest its FoodTech business area Speria",
+      "url": "https://www.prnewswire.com/news-releases/munters-signs-an-agreement-to-divest-its-foodtech-business-area-speria-302974217.html",
+      "published": "2026-12-23T06:49:00Z",
+      "summary": "STOCKHOLM, Dec. 23, 2026 /PRNewswire/ -- Munters Group AB (publ) (\"Munters\" or the \"Group\") has signed a binding agreement to divest its FoodTech business area (\"FoodTech\" or \"Speria\"), to Big Dutchman AG, for an enterprise value of BSEK 2.7 billion on a cash and debt free basis. The...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f86e6a0ee3fe1e14",
+      "fetched_at": "2026-12-23T19:32:55Z",
+      "risk_tags": []
+    },
     {
       "title": "CORRECTING and REPLACING Zero Networks Reports Surging Demand for Automated Microsegmentation as Cybercriminals Target Global Law Firms",
       "url": "http://www.businesswire.com/news/home/20261222008240/en/CORRECTING-and-REPLACING-Zero-Networks-Reports-Surging-Demand-for-Automated-Microsegmentation-as-Cybercriminals-Target-Global-Law-Firms/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",

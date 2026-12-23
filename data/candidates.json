@@ -1,7 +1,210 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T01:49:25Z",
+  "generated_at": "2026-12-23T19:32:50Z",
   "candidates": [
+    {
+      "accession": "0001999371-26-028366",
+      "form": "SC TO-C",
+      "filed_date": "2026-12-23",
+      "company_name": "DESTINATION XL GROUP, INC.",
+      "cik": 813298,
+      "ticker": "DXLG",
+      "all_tickers": [
+        "DXLG"
+      ],
+      "filer_name": "FBB Holdings I, Inc.",
+      "filer_cik": 1771792,
+      "filer_ticker": null,
+      "items": [],
+      "score": 16,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "per share in cash",
+        "agreement and plan of merger",
+        "offer to purchase"
+      ],
+      "snippet": "SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE TO Tender Offer Statement Under Section 14(d)(1) or 13(e)(1) of the Securities Exchange Act of 1934 DESTINATION XL GROUP, INC. (Name of Subject Company) FBB HOLDINGS I, INC., CHARLESBANK CAPITAL PARTNERS, LLC, CERBERUS CAPITAL MANAGEMENT, L.P., ARBOUR LANE CAPITAL MANAGEMENT, L.P. and OAKTREE CAPITAL MANAGEMENT, L.P. (Name of Filing Persons (Offerors)) Common Stock, par value $0.01 per share (Title of Class of Securities) 25065K104 (CUSIP Number of Class of Securities) Jim Fogarty FBB Holdings I, Inc. One New York Plaza New York, NY 10004 (212) 613-9500 (Name, Address and Telephone Number of Person Authorized to Receive Notices and Communications on Behalf of Filing Persons) Copy to: Benet J. O’Reilly, Esq. Helena K. Grannis, Esq. Timothy J. Saviola, Esq. Cleary Gottlieb Steen & Hamilton LLP One Liberty Plaza New York, New York 10006 (212) 225-2000 Brian Bolin, Esq. Thomas V. de la Bastide III, Esq. Christodoulos Kaoutzanis, Esq. Samita K. Ahmad, Esq. Paul, Weiss, Rifkind, Wharton & Garrison LLP 1345 Avenue of the Americas New York, New York 10105 (212) 373-3000 ☐ Check the box if any part of the fee is offset as provided by Rule 0-11(a)(2) and identify the filing with which the offsetting fee was previously paid. Identify the previous filing by registration statement number, or the Form or Schedule and date of its filing. Amount Previously Paid: N/A Filing Party: N/A Form or Registration No.: N/A Date Filed: N/A ☒ Check the box if the filing relates solely to preliminary communications made before the commencement of a tender offer. Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to Rule 13e-3. ☐ amendment to Schedule 13D under Rule 13d-2. Check the following box if the filing is a final amendment reporting the results of t",
+      "context": "…ommon stock, par value $0.01 per share (the “ Shares ”), of Destination XL Group, Inc., a Delaware corporation (the “ Company ”), at a price of $0.85 per Share in cash, with the number of Shares sought and the price per Share to be adjusted proportionately to reflect any reverse stock split effected…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/813298/000199937126028366/0001999371-26-028366-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/813298/0001999371-26-028366.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-23T19:32:43Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001628280-26-081047",
+      "form": "425",
+      "filed_date": "2026-12-23",
+      "company_name": "Hometown Financial Group, Inc./MD",
+      "cik": 2152644,
+      "ticker": "HFG",
+      "all_tickers": [
+        "HFG"
+      ],
+      "filer_name": "Hometown Financial Group, Inc./MD",
+      "filer_cik": 2152644,
+      "filer_ticker": "HFG",
+      "items": [],
+      "score": 6,
+      "matched_keywords": [
+        "merger agreement",
+        "in cash, without interest"
+      ],
+      "snippet": "Document Hometown Financial Group and Primary Bank Announce Mailing of Election Materials to and Election Deadline for Primary Bank Shareholders EASTHAMPTON, Mass., Dec. 23, 2026 /PRNewswire/ -- Hometown Financial Group, Inc. (a Maryland corporation) (“Hometown Financial Group”) and Primary Bank (OTCID: PRMY) announced today the mailing of the election materials and the deadline for shareholders of Primary Bank to elect the form of consideration that they wish to receive in Primary Bank’s proposed merger with Hometown Financial Group. The proposed merger remains subject to the receipt of Primary Bank shareholder approval, the completion of the mutual to stock conversion of Hometown Financial Group, MHC and certain regulatory approvals, as well as the satisfaction of certain other customary closing conditions. The companies expect to complete the proposed merger in the first quarter of 2027. Primary Bank shareholders who wish to elect to receive either Hometown Financial Group common stock or cash, or a combination thereof, in exchange for their shares of Primary Bank common stock must deliver a properly completed Election Form to Continental Stock Transfer & Trust Company prior to 5:00 p.m., Eastern Time, on Tuesday, January 19, 2027. Election materials were mailed to Primary Bank shareholders on or about December 23, 2026. Upon the terms and subject to the conditions of the merger agreement, at the effective time of the merger (the “Effective Time”), each share of Primary Bank common stock issued and outstanding immediately prior to the Effective Time will be converted into the right to receive, at the election of the holder thereof, and subject to adjustment and proration, as applicable, (i) $33.00 in cash, without interest, or (ii) 3.1 shares of Hometown Financial Group, Inc. (a Maryland corporation) common stock. Primary Bank shareholders who have questions regarding the election materials should contact Laurel Hill Advisory Group at (888) 742-1305. Banks and br",
+      "context": "…2027. Election materials were mailed to Primary Bank shareholders on or about December 23, 2026. Upon the terms and subject to the conditions of the merger agreement, at the effective time of the merger (the “Effective Time”), each share of Primary Bank common stock issued and outstanding immediate…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2152644/000162828026081047/0001628280-26-081047-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2152644/0001628280-26-081047.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-23T19:32:34Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-507513",
+      "form": "425",
+      "filed_date": "2026-12-23",
+      "company_name": "UMB FINANCIAL CORP",
+      "cik": 101382,
+      "ticker": "UMBF",
+      "all_tickers": [
+        "UMBF",
+        "UMBFO"
+      ],
+      "filer_name": "UMB FINANCIAL CORP",
+      "filer_cik": 101382,
+      "filer_ticker": "UMBF",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "425 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of The Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 23, 2026 UMB FINANCIAL CORPORATION (Exact name of registrant as specified in its charter) Missouri 001-38481 43-0903811 (State or other jurisdiction of incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 1010 Grand Blvd., Kansas City, MO 64106 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (816) 860-7000 N/A (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Exchange Act: Title of Each Class Trading Symbol Name of Exchange on which Registered Common Stock, $1.00 par value UMBF The NASDAQ Global Select Market Depositary Shares, each representing a 1/400th interest in a share of 7.750% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series B UMBFO The NASDAQ Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elect",
+      "context": "…n, a national bank and a direct, wholly owned subsidiary of UMB (“UMBNA”), with UMBNA continuing as the surviving bank in the Merger, pursuant to the Agreement and Plan of Merger (the “Merger Agreement”), dated October 27, 2026, by and among El Dorado, UMB and UMBNA. The closing of the Merger is exp…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/101382/000119312526507513/0001193125-26-507513-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/101382/0001193125-26-507513.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-23T19:32:34Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001185185-26-006207",
+      "form": "425",
+      "filed_date": "2026-12-23",
+      "company_name": "NeoCryo Inc",
+      "cik": 2134863,
+      "ticker": "NYO",
+      "all_tickers": [
+        "NYO"
+      ],
+      "filer_name": "Blueport Acquisition Ltd",
+      "filer_cik": 2064177,
+      "filer_ticker": "BPAC",
+      "items": [],
+      "score": 4,
+      "matched_keywords": [
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 Form 8-K Current Report Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 December 22, 2026 Date of Report (Date of earliest event reported) Blueport Acquisition Ltd (Exact name of Registrant as specified in its charter) Cayman Islands 001-42947 N/A (State or other jurisdiction of incorporation) (Commission File Number) (I.R.S. Employer Identification Number) 366 Madison Ave 9th Floor New York, NY 10017 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: (212) 829-8937 N/A (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A Ordinary Shares, par value of $0.0001 per share BPAC The Nasdaq Stock Market LLC Rights, each entitling the holder to receive one-sixth (1/6) of one Class A Ordinary Share BPACR The Nasdaq Stock Market LLC Units, each consisting of one Class A Ordinary Share and one Right to receive one-sixth (1/6) of one Class A Ordinary Share BPACU The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has el",
+      "context": "…ine if sought by Blueport; (iv) the failure to satisfy the conditions to the consummation of the Proposed Transactions, including the approval of the Agreement and Plan of Merger dated May 1, 2026 (as it may be amended, the “Business Combination Agreement”) by the shareholders of Blueport and SingAu…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2134863/000118518526006207/0001185185-26-006207-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2134863/0001185185-26-006207.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-23T19:32:35Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001185185-26-006205",
+      "form": "8-K",
+      "filed_date": "2026-12-23",
+      "company_name": "Blueport Acquisition Ltd",
+      "cik": 2064177,
+      "ticker": "BPAC",
+      "all_tickers": [
+        "BPAC",
+        "BPACR",
+        "BPACU"
+      ],
+      "filer_name": "Blueport Acquisition Ltd",
+      "filer_cik": 2064177,
+      "filer_ticker": "BPAC",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 4,
+      "matched_keywords": [
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 Form 8-K Current Report Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 December 22, 2026 Date of Report (Date of earliest event reported) Blueport Acquisition Ltd (Exact name of Registrant as specified in its charter) Cayman Islands 001-42947 N/A (State or other jurisdiction of incorporation) (Commission File Number) (I.R.S. Employer Identification Number) 366 Madison Ave 9th Floor New York , NY 10017 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: ( 212 ) 829-8937 N/A (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A Ordinary Shares, par value of $0.0001 per share BPAC The Nasdaq Stock Market LLC Rights, each entitling the holder to receive one-sixth (1/6) of one Class A Ordinary Share BPACR The Nasdaq Stock Market LLC Units, each consisting of one Class A Ordinary Share and one Right to receive one-sixth (1/6) of one Class A Ordinary Share BPACU The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has",
+      "context": "…ine if sought by Blueport; (iv) the failure to satisfy the conditions to the consummation of the Proposed Transactions, including the approval of the Agreement and Plan of Merger dated May 1, 2026 (as it may be amended, the “Business Combination Agreement”) by the shareholders of Blueport and SingAu…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526006205/0001185185-26-006205-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2064177/0001185185-26-006205.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-23T19:32:42Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001140361-26-049341",
+      "form": "8-K",
+      "filed_date": "2026-12-23",
+      "company_name": "Baldwin Insurance Group, Inc.",
+      "cik": 1781755,
+      "ticker": "BWIN",
+      "all_tickers": [
+        "BWIN"
+      ],
+      "filer_name": "Baldwin Insurance Group, Inc.",
+      "filer_cik": 1781755,
+      "filer_ticker": "BWIN",
+      "items": [
+        "1.01",
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 December 22, 2026 Date of Report (Date of earliest event reported) The Baldwin Insurance Group, Inc. (Exact Name of Registrant as Specified in Charter) Delaware 001-39095 61-1937225 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 4211 W. Boy Scout Blvd. , Suite 800 , Tampa , Florida 33607 (Address of Principal Executive Offices) (Zip Code) Not Applicable (Former name, former address and former fiscal year, if changed since last year) (Registrant’s telephone number, including area code): ( 866 ) 279-0698 Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A Common Stock, $0.01 par value BWIN Nasdaq Global Select Market Indicate by check mark whether the Registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the Registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) o",
+      "context": "…reement. As previously disclosed, on September 14, 2026, The Baldwin Insurance Group, Inc., a Delaware corporation (the “ Company ”), entered into an Agreement and Plan of Merger (the “ Merger Agreement ”) by and among the Company, The Baldwin Insurance Group Holdings, LLC, a Delaware limited liabil…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1781755/000114036126049341/0001140361-26-049341-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1781755/0001140361-26-049341.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-23T19:32:39Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-140315",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-23",
+      "company_name": "Surgery Partners, Inc.",
+      "cik": 1638833,
+      "ticker": "SGRY",
+      "all_tickers": [
+        "SGRY"
+      ],
+      "filer_name": "Surgery Partners, Inc.",
+      "filer_cik": 1638833,
+      "filer_ticker": "SGRY",
+      "items": [],
+      "score": 15,
+      "matched_keywords": [
+        "merger agreement",
+        "per share in cash",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "termination fee"
+      ],
+      "snippet": "tm2630555-6_defm14a - none - 24.5554989s Table of Contents UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 ​ SCHEDULE 14A PROXY STATEMENT PURSUANT TO SECTION 14(a) OF THE SECURITIES EXCHANGE ACT OF 1934 ​ Filed by the Registrant ☒ Filed by a Party other than the Registrant ☐ Check the appropriate box: ☐ Preliminary Proxy Statement ​ ☐ Confidential, for Use of the Commission Only (as permitted by Rule 14a-6)(e)(2)) ​ ☒ Definitive Proxy Statement ​ ☐ Definitive Additional Materials ​ ☐ Soliciting Material under §240.14a-12 ​ SURGERY PARTNERS, INC. ​ (NAME OF REGISTRANT AS SPECIFIED IN ITS CHARTER) ​ N/A ​ (NAME OF PERSON(S) FILING PROXY STATEMENT, IF OTHER THAN THE REGISTRANT) ​ Payment of Filing Fee (Check all boxes that apply): ☐ No fee required. ​ ☒ Fee paid previously with preliminary materials. ​ ☐ Fee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11. ​ Table of Contents SURGERY PARTNERS, INC. 340 Seven Springs Way, Suite 600 Brentwood, Tennessee 37027 To the Stockholders of Surgery Partners, Inc.: You are cordially invited to attend a special meeting of stockholders (together with any adjournment, postponement, or other delay thereof, the “ Special Meeting ”) of Surgery Partners, Inc., a Delaware corporation (“ Surgery Partners ” or the “ Company ”). The Special Meeting will be held on January 25, 2027 at 10:00 a.m., Central Time. You may attend the Special Meeting via a live interactive webcast on the internet at meetnow.global/MSL9MG7. You will be able to listen to the Special Meeting live and submit a proxy online. We believe that a virtual meeting provides expanded access, improved communication and cost savings for our stockholders. At the Special Meeting, you will be asked to consider and vote on a proposal to adopt the Agreement and Plan of Merger, dated as of October 23, 2026, as amended by Amendment No. 1 to Agreement and Plan of Merger, dated as of November 8, 2026 (and as it may be",
+      "context": "…shment or expectation of the Merger and together with interest thereon, as described in the accompanying proxy statement) in lieu of receiving $25.00 per share in cash and any additional payments pursuant to the Merger Agreement if the Merger is completed, as determined in accordance with Section 26…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1638833/0001104659-26-140315.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-23T19:32:43Z",
+      "status": "new"
+    },
     {
       "accession": "0001628280-26-080771",
       "form": "8-K",
@@ -344,6 +547,37 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1321732/0000950103-26-019676.txt",
       "source": "current-feed",
       "found_at": "2026-12-23T00:20:20Z",
+      "status": "new"
+    },
+    {
+      "accession": "0000950103-26-019675",
+      "form": "8-K",
+      "filed_date": "2026-12-22",
+      "company_name": "Penumbra Inc",
+      "cik": 1321732,
+      "ticker": "PEN",
+      "all_tickers": [
+        "PEN"
+      ],
+      "filer_name": "Penumbra Inc",
+      "filer_cik": 1321732,
+      "filer_ticker": "PEN",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 10,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "in cash, without interest"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 22, 2026 Penumbra, Inc. (Exact Name of Registrant as Specified in Its Charter) Delaware 001-37557 05-0605598 (State or Other Jurisdiction of Incorporation) (Commission File Number) (I.R.S. Employer Identification Number) One Penumbra Place Alameda , CA 94502 (Address of Principal Executive Offices) ( 510 ) 748-3200 Registrant’s Telephone Number, Including Area Code Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, Par value $0.001 per share PEN The New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01. Other Events. Mailing of Election Materials As previously disclosed, on January 14, 2026, Penumbra, Inc.,",
+      "context": "…. Mailing of Election Materials As previously disclosed, on January 14, 2026, Penumbra, Inc., a Delaware corporation (the “Company”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) among the Company, Boston Scientific Corporation, a Delaware corporation (“Parent”), and Pinehur…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1321732/000095010326019675/0000950103-26-019675-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1321732/0000950103-26-019675.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-23T19:32:48Z",
       "status": "new"
     },
     {

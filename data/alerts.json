@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T01:49:30Z",
+  "generated_at": "2026-12-23T19:32:57Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,204 @@
     }
   },
   "alerts": [
+    {
+      "id": "bd72f91b24b3",
+      "key": "candidate:0001999371-26-028366",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: DESTINATION XL GROUP, INC. (DXLG)",
+      "message": "SC TO-C din 2026-12-23, scor 16; cuvinte: merger agreement, tender offer, per share in cash, agreement and plan of merger, offer to purchase",
+      "ticker": "DXLG",
+      "link": "https://www.sec.gov/Archives/edgar/data/813298/000199937126028366/0001999371-26-028366-index.htm",
+      "created_at": "2026-12-23T19:32:57Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 16,
+      "form": "SC TO-C"
+    },
+    {
+      "id": "767189a1f55a",
+      "key": "candidate:0001628280-26-081047",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Hometown Financial Group, Inc./MD (HFG)",
+      "message": "425 din 2026-12-23, scor 6; cuvinte: merger agreement, in cash, without interest",
+      "ticker": "HFG",
+      "link": "https://www.sec.gov/Archives/edgar/data/2152644/000162828026081047/0001628280-26-081047-index.htm",
+      "created_at": "2026-12-23T19:32:57Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 6,
+      "form": "425"
+    },
+    {
+      "id": "3a692f2c2609",
+      "key": "candidate:0001193125-26-507513",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: UMB FINANCIAL CORP (UMBF)",
+      "message": "425 din 2026-12-23, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "UMBF",
+      "link": "https://www.sec.gov/Archives/edgar/data/101382/000119312526507513/0001193125-26-507513-index.htm",
+      "created_at": "2026-12-23T19:32:57Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "190153e8964f",
+      "key": "candidate:0001185185-26-006207",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: NeoCryo Inc (NYO)",
+      "message": "425 din 2026-12-23, scor 4; cuvinte: agreement and plan of merger",
+      "ticker": "NYO",
+      "link": "https://www.sec.gov/Archives/edgar/data/2134863/000118518526006207/0001185185-26-006207-index.htm",
+      "created_at": "2026-12-23T19:32:57Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 4,
+      "form": "425"
+    },
+    {
+      "id": "719cca552e0d",
+      "key": "candidate:0001185185-26-006205",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Blueport Acquisition Ltd (BPAC)",
+      "message": "8-K din 2026-12-23, scor 4; cuvinte: agreement and plan of merger",
+      "ticker": "BPAC",
+      "link": "https://www.sec.gov/Archives/edgar/data/2064177/000118518526006205/0001185185-26-006205-index.htm",
+      "created_at": "2026-12-23T19:32:57Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 4,
+      "form": "8-K"
+    },
+    {
+      "id": "4c61a1c0343c",
+      "key": "candidate:0001140361-26-049341",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Baldwin Insurance Group, Inc. (BWIN)",
+      "message": "8-K din 2026-12-23, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "BWIN",
+      "link": "https://www.sec.gov/Archives/edgar/data/1781755/000114036126049341/0001140361-26-049341-index.htm",
+      "created_at": "2026-12-23T19:32:57Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "90ac52332084",
+      "key": "candidate:0001104659-26-140315",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Surgery Partners, Inc. (SGRY)",
+      "message": "DEFM14A din 2026-12-23, scor 15; cuvinte: merger agreement, per share in cash, agreement and plan of merger, in cash, without interest, termination fee",
+      "ticker": "SGRY",
+      "link": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140315/0001104659-26-140315-index.htm",
+      "created_at": "2026-12-23T19:32:57Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 15,
+      "form": "DEFM14A"
+    },
+    {
+      "id": "e6cb0f32f29c",
+      "key": "candidate:0000950103-26-019675",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Penumbra Inc (PEN)",
+      "message": "8-K din 2026-12-22, scor 10; cuvinte: merger agreement, agreement and plan of merger, in cash, without interest",
+      "ticker": "PEN",
+      "link": "https://www.sec.gov/Archives/edgar/data/1321732/000095010326019675/0000950103-26-019675-index.htm",
+      "created_at": "2026-12-23T19:32:57Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 10,
+      "form": "8-K"
+    },
+    {
+      "id": "26cd524ecd63",
+      "key": "spread_negative:PRTH-2026-09:2026-12-23",
+      "type": "spread_negative",
+      "severity": "warning",
+      "title": "PRTH: spread negativ (-0.31%)",
+      "message": "Prețul a depășit oferta – piața poate anticipa o ofertă mai mare sau datele sunt greșite.",
+      "ticker": "PRTH",
+      "link": null,
+      "created_at": "2026-12-23T19:32:57Z",
+      "notify": [
+        "ntfy"
+      ],
+      "notified": {
+        "ntfy": true
+      }
+    },
+    {
+      "id": "da01cad9c3fa",
+      "key": "news:35873ad468430655",
+      "type": "news",
+      "severity": "info",
+      "title": "Știre despre PULM",
+      "message": "Pulmatrix, Inc. Announces Reverse Stock Split in Connection with the Proposed Merger with Eos SENOLYTIX",
+      "ticker": "PULM",
+      "link": "https://www.prnewswire.com/news-releases/pulmatrix-inc-announces-reverse-stock-split-in-connection-with-the-proposed-merger-with-eos-senolytix-302974167.html",
+      "created_at": "2026-12-23T19:32:57Z",
+      "notify": [],
+      "notified": {}
+    },
     {
       "id": "03aa37eb3c20",
       "key": "candidate:0001437749-26-040599",
