@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T00:20:36Z",
+  "generated_at": "2026-12-23T01:15:05Z",
   "processed": {
     "0001213900-26-128465": {
       "status": "ok",
@@ -257,6 +257,10 @@
     "0001104659-26-139308": {
       "status": "ok",
       "at": "2026-12-23T00:20:36Z"
+    },
+    "0000950142-26-003343": {
+      "status": "ok",
+      "at": "2026-12-23T01:15:05Z"
     }
   },
   "extractor_version": 1,
@@ -2302,6 +2306,105 @@
       "is_amendment": false,
       "truncated": false,
       "created_at": "2026-12-23T00:20:36Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Equitable Holdings, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003343/0000950142-26-003343-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "EQH",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003343/0000950142-26-003343-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Equitable Holdings, Inc.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003343/0000950142-26-003343-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003343/0000950142-26-003343-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003343/0000950142-26-003343-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "stock",
+        "snippet": "of HoldCo, pursuant to which Equitable Holdings and Corebridge have agreed to effect an all-stock merger transaction to combine their respective businesses. On December 21, 2026, Equitable",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003343/0000950142-26-003343-index.htm",
+        "note": null
+      },
+      "consideration_label": "acțiuni",
+      "announced_date": {
+        "value": "2026-12-21",
+        "snippet": "transaction to combine their respective businesses. On December 21, 2026, Equitable Holdings and Corebridge issued a joint press release announcing that they have received all required",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003343/0000950142-26-003343-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003343/0000950142-26-003343-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003343/0000950142-26-003343-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație acțiuni – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0000950142-26-003343",
+      "form": "8-K",
+      "filed_date": "2026-12-21",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1333986/000095014226003343/0000950142-26-003343-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1333986/0000950142-26-003343.txt",
+      "origin": "candidate",
+      "cik": 1333986,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-23T01:15:05Z"
     },
     {
       "extractor_version": 1,
