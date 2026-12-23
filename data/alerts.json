@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T19:32:57Z",
+  "generated_at": "2026-12-23T23:51:00Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,69 @@
     }
   },
   "alerts": [
+    {
+      "id": "94da887ee0e3",
+      "key": "candidate:0001628280-26-081143",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: ADT Inc. (ADT)",
+      "message": "8-K din 2026-12-23, scor 8; cuvinte: merger agreement, agreement and plan of merger, termination fee",
+      "ticker": "ADT",
+      "link": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026081143/0001628280-26-081143-index.htm",
+      "created_at": "2026-12-23T23:51:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "8-K"
+    },
+    {
+      "id": "5ce1cba29de5",
+      "key": "candidate:0001193125-26-508832",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Commerce.com, Inc. (CMRC)",
+      "message": "8-K din 2026-12-23, scor 17; cuvinte: merger agreement, tender offer, agreement and plan of merger, in cash, without interest, offer to purchase, termination fee",
+      "ticker": "CMRC",
+      "link": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+      "created_at": "2026-12-23T23:51:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 17,
+      "form": "8-K"
+    },
+    {
+      "id": "865268b765df",
+      "key": "candidate:0001140361-26-049466",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: LIFECORE BIOMEDICAL, INC. \\DE\\ (LFCR)",
+      "message": "8-K din 2026-12-23, scor 8; cuvinte: merger agreement, agreement and plan of merger, termination fee",
+      "ticker": "LFCR",
+      "link": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126049466/0001140361-26-049466-index.htm",
+      "created_at": "2026-12-23T23:51:00Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 9,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "8-K"
+    },
     {
       "id": "bd72f91b24b3",
       "key": "candidate:0001999371-26-028366",

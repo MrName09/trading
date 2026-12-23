@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T19:32:51Z",
+  "generated_at": "2026-12-23T23:50:55Z",
   "processed": {
     "0001213900-26-128465": {
       "status": "ok",
@@ -273,10 +273,356 @@
     "0000950103-26-019675": {
       "status": "ok",
       "at": "2026-12-23T19:32:51Z"
+    },
+    "0001628280-26-081143": {
+      "status": "ok",
+      "at": "2026-12-23T23:50:55Z"
+    },
+    "0001193125-26-508832": {
+      "status": "ok",
+      "at": "2026-12-23T23:50:55Z"
+    },
+    "0001140361-26-049466": {
+      "status": "ok",
+      "at": "2026-12-23T23:50:55Z"
     }
   },
   "extractor_version": 1,
   "drafts": [
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "ADT Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026081143/0001628280-26-081143-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "ADT",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026081143/0001628280-26-081143-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "ADT Inc.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026081143/0001628280-26-081143-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026081143/0001628280-26-081143-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026081143/0001628280-26-081143-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026081143/0001628280-26-081143-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026081143/0001628280-26-081143-index.htm",
+        "note": "Nu am găsit data anunțului."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026081143/0001628280-26-081143-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026081143/0001628280-26-081143-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [
+        {
+          "snippet": "”) for the solicitation of proxies in connection with the special meeting of the Company’s stockholders to be held on January 7, 2027 (the “ Special Meeting ”) to vote upon, among other things,",
+          "confidence": "mare",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026081143/0001628280-26-081143-index.htm",
+          "note": null,
+          "type": "shareholder_meeting",
+          "label": "Adunarea acționarilor",
+          "date": "2027-01-07"
+        }
+      ],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data anunțului: negăsit – completează manual.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001628280-26-081143",
+      "form": "8-K",
+      "filed_date": "2026-12-23",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026081143/0001628280-26-081143-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1703056/0001628280-26-081143.txt",
+      "origin": "candidate",
+      "cik": 1703056,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-23T23:50:55Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Commerce.com, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "CMRC",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Haveli Investments",
+        "snippet": "Vice President (Principal Accounting Officer) \n EX-99.1 Exhibit 99.1 Commerce to be Acquired by Haveli Investments for $4.15 per Share in Cash Haveli to accelerate Commerce’s growth and",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": "Haveli Investments, L.P.",
+        "snippet": "into this Item 3.03. Item 8.01 Other Events. Equity Commitment Letter; Limited Guarantee Certain funds managed by Haveli Investments, L.P. (the “Haveli Funds”), have committed, pursuant to",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+        "note": "Sursă de finanțare menționată în document."
+      },
+      "offer_price_cash": {
+        "value": 4.15,
+        "snippet": "Common Stock, par value $0.0001 per share (together, the “Company Common Stock”), at a price of $4.15 per share, in cash, without interest and subject to any applicable tax withholding (the “Offer",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "Common Stock, par value $0.0001 per share (together, the “Company Common Stock”), at a price of $4.15 per share, in cash, without interest and subject to any applicable tax withholding (the “Offer",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-12-23",
+        "snippet": "other obligations under the Merger Agreement. Press Release On December 23, 2026, the Company and Parent issued a joint press release announcing the entry into the Merger Agreement. A copy of the",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": "first quarter of 2027",
+        "snippet": "require a vote of Commerce’s shareholders. The transaction is expected to close in the first quarter of 2027, subject to customary closing conditions, including the tender of shares representing a",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-03-31",
+        "snippet": "require a vote of Commerce’s shareholders. The transaction is expected to close in the first quarter of 2027, subject to customary closing conditions, including the tender of shares representing a",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [
+        {
+          "snippet": "The Merger Agreement may be terminated by either party if the Offer has not been consummated by June 21, 2027 (subject to an automatic six-month extension in certain circumstances",
+          "confidence": "mediu",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+          "note": null,
+          "type": "outside_date",
+          "label": "Data limită din contract (outside date)",
+          "date": "2027-06-21"
+        }
+      ],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Cumpărătorul: încredere mediu – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "CMRC-2026-12",
+        "target_ticker": "CMRC",
+        "target_name": "Commerce.com, Inc.",
+        "acquirer_name": "Haveli Investments (finanțare: Haveli Investments, L.P.)",
+        "offer_price_cash": 4.15,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-12-23",
+        "expected_close_date": "2027-03-31",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+        "notes": "Draft automat din 8-K 0001193125-26-508832 – DE VERIFICAT: Cumpărătorul: încredere mediu – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001193125-26-508832",
+      "form": "8-K",
+      "filed_date": "2026-12-23",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1626450/0001193125-26-508832.txt",
+      "origin": "candidate",
+      "cik": 1626450,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-23T23:50:55Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "LIFECORE BIOMEDICAL, INC. \\DE\\",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126049466/0001140361-26-049466-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "LFCR",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126049466/0001140361-26-049466-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Lifecore Inc.",
+        "snippet": "may be amended from time to time, the “merger agreement”), by and among the Company, Lifecore Inc. (“Parent”), and Hazel Merger Sub, Inc. (“Merger Sub”), pursuant to which, and on the terms and",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126049466/0001140361-26-049466-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126049466/0001140361-26-049466-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126049466/0001140361-26-049466-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126049466/0001140361-26-049466-index.htm",
+        "note": "Include CVR (drept de plată condiționat) – valoarea suplimentară nu este inclusă în preț."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126049466/0001140361-26-049466-index.htm",
+        "note": "Nu am găsit data anunțului."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126049466/0001140361-26-049466-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126049466/0001140361-26-049466-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [
+        "cvr"
+      ],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Include CVR – plată suplimentară condiționată, neinclusă în preț.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data anunțului: negăsit – completează manual.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001140361-26-049466",
+      "form": "8-K",
+      "filed_date": "2026-12-23",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126049466/0001140361-26-049466-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1005286/0001140361-26-049466.txt",
+      "origin": "candidate",
+      "cik": 1005286,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-23T23:50:55Z"
+    },
     {
       "extractor_version": 1,
       "target_name": {

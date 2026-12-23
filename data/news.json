@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T19:32:56Z",
+  "generated_at": "2026-12-23T23:51:00Z",
   "feeds": {
-    "businesswire-all": "ok (25)",
+    "businesswire-all": "ok (21)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
@@ -10,6 +10,721 @@
     "finnhub": "ok (31)"
   },
   "items": [
+    {
+      "title": "Pet and Home Care Marks Two Years With The Green K9, Bringing Tip to Tail Pet Care Under One Roof in Frederick County",
+      "url": "https://www.prnewswire.com/news-releases/pet-and-home-care-marks-two-years-with-the-green-k9-bringing-tip-to-tail-pet-care-under-one-roof-in-frederick-county-302974568.html",
+      "published": "2026-12-23T23:35:00Z",
+      "summary": "FREDERICK, Md., Dec. 23, 2026 /PRNewswire/ -- Pet and Home Care, a woman-owned Frederick County pet care company founded in 1999, is marking two years since it acquired The Green K9, the pet store now known as The Green K9 by Pet and Home Care. Today the company runs five departments...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "cf1ee3b336c753b3",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "INVESTOR DEADLINE: Stryker Corporation Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before February 22, 2027 Deadline - SYK",
+      "url": "https://www.prnewswire.com/news-releases/investor-deadline-stryker-corporation-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-february-22-2027-deadline---syk-302974565.html",
+      "published": "2026-12-23T23:30:00Z",
+      "summary": "SAN DIEGO, Dec. 23, 2026 /PRNewswire/ -- The law firm of Robbins Geller Rudman & Dowd LLP announces that purchasers or acquirers of Stryker Corporation (NYSE: SYK) common stock between April 10, 2026 and September 7, 2026, inclusive (the \"Class Period\"), have until February 22, 2027 to...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "SYK"
+      ],
+      "id": "2b59861e40d32ac7",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Montage International Announces Plans to Expand Its Portfolio With Acquisition of Luxury Wellness Brand Sensei",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427175/0/en/montage-international-announces-plans-to-expand-its-portfolio-with-acquisition-of-luxury-wellness-brand-sensei.html",
+      "published": "2026-12-23T23:17:00Z",
+      "summary": "Montage International announces plans to expand its portfolio with the acquisition of luxury wellness brand Sensei.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "397872b62ca816b7",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Torch Key Asset Management Completes Acquisition of siffron, a Leading Provider of In-Store Merchandising and Display Solutions, From The Riverside Company",
+      "url": "http://www.businesswire.com/news/home/20261223095679/en/Torch-Key-Asset-Management-Completes-Acquisition-of-siffron-a-Leading-Provider-of-In-Store-Merchandising-and-Display-Solutions-From-The-Riverside-Company/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-23T23:02:00Z",
+      "summary": "LOS ANGELES--(BUSINESS WIRE)--Torch Key Asset Management (\"Torch Key\"), a Los Angeles–based middle-market private equity firm, today announced that it has completed its previously announced acquisition of siffron, a leading provider of in-store merchandising and display solutions, from an affiliate of The Riverside Company. Financial terms of the transaction were not disclosed.Formed in 2017 through the combination of Southern Imperial and FFR Merchandising, siffron provides labeling, shelf mana",
+      "source": "finnhub:BusinessWire",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "229196b464a29650",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Destination XL Group Board Continues to Recommend Against FullBeauty Merger",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427174/0/en/destination-xl-group-board-continues-to-recommend-against-fullbeauty-merger.html",
+      "published": "2026-12-23T23:01:00Z",
+      "summary": "Potential Partial Tender Offer by FullBeauty Lenders Does Not Affect Recommendation Potential Partial Tender Offer by FullBeauty Lenders Does Not Affect Recommendation",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "tender offer"
+      ],
+      "tickers": [],
+      "id": "e313fe345debc60b",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "THE MEDICAL IMAGING PARTNERSHIP DBA PRECISION IMAGING CENTER NOTICE OF DATA PRIVACY EVENT",
+      "url": "https://www.prnewswire.com/news-releases/the-medical-imaging-partnership-dba-precision-imaging-center-notice-of-data-privacy-event-302974594.html",
+      "published": "2026-12-23T23:00:00Z",
+      "summary": "JACKSONVILLE, Fla., Dec. 23, 2026 /PRNewswire/ -- Today, The Medical Imaging Partnership dba Precision Imaging Center (\"Precision\") is providing notice of an event that may have impacted the privacy of certain individuals' information. Precision is providing details about the event, its...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fac79ce4b96dd580",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Lazard Global Total Return and Income Fund Declares Monthly Distribution and Issues Estimated Sources of the Distribution Announced in November",
+      "url": "https://www.prnewswire.com/news-releases/lazard-global-total-return-and-income-fund-declares-monthly-distribution-and-issues-estimated-sources-of-the-distribution-announced-in-november-302974610.html",
+      "published": "2026-12-23T22:59:00Z",
+      "summary": "NEW YORK, Dec. 23, 2026 /PRNewswire/ -- Lazard Global Total Return and Income Fund, Inc. (the \"Fund\") (NYSE:LGI) is confirming today, pursuant to its Managed Distribution Policy, as previously authorized by its Board of Directors, a monthly distribution of $0.15340 per share on the Fund's...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "LGI"
+      ],
+      "id": "943a3f0dcd21bcd3",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Ribo beantragt EU-Genehmigung für Phase-2-Studie zu FXI-siRNA RBD1119 zur Sekundärprävention von Schlaganfällen (ORBIT-XI-Stroke)",
+      "url": "https://www.prnewswire.com/news-releases/ribo-beantragt-eu-genehmigung-fur-phase-2-studie-zu-fxi-sirna-rbd1119-zur-sekundarpravention-von-schlaganfallen-orbit-xi-stroke-302974608.html",
+      "published": "2026-12-23T22:52:00Z",
+      "summary": "SUZHOU, China und MÖLNDAL, Schweden, 23. Dezember 2026 /PRNewswire/ -- Suzhou Ribo Life Science (06938.HK) und ihre Tochtergesellschaft Ribocure Pharmaceuticals AB (zusammen „Ribo\") gaben heute bekannt, bei der Europäischen Arzneimittel-Agentur (EMA) einen Antrag auf Genehmigung einer...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "575912dbeaf55237",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Dynacor Receives TSX Approval of Shareholder Rights Plan and Continues to Caution Shareholders Regarding Extension of Unsolicited “Mini”-Tender Offer",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427172/0/en/dynacor-receives-tsx-approval-of-shareholder-rights-plan-and-continues-to-caution-shareholders-regarding-extension-of-unsolicited-mini-tender-offer.html",
+      "published": "2026-12-23T22:44:00Z",
+      "summary": "Dynacor receives TSX approval for its rights plan, continues to caution shareholders on extended mini-tender offer, and appoints independent legal advisor",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "tender offer"
+      ],
+      "tickers": [],
+      "id": "b3f353a5c24a94cb",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Dynacor obtient l'approbation de la TSX concernant son régime de droits des actionnaires et continue de mettre en garde ses actionnaires concernant la prolongation d’une offre publique d’achat restreinte non sollicitée",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427172/0/fr/dynacor-obtient-l-approbation-de-la-tsx-concernant-son-r%C3%A9gime-de-droits-des-actionnaires-et-continue-de-mettre-en-garde-ses-actionnaires-concernant-la-prolongation-d-une-offre-publ.html",
+      "published": "2026-12-23T22:44:00Z",
+      "summary": "MONTRÉAL, 23 déc. 2026 (GLOBE NEWSWIRE) -- Groupe Dynacor inc. (TSX : DNG) (« Dynacor » ou la « Société ») annonce que la Bourse de Toronto (la « TSX ») a accepté le dépôt du régime de droits des actionnaires (le « régime de droits ») adopté par le conseil d’administration (le « conseil ») conformément à une convention relative au régime de droits des actionnaires conclue avec TSX Trust Company, en qualité d’agent des droits, en date du 9 décembre 2026 (la « date d’entrée en vigueur »), sous réserve de la ratification du régime de droits par les actionnaires de Dynacor dans les six mois suivan",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0e92f8e81a2b7a5e",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Anthropic PBC Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Anthropic PBC (ANT)",
+      "url": "https://www.prnewswire.com/news-releases/anthropic-pbc-investigation-notice-suewallst-notifies-investors-of-pending-investigation-into-anthropic-pbc-ant-302974515.html",
+      "published": "2026-12-23T22:36:00Z",
+      "summary": "An independent METR report found that the automated AI \"watchdogs\" overseeing Anthropic's agents gave intentionally dishonest answers. Anthropic's IPO documents described its automated safety monitoring for financial services, healthcare, and public-sector customers as requiring no review...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "528d82851989b310",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "Notice of Data Security Incident",
+      "url": "https://www.prnewswire.com/news-releases/notice-of-data-security-incident-302974604.html",
+      "published": "2026-12-23T22:34:00Z",
+      "summary": "NEW YORK, Dec. 23, 2026 /PRNewswire/ -- Nobis, LLC d/b/a myLaurel, on behalf of itself and its affiliate medical groups (\"myLaurel\") is providing notice of a recent data security incident that may have resulted in unauthorized access to certain individuals' personal information (\"PI\")...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "61031415c9014f9d",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NYC eateries are blinging in the New Year with $250 sandwiches and $5K spreads",
+      "url": "https://www.prnewswire.com/news-releases/nyc-eateries-are-blinging-in-the-new-year-with-250-sandwiches-and-5k-spreads-302974603.html",
+      "published": "2026-12-23T22:31:00Z",
+      "summary": "By Ben Cost From the NEW YORK POST PRESS CLIPPING, DECEMBER 18, 2026 NEW YORK, Dec. 23, 2026 /PRNewswire/ -- This New Year's Eve, restaurateur Jack Sinanaj is applying his Midas touch to seafood with a $5,000 NYE feast for two at Big Blue Seafood & Grill in Midtown. The Montenegro native...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1a8bcada444e99c7",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Conifex Secures Additional Financing to Support Restart of Mackenzie Sawmill",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427167/0/en/conifex-secures-additional-financing-to-support-restart-of-mackenzie-sawmill.html",
+      "published": "2026-12-23T22:30:00Z",
+      "summary": "Agreements provide up to $15.5 million, with up to a further $7.5 million anticipated from BDC Agreements provide up to $15.5 million, with up to a further $7.5 million anticipated from BDC",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4ed4b1ff1c28519d",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Lithium Ionic Announces Environmental Licence Approval for the Bandeira Lithium Project Following Conclusion of COPAM Meeting",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427168/0/en/lithium-ionic-announces-environmental-licence-approval-for-the-bandeira-lithium-project-following-conclusion-of-copam-meeting.html",
+      "published": "2026-12-23T22:30:00Z",
+      "summary": "Licence covers the construction and operation of Bandeira's underground mine and 1.3 million tonne per annum processing plant. Licence covers the construction and operation of Bandeira's underground mine and 1.3 million tonne per annum processing plant.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9e07e08db925c2f1",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "EnigmaSoft Urges Computer Users to Start the New Year With a Digital Declutter Using SpyHunter",
+      "url": "https://www.prnewswire.com/news-releases/enigmasoft-urges-computer-users-to-start-the-new-year-with-a-digital-declutter-using-spyhunter-302974598.html",
+      "published": "2026-12-23T22:22:00Z",
+      "summary": "DUBLIN, Dec. 23, 2026 /PRNewswire/ -- Dublin, Ireland, December 23, 2026 – As the new year begins, many people resolve to get organized. EnigmaSoft Ltd encourages Windows and Mac users to extend that resolve to their devices with a \"Digital Declutter\": auditing personal privacy,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e385a3371ace9881",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Daily Journal Corporation Announces Fiscal Year 2026 Financial Results",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427163/26116/en/daily-journal-corporation-announces-fiscal-year-2026-financial-results.html",
+      "published": "2026-12-23T22:16:00Z",
+      "summary": "Fiscal Year 2026 Total Revenue of $96.2 Million, Reflecting a 10% Increase Year-Over-Year Fiscal Year 2026 Total Revenue of $96.2 Million, Reflecting a 10% Increase Year-Over-Year",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d0e362c1fd86e0d4",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Citius Oncology, Inc. Reports Fiscal Year 2026 Financial Results and Provides Business Update",
+      "url": "https://www.prnewswire.com/news-releases/citius-oncology-inc-reports-fiscal-year-2026-financial-results-and-provides-business-update-302974550.html",
+      "published": "2026-12-23T22:15:00Z",
+      "summary": "$9.2 million in fiscal 2026 revenue following the December 2025 U.S. launch of LYMPHIR® Wholesaler purchases of LYMPHIR in October and November 2026 exceeded the entire fiscal fourth quarter ended September 30; average monthly institutional vial orders rose 22% in the same period $7.0...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9406c0729ee40fcb",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Citius Pharmaceuticals, Inc. Reports Fiscal Year 2026 Financial Results and Provides Business Update",
+      "url": "https://www.prnewswire.com/news-releases/citius-pharmaceuticals-inc-reports-fiscal-year-2026-financial-results-and-provides-business-update-302974549.html",
+      "published": "2026-12-23T22:15:00Z",
+      "summary": "Citius Pharma completes its first fiscal year as a commercial-stage company, with $9.2 million in revenue from LYMPHIR® CRANFORD, N.J., Dec. 23, 2026 /PRNewswire/ -- Citius Pharmaceuticals, Inc. (\"Citius Pharma\" or the \"Company\") (Nasdaq: CTXR), a biopharmaceutical company dedicated to...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CTXR"
+      ],
+      "id": "1cdc8459637b4b48",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Can-Am and Josh Allen Surprise Buffalo Bills' Offensive Linemen with Can-Am Defender Side-by-Side Holiday Gift",
+      "url": "https://www.prnewswire.com/news-releases/can-am-and-josh-allen-surprise-buffalo-bills-offensive-linemen-with-can-am-defender-side-by-side-holiday-gift-302974595.html",
+      "published": "2026-12-23T22:15:00Z",
+      "summary": "All-Pro signal-caller teams up with Can-Am to gift the ultimate utility workhorse to the men who protect the pocket every Sunday. MONTREAL, Dec. 23, 2026 /PRNewswire/ -- Can-Am, iconic brand of BRP Inc. (TSX: DOO) (NASDAQ: DOO), in a celebration of grit, toughness, and unmatched...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "DOO"
+      ],
+      "id": "0ac83d2996c102e5",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Commerce to be Acquired by Haveli Investments for $4.15 per Share in Cash",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427161/0/en/commerce-to-be-acquired-by-haveli-investments-for-4-15-per-share-in-cash.html",
+      "published": "2026-12-23T22:15:00Z",
+      "summary": "Haveli to accelerate Commerce’s growth and innovation in B2B, regulated industries and complex retail through continued investment in its open commerce platform, product intelligence and agentic commerce capabilities Haveli to accelerate Commerce’s growth and innovation in B2B, regulated industries and complex retail through continued investment in its open commerce platform, product intelligence and agentic commerce capabilities",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "to be acquired",
+        "per share in cash"
+      ],
+      "tickers": [],
+      "id": "00a3fc0e4db3a869",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Helios Fairfax Partners Announces Proposed Sale of Portions of Certain Portfolio Investments in Connection With Proposed Nigerian Fund",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427160/0/en/helios-fairfax-partners-announces-proposed-sale-of-portions-of-certain-portfolio-investments-in-connection-with-proposed-nigerian-fund.html",
+      "published": "2026-12-23T22:15:00Z",
+      "summary": "NOT FOR DISTRIBUTION TO U.S. NEWSWIRE SERVICES OR FOR DISSEMINATION IN THE UNITED STATES",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c4d313e821668261",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Vitalist Announces Extension of Private Placements Closing",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427162/0/en/vitalist-announces-extension-of-private-placements-closing.html",
+      "published": "2026-12-23T22:15:00Z",
+      "summary": "Vitalist Announces Extension of Private Placements Closing by 30 days to January 26, 2027, following TSXV approval.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "11ef63066c372154",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Insurance Agent Matthew Abel Explains How Depreciation & Deductibles Affect Roof Insurance Payments",
+      "url": "https://www.prnewswire.com/news-releases/insurance-agent-matthew-abel-explains-how-depreciation--deductibles-affect-roof-insurance-payments-302974593.html",
+      "published": "2026-12-23T22:14:00Z",
+      "summary": "Matthew Abel shares why homeowners may receive less than the estimated roof replacement expense upfront and how additional funds may become available. KEY HIGHLIGHTS The initial payment for a damaged roof may reflect depreciation and the applicable insurance deductible. Policies providing...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "29d17104ff8ba098",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Goosehead Insurance, Inc. Announces Third Quarter 2026 Results",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427159/0/en/goosehead-insurance-inc-announces-third-quarter-2026-results.html",
+      "published": "2026-12-23T22:13:00Z",
+      "summary": "GOOSEHEAD INSURANCE, INC. ANNOUNCES THIRD QUARTER 2026 RESULTS",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "662b001b6dbbdbd0",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Vornado Completes Sale of 49% Interest in 90 Park Avenue",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427157/0/en/vornado-completes-sale-of-49-interest-in-90-park-avenue.html",
+      "published": "2026-12-23T22:10:00Z",
+      "summary": "NEW YORK, Dec. 23, 2026 (GLOBE NEWSWIRE) -- Vornado Realty Trust (NYSE:VNO) announced today that it has completed its previously announced sale of a 49% interest in 90 Park Avenue at a valuation of $722.5 million ($755 per square foot).",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "VNO"
+      ],
+      "id": "f0e6e2fb2771d8b1",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Growth Energy Celebrates Year-Round E15 Becoming Law",
+      "url": "https://www.prnewswire.com/news-releases/growth-energy-celebrates-year-round-e15-becoming-law-302974589.html",
+      "published": "2026-12-23T22:06:00Z",
+      "summary": "WASHINGTON, Dec. 23, 2026 /PRNewswire/ -- Growth Energy, the nation's largest biofuel trade association, celebrated President Trump signing the Farm Bill into law today. The legislation included Growth Energy's top policy priority—a permanent federal fix that allows for the year-round...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "102b22d450763d75",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Canada Nickel Closes $4 Million Private Placement of Flow-Through Sharesand Provides Corporate Updates",
+      "url": "https://www.prnewswire.com/news-releases/canada-nickel-closes-4-million-private-placement-of-flow-through-shares-and-provides-corporate-updates-302974588.html",
+      "published": "2026-12-23T22:05:00Z",
+      "summary": "TORONTO, Dec. 23, 2026 /PRNewswire/ -- Canada Nickel Company Inc. (\"Canada Nickel\" or the \"Company\") (TSXV: CNC) is pleased to announce that it has completed its previously announced non-brokered private placement of an aggregate of 3,810,000 common shares of the Company that will qualify...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "66dff0602ecac552",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Remodeling Expert Ben Murphy Outlines How Design & Construction Shape the Remodeling Timeline",
+      "url": "https://www.prnewswire.com/news-releases/remodeling-expert-ben-murphy-outlines-how-design--construction-shape-the-remodeling-timeline-302974587.html",
+      "published": "2026-12-23T22:04:00Z",
+      "summary": "Ben Murphy explains why homeowners should account for design decisions, permits, and trade coordination when planning the duration of a renovation. KEY HIGHLIGHTS The design process for many remodeling projects takes two to six months before construction begins. The construction phase may...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cafeaf5f49db315e",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Avante Corp. completes acquisition of remaining 45% of North Star Support Group (NSSG)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427156/36577/en/avante-corp-completes-acquisition-of-remaining-45-of-north-star-support-group-nssg.html",
+      "published": "2026-12-23T22:01:00Z",
+      "summary": "Not for distribution to U.S. news wire services or for dissemination in the United States Not for distribution to U.S. news wire services or for dissemination in the United States",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "f1344ba046a7df03",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Faraday Future (NASDAQ:FFAI) Announces 1-for-80 Reverse Stock Split Effective at the Open of Trading on December 29, 2026",
+      "url": "http://www.businesswire.com/news/home/20261223748804/en/Faraday-Future-NASDAQFFAI-Announces-1-for-80-Reverse-Stock-Split-Effective-at-the-Open-of-Trading-on-December-29-2026/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T22:00:00Z",
+      "summary": "LOS ANGELES--(BUSINESS WIRE)--Faraday Future Intelligent Electric Inc. (NASDAQ: FFAI) (“Faraday Future,” “FF” or the “Company”), a California-based global Embodied AI (EAI) ecosystem company, announced today that it will effect a 1-for-80 reverse split of its Class A common stock (the “Class A Common Stock”) and Class B common stock, each with par value of $0.0001 per share. Commencing with the opening of trading on the Nasdaq Capital Market on December 29, 2026, the Company’s Class A Common St",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "FFAI"
+      ],
+      "id": "a7887554dff66570",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Concord Medical Files Amendment No. 1 to Annual Report on Form 20-F for the Fiscal Year 2025",
+      "url": "https://www.prnewswire.com/news-releases/concord-medical-files-amendment-no-1-to-annual-report-on-form-20-f-for-the-fiscal-year-2025-302974464.html",
+      "published": "2026-12-23T22:00:00Z",
+      "summary": "BEIJING, Dec. 23, 2026 /PRNewswire/ -- Concord Medical Services Holdings Limited (\"Concord Medical\" or the \"Company\") (NYSE: CCM), a company focused on oncology healthcare, today announced that it has filed with the U.S. Securities and Exchange Commission (the \"SEC\") Amendment No. 1 to...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CCM"
+      ],
+      "id": "06730a94ae3a9735",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TAP Real Estate Technologies Announces Dismissal of Legacy Shareholder Derivative Litigation",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427151/0/en/tap-real-estate-technologies-announces-dismissal-of-legacy-shareholder-derivative-litigation.html",
+      "published": "2026-12-23T22:00:00Z",
+      "summary": "The dismissal of longstanding shareholder derivative litigation leaves the Company with no pending litigation.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cec9068d35980501",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Allied Gold Announces TSX Approval of Normal Course Issuer Bid and Provides Kurmuk Ramp-Up Update",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427152/0/en/allied-gold-announces-tsx-approval-of-normal-course-issuer-bid-and-provides-kurmuk-ramp-up-update.html",
+      "published": "2026-12-23T22:00:00Z",
+      "summary": "Allied Gold Announces TSX Approval of Normal Course Issuer Bid and Provides Kurmuk Ramp-Up Update",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4cd69ae72fb68569",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Netcapital Inc. Receives Additional Nasdaq Notice Related to Delayed Quarterly Report on Form 10-Q",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427153/0/en/netcapital-inc-receives-additional-nasdaq-notice-related-to-delayed-quarterly-report-on-form-10-q.html",
+      "published": "2026-12-23T22:00:00Z",
+      "summary": "BOSTON, MA, Dec. 23, 2026 (GLOBE NEWSWIRE) -- Netcapital Inc. (Nasdaq: NCPL, NCPLW) (the “Company”) today announced that on December 17, 2026, it received an additional notice from the Listing Qualifications Department (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”) stating that the Company does not comply with Nasdaq Listing Rule 5250(c)(1) (the “Rule”), which requires listed companies to timely file all required periodic financial reports with the Securities and Exchange Commission (the “SEC”).",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "eb6391583284732b",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Pasqal to Participate in Upcoming Investor Conferences",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427155/0/en/pasqal-to-participate-in-upcoming-investor-conferences.html",
+      "published": "2026-12-23T22:00:00Z",
+      "summary": "PARIS, Dec. 23, 2026 (GLOBE NEWSWIRE) -- Pasqal (Nasdaq: PSQL), a global leader in neutral-atom quantum computing, today announced Pasqal management will participate in the following upcoming investor conferences:",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "PSQL"
+      ],
+      "id": "ef22231af3392e94",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Relmada Therapeutics Submits IND for NDV-01 to Initiate Phase 3 SPECTRUM Program in Non-Muscle Invasive Bladder Cancer",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427150/0/en/relmada-therapeutics-submits-ind-for-ndv-01-to-initiate-phase-3-spectrum-program-in-non-muscle-invasive-bladder-cancer.html",
+      "published": "2026-12-23T21:53:00Z",
+      "summary": "CORAL GABLES, Fla., Dec. 23, 2026 (GLOBE NEWSWIRE) -- Relmada Therapeutics, Inc. (Nasdaq: RLMD, “Relmada” or the “Company”), a clinical-stage biotechnology company advancing innovative therapies for oncology and central nervous system disorders, today announced the submission of an Investigational New Drug (IND) application to the U.S. Food and Drug Administration (FDA) to support initiation of the registrational Phase 3 SPECTRUM program for NDV-01, its investigational, novel sustained-release intravesical formulation of gemcitabine and docetaxel for the treatment of non-muscle invasive bladde",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1f71361c207921e1",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Goosehead Insurance Appoints Mark Jones, Jr. to Board of Directors Effective January 1, 2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427149/0/en/goosehead-insurance-appoints-mark-jones-jr-to-board-of-directors-effective-january-1-2027.html",
+      "published": "2026-12-23T21:52:00Z",
+      "summary": "Goosehead Insurance Appoints Mark Jones, Jr. to Board of Directors Effective January 1, 2027",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "94eec6b223407b6c",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Calidi Biotherapeutics Announces Closing of $20 Million Private Placement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427147/0/en/calidi-biotherapeutics-announces-closing-of-20-million-private-placement.html",
+      "published": "2026-12-23T21:50:00Z",
+      "summary": "Exclusive worldwide license for CLD-001 takes effect at closing Exclusive worldwide license for CLD-001 takes effect at closing",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b27a58230173f381",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Active Interest Media Acquires Annie's Attic Brands and Assets, Establishes Fiber Arts & Crafts Group",
+      "url": "https://www.prnewswire.com/news-releases/active-interest-media-acquires-annies-attic-brands-and-assets-establishes-fiber-arts--crafts-group-302974582.html",
+      "published": "2026-12-23T21:48:00Z",
+      "summary": "DES MOINES, Iowa, Dec. 23, 2026 /PRNewswire/ -- Active Interest Media (AIM), a leading enthusiast media and consumer products company, today announced the acquisition of substantially all assets, including the brands, of Annie's Publishing, LLC, a publishing, subscription commerce and...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "2d26c0b32c2565cf",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "International Battery Company, Inc. and Silver Pegasus Acquisition Corp. Announce $600 Million Business Combination to Accelerate Turnkey Gigafactory Solutions and Advanced Battery Technology",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427145/0/en/international-battery-company-inc-and-silver-pegasus-acquisition-corp-announce-600-million-business-combination-to-accelerate-turnkey-gigafactory-solutions-and-advanced-battery-tec.html",
+      "published": "2026-12-23T21:39:00Z",
+      "summary": "San Jose, California, Dec. 23, 2026 (GLOBE NEWSWIRE) -- International Battery Company, Inc. (“IBC” or the “Company”), a provider of turnkey gigafactory solutions through its GigaNX™ platform and a developer of advanced battery technologies, and Silver Pegasus Acquisition Corp. (“SPEG”) (Nasdaq: SPEG), a special purpose acquisition company, today announced that they have entered into a definitive business combination agreement (the “BCA”) that would result in IBC becoming a publicly listed company under the name International Battery Company Technologies, Inc.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "SPEG"
+      ],
+      "id": "706ccbcf1e5ffdfb",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Direxion Announces Reverse Split of SKHL & CONX",
+      "url": "https://www.prnewswire.com/news-releases/direxion-announces-reverse-split-of-skhl--conx-302974577.html",
+      "published": "2026-12-23T21:38:00Z",
+      "summary": "NEW YORK, Dec. 23, 2026 /PRNewswire/ -- Direxion, a leading provider of ETFs for tactical traders, has announced it will execute a reverse split of the issued and outstanding shares of the Direxion Daily SK Hynix Bull 2X ETF and Direxion Daily COIN Bull 2X ETF (the \"Funds\"). The total...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "130c7ca8f5807bc6",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SharkNinja, Inc. Investigation Notice: Levi & Korsinsky Notifies Investors of Pending Investigation Into SharkNinja, Inc. (SN)",
+      "url": "https://www.prnewswire.com/news-releases/sharkninja-inc-investigation-notice-levi--korsinsky-notifies-investors-of-pending-investigation-into-sharkninja-inc-sn-302974518.html",
+      "published": "2026-12-23T21:38:00Z",
+      "summary": "SharkNinja shares fell approximately 7% after reports of an FDA safety review of Shark CryoGlow LED face masks, less than seven weeks after the Company posted a quarterly beat and raised its outlook. Levi & Korsinsky is investigating potential securities law violations on behalf of SN...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4bf43d71e2a331c8",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "United Community Banks, Inc. Announces Date for Fourth Quarter 2026 Earnings Release and Conference Call",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427135/34434/en/united-community-banks-inc-announces-date-for-fourth-quarter-2026-earnings-release-and-conference-call.html",
+      "published": "2026-12-23T21:30:00Z",
+      "summary": "GREENVILLE, S.C., Dec. 23, 2026 (GLOBE NEWSWIRE) -- United Community Banks, Inc. (NYSE: UCB) announces it will release its fourth quarter 2026 financial results on Wednesday, January 20, 2027, before the stock market opens. The company also will hold a conference call at 9:00 a.m. EST on Wednesday, January 20, 2027, to discuss its financial results, business highlights, and outlook.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "UCB"
+      ],
+      "id": "2e9ed3ff5b321670",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Credo Announces Board of Directors Changes and Appointment of Jeff Richardson as Independent Director",
+      "url": "http://www.businesswire.com/news/home/20261223025366/en/Credo-Announces-Board-of-Directors-Changes-and-Appointment-of-Jeff-Richardson-as-Independent-Director/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-23T21:05:00Z",
+      "summary": "SAN JOSE, Calif.--(BUSINESS WIRE)-- #WeConnect--Credo announces Board of Directors changes and appointment of Jeff Richardson as independent director.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "06667d33f1d221d6",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ITG, Inc. Closes Acquisition of Certain Assets of Dotcom, LLC",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427122/0/en/itg-inc-closes-acquisition-of-certain-assets-of-dotcom-llc.html",
+      "published": "2026-12-23T21:05:00Z",
+      "summary": "FORT LAUDERDALE, Fla., Dec. 23, 2026 (GLOBE NEWSWIRE) -- ITG, Inc. (Nasdaq: ITG) (“ITG” or the “Company”), a leading provider of end-to-end services to the communications and digital infrastructure industries, has recently completed the acquisition of certain assets of Dotcom, LLC (“Dotcom”), a Florida-based supplier of services to the communications infrastructure market. The transaction, consisting of the purchase of certain customer contracts, operating fleet assets, and the hiring of key operating employees of Dotcom, is expected to strengthen ITG's Infrastructure Deployment business by ex",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "ITG"
+      ],
+      "id": "2ce29a0f22daf748",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Oak Hill Bio Debuts as Publicly Traded Company Focused on Clinical Development of ASO Therapy for Angelman Syndrome",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427123/0/en/oak-hill-bio-debuts-as-publicly-traded-company-focused-on-clinical-development-of-aso-therapy-for-angelman-syndrome.html",
+      "published": "2026-12-23T21:05:00Z",
+      "summary": "MORRISTOWN, N.J., Dec. 23, 2026 (GLOBE NEWSWIRE) -- OHB Pediatrics Ltd., a clinical-stage rare disease therapeutics company, today announced the completion of its business combination with Research Alliance Corporation III (Nasdaq: RACC), a special purpose acquisition company (SPAC) sponsored by RA Capital Management. The resulting combined company, Oak Hill Bio Inc., is expected to commence trading on the Nasdaq Capital Market under the ticker symbol “OAKH” on December 24, 2026.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "RACC"
+      ],
+      "id": "4e229c10a62e35d7",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ",
+      "url": "https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
+      "published": "2026-12-23T21:00:00Z",
+      "summary": "Approval clears a key step toward closing and EigenQ's anticipated listing on the Nasdaq Global Market under the proposed ticker symbol \"EIGQ\" PALO ALTO, Calif. and AUSTIN, Texas, Dec. 23, 2026 /PRNewswire/ -- Silicon Valley Acquisition Corp. (Nasdaq: SVAQ) (\"SVAQ\") and EigenQ, Inc....",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "SVAQ"
+      ],
+      "id": "ac76bd7c5aca5233",
+      "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
     {
       "title": "The Inner Circle acknowledges Jessica R. Page, MSW, as a Pinnacle Professional Member Inner Circle of Excellence",
       "url": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-jessica-r-page-msw-as-a-pinnacle-professional-member-inner-circle-of-excellence-302974463.html",

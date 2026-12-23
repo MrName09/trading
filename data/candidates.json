@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T19:32:50Z",
+  "generated_at": "2026-12-23T23:50:54Z",
   "candidates": [
     {
       "accession": "0001999371-26-028366",
@@ -33,6 +33,36 @@
       "status": "new"
     },
     {
+      "accession": "0001628280-26-081143",
+      "form": "8-K",
+      "filed_date": "2026-12-23",
+      "company_name": "ADT Inc.",
+      "cik": 1703056,
+      "ticker": "ADT",
+      "all_tickers": [
+        "ADT"
+      ],
+      "filer_name": "ADT Inc.",
+      "filer_cik": 1703056,
+      "filer_ticker": "ADT",
+      "items": [
+        "8.01"
+      ],
+      "score": 8,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee"
+      ],
+      "snippet": "adt-20261223 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 23, 2026 ADT Inc. (Exact name of registrant as specified in its charter) Delaware 001-38352 47-4116383 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 1501 Yamato Road Boca Raton , Florida 33431 (Address of principal executive offices) Registrant’s telephone number, including area code: ( 561 ) 988-3600 Not applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.01 per share ADT New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01 Other Events. As previously disclosed, on Oc",
+      "context": "…Section 13(a) of the Exchange Act. ☐ Item 8.01 Other Events. As previously disclosed, on October 29, 2026, ADT Inc. (the “ Company ”) entered into an Agreement and Plan of Merger (the “ Merger Agreement ”), with Abode Parent, LLC, a Delaware limited liability company (“ Parent ”), and Abode Merger S…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026081143/0001628280-26-081143-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1703056/0001628280-26-081143.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-23T23:50:53Z",
+      "status": "new"
+    },
+    {
       "accession": "0001628280-26-081047",
       "form": "425",
       "filed_date": "2026-12-23",
@@ -57,6 +87,43 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/2152644/0001628280-26-081047.txt",
       "source": "current-feed",
       "found_at": "2026-12-23T19:32:34Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-508832",
+      "form": "8-K",
+      "filed_date": "2026-12-23",
+      "company_name": "Commerce.com, Inc.",
+      "cik": 1626450,
+      "ticker": "CMRC",
+      "all_tickers": [
+        "CMRC"
+      ],
+      "filer_name": "Commerce.com, Inc.",
+      "filer_cik": 1626450,
+      "filer_ticker": "CMRC",
+      "items": [
+        "1.01",
+        "3.03",
+        "8.01",
+        "9.01"
+      ],
+      "score": 17,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "offer to purchase",
+        "termination fee",
+        "hart-scott-rodino"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, DC 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 23, 2026 Commerce.com, Inc. (Exact name of registrant as specified in charter) Delaware 001-39423 46-2707656 (State or Other Jurisdiction of Incorporation) (Commission File Number) (I.R.S. Employer Identification Number) 11920 Alterra Parkway D11 / Suite 100 8th Floor Austin , Texas 78758 (Address of principal executive offices, including zip code) (512) 865-4500 (Registrant’s telephone number, including area code) Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Series 1 Common Stock, $0.0001 par value per share CMRC The Nasdaq Global Market Series A Junior Participating Preferred Stock, par value $0.0001 per share N/A The Nasdaq Global Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). ☐ Emerging growth company If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period f",
+      "context": "…evised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a Material Definitive Agreement. Agreement and Plan of Merger On December 23, 2026, Commerce.com, Inc., a Delaware corporation (the “Company”), entered into an Agreement and Plan of M…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1626450/0001193125-26-508832.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-23T23:50:46Z",
       "status": "new"
     },
     {
@@ -142,6 +209,37 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/2064177/0001185185-26-006205.txt",
       "source": "current-feed",
       "found_at": "2026-12-23T19:32:42Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001140361-26-049466",
+      "form": "8-K",
+      "filed_date": "2026-12-23",
+      "company_name": "LIFECORE BIOMEDICAL, INC. \\DE\\",
+      "cik": 1005286,
+      "ticker": "LFCR",
+      "all_tickers": [
+        "LFCR"
+      ],
+      "filer_name": "LIFECORE BIOMEDICAL, INC. \\DE\\",
+      "filer_cik": 1005286,
+      "filer_ticker": "LFCR",
+      "items": [
+        "5.07",
+        "8.01"
+      ],
+      "score": 8,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 23, 2026 LIFECORE BIOMEDICAL, INC. (Exact name of registrant as specified in its charter) Delaware 000-27446 94-3025618 (State or other jurisdiction of incorporation) (Commission file number) (IRS Employer Identification No.) 3515 Lyman Boulevard Chaska , Minnesota 55318 (Address of principal executive offices) (Zip Code) ( 952 ) 368-4300 (Registrant’s telephone number, including area code) Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communication pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol Name of each exchange on which registered Common Stock, par value $0.001 per share LFCR The NASDAQ Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 5.07 Su",
+      "context": "…ers considered by the Company’s stockholders at the special meeting, as well as the results of the votes cast at the special meeting. 1. To adopt the Agreement and Plan of Merger, dated as of September 27, 2026 (as it may be amended from time to time, the “merger agreement”), by and among the Compan…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126049466/0001140361-26-049466-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1005286/0001140361-26-049466.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-23T23:50:48Z",
       "status": "new"
     },
     {
