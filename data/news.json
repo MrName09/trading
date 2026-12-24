@@ -1,15 +1,994 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T01:59:18Z",
+  "generated_at": "2026-12-24T19:29:31Z",
   "feeds": {
-    "businesswire-all": "ok (21)",
+    "businesswire-all": "ok (22)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
     "globenewswire-public": "ok (20)",
-    "finnhub": "ok (31)"
+    "finnhub": "ok (34)"
   },
   "items": [
+    {
+      "title": "Nasdaq Announces Mid-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date December 15, 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427340/6948/en/nasdaq-announces-mid-month-open-short-interest-positions-in-nasdaq-stocks-as-of-settlement-date-december-15-2026.html",
+      "published": "2026-12-24T19:22:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 (GLOBE NEWSWIRE) -- At the end of the settlement date of December 15, 2026, short interest in 3,839 Nasdaq Global Market SM securities totaled 19,463,844,826 shares compared with 18,997,980,539 shares in 3,866 Global Market issues reported for the prior settlement date of November 30, 2026. The mid-December short interest represents 2.89 days compared with 2.66 days for the prior reporting period.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "500f03f413caf84c",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval.html",
+      "published": "2026-12-24T18:30:00Z",
+      "summary": "HOUSTON, Dec. 24, 2026 (GLOBE NEWSWIRE) -- Eos SENOLYTIX, Inc. (“Eos” or the “Company”) (Nasdaq: MTXL), a biotechnology company developing mitochondria-targeted MitoXcel™ geropeptides to improve healthspan, today announced the completion of its previously announced merger with Pulmatrix, Inc. (“Pulmatrix”). The combined company will operate under the name Eos SENOLYTIX, Inc. (the “Combined Company”), and its common stock will begin trading on Nasdaq on December 28, 2026.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [
+        "MTXL"
+      ],
+      "id": "60a3b67ccf319256",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Independence Realty Trust Announces Anticipated Closing Date of Merger with Centerspace",
+      "url": "http://www.businesswire.com/news/home/20261224858102/en/Independence-Realty-Trust-Announces-Anticipated-Closing-Date-of-Merger-with-Centerspace/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-24T18:10:00Z",
+      "summary": "PHILADELPHIA--(BUSINESS WIRE)--Independence Realty Trust, Inc. (NYSE: IRT) (“IRT”), a multifamily real estate investment trust (“REIT”), today announced that the previously announced merger (“Merger”) with Centerspace (NYSE: CSR) is expected to close on or about January 4, 2027, after market close, subject to the satisfaction or waiver of the remaining customary closing conditions.As previously disclosed, at the effective time of the Merger, each Centerspace shareholder will receive 3.800 shares",
+      "source": "finnhub:BusinessWire",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [
+        "CSR",
+        "IRT"
+      ],
+      "id": "d1a450e4b306047e",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
+      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+      "published": "2026-12-24T18:05:00Z",
+      "summary": "MINNEAPOLIS, Dec. 24, 2026 /PRNewswire/ -- Centerspace (NYSE: CSR) announced today that it expects its previously announced merger (the \"Merger\") with Independence Realty Trust, Inc. (NYSE: IRT) (\"IRT\") to be completed on, or about, January 4, 2027, after market close, subject to the...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [
+        "CSR",
+        "IRT"
+      ],
+      "id": "72a000a306a9315c",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Grammy-Winning Gospel Icon Yolanda Adams to Champion Texas Southern University's Historic Centennial Celebration",
+      "url": "https://www.prnewswire.com/news-releases/grammy-winning-gospel-icon-yolanda-adams-to-champion-texas-southern-universitys-historic-centennial-celebration-302974902.html",
+      "published": "2026-12-24T18:00:00Z",
+      "summary": "Internationally acclaimed recording artist and distinguished alumna named Honorary Centennial Host Chair as the storied HBCU prepares to mark a century of excellence. HOUSTON, Dec. 24, 2026 /PRNewswire/ -- As Texas Southern University prepares to celebrate a century of transforming lives,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "450fd72bfd2dccbe",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Eightco Holdings evidenzia i rapidi progressi dell'IA di OpenAI, la crescente adozione a livello globale e l'investimento previsto in R&S di 212 miliardi di dollari",
+      "url": "https://www.prnewswire.com/news-releases/eightco-holdings-evidenzia-i-rapidi-progressi-dellia-di-openai-la-crescente-adozione-a-livello-globale-e-linvestimento-previsto-in-rs-di-212-miliardi-di-dollari-302974903.html",
+      "published": "2026-12-24T17:59:00Z",
+      "summary": "ARK stima che ChatGPT abbia raggiunto 1,4 miliardi di utenti attivi settimanali, mentre OpenAI avanza nell'intelligenza artificiale (IA), nell'automazione e nello sviluppo di nuova generazione. Eightco offre un'esposizione indiretta ad alcune delle società private più innovative, tra cui...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cc09a2174e5c0b83",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of UniFirst Corporation - UNF",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-unifirst-corporation---unf-302974890.html",
+      "published": "2026-12-24T17:55:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of UniFirst Corporation (\"UniFirst\" or the \"Company\") (NYSE: UNF). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980. The...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "UNF"
+      ],
+      "id": "c2df7ce3aaf2c37c",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of LifeStance Health Group, Inc. - LFST",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-lifestance-health-group-inc---lfst-302974889.html",
+      "published": "2026-12-24T17:50:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of LifeStance Health Group, Inc. (\"LifeStance\" or the \"Company\") (NASDAQ: LFST). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980....",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "LFST"
+      ],
+      "id": "651017b98e51d9dd",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of C3.ai, Inc. - AI",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-c3ai-inc---ai-302974887.html",
+      "published": "2026-12-24T17:50:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of C3.ai, Inc. (\"C3.ai\" or the \"Company\") (NYSE: AI). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980. The investigation concerns...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "AI"
+      ],
+      "id": "30b3ef1b6d183c65",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Canadian Solar Inc. - CSIQ",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-canadian-solar-inc---csiq-302974888.html",
+      "published": "2026-12-24T17:50:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of Canadian Solar Inc. (\"Canadian Solar\" or the \"Company\") (NASDAQ: CSIQ). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980. The...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CSIQ"
+      ],
+      "id": "7850fb46d4af24de",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Macy's, Inc. - M",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-macys-inc---m-302974886.html",
+      "published": "2026-12-24T17:48:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of Macy's, Inc. (\"Macy's\" or the \"Company\") (NYSE: M). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980. The investigation concerns...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "M"
+      ],
+      "id": "07c8592ad8c18b18",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Cogent Biosciences, Inc. - COGT",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-cogent-biosciences-inc---cogt-302974885.html",
+      "published": "2026-12-24T17:45:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of Cogent Biosciences, Inc. (\"Cogent\" or the \"Company\") (NASDAQ: COGT). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980. The...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "COGT"
+      ],
+      "id": "131c86b6ec5e200a",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Freedom Holdings Corp. - FRHC",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-freedom-holdings-corp---frhc-302974884.html",
+      "published": "2026-12-24T17:40:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of Freedom Holdings Corp. (\"Freedom\" or the \"Company\") (NASDAQ: FRHC). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980. The...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "FRHC"
+      ],
+      "id": "2b53e003cc24a34d",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "Vector Science and Therapeutics Welcomes Final U.S. Peptide Policy as Manufacturing Capacity Is Expected to Exceed 800,000 Vials per Month",
+      "url": "https://www.prnewswire.com/news-releases/vector-science-and-therapeutics-welcomes-final-us-peptide-policy-as-manufacturing-capacity-is-expected-to-exceed-800-000-vials-per-month-302974899.html",
+      "published": "2026-12-24T17:39:00Z",
+      "summary": "All six peptides covered by the final HHS policy are within Vector's initial commercial focus; Company preparing to manufacture additional peptides scheduled for FDA advisory committee review in February 2027 U.S.-based cGMP manufacturing at an FDA-registered contract development and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b156e3c56ebee7fa",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS",
+      "url": "https://www.prnewswire.com/news-releases/jury-awards-16-6-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-las-vegas-302974900.html",
+      "published": "2026-12-24T17:39:00Z",
+      "summary": "Banned for life from Caesars properties three times, attacker still roamed the Flamingo and raped a guest he never should have reached, Bighorn Law attorneys say LAS VEGAS, Dec. 24, 2026 /PRNewswire/ -- A Clark County jury has awarded $16.6 million to a young woman who was raped inside...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7d77aeb1347a77ce",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CLIMA HOME RELEASES EXPERT GUIDE TO PROTECTING PREMIUM PATIO FURNITURE FOR THE WINTER OFF-SEASON",
+      "url": "https://www.prnewswire.com/news-releases/clima-home-releases-expert-guide-to-protecting-premium-patio-furniture-for-the-winter-off-season-302974898.html",
+      "published": "2026-12-24T17:37:00Z",
+      "summary": "MIAMI, Dec. 24, 2026 /PRNewswire/ -- As colder weather sets in, Clima Home, South Florida's premier destination for luxury indoor and outdoor furniture, has released a comprehensive guide to winterizing high-end patio pieces. Designed to help homeowners protect their outdoor investments,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "55f2a703fc02450f",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of UiPath, Inc. - PATH",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-uipath-inc---path-302974883.html",
+      "published": "2026-12-24T17:35:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of UiPath, Inc. (\"UiPath\" or the \"Company\") (NYSE: PATH). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980. The investigation...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "PATH"
+      ],
+      "id": "b75aad8208cd8f3e",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of BrightView Holdings, Inc. - BV",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-brightview-holdings-inc---bv-302974882.html",
+      "published": "2026-12-24T17:35:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of BrightView Holdings, Inc. (\"BrightView\" or the \"Company\") (NYSE: BV). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980. The...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BV"
+      ],
+      "id": "89c7726838caedff",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Torrid Holdings Inc. - CURV",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-torrid-holdings-inc---curv-302974879.html",
+      "published": "2026-12-24T17:30:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of Torrid Holdings Inc. (\"Torrid\" or the \"Company\") (NYSE: CURV). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980. The...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CURV"
+      ],
+      "id": "97e8c77ba0a9d13f",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Simmons First National Corporation - SFNC",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-simmons-first-national-corporation---sfnc-302974878.html",
+      "published": "2026-12-24T17:27:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of Simmons First National Corporation (\"Simmons\" or the \"Company\") (NASDAQ: SFNC). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980....",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "SFNC"
+      ],
+      "id": "944ab834afe7ecad",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Salesforce, Inc. - CRM",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-salesforce-inc---crm-302974881.html",
+      "published": "2026-12-24T17:25:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of Salesforce, Inc. (\"Salesforce\" or the \"Company\") (NYSE: CRM). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980. The investigation...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CRM"
+      ],
+      "id": "9cd1872260518e83",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Deluxe Corporation - DLX",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-deluxe-corporation---dlx-302974877.html",
+      "published": "2026-12-24T17:23:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of Deluxe Corporation (\"Deluxe\" or the \"Company\") (NYSE: DLX). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980. The investigation...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "DLX"
+      ],
+      "id": "b3e02edaf90f7cfb",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Cytokinetics, Incorporated - CYTK",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-cytokinetics-incorporated---cytk-302974873.html",
+      "published": "2026-12-24T17:20:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of Cytokinetics, Incorporated (\"Cytokinetics\" or the \"Company\") (NASDAQ: CYTK). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980....",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CYTK"
+      ],
+      "id": "c176584b00bc8a8f",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "Quarterhill Completes Acquisition of Conduent Tolling Solutions Business",
+      "url": "https://www.prnewswire.com/news-releases/quarterhill-completes-acquisition-of-conduent-tolling-solutions-business-302974895.html",
+      "published": "2026-12-24T17:13:00Z",
+      "summary": "Milestone positions Quarterhill as one of the largest tolling operators in the U.S. TORONTO, Dec. 24, 2026 /PRNewswire/ -- Quarterhill Inc. (\"Quarterhill\" or the \"Company\") (TSX: QTRH) (OTCQX: QTRHF), a leading technology innovator providing next-generation, AI-driven Intelligent...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "91261008efa0b0e0",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Mortgage Rates Average 7.21%",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html",
+      "published": "2026-12-24T17:00:00Z",
+      "summary": "MCLEAN, Va., Dec. 24, 2026 (GLOBE NEWSWIRE) -- Freddie Mac (OTCQB: FMCC) today released the results of its Primary Mortgage Market Survey ® (PMMS ® ), showing the 30-year fixed-rate mortgage (FRM) averaged 7.21%.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4cefd9a4bafca343",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SEGG Media Announces 1-for-6 Reverse Stock Split Effective December 29",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427317/0/en/segg-media-announces-1-for-6-reverse-stock-split-effective-december-29.html",
+      "published": "2026-12-24T16:55:00Z",
+      "summary": "FORT WORTH, Texas, Dec. 24, 2026 (GLOBE NEWSWIRE) -- Sports Entertainment Gaming Global Corporation (“SEGG Media” or the “Company”) (Nasdaq: SEGG) today announced a 1-for-6 reverse stock split of its common stock, effective as of 5:30 p.m. Eastern Time on December 28, 2026. The common stock is expected to begin trading on a split-adjusted basis on The Nasdaq Stock Market at the open of trading on December 29, 2026, under the existing symbol “SEGG” and the new CUSIP number 54570M504.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "SEGG"
+      ],
+      "id": "ccf98125c1bf2786",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Moderna and Recordati Announce Positive Results from Pivotal Study of mRNA-3927 in Propionic Acidemia",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html",
+      "published": "2026-12-24T16:12:00Z",
+      "summary": "Moderna and Recordati Announce Positive Results from Pivotal Study of mRNA-3927 in Propionic Acidemia",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9b03dee59ad0d60f",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Plesio announces the approval of its 2025 full-year and 2026 half-year financial statements",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427312/0/en/plesio-announces-the-approval-of-its-2025-full-year-and-2026-half-year-financial-statements.html",
+      "published": "2026-12-24T16:00:00Z",
+      "summary": "Plesio announces the approval of its 2025 full-year and 2026 half-year financial statements",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7efd549a7527b77d",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Plesio annonce l’arrêté de ses comptes au titre de l’exercice 2025 et du 1er semestre 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427312/0/fr/plesio-annonce-l-arr%C3%AAt%C3%A9-de-ses-comptes-au-titre-de-l-exercice-2025-et-du-1er-semestre-2026.html",
+      "published": "2026-12-24T16:00:00Z",
+      "summary": "Plesio annonce l’arrêté de ses comptes au titre de l’exercice 2025 et du 1 er semestre 2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8704cf69321a7505",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Plesio: Signing of the lock-up agreement to strengthen the financial structure",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427313/0/en/plesio-signing-of-the-lock-up-agreement-to-strengthen-the-financial-structure.html",
+      "published": "2026-12-24T16:00:00Z",
+      "summary": "24/12/2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "72c66b112733d05f",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Plesio : Signature de l’accord définitif en vue du renforcement de la structure financière",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427313/0/fr/plesio-signature-de-l-accord-d%C3%A9finitif-en-vue-du-renforcement-de-la-structure-financi%C3%A8re.html",
+      "published": "2026-12-24T16:00:00Z",
+      "summary": "24/12/2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c35cbd630acf93ed",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Arcline-Backed Continental Aerospace Technologies Announces Acquisition of AeroTec Engines Ltd.",
+      "url": "https://www.prnewswire.com/news-releases/arcline-backed-continental-aerospace-technologies-announces-acquisition-of-aerotec-engines-ltd-302974855.html",
+      "published": "2026-12-24T15:30:00Z",
+      "summary": "MOBILE, Ala., Dec. 24, 2026 /PRNewswire/ -- Continental Aerospace Technologies (\"Continental\") today announced the acquisition of AeroTec Engines Ltd. (\"AeroTec\" or the \"Company\"). Continental was acquired by Arcline Investment Management (\"Arcline\") earlier this year, returning the...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "7dc35024b1181575",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Trident Completes Integration of Ibeos into its Space Electronic Systems Business",
+      "url": "https://www.prnewswire.com/news-releases/trident-completes-integration-of-ibeos-into-its-space-electronic-systems-business-302974635.html",
+      "published": "2026-12-24T14:47:00Z",
+      "summary": "This milestone strengthens Trident's space electronic systems offering and its position as a trusted partner for national security, civil, and commercial space customers FAIRFAX, Va., Dec. 24, 2026 /PRNewswire/ -- Trident, a multi-domain defense electronics platform backed by ATL...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c8f7457fee55ac9b",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Inlif Announces Update to Its Investor Relations Website",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427297/0/en/inlif-announces-update-to-its-investor-relations-website.html",
+      "published": "2026-12-24T14:30:00Z",
+      "summary": "Quanzhou, China, Dec. 24, 2026 (GLOBE NEWSWIRE) -- Inlif Limited (Nasdaq: INLF) (the“Company”) today announced that its Investor Relations website has been updated, and a new website address is now officially in use.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "INLF"
+      ],
+      "id": "3b51d411ba5b2e0d",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Orange: Orange and Morrison sign definitive agreements for their data centre joint venture in France",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427290/0/en/orange-orange-and-morrison-sign-definitive-agreements-for-their-data-centre-joint-venture-in-france.html",
+      "published": "2026-12-24T14:00:00Z",
+      "summary": "Press release Paris, 24 December 2026",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "definitive agreement"
+      ],
+      "tickers": [],
+      "id": "72e4159ff28007f9",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Orange : Orange et Morrison signent les accords définitifs relatifs à leur coentreprise de data centers en France",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427290/0/fr/orange-orange-et-morrison-signent-les-accords-d%C3%A9finitifs-relatifs-%C3%A0-leur-coentreprise-de-data-centers-en-france.html",
+      "published": "2026-12-24T14:00:00Z",
+      "summary": "Communiqué de presse Paris, le 24 décembre 2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "64284479d80e5abb",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tiziana Life Sciences Announces Acquisition of Shares by Executive Chairman and Founder",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427291/0/en/tiziana-life-sciences-announces-acquisition-of-shares-by-executive-chairman-and-founder.html",
+      "published": "2026-12-24T14:00:00Z",
+      "summary": "BOSTON, Dec. 24, 2026 (GLOBE NEWSWIRE) -- Tiziana Life Sciences, Ltd. (Nasdaq: TLSA ) (“Tiziana” or the “Company”), a biotechnology company developing breakthrough immunomodulation therapies with its lead development candidate, intranasal foralumab, a fully human anti-CD3 monoclonal antibody, today announced that its Executive Chairman and Founder, Mr. Gabriele Cerrone, through Panetta Partners Ltd, an entity in which he has a beneficial interest, has increased his holdings.",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "eeb1f3d8a2ee2192",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LIS Technologies Inc. Receives Exemption Grant from the U.S. Nuclear Regulatory Commission for Early Environmental Report Submission for Its U.S.-Origin Laser Enrichment Technology Licensing",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427292/0/en/lis-technologies-inc-receives-exemption-grant-from-the-u-s-nuclear-regulatory-commission-for-early-environmental-report-submission-for-its-u-s-origin-laser-enrichment-technology-li.html",
+      "published": "2026-12-24T14:00:00Z",
+      "summary": "NRC exemption allows the Company to submit its Environmental Report ahead of its full License Application, which the Company expects will shorten its overall licensing timeline",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c2862e0e0ac99785",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "20/20 Biolabs Partners with Green Valley Ventures LLC to Relaunch CancerDefeated.com",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427283/0/en/20-20-biolabs-partners-with-green-valley-ventures-llc-to-relaunch-cancerdefeated-com.html",
+      "published": "2026-12-24T13:31:00Z",
+      "summary": "20/20 Biolabs Partners with Green Valley Ventures LLC to Relaunch CancerDefeated.com",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "16294080a3f845a7",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Powell Max and Remington Firearms Announce Leadership Attendance at 2027 SHOT Show",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427278/0/en/powell-max-and-remington-firearms-announce-leadership-attendance-at-2027-shot-show.html",
+      "published": "2026-12-24T13:30:00Z",
+      "summary": "Company leadership to engage with industry stakeholders, reinforcing Remington Firearms’ commitment to American manufacturing, innovation and long-term growth.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8e7ef65adf698509",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "QNB Corp. Reaffirms Existing Stock Repurchase Program",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427279/0/en/qnb-corp-reaffirms-existing-stock-repurchase-program.html",
+      "published": "2026-12-24T13:30:00Z",
+      "summary": "Quakertown, PA, Dec. 24, 2026 (GLOBE NEWSWIRE) -- QNB Corp. (Nasdaq: QNBC), the parent company of QNB Bank, today reaffirmed its existing stock repurchase program and its readiness to repurchase shares of common stock opportunistically, as market conditions and the Company’s capital position warrant.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "QNBC"
+      ],
+      "id": "15dd19373598d601",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NOMAD Power Solutions Series D Required Holders Agree to 18-Month Lock-Up",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427280/0/en/nomad-power-solutions-series-d-required-holders-agree-to-18-month-lock-up.html",
+      "published": "2026-12-24T13:30:00Z",
+      "summary": "Lock-up restricts sales of common shares received on conversion of Series D Convertible Preferred Stock, followed by volume-limited selling",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "524668fcf0147159",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CTW Brings the World of Mythology to G123 with Launch of Original RPG Godpact Academy",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427282/0/en/ctw-brings-the-world-of-mythology-to-g123-with-launch-of-original-rpg-godpact-academy.html",
+      "published": "2026-12-24T13:30:00Z",
+      "summary": "Original title features more than 50 characters from world mythologies",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5abb5dd2d679c462",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ReTo Eco-Solutions, Inc. Announces Pricing of $6 Million Registered Direct Offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427277/0/en/reto-eco-solutions-inc-announces-pricing-of-6-million-registered-direct-offering.html",
+      "published": "2026-12-24T13:27:00Z",
+      "summary": "BEIJING, Dec. 24, 2026 (GLOBE NEWSWIRE) -- ReTo Eco-Solutions, Inc. (NASDAQ: RETO) (“ReTo” or the “Company”), a manufacturer and distributor of eco-friendly construction materials and intelligent equipment in China, today announced that it has entered into securities purchase agreements with certain institutional investors to sell an aggregate of 3,000,000 of the Company’s Class A shares, no par value each (the “Shares”) (or pre-funded warrants in lieu thereof) at a purchase price of $2.00 per share in a registered direct offering.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "RETO"
+      ],
+      "id": "b13b5ab8bcfd3507",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Conagra Brands Enters Into Definitive Agreement with Highbury Canco to Divest Its Canadian Tomato Business",
+      "url": "https://www.prnewswire.com/news-releases/conagra-brands-enters-into-definitive-agreement-with-highbury-canco-to-divest-its-canadian-tomato-business-302974632.html",
+      "published": "2026-12-24T13:05:00Z",
+      "summary": "CHICAGO, Dec. 24, 2026 /PRNewswire/ -- Today, Conagra Brands, Inc. (NYSE: CAG) announced that it has entered into a definitive agreement with Highbury Canco to divest its Canadian tomato business, including the facility and the associated employees in Dresden, Ontario, the Aylmer® brand,...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "definitive agreement"
+      ],
+      "tickers": [
+        "CAG"
+      ],
+      "id": "cec02a06a8791fa6",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Ares Management to acquire XPLR Infrastructure for cash consideration of $11.00 per unit",
+      "url": "https://seekingalpha.com/news/4686597-ares-management-to-acquire-xplr-infrastructure-for-cash-consideration-of-1100-per-unit?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-24T13:03:14Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "121f8d8a81704fc1",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Beyond Oil Announces Completion of C$12.73 Million First Tranche of Non-Brokered Private Placement Following Receipt of TSX Approval",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427275/0/en/beyond-oil-announces-completion-of-c-12-73-million-first-tranche-of-non-brokered-private-placement-following-receipt-of-tsx-approval.html",
+      "published": "2026-12-24T13:02:00Z",
+      "summary": "First tranche led by existing institutional shareholder Clal Insurance, as well as a new leading Israeli institutional investor First tranche led by existing institutional shareholder Clal Insurance, as well as a new leading Israeli institutional investor",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "59a463475ae10a00",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - DCC Energy plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427260/0/en/form-8-3-dcc-energy-plc.html",
+      "published": "2026-12-24T12:41:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e2e3e90befd19571",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "published": "2026-12-24T12:30:00Z",
+      "summary": "All-cash transaction accelerates XPLR Infrastructure's capital structure simplification and provides immediate and compelling value to its limited partnership unitholders All-cash consideration represents a premium of approximately 100% to XPLR Infrastructure's closing unit price of $5.51...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "to be acquired"
+      ],
+      "tickers": [],
+      "id": "56ae0b71b0a13532",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Alpha Modus Holdings, Inc. Proposes Acquisition of 51% Controlling Stake in CycleX to Accelerate Global RWA Issuance and Compliant Liquidity Infrastructure",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427253/0/en/alpha-modus-holdings-inc-proposes-acquisition-of-51-controlling-stake-in-cyclex-to-accelerate-global-rwa-issuance-and-compliant-liquidity-infrastructure.html",
+      "published": "2026-12-24T12:00:00Z",
+      "summary": "Alpha Modus Holdings, Inc. Proposes Acquisition of 51% Controlling Stake in CycleX to Accelerate Global RWA Issuance and Compliant Liquidity Infrastructure",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "3b72547c2986c8e8",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hyperscale Data Announces Intent to Launch a Cash Tender Offer to Acquire Up to $5,000,000 of Outstanding Shares at $0.19 Per Share",
+      "url": "https://www.prnewswire.com/news-releases/hyperscale-data-announces-intent-to-launch-a-cash-tender-offer-to-acquire-up-to-5-000-000-of-outstanding-shares-at-0-19-per-share-302974663.html",
+      "published": "2026-12-24T11:30:00Z",
+      "summary": "Company Moves to Address Significant Gap Between Market Value and Balance Sheet Strength LAS VEGAS, Dec. 24, 2026 /PRNewswire/ -- Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (\"AI\") data center company (\"Hyperscale Data\" or the \"Company\"), today announced that...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "tender offer"
+      ],
+      "tickers": [
+        "GPUS"
+      ],
+      "id": "98c595e5dac3508e",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.5 (EPT/RI) - Pharos Energy Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427223/0/en/form-8-5-ept-ri-pharos-energy-plc.html",
+      "published": "2026-12-24T09:51:00Z",
+      "summary": "PUBLIC DEALING DISCLOSURE BY AN EXEMPT PRINCIPAL TRADER WITH RECOGNISED INTERMEDIARY STATUS DEALING IN A CLIENT-SERVING CAPACITY Rule 8.5 of the Takeover Code (the “Code”",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fd4026114ee6abc2",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.5 (EPT/RI) - Kore Potash Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427222/0/en/form-8-5-ept-ri-kore-potash-plc.html",
+      "published": "2026-12-24T09:49:00Z",
+      "summary": "FORM 8.5 (EPT/RI)",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "521366942315e41e",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - Gamma Communications Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427214/0/en/man-group-plc-form-8-3-gamma-communications-plc.html",
+      "published": "2026-12-24T08:50:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ecf78c0366be7d10",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - RHI Magnesita N.V.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427213/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html",
+      "published": "2026-12-24T08:48:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "92b6d356b4369450",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - Vesuvius Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427212/0/en/man-group-plc-form-8-3-vesuvius-plc.html",
+      "published": "2026-12-24T08:47:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "12a8ceada1903115",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - [APTITUDE SOFTWARE GROUP PLC - 23 12 2026] - (CGAML)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427209/0/en/form-8-3-aptitude-software-group-plc-23-12-2026-cgaml.html",
+      "published": "2026-12-24T08:21:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f4a75794a9e952be",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cloudflare legt sechsten jährlichen Impact Report vor",
+      "url": "http://www.businesswire.com/news/home/20261223213389/de/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-24T08:00:00Z",
+      "summary": "SAN FRANCISCO--(BUSINESS WIRE)--Cloudflare, Inc. (NYSE: NET), das führende Cloud-Unternehmen für Konnektivität, hat seinen sechsten jährlichen Impact Report veröffentlicht. Darin zeigt das Unternehmen, wie es sich für ein schnelleres, sichereres und nachhaltigeres Internet für alle einsetzt. Im Mittelpunkt stehen unter anderem der Schutz der US-Zwischenwahlen und zivilgesellschaftlicher Organisationen weltweit vor Cyberbedrohungen sowie die schnellere Umstellung auf Post-Quanten-Verschlüsselung",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NET"
+      ],
+      "id": "de5ca80aaffd2dbb",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Cloudflare publica su sexto Impact Report anual",
+      "url": "http://www.businesswire.com/news/home/20261223415628/es/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-24T08:00:00Z",
+      "summary": "SAN FRANCISCO--(BUSINESS WIRE)--Cloudflare, Inc. (NYSE: NET), la empresa líder en conectividad en la nube, ha publicado hoy su sexto Impact Report anual, en el que refleja su compromiso con la creación de un Internet más rápido, más seguro y más sostenible para todos. Entre los aspectos más destacados se incluyen la protección de las elecciones de mitad de legislatura de Estados Unidos y de las organizaciones de la sociedad civil de todo el mundo frente a las ciberamenazas, el apoyo a organizac",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NET"
+      ],
+      "id": "2b1227a57ee55b1a",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Updated Possible Offer",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427201/0/en/updated-possible-offer.html",
+      "published": "2026-12-24T07:00:00Z",
+      "summary": "NOT FOR RELEASE, PUBLICATION OR DISTRIBUTION (IN WHOLE OR IN PART) IN, INTO OR FROM ANY JURISDICTION WHERE TO DO SO WOULD CONSTITUTE A VIOLATION OF THE RELEVANT LAWS OF SUCH JURISDICTION.",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "60cf4a486145ab76",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Nebari Partners, LLC Acquires Securities of Sranan Gold Corp.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427192/0/en/nebari-partners-llc-acquires-securities-of-sranan-gold-corp.html",
+      "published": "2026-12-24T02:58:00Z",
+      "summary": "TORONTO, Dec. 23, 2026 (GLOBE NEWSWIRE) -- Nebari Partners, LLC (“ Nebari ”) announces that through Nebari Natural Resources AIV II, LP (the “ Relaty Entity ”) it purchased 26,000,000 units (“ Units ”) of Sranan Gold Corp. (“ Sranan ”) pursuant to a private placement (the “ Private Placement ”) on December 23, 2026. Each Unit consisted of one common share (“ Common Shares ”) and one-half of one common share purchase warrant (each whole warrant, a “ Warrant ”). Each Warrant can be exercised at $0.10 for 12 months. Nebari may exercise the Warrants only to the extent that, after giving effect to ",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "91efc40a885ac9a9",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
     {
       "title": "Xinhua Finance: Chongqing Hosts 2026 Jiangbeizui New Financial Conference",
       "url": "https://www.prnewswire.com/news-releases/xinhua-finance-chongqing-hosts-2026-jiangbeizui-new-financial-conference-302974630.html",
@@ -268,6 +1247,21 @@
       "risk_tags": []
     },
     {
+      "title": "Shareholders approve Organigram's acquisition of Aurora Cannabis",
+      "url": "https://seekingalpha.com/news/4686511-shareholders-approve-organigram-acquisition-aurora-cannabis?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-23T23:31:01Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "18a75cec4ab54a85",
+      "fetched_at": "2026-12-24T19:29:30Z",
+      "risk_tags": []
+    },
+    {
       "title": "INVESTOR DEADLINE: Stryker Corporation Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before February 22, 2027 Deadline - SYK",
       "url": "https://www.prnewswire.com/news-releases/investor-deadline-stryker-corporation-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-february-22-2027-deadline---syk-302974565.html",
       "published": "2026-12-23T23:30:00Z",
@@ -483,6 +1477,21 @@
       "tickers": [],
       "id": "9e07e08db925c2f1",
       "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Haveli Investments to acquire Commerce.com for $380M",
+      "url": "https://seekingalpha.com/news/4686503-haveli-investments-to-acquire-commercecom-for-380m?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-23T22:23:50Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "fad32a27c84a2fa1",
+      "fetched_at": "2026-12-24T19:29:30Z",
       "risk_tags": []
     },
     {
@@ -781,6 +1790,19 @@
       ],
       "id": "ef22231af3392e94",
       "fetched_at": "2026-12-23T23:50:59Z",
+      "risk_tags": []
+    },
+    {
+      "title": "International Battery Company to go public in $600M SPAC deal",
+      "url": "https://seekingalpha.com/news/4686500-international-battery-company-to-go-public-in-600m-spac-deal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-23T21:56:23Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0bfa9f8238758563",
+      "fetched_at": "2026-12-24T19:29:30Z",
       "risk_tags": []
     },
     {
