@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T01:22:10Z",
+  "generated_at": "2026-12-24T01:59:18Z",
   "feeds": {
     "businesswire-all": "ok (21)",
     "prnewswire-ma": "ok (20)",
@@ -10,6 +10,19 @@
     "finnhub": "ok (31)"
   },
   "items": [
+    {
+      "title": "Xinhua Finance: Chongqing Hosts 2026 Jiangbeizui New Financial Conference",
+      "url": "https://www.prnewswire.com/news-releases/xinhua-finance-chongqing-hosts-2026-jiangbeizui-new-financial-conference-302974630.html",
+      "published": "2026-12-24T01:48:00Z",
+      "summary": "Outstanding Financing for the New Western Land-Sea Corridor in Chongqing Exceeds RMB 870 Billion CHONGQING, China, Dec. 23, 2026 /PRNewswire/ -- The 2026 Jiangbeizui New Financial Conference was held in Chongqing's Liangjiang New Area on December 22. More than 400 government officials,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "552eb3745d51f039",
+      "fetched_at": "2026-12-24T01:59:18Z",
+      "risk_tags": []
+    },
     {
       "title": "SYK INVESTOR ALERT: Hagens Berman Urges Stryker Corporation (NYSE: SYK) Investors with Substantial Losses to Contact Firm Ahead of Feb. 22, 2027 Lead Plaintiff Deadline",
       "url": "https://www.prnewswire.com/news-releases/syk-investor-alert-hagens-berman-urges-stryker-corporation-nyse-syk-investors-with-substantial-losses-to-contact-firm-ahead-of-feb-22-2027-lead-plaintiff-deadline-302974576.html",
