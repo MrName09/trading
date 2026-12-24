@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T23:51:00Z",
+  "generated_at": "2026-12-24T01:22:10Z",
   "feeds": {
     "businesswire-all": "ok (21)",
     "prnewswire-ma": "ok (20)",
@@ -10,6 +10,235 @@
     "finnhub": "ok (31)"
   },
   "items": [
+    {
+      "title": "SYK INVESTOR ALERT: Hagens Berman Urges Stryker Corporation (NYSE: SYK) Investors with Substantial Losses to Contact Firm Ahead of Feb. 22, 2027 Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/syk-investor-alert-hagens-berman-urges-stryker-corporation-nyse-syk-investors-with-substantial-losses-to-contact-firm-ahead-of-feb-22-2027-lead-plaintiff-deadline-302974576.html",
+      "published": "2026-12-24T01:06:00Z",
+      "summary": "SAN FRANCISCO, Dec. 23, 2026 /PRNewswire/ -- Hagens Berman, a prominent national trial law firm specializing in securities fraud and shareholder rights, alerts investors in Stryker Corporation (NYSE: SYK) to a class action lawsuit filed in federal court. The firm encourages Stryker...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "SYK"
+      ],
+      "id": "e8acf430eeda2628",
+      "fetched_at": "2026-12-24T01:22:10Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "ALHC INVESTOR ALERT: Hagens Berman Urges Alignment Healthcare (NASDAQ: ALHC) Investors with Substantial Losses to Contact Firm Ahead of Feb. 19, 2027 Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/alhc-investor-alert-hagens-berman-urges-alignment-healthcare-nasdaq-alhc-investors-with-substantial-losses-to-contact-firm-ahead-of-feb-19-2027-lead-plaintiff-deadline-302974573.html",
+      "published": "2026-12-24T01:04:00Z",
+      "summary": "SAN FRANCISCO, Dec. 23, 2026 /PRNewswire/ -- Hagens Berman, a prominent national trial law firm specializing in securities fraud and shareholder rights, alerts investors in Alignment Healthcare, Inc. (NASDAQ: ALHC) to a class action lawsuit filed in federal court. The firm encourages ALHC...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ALHC"
+      ],
+      "id": "111f94d73e95eafc",
+      "fetched_at": "2026-12-24T01:22:10Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Gretzky's Coming to Palm Ice Arena in Palm Beach Gardens, Florida",
+      "url": "https://www.prnewswire.com/news-releases/gretzkys-coming-to-palm-ice-arena-in-palm-beach-gardens-florida-302974626.html",
+      "published": "2026-12-24T01:00:00Z",
+      "summary": "Gretzky's, operated by P Hospitality Management, will celebrate the legacy of Wayne while supporting Palm Ice Foundation's mission to grow hockey and ice sports in Palm Beach County and across Florida Wayne, Janet, and the Gretzky family have created and donated a Gretzky's restaurant to...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "59b33285cf246394",
+      "fetched_at": "2026-12-24T01:22:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Montgomery County Announces 10-Year Care Access and Navigation Partnership",
+      "url": "https://www.prnewswire.com/news-releases/montgomery-county-announces-10-year-care-access-and-navigation-partnership-302974624.html",
+      "published": "2026-12-24T00:44:00Z",
+      "summary": "Adventist HealthCare Invests Up to $20 Million to Connect More Uninsured Residents with Care ROCKVILLE, Md., Dec. 23, 2026 /PRNewswire/ -- Montgomery County Government on Dec. 22 announced the launch of the Care Access and Navigation program, a multiyear public-private partnership that...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2bc069c3a843e256",
+      "fetched_at": "2026-12-24T01:22:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CBRS INVESTOR ALERT: Robbins Geller Rudman & Dowd LLP Files Class Action Lawsuit Against Cerebras Systems Inc. and Announces Opportunity for Investors with Substantial Losses to Lead the Cerebras Class Action Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/cbrs-investor-alert-robbins-geller-rudman--dowd-llp-files-class-action-lawsuit-against-cerebras-systems-inc-and-announces-opportunity-for-investors-with-substantial-losses-to-lead-the-cerebras-class-action-lawsuit-302974579.html",
+      "published": "2026-12-24T00:35:00Z",
+      "summary": "SAN DIEGO, Dec. 23, 2026 /PRNewswire/ -- Robbins Geller Rudman & Dowd LLP announces that purchasers of Cerebras Systems Inc. (NASDAQ: CBRS) Class A common stock pursuant or traceable to the registration statement issued in connection with Cerebras's May 14, 2026 initial public offering...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CBRS"
+      ],
+      "id": "b81424b42ce0961e",
+      "fetched_at": "2026-12-24T01:22:10Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "BIRK ALERT: Investigation Launched into Birkenstock Holding plc, Attorneys Encourage Investors and Potential Witnesses to Contact Law Firm",
+      "url": "https://www.prnewswire.com/news-releases/birk-alert-investigation-launched-into-birkenstock-holding-plc-attorneys-encourage-investors-and-potential-witnesses-to-contact-law-firm-302972508.html",
+      "published": "2026-12-24T00:30:00Z",
+      "summary": "SAN DIEGO, Dec. 23, 2026 /PRNewswire/ -- Robbins Geller Rudman & Dowd LLP is investigating potential violations of United States federal securities laws involving Birkenstock Holding plc (NYSE: BIRK). If you have information that could assist in the Birkenstock investigation or if you are...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BIRK"
+      ],
+      "id": "b61a99c43d3ed53b",
+      "fetched_at": "2026-12-24T01:22:10Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "Antengene Triggers the Full USD 20 Million Near-Term Milestone Payments Under the Global License Agreement with UCB for ATG-201",
+      "url": "https://www.prnewswire.com/news-releases/antengene-triggers-the-full-usd-20-million-near-term-milestone-payments-under-the-global-license-agreement-with-ucb-for-atg-201-302974373.html",
+      "published": "2026-12-24T00:30:00Z",
+      "summary": "SHANGHAI and HONG KONG, Dec. 23, 2026 /PRNewswire/ -- Antengene Corporation Limited (\"Antengene\", SEHK: 6996.HK), a leading innovative, commercial-stage global biotech company dedicated to discovering, developing and commercializing first-in-class and/or best-in-class medicines for...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b625d4576de72818",
+      "fetched_at": "2026-12-24T01:22:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NYSE: PAG: Kessler Topaz Meltzer & Check, LLP is Investigating Take Private Transaction and Encourages Penske Automotive Group, Inc. (NYSE: PAG) Investors to Contact the Firm",
+      "url": "https://www.prnewswire.com/news-releases/nyse-pag-kessler-topaz-meltzer--check-llp-is-investigating-take-private-transaction-and-encourages-penske-automotive-group-inc-nyse-pag-investors-to-contact-the-firm-302974547.html",
+      "published": "2026-12-24T00:06:00Z",
+      "summary": "RADNOR, Pa., Dec. 23, 2026 /PRNewswire/ -- Kessler Topaz Meltzer & Check, LLP (www.ktmc.com), a nationally recognized securities litigation law firm, has launched an investigation into Penske Automotive Group, Inc.'s (NYSE: PAG) (\"Penske\") board of directors and its controlling...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "take private"
+      ],
+      "tickers": [
+        "PAG"
+      ],
+      "id": "1a3b7d3c848d200c",
+      "fetched_at": "2026-12-24T01:22:10Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "EssilorLuxottica signs an agreement to acquire New Look Vision Group in North America",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427179/0/en/essilorluxottica-signs-an-agreement-to-acquire-new-look-vision-group-in-north-america.html",
+      "published": "2026-12-24T00:00:00Z",
+      "summary": "EssilorLuxottica signs an agreement to acquire New Look Vision Group in North America",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "a2307d5f7eac7429",
+      "fetched_at": "2026-12-24T01:22:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "EssilorLuxottica signe un accord en vue d’acquérir le Groupe Vision New Look en Amérique du Nord",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427179/0/fr/essilorluxottica-signe-un-accord-en-vue-d-acqu%C3%A9rir-le-groupe-vision-new-look-en-am%C3%A9rique-du-nord.html",
+      "published": "2026-12-24T00:00:00Z",
+      "summary": "EssilorLuxottica signe un accord en vue d’acquérir le Groupe Vision New Look en Amérique du Nord",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "efc3cda7bbf2c92e",
+      "fetched_at": "2026-12-24T01:22:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "EssilorLuxottica firma un accordo per l’acquisizione di New Look Vision Group in Nord America",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427179/0/it/essilorluxottica-firma-un-accordo-per-l-acquisizione-di-new-look-vision-group-in-nord-america.html",
+      "published": "2026-12-24T00:00:00Z",
+      "summary": "EssilorLuxottica firma un accordo per l’acquisizione di New Look Vision Group in Nord America",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3691ad67ad33c5e3",
+      "fetched_at": "2026-12-24T01:22:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "XKIG Strengthens Its South-Central Presence with Right of Way Services, Inc. (R.O.W.)",
+      "url": "https://www.prnewswire.com/news-releases/xkig-strengthens-its-south-central-presence-with-right-of-way-services-inc-row-302974617.html",
+      "published": "2026-12-23T23:59:00Z",
+      "summary": "Strategic acquisition strengthens right-of-way clearing, vegetation management, and utility infrastructure support capabilities across Texas, Oklahoma, and surrounding states NORFOLK, Va., Dec. 23, 2026 /PRNewswire/ -- XKIG, a national leader in critical infrastructure services for the...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "a55df5d99ae65e18",
+      "fetched_at": "2026-12-24T01:22:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "AADX INVESTOR ALERT: Applied Aerospace & Defense, Inc. Investors with Substantial Losses May Seek to Lead the Applied Aerospace Class Action Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/aadx-investor-alert-applied-aerospace--defense-inc-investors-with-substantial-losses-may-seek-to-lead-the-applied-aerospace-class-action-lawsuit-302974571.html",
+      "published": "2026-12-23T23:55:00Z",
+      "summary": "SAN DIEGO, Dec. 23, 2026 /PRNewswire/ -- Robbins Geller Rudman & Dowd LLP announces that purchasers of Applied Aerospace & Defense, Inc. (NYSE: AADX) common stock pursuant to, and/or traceable to, the registration statement and prospectus issued in connection with Applied Aerospace's June...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "AADX"
+      ],
+      "id": "1127540f21194a8a",
+      "fetched_at": "2026-12-24T01:22:10Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
     {
       "title": "Pet and Home Care Marks Two Years With The Green K9, Bringing Tip to Tail Pet Care Under One Roof in Frederick County",
       "url": "https://www.prnewswire.com/news-releases/pet-and-home-care-marks-two-years-with-the-green-k9-bringing-tip-to-tail-pet-care-under-one-roof-in-frederick-county-302974568.html",
