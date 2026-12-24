@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:29:31Z",
+  "generated_at": "2026-12-24T23:43:10Z",
   "feeds": {
     "businesswire-all": "ok (22)",
     "prnewswire-ma": "ok (20)",
@@ -10,6 +10,250 @@
     "finnhub": "ok (34)"
   },
   "items": [
+    {
+      "title": "GOF Investors Have Opportunity to Lead Guggenheim Strategic Opportunities Fund Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/gof-investors-have-opportunity-to-lead-guggenheim-strategic-opportunities-fund-securities-fraud-lawsuit-302974915.html",
+      "published": "2026-12-24T23:35:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of Guggenheim Strategic Opportunities Fund (NYSE: GOF) (the \"Fund\"): (i) common stock pursuant and/or traceable to the Offering Documents issued in connection with the Fund's...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "GOF"
+      ],
+      "id": "0d797e0efde5d33f",
+      "fetched_at": "2026-12-24T23:43:10Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "securities fraud"
+        }
+      ]
+    },
+    {
+      "title": "NOW Investors Have Opportunity to Lead ServiceNow, Inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/now-investors-have-opportunity-to-lead-servicenow-inc-securities-fraud-lawsuit-302974647.html",
+      "published": "2026-12-24T23:03:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of ServiceNow, Inc. (NYSE: NOW) between July 22, 2026 and October 28, 2026, both dates inclusive (the \"Class Period\"), of the important February 11, 2027 lead...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NOW"
+      ],
+      "id": "7a2c346d10ea9320",
+      "fetched_at": "2026-12-24T23:43:10Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "securities fraud"
+        }
+      ]
+    },
+    {
+      "title": "Carbon Streaming Announces Executive Changes and Provides Year End Update",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427361/0/en/carbon-streaming-announces-executive-changes-and-provides-year-end-update.html",
+      "published": "2026-12-24T23:00:00Z",
+      "summary": "Carbon Streaming Corporation announces executive changes and provides year end update.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ba20e7a3c7301667",
+      "fetched_at": "2026-12-24T23:43:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "1911 Gold Enters Into US$10 Million Gold Stream With Auramet, Including a Buyback Option",
+      "url": "https://www.prnewswire.com/news-releases/1911-gold-enters-into-us10-million-gold-stream-with-auramet-including-a-buyback-option-302974925.html",
+      "published": "2026-12-24T22:39:00Z",
+      "summary": "VANCOUVER, BC, Dec. 24, 2026 /PRNewswire/ -- 1911 Gold Corporation (\"1911 Gold\" or the \"Company\") (TSXV: AUMB) (OTCQX: AUMBF) (FRA: 2KY) is pleased to announce that it has entered into a gold purchase agreement dated December 24, 2026 (the \"Stream Agreement\") with Auramet Capital...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "217738c6c1a42c57",
+      "fetched_at": "2026-12-24T23:43:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Brookfield Real Assets Income Fund Inc. Declares Q1 2027 Distribution Schedule",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427353/0/en/brookfield-real-assets-income-fund-inc-declares-q1-2027-distribution-schedule.html",
+      "published": "2026-12-24T21:51:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 (GLOBE NEWSWIRE) -- Brookfield Real Assets Income Fund Inc. (NYSE: RA) (the “Fund”) today announced that its Board of Directors (the “Board”) declared the Fund’s monthly distributions for January, February and March, 2027.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "RA"
+      ],
+      "id": "a5d4cdbc8d69012c",
+      "fetched_at": "2026-12-24T23:43:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Actively AI releases ACT-1, the first specialized model for sales and customer-facing work that outperforms frontier models",
+      "url": "https://www.prnewswire.com/news-releases/actively-ai-releases-act-1-the-first-specialized-model-for-sales-and-customer-facing-work-that-outperforms-frontier-models-302974918.html",
+      "published": "2026-12-24T21:35:00Z",
+      "summary": "ACT-1 is the best model for sales and customer-facing work, ahead of GPT, Claude and Gemini at 1/29th the cost of the next-best model NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Actively AI, an applied AI lab building models, agents and infrastructure for go-to-market, has released ACT-1, an...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c63f91fc31f8075c",
+      "fetched_at": "2026-12-24T23:43:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Yueda Digital Holding Receives Nasdaq Notice Regarding Minimum Bid Price Requirement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427352/0/en/yueda-digital-holding-receives-nasdaq-notice-regarding-minimum-bid-price-requirement.html",
+      "published": "2026-12-24T21:30:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 (GLOBE NEWSWIRE) -- Yueda Digital Holding (“YDKG” or the “Company”) (NASDAQ: YDKG), today announced that it received a written notice (the “Notice”) dated December 23, 2026, from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”), notifying the Company that it is not currently in compliance with the minimum bid price requirement set forth in Nasdaq Listing Rule 5550(a)(2), as the closing bid price of the Company’s Class A ordinary shares was below $1.00 per Class A ordinary share for 30 consecutive business days.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "YDKG"
+      ],
+      "id": "34eb9801b212e9d0",
+      "fetched_at": "2026-12-24T23:43:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CBD Kratom Resumes Natural-Leaf Kratom Sales in Philadelphia Following Court Order",
+      "url": "https://www.prnewswire.com/news-releases/cbd-kratom-resumes-natural-leaf-kratom-sales-in-philadelphia-following-court-order-302974917.html",
+      "published": "2026-12-24T21:16:00Z",
+      "summary": "PHILADELPHIA, Dec. 24, 2026 /PRNewswire/ -- As Philadelphia's new ban on kratom and intoxicating hemp products keeps kratom off many store shelves across the city, CBD Kratom, the flagship retail brand of MNG Brands, has announced that natural-leaf kratom is returning to its Philadelphia...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4787460146730a7b",
+      "fetched_at": "2026-12-24T23:43:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Greenridge Exploration Closes Flow-Through Financing",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427350/0/en/greenridge-exploration-closes-flow-through-financing.html",
+      "published": "2026-12-24T21:05:00Z",
+      "summary": "VANCOUVER, British Columbia, Dec. 24, 2026 (GLOBE NEWSWIRE) -- Greenridge Exploration Inc. (“ Greenridge ” or the “ Company ”) ( CSE: GXP | FRA: HW3 | OTCQB: GXPLF ) is pleased to announce the closing of its non-brokered private placement, announced December 11, 2026, for an aggregate of 3,947,368 flow-through shares of the Company (each, an “ FT Share ”) at a price of C$0.19 per FT Share for gross proceeds of C$749,999.92 (the “ Offering ”). The Company intends to use the proceeds from the Offering towards exploration on the Company’s project portfolio.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "14e210f479dcea20",
+      "fetched_at": "2026-12-24T23:43:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Bowen Acquisition Corp Announces Shareholder Approval of Extension Amendment",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427348/0/en/bowen-acquisition-corp-announces-shareholder-approval-of-extension-amendment.html",
+      "published": "2026-12-24T21:00:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 (GLOBE NEWSWIRE) -- Bowen Acquisition Corp (the “Company”), a Cayman Islands blank check company, today announced that its shareholders approved an amendment to the Company’s amended and restated memorandum and articles of association at an extraordinary general meeting held on December 23, 2026. The amendment allows the Company’s board of directors to extend the deadline for completing an initial business combination from December 31, 2026 to as late as December 31, 2027 without further shareholder approval.",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "198fd852760f2fd6",
+      "fetched_at": "2026-12-24T23:43:10Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "shareholders approved"
+        }
+      ]
+    },
+    {
+      "title": "BayFirst Financial Corp. Announces Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427349/0/en/bayfirst-financial-corp-announces-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
+      "published": "2026-12-24T21:00:00Z",
+      "summary": "ST. PETERSBURG, Fla., Dec. 24, 2026 (GLOBE NEWSWIRE) -- BayFirst Financial Corp. (NASDAQ: BAFN) (“BayFirst” or “Company”), parent company of BayFirst National Bank (“Bank”) reported that on December 23, 2026, it granted an aggregate of 724,572 shares of restricted stock and restricted stock units (RSUs) to six employees, whose employment commenced in connection with the recapitalization of the Company earlier this year.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BAFN"
+      ],
+      "id": "78c862632abb0339",
+      "fetched_at": "2026-12-24T23:43:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Nayax Announces Preliminary Results of Notes Offering in Israel to Qualified Investors",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427346/0/en/nayax-announces-preliminary-results-of-notes-offering-in-israel-to-qualified-investors.html",
+      "published": "2026-12-24T20:53:00Z",
+      "summary": "HERZLIYA, Israel, Dec. 24, 2026 (GLOBE NEWSWIRE) -- Nayax Ltd. (Nasdaq: NYAX, TASE: NYAX) (the “ Company ”) announced today, further to its announcement of December 10, 2026, that the Company completed in Israel a tender to qualified investors, as defined under the Israeli Securities Law, 1968 (“ Qualified Investors ”), of Series B Notes (the “ Notes ”). The Company has determined not to proceed with the offering of the Series C Notes referred to in that announcement.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "825f4de5e408bcff",
+      "fetched_at": "2026-12-24T23:43:10Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Compass Housing Alliance Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Social Security Numbers, Financial Account Information, and Medical Records Are Exposed",
+      "url": "https://www.prnewswire.com/news-releases/compass-housing-alliance-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-social-security-numbers-financial-account-information-and-medical-records-are-exposed-302974916.html",
+      "published": "2026-12-24T20:49:00Z",
+      "summary": "National class action law firm offers free, confidential case evaluations to individuals who received a Compass Housing Alliance data breach notice. NEWTOWN, Pa., Dec. 24, 2026 /PRNewswire/ -- Edelson Lechtzin LLP, a national class action law firm, is investigating potential data privacy...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "321f606cc7cc1177",
+      "fetched_at": "2026-12-24T23:43:10Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Rosen Law Firm Encourages LKQ Corporation Investors to Inquire About Securities Class Action Investigation - LKQ",
+      "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-lkq-corporation-investors-to-inquire-about-securities-class-action-investigation--lkq-302974644.html",
+      "published": "2026-12-24T20:34:00Z",
+      "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of LKQ Corporation (NASDAQ: LKQ) resulting from allegations that LKQ Corporation may have issued materially...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "LKQ"
+      ],
+      "id": "b8101ba0371852ae",
+      "fetched_at": "2026-12-24T23:43:10Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "The Commerce Group Supports CHiPs for Kids Toy Drive by CHP",
+      "url": "https://www.prnewswire.com/news-releases/the-commerce-group-supports-chips-for-kids-toy-drive-by-chp-302974912.html",
+      "published": "2026-12-24T20:18:00Z",
+      "summary": "LOS ANGELES, Dec. 24, 2026 /PRNewswire/ -- The Commerce Group has donated $30,000 in toys to help children in need through the CHiPs for Kids Toy Drive. Every year, the California Highway Patrol runs a statewide toy drive, collecting new and unwrapped toys for children in need. For the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b3bcd59e30aa8c9e",
+      "fetched_at": "2026-12-24T23:43:10Z",
+      "risk_tags": []
+    },
     {
       "title": "Nasdaq Announces Mid-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date December 15, 2026",
       "url": "https://www.globenewswire.com/news-release/2026/12/24/3427340/6948/en/nasdaq-announces-mid-month-open-short-interest-positions-in-nasdaq-stocks-as-of-settlement-date-december-15-2026.html",
