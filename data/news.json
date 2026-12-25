@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T23:43:10Z",
+  "generated_at": "2026-12-25T01:14:28Z",
   "feeds": {
     "businesswire-all": "ok (22)",
     "prnewswire-ma": "ok (20)",
@@ -10,6 +10,19 @@
     "finnhub": "ok (34)"
   },
   "items": [
+    {
+      "title": "The Best Wellness Gift of 2026: High Frequency Headphones, Featured in USA Today and Black Enterprise Magazine",
+      "url": "https://www.prnewswire.com/news-releases/the-best-wellness-gift-of-2026-high-frequency-headphones-featured-in-usa-today-and-black-enterprise-magazine-302974926.html",
+      "published": "2026-12-24T23:57:00Z",
+      "summary": "The company behind the viral High Frequency Headphones has now surpassed $1.5 million in monthly revenue in its first year, with early support from Kickstarter CEO Everette Taylor, will.i.am and Daymond John. LOS ANGELES, Dec. 24, 2026 /PRNewswire/ -- USA Today says the best wellness gift...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e5591b600f1eaa91",
+      "fetched_at": "2026-12-25T01:14:27Z",
+      "risk_tags": []
+    },
     {
       "title": "GOF Investors Have Opportunity to Lead Guggenheim Strategic Opportunities Fund Securities Fraud Lawsuit",
       "url": "https://www.prnewswire.com/news-releases/gof-investors-have-opportunity-to-lead-guggenheim-strategic-opportunities-fund-securities-fraud-lawsuit-302974915.html",
