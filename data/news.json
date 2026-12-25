@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T19:16:20Z",
+  "generated_at": "2026-12-25T23:32:06Z",
   "feeds": {
     "businesswire-all": "ok (0)",
     "prnewswire-ma": "ok (20)",
@@ -10,6 +10,28 @@
     "finnhub": "ok (34)"
   },
   "items": [
+    {
+      "title": "ServiceNow, Inc. (NOW) Investors Have Opportunity to Lead Securities Fraud Class Action Lawsuit - Kessler Topaz Meltzer & Check, LLP",
+      "url": "https://www.prnewswire.com/news-releases/servicenow-inc-now-investors-have-opportunity-to-lead-securities-fraud-class-action-lawsuit---kessler-topaz-meltzer--check-llp-302974366.html",
+      "published": "2026-12-25T23:15:00Z",
+      "summary": "Did you buy NOW securities between July 22, 2026 and October 28, 2026? Affected NOW Investor Summary Who: ServiceNow, Inc. (NYSE: NOW) What: Securities fraud class action lawsuit filed Class Period: July 22, 2026 through October 28, 2026 Deadline to Seek Lead Plaintiff Status: February...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NOW"
+      ],
+      "id": "32d85dec0af33be4",
+      "fetched_at": "2026-12-25T23:32:05Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
     {
       "title": "Waterdrop Filter Partners with Ronald McDonald House® Southern California to Support Families of Children Receiving Medical Care",
       "url": "https://www.prnewswire.com/news-releases/waterdrop-filter-partners-with-ronald-mcdonald-house-southern-california-to-support-families-of-children-receiving-medical-care-302974980.html",
