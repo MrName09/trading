@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T23:32:06Z",
+  "generated_at": "2026-12-26T01:04:02Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,23 @@
     }
   },
   "alerts": [
+    {
+      "id": "72c50976a1c7",
+      "key": "spread_negative:PRTH-2026-09:2026-12-26",
+      "type": "spread_negative",
+      "severity": "warning",
+      "title": "PRTH: spread negativ (-0.37%)",
+      "message": "Prețul a depășit oferta – piața poate anticipa o ofertă mai mare sau datele sunt greșite.",
+      "ticker": "PRTH",
+      "link": null,
+      "created_at": "2026-12-26T01:04:02Z",
+      "notify": [
+        "ntfy"
+      ],
+      "notified": {
+        "ntfy": true
+      }
+    },
     {
       "id": "2fa96bee547a",
       "key": "spread_negative:PRTH-2026-09:2026-12-25",
