@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T01:50:58Z",
+  "generated_at": "2026-12-28T23:18:42Z",
   "processed": {
     "0001213900-26-128465": {
       "status": "ok",
@@ -285,10 +285,407 @@
     "0001140361-26-049466": {
       "status": "ok",
       "at": "2026-12-23T23:50:55Z"
+    },
+    "0001477932-26-007769": {
+      "status": "ok",
+      "at": "2026-12-28T23:18:41Z"
+    },
+    "0001140361-26-049638": {
+      "status": "ok",
+      "at": "2026-12-28T23:18:41Z"
+    },
+    "0001140361-26-049559": {
+      "status": "ok",
+      "at": "2026-12-28T23:18:42Z"
     }
   },
   "extractor_version": 1,
   "drafts": [
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Piermont Valley Acquisition Corp",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007769/0001477932-26-007769-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "CMCAF",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007769/0001477932-26-007769-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Piermont Valley Acquisition Corp",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007769/0001477932-26-007769-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007769/0001477932-26-007769-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007769/0001477932-26-007769-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007769/0001477932-26-007769-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": "2026-12-28",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007769/0001477932-26-007769-index.htm",
+        "note": "Estimată din data depunerii 8-K (Item 1.01)."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007769/0001477932-26-007769-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007769/0001477932-26-007769-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data anunțului: încredere mic – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001477932-26-007769",
+      "form": "8-K",
+      "filed_date": "2026-12-28",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007769/0001477932-26-007769-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1865248/0001477932-26-007769.txt",
+      "origin": "candidate",
+      "cik": 1865248,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-28T23:18:41Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "PENSKE AUTOMOTIVE GROUP, INC.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "PAG",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "PENSKE AUTOMOTIVE GROUP, INC.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": "PC and Mitsui",
+        "snippet": "which Buyer expects to fund through (1) $2,200,000,000 of equity financing committed by PC and Mitsui and (2) debt financing of up to $1,800,000,000, which Buyer expects to obtain",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm",
+        "note": "Sursă de finanțare menționată în document."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": "(the “ DGCL ”)) will be automatically canceled and converted into the right to receive $212.00 per share in cash; provided that each such share will retain the right to receive any",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm",
+        "note": "Valoare nesigură (cel mai probabil $212) – lăsată goală. Atenție: range."
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "(the “ DGCL ”)) will be automatically canceled and converted into the right to receive $212.00 per share in cash; provided that each such share will retain the right to receive any",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-07-22",
+        "snippet": "independent legal and financial advisors at the Company’s expense. Later on July 22, 2026, the Company issued a press release and filed a Current Report on Form 8-K with the SEC publicly confirming",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": "first calendar quarter of 2027",
+        "snippet": "to be completed? A: The Company currently expects to complete the Merger in the first calendar quarter of 2027. However, the exact timing of completion of the Merger, and whether it will be",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-03-31",
+        "snippet": "to be completed? A: The Company currently expects to complete the Merger in the first calendar quarter of 2027. However, the exact timing of completion of the Merger, and whether it will be",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [
+        {
+          "snippet": "Automotive Group, Inc., a Delaware corporation (the “ Company ”). The Special Meeting will be held on February 2, 2027 at 8:00 a.m., Eastern time. You may attend the Special Meeting via a live",
+          "confidence": "mare",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm",
+          "note": null,
+          "type": "shareholder_meeting",
+          "label": "Adunarea acționarilor",
+          "date": "2027-02-02"
+        },
+        {
+          "snippet": "under the HSR Act (and any extension thereof) (which waiting period the FTC terminated effective November 17, 2026) and the receipt of certain other specified antitrust, foreign investment and",
+          "confidence": "mare",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm",
+          "note": null,
+          "type": "hsr_expiry",
+          "label": "Expirarea perioadei de așteptare HSR",
+          "date": "2026-11-17"
+        },
+        {
+          "snippet": "and conditions set forth in the Voting and Support Agreements; • The fact that the Outside Date of October 15, 2027, is expected to allow for sufficient time to complete the Merger; Terms of the",
+          "confidence": "mediu",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm",
+          "note": null,
+          "type": "outside_date",
+          "label": "Data limită din contract (outside date)",
+          "date": "2027-10-15"
+        }
+      ],
+      "flags": [
+        "range"
+      ],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Documentul conține un interval de preț (ex. „$6.00 – $6.15”) – de obicei o propunere, nu oferta finală.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "PAG-2026-07",
+        "target_ticker": "PAG",
+        "target_name": "PENSKE AUTOMOTIVE GROUP, INC.",
+        "acquirer_name": "PENSKE AUTOMOTIVE GROUP, INC. (finanțare: PC and Mitsui)",
+        "offer_price_cash": null,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-07-22",
+        "expected_close_date": "2027-03-31",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm",
+        "notes": "Draft automat din DEFM14A 0001140361-26-049638 – DE VERIFICAT: Documentul conține un interval de preț (ex. „$6.00 – $6.15”) – de obicei o propunere, nu oferta finală.; Prețul ofertei: negăsit – completează manual.; Tipul contraprestației: încredere mediu – verifică.; Cumpărătorul: încredere mic – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001140361-26-049638",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-28",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1019849/0001140361-26-049638.txt",
+      "origin": "candidate",
+      "cik": 1019849,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-28T23:18:41Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "INSMED Inc",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126049559/0001140361-26-049559-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "INSM",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126049559/0001140361-26-049559-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "INSMED Inc",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126049559/0001140361-26-049559-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": "Parent and Merger Sub",
+        "snippet": "• disclosure; • legal proceedings; orders; • funds; debt financing; • ownership of shares; • acknowledgement by Parent and Merger Sub; and • brokers and other advisors. Covenants Regarding",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126049559/0001140361-26-049559-index.htm",
+        "note": "Sursă de finanțare menționată în document."
+      },
+      "offer_price_cash": {
+        "value": 175.0,
+        "snippet": "execution of the merger agreement pursuant to which the Company will be acquired by Parent for $175.00 in cash per share of Company common stock. Recommendation of the Board At the meeting of the",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126049559/0001140361-26-049559-index.htm",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "execution of the merger agreement pursuant to which the Company will be acquired by Parent for $175.00 in cash per share of Company common stock. Recommendation of the Board At the meeting of the",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126049559/0001140361-26-049559-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-11-24",
+        "snippet": "the merger agreement. The following morning, on November 24, 2026, prior to the opening of trading on Nasdaq, the Company issued a press release announcing the execution of the merger agreement",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126049559/0001140361-26-049559-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": "first half of 2027",
+        "snippet": "expected to be consummated? A: We currently expect to consummate the merger during the first half of 2027, subject to receipt of the Company shareholder approval and the required regulatory",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126049559/0001140361-26-049559-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-06-30",
+        "snippet": "expected to be consummated? A: We currently expect to consummate the merger during the first half of 2027, subject to receipt of the Company shareholder approval and the required regulatory",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126049559/0001140361-26-049559-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [
+        {
+          "snippet": "Sub will cease to exist. 1 TABLE OF CONTENTS The Special Meeting The special meeting of Company shareholders will be held on February 9, 2027 at 9:00 a.m. Eastern Time, in a virtual-only meeting",
+          "confidence": "mare",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126049559/0001140361-26-049559-index.htm",
+          "note": null,
+          "type": "shareholder_meeting",
+          "label": "Adunarea acționarilor",
+          "date": "2027-02-09"
+        },
+        {
+          "snippet": "11, 2026. The waiting period under the 6 TABLE OF CONTENTS HSR Act will expire at 11:59 p.m., Eastern time on January 11, 2027, unless extended by a request for additional information and",
+          "confidence": "mediu",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126049559/0001140361-26-049559-index.htm",
+          "note": null,
+          "type": "hsr_expiry",
+          "label": "Expirarea perioadei de așteptare HSR",
+          "date": "2027-01-11"
+        },
+        {
+          "snippet": "and the Company; • by either Parent or the Company if the merger has not been completed by 11:59 p.m. Eastern Time on August 23, 2027 (which date may be automatically extended under certain",
+          "confidence": "mediu",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126049559/0001140361-26-049559-index.htm",
+          "note": null,
+          "type": "outside_date",
+          "label": "Data limită din contract (outside date)",
+          "date": "2027-08-23"
+        }
+      ],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "INSM-2026-11",
+        "target_ticker": "INSM",
+        "target_name": "INSMED Inc",
+        "acquirer_name": "INSMED Inc (finanțare: Parent and Merger Sub)",
+        "offer_price_cash": 175.0,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-11-24",
+        "expected_close_date": "2027-06-30",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126049559/0001140361-26-049559-index.htm",
+        "notes": "Draft automat din DEFM14A 0001140361-26-049559 – DE VERIFICAT: Cumpărătorul: încredere mic – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001140361-26-049559",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-28",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126049559/0001140361-26-049559-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1104506/0001140361-26-049559.txt",
+      "origin": "candidate",
+      "cik": 1104506,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-28T23:18:42Z"
+    },
     {
       "extractor_version": 1,
       "target_name": {

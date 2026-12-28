@@ -1,15 +1,1205 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T01:51:03Z",
+  "generated_at": "2026-12-28T23:18:47Z",
   "feeds": {
-    "businesswire-all": "ok (0)",
+    "businesswire-all": "ok (16)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
     "globenewswire-public": "ok (20)",
-    "finnhub": "ok (34)"
+    "finnhub": "ok (33)"
   },
   "items": [
+    {
+      "title": "XIFR Unitholders: Amparo Law Firm PLLC Is Investigating Whether XPLR Infrastructure's $11.00-Per-Unit Sale to Ares Delivers the Best Value for Unitholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427885/0/en/xifr-unitholders-amparo-law-firm-pllc-is-investigating-whether-xplr-infrastructure-s-11-00-per-unit-sale-to-ares-delivers-the-best-value-for-unitholders.html",
+      "published": "2026-12-28T23:02:00Z",
+      "summary": "Amparo Law Firm PLLC, through its Amparo Investor Rights practice, is investigating whether $11.00 per unit is the best price XPLR Infrastructure, LP (NYSE: XIFR) unitholders could obtain, whether the board ran a sale process designed to get it, and whether unitholders may have claims for...",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "XIFR"
+      ],
+      "id": "d73277ab48b41b63",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "Gateway Fiber Expands Across Metro Detroit, Bringing 100% Fiber Internet to the Tri-County Area",
+      "url": "http://www.businesswire.com/news/home/20261228710485/en/Gateway-Fiber-Expands-Across-Metro-Detroit-Bringing-100-Fiber-Internet-to-the-Tri-County-Area/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-28T23:00:00Z",
+      "summary": "DETROIT--(BUSINESS WIRE)--Gateway Fiber, an industry-leading 100% fiber internet provider, has officially announced its expansion into Metro Detroit, giving residents and businesses greater choice in connectivity. Building on its existing footprint across the surrounding suburban communities, the company will continue growing in 2027 to bring long-overdue, high-speed, reliable broadband to the Tri-County area.The regional effort brings together municipal leaders and parks departments across Ster",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "12cf77cdc6c7b5fe",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "What's Next for Medline, Inc. Shareholders After 17.9% Stock Drop? Glancy Prongay Wolke & Rotter LLP Explains Securities Fraud Class Action Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/whats-next-for-medline-inc-shareholders-after-17-9-stock-drop-glancy-prongay-wolke--rotter-llp-explains-securities-fraud-class-action-lead-plaintiff-deadline-302975513.html",
+      "published": "2026-12-28T23:00:00Z",
+      "summary": "Complaint alleges Medline, Inc. misled investors between December 16, 2025 and August 4, 2026; investors may seek lead plaintiff role by January 25, 2027 LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Glancy Prongay Wolke & Rotter LLP (\"Glancy\") announced today that the class action lawsuit...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "66f6ec3ba14b76df",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Flex Set to Join S&P 500; IonQ to Join S&P MidCap 400; Others to Join S&P SmallCap 600",
+      "url": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html",
+      "published": "2026-12-28T22:54:00Z",
+      "summary": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- S&P Dow Jones Indices will make the following changes to the S&P 500, S&P MidCap 400, S&P SmallCap 600: Axiom Solutions International Inc. (NASD: AXM) will be added to the S&P 500 effective prior to the opening of trading on Monday, January 4, 2027...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "89adf8468262667b",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "What Does Innodata Inc.'s 25.32% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/what-does-innodata-incs-25-32-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302975508.html",
+      "published": "2026-12-28T22:40:00Z",
+      "summary": "Suit alleges Innodata Inc. failed to disclose key facts to investors from February 26, 2026 through November 5, 2026; lead plaintiff deadline is February 1, 2027 BENSALEM TOWNSHIP, Pa., Dec. 28, 2026 /PRNewswire/ -- The Law Offices of Howard G. Smith today reported that a securities class...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3483daae4f9936ea",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "AADX Shareholder Alert: Robbins LLP Reminds Investors of the Class Action Lawsuit Filed Against Applied Aerospace & Defense, Inc.",
+      "url": "https://www.prnewswire.com/news-releases/aadx-shareholder-alert-robbins-llp-reminds-investors-of-the-class-action-lawsuit-filed-against-applied-aerospace--defense-inc-302975491.html",
+      "published": "2026-12-28T22:35:00Z",
+      "summary": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of persons and entities that purchased Applied Aerospace & Defense, Inc. (NYSE: AADX) common stock pursuant and/or traceable to the registration...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "AADX"
+      ],
+      "id": "ab3d4137a5426ab8",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "What Should Fervo Energy Company Investors Know After 71% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/what-should-fervo-energy-company-investors-know-after-71-stock-drop-the-law-offices-of-frank-r-cruz-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302975505.html",
+      "published": "2026-12-28T22:35:00Z",
+      "summary": "Lawsuit alleges Fervo Energy Company made misleading statements securities pursuant to the May 13, 2026 IPO; lead plaintiff motions are due January 19, 2027 LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- The Law Offices of Frank R. Cruz today announced a class action lawsuit against Fervo...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fd4ad9b746ba93b2",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Greenberg Traurig's Jennifer Hermansky Recognized in EB5 Investors Magazine's 2026 'Top 25 Attorneys'",
+      "url": "https://www.prnewswire.com/news-releases/greenberg-traurigs-jennifer-hermansky-recognized-in-eb5-investors-magazines-2026-top-25-attorneys-302975485.html",
+      "published": "2026-12-28T22:30:00Z",
+      "summary": "PHILADELPHIA, Dec. 28, 2026 /PRNewswire/ -- Global law firm Greenberg Traurig, LLP Immigration & Compliance Shareholder Jennifer Hermansky was recognized in EB5 Investors Magazine's \"Top 25 Attorneys\" 2026 issue as a Top 25 EB-5 Immigration Attorney. The publication highlights legal...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c955a0b2c41702af",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "law firm"
+        }
+      ]
+    },
+    {
+      "title": "CTVA Investor Notice: Robbins LLP Reminds Investors of the Class Action Lawsuit Filed Against Corteva, Inc.",
+      "url": "https://www.prnewswire.com/news-releases/ctva-investor-notice-robbins-llp-reminds-investors-of-the-class-action-lawsuit-filed-against-corteva-inc-302975550.html",
+      "published": "2026-12-28T22:24:00Z",
+      "summary": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds shareholders that a class action was filed on behalf of all investors who purchased or otherwise acquired Corteva, Inc. (NYSE: CTVA) securities between February 3, 2026 and November 11, 2026,...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "CTVA"
+      ],
+      "id": "e77e55708482a509",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "CBRS Shareholder Alert: Robbins LLP Reminds Investors of the Class Action Lawsuit Filed Against Cerebras Systems Inc.",
+      "url": "https://www.prnewswire.com/news-releases/cbrs-shareholder-alert-robbins-llp-reminds-investors-of-the-class-action-lawsuit-filed-against-cerebras-systems-inc-302975473.html",
+      "published": "2026-12-28T22:18:00Z",
+      "summary": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of persons and entities that purchased Cerebras Systems Inc. (NASDAQ: CBRS) Class A common stock pursuant or traceable to the Registration Statement...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CBRS"
+      ],
+      "id": "2f9ca812288c7c3a",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "If You Lose Money Investing in VenHub Global, Inc. Contact Robbins LLP for Information About its Investigation on Behalf of Shareholders",
+      "url": "https://www.prnewswire.com/news-releases/if-you-lose-money-investing-in-venhub-global-inc-contact-robbins-llp-for-information-about-its-investigation-on-behalf-of-shareholders-302975489.html",
+      "published": "2026-12-28T22:14:00Z",
+      "summary": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP is investigating VenHub Global, Inc. (NASDAQ: VHUB) to determine whether certain VenHub Global, Inc. officers and directors violated securities laws and breached fiduciary duties to shareholders. VenHub...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "VHUB"
+      ],
+      "id": "0d247128541ef6c1",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "21shares Announces Distributions on TETH, TSOL, THYP, TSUI and TDOT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427879/0/en/21shares-announces-distributions-on-teth-tsol-thyp-tsui-and-tdot.html",
+      "published": "2026-12-28T22:10:00Z",
+      "summary": "NEW YORK, December 28, 2026 -- 21shares , one of the world’s largest issuers of cryptocurrency exchange traded products (ETPs), today announced the following shareholder distributions for the 21shares Ethereum Staking ETF (TETH), 21shares Solana Staking ETF (TSOL), 21shares Hyperliquid Staking ETF (THYP), 21shares Sui Staking ETF (TSUI), and 21shares Polkadot Staking ETF (TDOT). Distributions consist of staking rewards earned from staked ETH, SOL, HYPE, SUI, and DOT tokens by each fund, respectively.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "468d8ba35b7c4d3d",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "If You Lose Money Investing in VenHub Global, Inc. Contact Robbins LLP for Information About its Investigation on Behalf of Shareholders",
+      "url": "https://www.prnewswire.com/news-releases/if-you-lose-money-investing-in-venhub-global-inc-contact-robbins-llp-for-information-about-its-investigation-on-behalf-of-shareholders-302975482.html",
+      "published": "2026-12-28T22:07:00Z",
+      "summary": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP is investigating VenHub Global, Inc. (NASDAQ: VHUB) to determine whether certain VenHub Global, Inc. officers and directors violated securities laws and breached fiduciary duties to shareholders. VenHub...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "VHUB"
+      ],
+      "id": "3b24e27bf0fc04bc",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "If You Lost Money Investing in Simulations Plus, Inc. Contact Robbins LLP for Information About Our Investigation on Behalf of Shareholders",
+      "url": "https://www.prnewswire.com/news-releases/if-you-lost-money-investing-in-simulations-plus-inc-contact-robbins-llp-for-information-about-our-investigation-on-behalf-of-shareholders-302975459.html",
+      "published": "2026-12-28T21:59:00Z",
+      "summary": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Robbins LLP announces that it is investigating Simulations Plus, Inc. (NASDAQ: SLP) to determine whether certain officers and directors violated securities laws or breached fiduciary duties owed to shareholders. The investigation concerns whether...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "SLP"
+      ],
+      "id": "d370a3ca268e1d06",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "American Water Charitable Foundation Announces Final Wave of 2026 State Strategic Impact Grants in Maryland Totaling $50,000",
+      "url": "https://www.prnewswire.com/news-releases/american-water-charitable-foundation-announces-final-wave-of-2026-state-strategic-impact-grants-in-maryland-totaling-50-000--302975542.html",
+      "published": "2026-12-28T21:55:00Z",
+      "summary": "Maryland American Water recently partnered with seven additional nonprofit organizations to support community development programs BEL AIR, Md., Dec. 28, 2026 /PRNewswire/ -- The American Water Charitable Foundation, a philanthropic non-profit organization established by American Water...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "503248a0096022fa",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "American Water Charitable Foundation Announces Final Wave of 2026 State Strategic Impact Grants in Virginia Totaling $28,000",
+      "url": "https://www.prnewswire.com/news-releases/american-water-charitable-foundation-announces-final-wave-of-2026-state-strategic-impact-grants-in-virginia-totaling-28-000--302975543.html",
+      "published": "2026-12-28T21:55:00Z",
+      "summary": "Virginia American Water recently partnered with seven additional nonprofit organizations to support community development programs ALEXANDRIA, Va., Dec. 28, 2026 /PRNewswire/ -- The American Water Charitable Foundation, a philanthropic non-profit organization established by American Water...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1ee3b7f119e4031a",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Are CBNK, TRMK, RRC Obtaining Fair Deals for their Shareholders?",
+      "url": "https://www.prnewswire.com/news-releases/are-cbnk-trmk-rrc-obtaining-fair-deals-for-their-shareholders-302975468.html",
+      "published": "2026-12-28T21:51:00Z",
+      "summary": "On behalf of shareholders, Halper Sadeh LLC may seek additional compensation, additional disclosures, or other relief and benefits. Insiders may stand to receive substantial financial benefits not available to ordinary shareholders. The proposed transactions may contain terms that could...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f263f83577571dbb",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "on behalf of shareholders"
+        }
+      ]
+    },
+    {
+      "title": "If You Lost Money Investing in Astrotech Corporation (ASTC) Contact Robbins LLP for Information About Our Investigation of the Company on Behalf of Shareholders",
+      "url": "https://www.prnewswire.com/news-releases/if-you-lost-money-investing-in-astrotech-corporation-astc-contact-robbins-llp-for-information-about-our-investigation-of-the-company-on-behalf-of-shareholders-302975454.html",
+      "published": "2026-12-28T21:50:00Z",
+      "summary": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP is investigating Astrotech Corporation (NASDAQ: ASTC) to determine whether certain Astrotech Corporation officers and directors violated securities laws and breached fiduciary duties to shareholders....",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ASTC"
+      ],
+      "id": "ab96dccb8379278a",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "Are CART, BRZE, RSSS, LIND Obtaining Fair Deals for their Shareholders?",
+      "url": "https://www.prnewswire.com/news-releases/are-cart-brze-rsss-lind-obtaining-fair-deals-for-their-shareholders-302975455.html",
+      "published": "2026-12-28T21:48:00Z",
+      "summary": "On behalf of shareholders, Halper Sadeh LLC may seek additional compensation, additional disclosures, or other relief and benefits. Insiders may stand to receive substantial financial benefits not available to ordinary shareholders. The proposed transactions may contain terms that could...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "43f0134e70953722",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "on behalf of shareholders"
+        }
+      ]
+    },
+    {
+      "title": "Emotiv and Donut Robotics to Debut Brain-Controlled Humanoid Robot at CES 2027",
+      "url": "https://www.prnewswire.com/news-releases/emotiv-and-donut-robotics-to-debut-brain-controlled-humanoid-robot-at-ces-2027-302975540.html",
+      "published": "2026-12-28T21:45:00Z",
+      "summary": "SAN FRANCISCO, Dec. 28, 2026 /PRNewswire/ -- Humanoid robots are arriving in factories, construction sites and care homes. The harder question is how people will direct them. Today Emotiv and Japanese humanoid robotics company Donut Robotics announced a partnership with an answer: the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6a3cc34dc599bdb3",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Are SGRY, PAG, PRTH Obtaining Fair Deals for their Shareholders?",
+      "url": "https://www.prnewswire.com/news-releases/are-sgry-pag-prth-obtaining-fair-deals-for-their-shareholders-302975450.html",
+      "published": "2026-12-28T21:45:00Z",
+      "summary": "On behalf of shareholders, Halper Sadeh LLC may seek additional compensation, additional disclosures, or other relief and benefits. Insiders may stand to receive substantial financial benefits not available to ordinary shareholders. The proposed transactions may contain terms that could...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e27460f876f790ba",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "on behalf of shareholders"
+        }
+      ]
+    },
+    {
+      "title": "What Should Innodata Inc. Investors Know After 25.32% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/what-should-innodata-inc-investors-know-after-25-32-stock-drop-the-law-offices-of-frank-r-cruz-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302975514.html",
+      "published": "2026-12-28T21:40:00Z",
+      "summary": "Lawsuit alleges Innodata Inc. made misleading statements to investors from February 26, 2026 to November 5, 2026; lead plaintiff motions are due February 1, 2027 LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- The Law Offices of Frank R. Cruz today announced a class action lawsuit against...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "dd48af6c578de3c3",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "What Should NVIDIA Corporation Investors Know After 4.34% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/what-should-nvidia-corporation-investors-know-after-4-34-stock-drop-the-law-offices-of-frank-r-cruz-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302975503.html",
+      "published": "2026-12-28T21:30:00Z",
+      "summary": "Lawsuit alleges NVIDIA Corporation made misleading statements to investors from December 19, 2024 to November 12, 2026; lead plaintiff motions are due January 8, 2027 Shareholders with losses of $50,000 or more are encouraged to contact the firm. LOS ANGELES, Dec. 28, 2026 /PRNewswire/ --...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4af5ddc43cc54cec",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "California Resources Corporation Closes Uinta Basin Asset Sale",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427871/0/en/california-resources-corporation-closes-uinta-basin-asset-sale.html",
+      "published": "2026-12-28T21:30:00Z",
+      "summary": "California Resources Corporation Closes Uinta Basin Asset Sale",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e8c705ca0ff11a01",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Professional Diversity Network, Inc. Announces $2.0 Million Private Placement of Common Stock",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427872/25762/en/professional-diversity-network-inc-announces-2-0-million-private-placement-of-common-stock.html",
+      "published": "2026-12-28T21:30:00Z",
+      "summary": "CHICAGO, Dec. 28, 2026 (GLOBE NEWSWIRE) -- Professional Diversity Network, Inc. (Nasdaq: IPDN) (the “Company”) today announced that it has entered into a securities purchase agreement (the “Purchase Agreement”) with 14 investors for the purchase and sale of an aggregate of 2,500,000 shares of the Company’s common stock, par value $0.0001 per share (the “Common Stock”), at a purchase price of $0.80 per share, in a private placement (the “Offering”).",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "IPDN"
+      ],
+      "id": "f25fc23b60c5fe45",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Ocean Power Technologies, Inc. Receives Notice from NYSE American Regarding Late Filing of Quarterly Report on Form 10-Q",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427873/9069/en/ocean-power-technologies-inc-receives-notice-from-nyse-american-regarding-late-filing-of-quarterly-report-on-form-10-q.html",
+      "published": "2026-12-28T21:30:00Z",
+      "summary": "MONROE TOWNSHIP, N.J., Dec. 28, 2026 (GLOBE NEWSWIRE) -- Ocean Power Technologies, Inc. (“OPT” or the “Company”) (NYSE American: OPTT), a leader in maritime operational infrastructure and autonomous ocean systems, announced that on December 22, 2026, it received a notice from NYSE Regulation stating that the Company was not in compliance with the continued listing standards of the NYSE American (the “Exchange”) under the timely filing criteria set forth in Section 1007 of the NYSE American Company Guide (the “Company Guide”). The non-compliance resulted from the Company’s failure to timely fil",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "OPTT"
+      ],
+      "id": "0df90e2ea833d059",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Vernal Capital Acquisition Corp. Announces Entry into Amendment No. 1 to Letter Agreement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427874/0/en/vernal-capital-acquisition-corp-announces-entry-into-amendment-no-1-to-letter-agreement.html",
+      "published": "2026-12-28T21:30:00Z",
+      "summary": "NEW YORK, Dec. 28, 2026 (GLOBE NEWSWIRE) -- Vernal Capital Acquisition Corp. (NYSE: VECAU) (the “Company”), a Cayman Islands exempted company, announced today that it has entered into Amendment No. 1 (the “Amendment”) to the letter agreement, dated May 5, 2026 (the “Letter Agreement”), by and among the Company, its executive officers, its directors, Vernal One Limited and Xesse Ventures Limited (collectively, the “Sponsors”).",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "VECAU"
+      ],
+      "id": "6c1a0828bfa633b1",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Radiopharm Theranostics announces Closing of US$1.0 million Registered Direct Offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427869/0/en/radiopharm-theranostics-announces-closing-of-us-1-0-million-registered-direct-offering.html",
+      "published": "2026-12-28T21:25:00Z",
+      "summary": "NEW YORK and SYDNEY, Dec. 28, 2026 (GLOBE NEWSWIRE) -- Radiopharm Theranostics Limited (ASX: RAD, Nasdaq: RADX, “Radiopharm” or the “Company”), a clinical-stage biopharmaceutical company focused on developing innovative oncology radiopharmaceuticals for areas of high unmet medical need, today announced the closing of its previously announced registered direct offering pursuant to a Securities Purchase Agreement (“SPA”) with an institutional accredited investor to sell, in a registered direct offering, (i) 1,740,000 American Depositary Shares (“ADSs”), representing 522,000,000 ordinary shares (",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "460f39eb789693e7",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Xanadu to Participate in Rosenblatt’s Quantum Computing Series",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427866/0/en/xanadu-to-participate-in-rosenblatt-s-quantum-computing-series.html",
+      "published": "2026-12-28T21:15:00Z",
+      "summary": "TORONTO, Dec. 28, 2026 (GLOBE NEWSWIRE) -- Xanadu Quantum Technologies Limited (\"Xanadu\"; NASDAQ/TSX: XNDU), a leading photonic quantum computing company, today announced that Dr. Christian Weedbrook, Founder and Chief Executive Officer, will participate in a fireside chat at Rosenblatt’s Quantum Computing Series , a virtual event.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bb3cf6d41dd6c109",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ARMOUR Residential REIT, Inc. Announces Guidance for January 2027 Dividend Rate per Common Share",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427867/12288/en/armour-residential-reit-inc-announces-guidance-for-january-2027-dividend-rate-per-common-share.html",
+      "published": "2026-12-28T21:15:00Z",
+      "summary": "VERO BEACH, Florida, Dec. 28, 2026 (GLOBE NEWSWIRE) -- ARMOUR Residential REIT, Inc. (NYSE: ARR and ARR-PRC) (“ARMOUR” or the “Company”) today announced guidance on the January 2027 cash dividend for the Company's Common Stock of $0.24 per Common share.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8e95ec17d755f327",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "EigenQ Completes Business Combination with Silicon Valley Acquisition Corp.; Announces Nasdaq Trading Commencement",
+      "url": "https://www.prnewswire.com/news-releases/eigenq-completes-business-combination-with-silicon-valley-acquisition-corp-announces-nasdaq-trading-commencement-302975456.html",
+      "published": "2026-12-28T21:05:00Z",
+      "summary": "Applied quantum technology company developing cybersecure, trusted digital infrastructure expects to begin trading on Nasdaq under the ticker symbol \"EIGQ\" on December 29, 2026. AUSTIN, Texas and PALO ALTO, Calif., Dec. 28, 2026 /PRNewswire/ -- EigenQ Holdings, Inc. (\"EigenQ Holdings\" or...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "b68281f0e20fa53d",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Destination XL Group Board Reiterates Recommendation Against FullBeauty Merger",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427863/0/en/destination-xl-group-board-reiterates-recommendation-against-fullbeauty-merger.html",
+      "published": "2026-12-28T21:05:00Z",
+      "summary": "Amended Terms of Conditional Potential Partial Tender Offer by FullBeauty Lenders Do Not Affect Recommendation Amended Terms of Conditional Potential Partial Tender Offer by FullBeauty Lenders Do Not Affect Recommendation",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "tender offer"
+      ],
+      "tickers": [],
+      "id": "3edd7be319545a6e",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Ambros Therapeutics Announces Closing of Merger with Werewolf Therapeutics and Previously Announced Oversubscribed Private Placement of $150 Million",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427864/0/en/ambros-therapeutics-announces-closing-of-merger-with-werewolf-therapeutics-and-previously-announced-oversubscribed-private-placement-of-150-million.html",
+      "published": "2026-12-28T21:05:00Z",
+      "summary": "Advancing neridronate through pivotal Phase 3 CRPS-RISE trial in CRPS-1; interim analysis planned that could permit the trial to stop early for efficacy",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "b78ea6579072c706",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Rush Enterprises Announces Retirement of Chief Information Officer Robert McLemore and Appointment of Justin Newcom as Successor",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427858/8005/en/rush-enterprises-announces-retirement-of-chief-information-officer-robert-mclemore-and-appointment-of-justin-newcom-as-successor.html",
+      "published": "2026-12-28T21:05:00Z",
+      "summary": "Rush Enterprises Announces Retirement of Chief Information Officer Robert McLemore and Appointment of Justin Newcom as Successor",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fbe2202827e0a8b3",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Ceribell to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427860/0/en/ceribell-to-participate-in-the-45th-annual-j-p-morgan-healthcare-conference.html",
+      "published": "2026-12-28T21:05:00Z",
+      "summary": "SUNNYVALE, Calif., Dec. 28, 2026 (GLOBE NEWSWIRE) -- CeriBell, Inc. (Nasdaq: CBLL) (“Ceribell”), a medical technology company focused on transforming the diagnosis and management of patients with serious neurological conditions, today announced that Jane Chao, Ph.D., co-founder and CEO, will present at the upcoming 45 th Annual J.P. Morgan Healthcare Conference in San Francisco. The presentation will take place on Wednesday, January 13, 2027, at 7:30 am Pacific Standard Time / 10:30 am Eastern Standard Time.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CBLL"
+      ],
+      "id": "863975f8777c3df5",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Inspire Medical Systems, Inc. to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427861/0/en/inspire-medical-systems-inc-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference.html",
+      "published": "2026-12-28T21:05:00Z",
+      "summary": "MINNEAPOLIS, Dec. 28, 2026 (GLOBE NEWSWIRE) -- Inspire Medical Systems, Inc. (NYSE: INSP) (Inspire), a medical technology company focused on the development and commercialization of innovative, minimally invasive solutions for patients with obstructive sleep apnea, announced today that its management team will present at the 45 th Annual J.P. Morgan Healthcare Conference on Monday, January 11, 2027.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "INSP"
+      ],
+      "id": "5acec70e2489b00b",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Devon Energy Announces Chairman Tom Jorden to Retire from Board",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427862/0/en/devon-energy-announces-chairman-tom-jorden-to-retire-from-board.html",
+      "published": "2026-12-28T21:05:00Z",
+      "summary": "HOUSTON, Dec. 28, 2026 (GLOBE NEWSWIRE) -- Devon Energy Corp. (NYSE: DVN) today announced that Tom Jorden, non-executive Chairman of the Board of Directors, has informed the Board that he plans to retire from the Board at the end of his current term and not stand for re-election at the company’s 2027 Annual Meeting of Stockholders.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "DVN"
+      ],
+      "id": "fc9cd4eb0d157389",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CSX Corp. Announces Date for Fourth Quarter Earnings Release and Conference Call",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427857/0/en/csx-corp-announces-date-for-fourth-quarter-earnings-release-and-conference-call.html",
+      "published": "2026-12-28T21:02:00Z",
+      "summary": "JACKSONVILLE, Fla., Dec. 28, 2026 (GLOBE NEWSWIRE) -- CSX Corp. (NASDAQ: CSX) will release fourth quarter financial and operating results after the market close on Thursday, Jan. 28, 2027. This will be followed by a conference call and live webcast hosted by the company’s management team at 4:30 p.m. ET.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CSX"
+      ],
+      "id": "98f621af46339a22",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "AZIO AI Holdings Details Atlas Gas-to-Compute Operating Model Across Three Campuses",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427844/0/en/azio-ai-holdings-details-atlas-gas-to-compute-operating-model-across-three-campuses.html",
+      "published": "2026-12-28T20:15:00Z",
+      "summary": "Power-first approach covers Atlas One, Atlas Two and Atlas Three with TexOil Holdings Inc. Power-first approach covers Atlas One, Atlas Two and Atlas Three with TexOil Holdings Inc.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "20515cb4ea007b51",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "J&J enhances opthalmology portfolio as it completes $2.2B Ollin acquisition",
+      "url": "https://seekingalpha.com/news/4687017-johnson-johnson-enhances-opthalmology-portfolio-completes-22b-ollin-acquisition?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-28T19:34:40Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "647198beca3387f6",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SIGEP World 2027 : IEG double le nombre d’acheteurs internationaux spécialisés",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427828/0/fr/sigep-world-2027-ieg-double-le-nombre-d-acheteurs-internationaux-sp%C3%A9cialis%C3%A9s.html",
+      "published": "2026-12-28T19:15:00Z",
+      "summary": "La 48e édition du salon d’Italian Exhibition Group, qui réunit les meilleurs acteurs des secteurs de la glace artisanale, de la pâtisserie, de la boulangerie, de la pizza, du chocolat et du café, se tiendra au Rimini Expo Centre du 23 au 27 janvier La 48e édition du salon d’Italian Exhibition Group, qui réunit les meilleurs acteurs des secteurs de la glace artisanale, de la pâtisserie, de la boulangerie, de la pizza, du chocolat et du café, se tiendra au Rimini Expo Centre du 23 au 27 janvier",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7435077fff41414f",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SIGEP World 2027: IEG verdoppelt die Zahl der internationalen Einkäufer dank spezialisierter Fachkompetenz",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427828/0/de/sigep-world-2027-ieg-verdoppelt-die-zahl-der-internationalen-eink%C3%A4ufer-dank-spezialisierter-fachkompetenz.html",
+      "published": "2026-12-28T19:15:00Z",
+      "summary": "Die 48. Ausgabe der von der Italian Exhibition Group organisierten Fachmesse für Spitzenprodukte aus den Bereichen Gelato, Konditorei, Bäckerei, Pizza, Schokolade und Kaffee findet vom 23. bis 27. Januar im Rimini Expo Centre statt Die 48. Ausgabe der von der Italian Exhibition Group organisierten Fachmesse für Spitzenprodukte aus den Bereichen Gelato, Konditorei, Bäckerei, Pizza, Schokolade und Kaffee findet vom 23. bis 27. Januar im Rimini Expo Centre statt",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6661182bafd916b6",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Btab Enters 2027 With Global Product Supply Expansion Exceeding 10 Million Units of Supplier Inventory",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427823/0/en/btab-enters-2027-with-global-product-supply-expansion-exceeding-10-million-units-of-supplier-inventory.html",
+      "published": "2026-12-28T18:44:00Z",
+      "summary": "SYDNEY, AUSTRALIA and NEW YORK, NY, Dec. 28, 2026 (GLOBE NEWSWIRE) -- Btab Ecommerce Group, Inc. (OTC: BBTT) (“Btab” or the “Company”), a global ecommerce and technology company, today announced a significant expansion of its global product supply capabilities through recently established supplier relationships representing more than 10 million units of inventory worldwide, including over 4 million units in the United States.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5ff04bc88d5fff81",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "MIMEDX Completes Acquisition of Sanara MedTech",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427821/0/en/mimedx-completes-acquisition-of-sanara-medtech.html",
+      "published": "2026-12-28T18:30:00Z",
+      "summary": "Creates a Leading Regenerative Medicine Company Focused on Helping Humans Heal Creates a Leading Regenerative Medicine Company Focused on Helping Humans Heal",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "ef0e8b8bd720cd92",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "إدراج شركة Tecnotree في تقرير Gartner Magic Quadrant لعام 2026 لحلول إدارة الإيرادات وتحقيق الدخل المدعومة بالذكاء الاصطناعي لمزودي خدمات الاتصالات (CSP)",
+      "url": "http://www.businesswire.com/news/home/20261228888805/ar/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-28T17:32:00Z",
+      "summary": "إسبو، فنلندا--(BUSINESS WIRE)--أعلنت شركة Tecnotree، الشركة العالمية الرائدة في المنصات والخدمات الرقمية لتقنيات الذكاء الاصطناعي، والجيل الخامس (5G)، والتقنيات السحابية الأصلية، اليوم أن مؤسسة Gartner صنفتها ضمن فئة \"اللاعبين المتخصصين\" (Niche Players) في تقرير Magic Quadrant لحلول إدارة الإيرادات وتحقيق الدخل المدعومة بالذكاء الاصطناعي لمزودي خدمات الاتصالات (CSP).يتناول هذا البيان الصحفي الوسائط المتعددة. يمكنك الاطلاع على البيان كاملاً هنا: https://www.businesswire.com/news/home/202612288888",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f47038898a598184",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Riassunto: Tecnotree nominata nel Gartner® Magic Quadrant™ 2026 per le Soluzioni dei CSP per la gestione dei ricavi e la monetizzazione basate sull'intelligenza artificiale",
+      "url": "http://www.businesswire.com/news/home/20261228495848/it/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-28T17:01:00Z",
+      "summary": "ESPOO, Finlandia--(BUSINESS WIRE)--Tecnotree, una piattaforma digitale globale e leader nei servizi per l'IA, il 5G e le tecnologie native per il cloud, oggi ha annunciato che Gartner l'ha classificata come un Niche Player (operatore di nicchia) nel Magic Quadrant per le Soluzioni dei CSP (Commercial Service Provider) per la gestione dei ricavi e la monetizzazione. La gestione dei ricavi diventa guidata dall'intelligenza. Il 5G, l'IoT, i servizi digitali e i clienti automatizzati stanno cambian",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5c734ac056eba7b1",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TRMK, CART, RRC and BRZE Shareholders: Amparo Law Firm PLLC Is Investigating Whether Four Pending Sales Deliver the Best Value for Shareholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427785/0/en/trmk-cart-rrc-and-brze-shareholders-amparo-law-firm-pllc-is-investigating-whether-four-pending-sales-deliver-the-best-value-for-shareholders.html",
+      "published": "2026-12-28T16:58:00Z",
+      "summary": "Amparo Law Firm PLLC, through its Amparo Investor Rights practice, is investigating whether the announced prices are the best prices shareholders of Trustmark Corporation (Nasdaq: TRMK), Instacart (Maplebear Inc., Nasdaq: CART), Range Resources Corporation (RRC) and Braze, Inc. (Nasdaq: BRZE)...",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BRZE",
+        "TRMK"
+      ],
+      "id": "b5bb9c8d8a85ecec",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "SGRY, PAG, CBNK and PRTH Shareholders: Amparo Law Firm PLLC Is Investigating Whether Four Pending Sales Deliver the Best Value for Shareholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427786/0/en/sgry-pag-cbnk-and-prth-shareholders-amparo-law-firm-pllc-is-investigating-whether-four-pending-sales-deliver-the-best-value-for-shareholders.html",
+      "published": "2026-12-28T16:58:00Z",
+      "summary": "Amparo Law Firm PLLC, through its Amparo Investor Rights practice, is investigating whether the announced prices are the best prices shareholders of Surgery Partners, Inc. (Nasdaq: SGRY), Penske Automotive Group, Inc. (NYSE: PAG), Capital Bancorp, Inc. (Nasdaq: CBNK) and Priority Technology...",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CBNK",
+        "PAG",
+        "SGRY"
+      ],
+      "id": "fad94d7981781843",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "Tecnotree nomeada no Magic Quadrant™ da Gartner® 2026 para Soluções de Monetização e Gestão de Receitas Habilitadas por IA para Provedores de Serviço de Comunicação",
+      "url": "http://www.businesswire.com/news/home/20261228213357/pt/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-28T16:29:00Z",
+      "summary": "ESPOO, Finlândia--(BUSINESS WIRE)--A Tecnotree, líder global em plataformas e serviços digitais para IA, 5G e tecnologias nativas da nuvem, anunciou hoje que a Gartner a posicionou como Jogadora de Nicho no Quadrante Mágico para Soluções de Monetização e Gestão de Receitas Habilitadas por IA para Provedores de Serviço de Comunicação (PSC). A gestão de receitas agora é impulsionada por inteligência. 5G, IoT, serviços digitais e clientes no segmento de máquinas estão mudando a forma como as opera",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b53f96994943d8d1",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tecnotree figure dans le Magic Quadrant™ 2026 de Gartner® consacré aux solutions de gestion des revenus et de monétisation basées sur l'IA pour les fournisseurs de services de communication (CSP)",
+      "url": "http://www.businesswire.com/news/home/20261228360668/fr/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-28T16:24:00Z",
+      "summary": "ESPOO, Finlande--(BUSINESS WIRE)--Tecnotree, leader mondial des plateformes et services numériques dans les domaines de l’IA, de la 5G et des technologies cloud natives, a annoncé aujourd’hui que Gartner l’avait classé comme un acteur de niche (Niche Player) dans le Magic Quadrant consacré aux solutions de gestion des revenus et de monétisation basées sur l’IA pour les fournisseurs de services de communication (CSP). La gestion des revenus devient intelligente. La 5G, l’IoT, les services numéri",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ea6cd743397e9c47",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tecnotree入选2026年Gartner® CSP AI赋能营收管理与变现解决方案报告魔力象限(Magic Quadrant™)",
+      "url": "http://www.businesswire.com/news/home/20261228216309/zh-CN/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-28T15:26:00Z",
+      "summary": "芬兰埃斯波--(BUSINESS WIRE)--(美国商业资讯)-- 全球领先的AI、5G和云原生技术数字平台与服务提供商Tecnotree今日宣布，Gartner已将其评为通信服务提供商(CSP) AI赋能营收管理与变现解决方案魔力象限的 “利基参与者”(Niche Player)。 营收管理迈向智能驱动。5G、物联网、数字服务和机器客户正在改变运营商的创收方式，它们需要更快地推出新的商业模式。这正推动计费、账单和营收管理转向覆盖完整营收生命周期的AI赋能解决方案，包括账单、营收保障、变现和欺诈管理。我们认为，该魔力象限的推出表明，市场正从早期采用阶段迈向早期成熟阶段。 贯穿营收生命周期的统一AI控制平面。Tecnotree的AI赋能营收管理产品组合整合了以下能力： 数字融合计费系统(DCBS) 数字在线计费解决方案(DOCS) 数字客户生命周期管理(DCLM) Moments CVM、XPM和B2B2X平台 上述所有能力均在Sensa AI和Sensa模型即服务(MODaaS)控制平面下运行。Sensa MODaaS可编排多个大语言模型，包括前沿模型和开放权重模型，并运行智能体AI",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5f8b807e285a1944",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tecnotree入選2026年Gartner® CSP AI賦能營收管理與變現解決方案報告魔力象限(Magic Quadrant™)",
+      "url": "http://www.businesswire.com/news/home/20261228781340/zh-HK/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-28T15:26:00Z",
+      "summary": "芬蘭埃斯波--(BUSINESS WIRE)--(美國商業資訊)-- 全球首屈一指的AI、5G和雲端原生技術數位平台與服務供應商Tecnotree今日宣布，Gartner已將其評選為通訊服務提供者(CSP) AI賦能營收管理與變現解決方案魔力象限的 「利基型廠商」(Niche Player)。 營收管理邁向智慧驅動。5G、物聯網、數位服務和機器客戶正在改變營運商的創收方式，它們需要更快地推出新的商業模式。這正推動計費、帳單和營收管理轉向涵蓋完整營收生命週期的AI賦能解決方案，包括帳單、營收保障、變現和詐騙管理。我們認為，該魔力象限的推出顯示，市場正從早期採用階段邁向早期成熟階段。 貫穿營收生命週期的統一AI控制平面。Tecnotree的AI賦能營收管理產品組合整合了以下能力： 數位融合計費系統(DCBS) 數位線上計費解決方案(DOCS) 數位客戶生命週期管理(DCLM) Moments CVM、XPM和B2B2X平台 上述所有能力均在Sensa AI和Sensa模型即服務(MODaaS)控制平面下運行。Sensa MODaaS可編排多個大語言模型，包括尖端模型和開放權重模型，並運行代",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f504f9ef95e7c37e",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tecnotree es nombrada en Gartner® Magic Quadrant™ 2026 en la categoría Soluciones de monetización y gestión de ingresos asistidos por IA para CSP",
+      "url": "http://www.businesswire.com/news/home/20261228669560/es/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-28T15:16:00Z",
+      "summary": "ESPOO, Finlandia--(BUSINESS WIRE)--Tecnotree, plataforma digital global y líder en servicios para IA, 5G y tecnologías nativas de la nube, anunció hoy que Gartner la ha posicionado como Niche Player en su Magic Quadrant en la categoría Soluciones de monetización y gestión de ingresos asistidos por IA para CSP. La gestión de ingresos comienza a basarse en inteligencia artificial. La conectividad 5G, la IoT, los servicios digitales y los clientes máquina están cambiando la forma en que los operad",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "73af020ed62c7505",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Talon Precision Enters the Pacific Northwest with the Acquisition of AS9100D-Certified Exakt Edge Manufacturing",
+      "url": "http://www.businesswire.com/news/home/20261228679800/en/Talon-Precision-Enters-the-Pacific-Northwest-with-the-Acquisition-of-AS9100D-Certified-Exakt-Edge-Manufacturing/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-28T15:05:00Z",
+      "summary": "ALBANY, Ore.--(BUSINESS WIRE)--Talon Precision, a company dedicated to building the nation's premier precision manufacturing business, today announced the acquisition of Exakt Edge Manufacturing, an aerospace- and defense-focused machine shop in Albany, Oregon. The transaction was completed on December 7, 2026.Exakt Edge machines components for aerospace, defense and advanced commercial applications. The company holds AS9100D and ISO 9001:2015 certifications, is ITAR registered, and runs advance",
+      "source": "finnhub:BusinessWire",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "17f6f089d19fb9af",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tecnotree im Gartner® Magic Quadrant™ 2026 für KI-gestützte Umsatzmanagement- und Monetarisierungslösungen für CSPs aufgeführt",
+      "url": "http://www.businesswire.com/news/home/20261228291922/de/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-28T15:02:00Z",
+      "summary": "ESPOO, Finnland--(BUSINESS WIRE)--Tecnotree, ein weltweit führender Anbieter von digitalen Plattformen und Dienstleistungen für KI, 5G und Cloud-native Technologien, gab heute bekannt, dass Gartner das Unternehmen im Magic Quadrant für KI-gestützte Umsatzmanagement- und Monetarisierungslösungen für CSPs als einen Nischenanbieter positioniert hat. Das Umsatzmanagement wird zunehmend KI-gesteuert. 5G, das Internet der Dinge (IoT), digitale Dienste und maschinelle Kunden verändern die Art und Weis",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "64870c90cfb9e2b4",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DACO AB completes sale to Athletica Sport Systems Inc., strengthening Athletica's position in European ice hockey arena technology",
+      "url": "https://www.prnewswire.com/news-releases/daco-ab-completes-sale-to-athletica-sport-systems-inc-strengthening-athleticas-position-in-european-ice-hockey-arena-technology-302974957.html",
+      "published": "2026-12-28T15:00:00Z",
+      "summary": "WATERLOO, ON and SKELLEFTEÅ, Sweden, Dec. 28, 2026 /PRNewswire/ -- Athletica Sport Systems has acquired Daco AB, the Skellefteå-based supplier of ice hockey arena solutions. The acquisition, completed 21 December, underpins Daco's superior customer relationships, product know-how and team...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "a8ce39190f988fb5",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DACO AB completes sale to Athletica Sport Systems Inc., strengthening Athletica's position in European ice hockey arena technology",
+      "url": "https://www.prnewswire.com/news-releases/daco-ab-completes-sale-to-athletica-sport-systems-inc-strengthening-athleticas-position-in-european-ice-hockey-arena-technology-302974952.html",
+      "published": "2026-12-28T15:00:00Z",
+      "summary": "WATERLOO, ON and SKELLEFTEÅ, Sweden, Dec. 28, 2026 /PRNewswire/ -- Athletica Sport Systems has acquired Daco AB, the Skellefteå-based supplier of ice hockey arena solutions. The acquisition, completed 21 December, underpins Daco's superior customer relationships, product know-how and team...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "5e511a5c90c0451b",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DACO AB finalise sa cession à Athletica Sport Systems Inc. et consolide l'ancrage européen d'Athletica dans les équipements de patinoires de hockey",
+      "url": "https://www.prnewswire.com/news-releases/daco-ab-finalise-sa-cession-a-athletica-sport-systems-inc-et-consolide-lancrage-europeen-dathletica-dans-les-equipements-de-patinoires-de-hockey-302974996.html",
+      "published": "2026-12-28T15:00:00Z",
+      "summary": "WATERLOO, ON et SKELLEFTEÅ, Suède, 28 décembre 2026 /PRNewswire/ -- Athletica Sport Systems a racheté Daco AB, le fournisseur d'équipements de patinoire de hockey sur glace basé à Skellefteå. Finalisée le 21 décembre, l'acquisition renforce l'expertise de Daco en relations clients,...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "dcb59d37b85e35e0",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DACO AB completa la venta a Athletica Sport Systems Inc.",
+      "url": "https://www.prnewswire.com/news-releases/daco-ab-completa-la-venta-a-athletica-sport-systems-inc-302975038.html",
+      "published": "2026-12-28T15:00:00Z",
+      "summary": "-DACO AB completa la venta a Athletica Sport Systems Inc., reforzando la posición de Athletica en el ámbito de la tecnología para estadios de hockey sobre hielo en Europa WATERLOO, ON y SKELLEFTEÅ, Suecia, 28 de diciembre de 2026 /PRNewswire/ -- Athletica Sport Systems ha adquirido Daco...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2bade6d5d623737e",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DACO AB schließt Verkauf an Athletica Sport Systems Inc. ab und stärkt damit die Position von Athletica im Bereich der Eishockey-Arenatechnik in Europa",
+      "url": "https://www.prnewswire.com/news-releases/daco-ab-schlieWt-verkauf-an-athletica-sport-systems-inc-ab-und-starkt-damit-die-position-von-athletica-im-bereich-der-eishockey-arenatechnik-in-europa-302974953.html",
+      "published": "2026-12-28T15:00:00Z",
+      "summary": "WATERLOO, ONTARIO, und SKELLEFTEÅ, Schweden , 28. Dezember 2026 /PRNewswire/ -- Athletica Sport Systems hat Daco AB, den in Skellefteå ansässigen Anbieter von Lösungen für Eishockey-Arenen, übernommen. Die am 21. Dezember abgeschlossene Übernahme bündelt die hervorragenden...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5537a6c13da2d188",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "テクノツリー、2026年版ガートナー®マジック・クアドラント™の「CSP向けAI活用型収益管理・収益化ソリューション」部門に選出",
+      "url": "http://www.businesswire.com/news/home/20261228326683/ja/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-28T14:55:00Z",
+      "summary": "ESPOO, Finland--(BUSINESS WIRE)--（ビジネスワイヤ） -- AI、5G、クラウドネイティブ技術の分野でグローバルなデジタルプラットフォームとサービスを提供するリーディング企業であるテクノツリーは本日、ガートナーが発表した「CSP向けAI活用型収益管理・収益化ソリューション」のマジック・クアドラントにおいて、 「ニッチ・プレーヤー」に位置付けられたことを発表しました。 インテリジェンス主導へと移行する収益管理：5G、IoT、デジタルサービス、そして機械が顧客となる「マシンカスタマー」の登場により、通信事業者の収益の上げ方は変わりつつあり、新たなビジネスモデルをより迅速に立ち上げることが求められています。こうしたなか、課金、請求、収益管理は、請求、収益保証、収益化、不正管理という収益ライフサイクル全体を網羅するAI活用型ソリューションへと移行しています。テクノツリーは、今回のマジック・クアドラントの新設について、市場が導入初期から成熟初期へと移りつつあることを示すものと見ています。 収益ライフサイクル全体を1つのAIコントロールプレーンで管理：テクノツリー",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a44eb724e8689fe9",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Samenvatting: Tecnotree opgenomen in het Gartner® Magic Quadrant™ 2026 voor AI-gestuurde oplossingen voor omzetbeheer en -monetarisatie voor telecomproviders",
+      "url": "http://www.businesswire.com/news/home/20261228024781/nl/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-28T14:38:00Z",
+      "summary": "ESPOO, Finland--(BUSINESS WIRE)--Tecnotree, een wereldwijde leider in digitale platforms en diensten voor AI, 5G en cloud-native technologieën, heeft vandaag bekendgemaakt dat Gartner het bedrijf heeft gepositioneerd als een nichespeler in het Magic Quadrant voor AI-gestuurde oplossingen voor omzetbeheer en -monetarisatie voor telecomproviders. Omzetbeheer wordt steeds meer gestuurd door intelligentie. Klanten die gebruikmaken van 5G, IoT, digitale diensten en machines veranderen de manier waar",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d3ff2336428f8191",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Proofpoint Completes Acquisition of Varonis",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427723/35374/en/proofpoint-completes-acquisition-of-varonis.html",
+      "published": "2026-12-28T14:16:00Z",
+      "summary": "Combination creates third-largest pure-play cybersecurity software company globally, helping organizations adopt AI with greater confidence by protecting people, data and AI agents Combination creates third-largest pure-play cybersecurity software company globally, helping organizations adopt AI with greater confidence by protecting people, data and AI agents",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "cba0d30c1cf13ef6",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "SiMa.ai to Showcase Next-Generation Automotive AI at CES 2027",
+      "url": "http://www.businesswire.com/news/home/20261228306150/en/SiMa.ai-to-Showcase-Next-Generation-Automotive-AI-at-CES-2027/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-28T14:00:00Z",
+      "summary": "SAN JOSE, Calif.--(BUSINESS WIRE)--SiMa.ai announced it will demonstrate automotive AI solutions being developed through its strategic collaboration with Synopsys at CES in Las Vegas, January 6-9. Demonstrations will be available at the Synopsys booth (West Hall, #6601) and SiMa.ai Westgate Hotel showcase. The companies expanded their automotive partnership in 2025 and introduced their first joint blueprint at CES 2026. This year’s demonstration walks automakers and Tier 1 suppliers through thr",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "433bbe5b9081e139",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Everbridge Unveils Agentic GSOC, the Future of Security Operations",
+      "url": "http://www.businesswire.com/news/home/20261228313883/en/Everbridge-Unveils-Agentic-GSOC-the-Future-of-Security-Operations/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-28T13:30:00Z",
+      "summary": "VIENNA, Va.--(BUSINESS WIRE)--Everbridge, the global leader in High Velocity Critical Event Management™ (CEM) and national public warning solutions, today unveiled its vision for the Agentic Global Security Operations Center (GSOC), a new operating model that enables organizations to augment their security teams with AI agents and an optional managed service from Everbridge. Building on Everbridge 360 AI Advisor, Everbridge is developing agents that customers could configure in plain language to",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cee4564b4b311e46",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TRWD Unveils 2027 Growth Strategy Targeting Cybersecurity and Energy",
+      "url": "http://www.businesswire.com/news/home/20261228139342/en/TRWD-Unveils-2027-Growth-Strategy-Targeting-Cybersecurity-and-Energy/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-28T13:30:00Z",
+      "summary": "NEW YORK--(BUSINESS WIRE)---- $ANT #AIOSolutions--TRWD enters 2027 with a bold growth strategy focused on the convergence of energy independence, and proprietary cybersecurity technologies.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8ce4213f441246f7",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FangDD Announces US$96 Million Acquisition Agreement to Deepen Synergies Between Its Online Platform and Real Estate Transaction Business",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427704/0/en/fangdd-announces-us-96-million-acquisition-agreement-to-deepen-synergies-between-its-online-platform-and-real-estate-transaction-business.html",
+      "published": "2026-12-28T13:30:00Z",
+      "summary": "SHENZHEN, China, Dec. 28, 2026 (GLOBE NEWSWIRE) -- Fangdd Network Group Ltd. (Nasdaq: DUO) (“FangDD” or the “Company”) today announced that it has entered into a share purchase agreement (the “Share Purchase Agreement”) to acquire all of the issued and outstanding shares of a Cayman Islands company (the “Target”). The Target, through its subsidiaries and controlled entities, is principally engaged in the operation of an online lifestyle and consumer platform with capabilities in online traffic acquisition, user engagement, and connecting consumers with lifestyle offerings. The acquisition is i",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [
+        "DUO"
+      ],
+      "id": "9fa0b3d4de64959d",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CrowdStrike Named a Frost Radar™ Visionary Leader in Exposure Discovery, Assessment, and Prioritization",
+      "url": "http://www.businesswire.com/news/home/20261227891428/en/CrowdStrike-Named-a-Frost-Radar%E2%84%A2-Visionary-Leader-in-Exposure-Discovery-Assessment-and-Prioritization/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-28T13:22:00Z",
+      "summary": "AUSTIN, Texas--(BUSINESS WIRE)--CrowdStrike (NASDAQ: CRWD) today announced it has been named a Visionary Leader in the 2026 Frost Radar™: Exposure Discovery and the 2026 Frost Radar™: Exposure Assessment and Prioritization. Ranked highest of all vendors in Innovation, CrowdStrike defines proactive security in the agentic era. Frontier AI has collapsed the time to discover, chain, and exploit vulnerabilities. Every week brings more critical vulnerabilities and emergency patches than defenders ha",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CRWD"
+      ],
+      "id": "649d7bdfdd03fae9",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TURPAZ EXPANDS ITS HEALTH, WELLNESS AND LONGEVITY ACTIVITIES WITH THE ACQUISITION OF HERBAL REMEDIES LABORATORIES",
+      "url": "https://www.prnewswire.com/news-releases/turpaz-expands-its-health-wellness-and-longevity-activities-with-the-acquisition-of-herbal-remedies-laboratories-302975268.html",
+      "published": "2026-12-28T13:00:00Z",
+      "summary": "Turpaz to Acquire 100% of Herbal Remedies Laboratories, a Developer and Manufacturer of Dietary Supplements, for Initial Consideration of NIS 65 Million; Acquisition Complements the Group's Raw Materials and Solutions for the Food and Beverage Industries and Establishes an Additional...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "b89fc492fdf0906a",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "AZIO AI Holdings Enters Letter of Intent to Acquire 5% of TexOil Holdings Inc. at a $200 Million Third-Party Valuation, Advancing Its Gas-to-Compute Strategy: Land, Power, Then AI",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427693/0/en/azio-ai-holdings-enters-letter-of-intent-to-acquire-5-of-texoil-holdings-inc-at-a-200-million-third-party-valuation-advancing-its-gas-to-compute-strategy-land-power-then-ai.html",
+      "published": "2026-12-28T13:00:00Z",
+      "summary": "Proposed 5% Interest (~$10 Million Equity Consideration) Aligns AZIO AI With TexOil Holdings Inc., Which Operates and Holds Permits for Atlas One, Atlas Two and Atlas Three (the Atlas Program), Supporting Three Potential Revenue Engines: GPU Hosting, Flexible High-Density Compute and TexOil Well Participation; Includes Contemplated 24-Month Right of First Refusal; Subject to Due Diligence, a Definitive Agreement and Customary Closing Conditions Proposed 5% Interest (~$10 Million Equity Consideration) Aligns AZIO AI With TexOil Holdings Inc., Which Operates and Holds Permits for Atlas One, Atla",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "definitive agreement"
+      ],
+      "tickers": [],
+      "id": "6d6dd00b3589b82e",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Surgery Partners says UnitedHealth proposal ‘likely’ superior",
+      "url": "https://seekingalpha.com/news/4686822-surgery-partners-says-unitedhealth-proposal-likely-superior?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-28T12:58:59Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e5e183a6552fc977",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Alpha Modus Holdings, Inc. Unveils Digital Financial Infrastructure Strategy, Positioning Security Tokenization as Core RWA Initiative",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427661/0/en/alpha-modus-holdings-inc-unveils-digital-financial-infrastructure-strategy-positioning-security-tokenization-as-core-rwa-initiative.html",
+      "published": "2026-12-28T12:00:00Z",
+      "summary": "CORNELIUS, N.C., Dec. 28, 2026 (GLOBE NEWSWIRE) -- Alpha Modus Holdings, Inc. (NASDAQ: AMOD) (\"Alpha Modus\" or the \"Company\"), a technology company focused on artificial intelligence, retail innovation, and intellectual property monetization, today announced its strategic plan for digital financial infrastructure, under which the Company intends to position security tokenization as the core direction of its RWA (Real Word Assets) strategy. The initiative will focus on the digital issuance, trading connectivity, liquidity management, custody verification and on-chain settlement of listed compan",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "AMOD"
+      ],
+      "id": "655a8d572e20ff91",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tecnotree Named in the 2026 Gartner® Magic Quadrant™ for CSP AI-Enabled Revenue Management and Monetization Solutions",
+      "url": "http://www.businesswire.com/news/home/20261228276376/en/Tecnotree-Named-in-the-2026-Gartner%C2%AE-Magic-Quadrant%E2%84%A2-for-CSP-AI-Enabled-Revenue-Management-and-Monetization-Solutions/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-28T10:56:00Z",
+      "summary": "ESPOO, Finland--(BUSINESS WIRE)-- #AI--Tecnotree, a global digital platform and services leader for AI, 5G, and cloud-native technologies, today announced that Gartner has positioned it as a Niche Player in the Magic Quadrant for CSP AI-Enabled Revenue Management and Monetization Solutions. Revenue management becomes intelligence-driven. 5G, IoT, digital services and machine customers are changing how operators earn revenue, and they need to launch new business models faster. This is moving charging,",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9f9879f60ec5f2ed",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Marex agrees to acquire institutional digital asset platform Laser Digital to expand its prime services offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427587/0/en/marex-agrees-to-acquire-institutional-digital-asset-platform-laser-digital-to-expand-its-prime-services-offering.html",
+      "published": "2026-12-28T07:00:00Z",
+      "summary": "Marex agrees to acquire institutional digital asset platform Laser Digital to expand its prime services offering",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "c84984840742fc3f",
+      "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
     {
       "title": "ServiceNow, Inc. (NOW) Investors Have Opportunity to Lead Securities Fraud Class Action Lawsuit - Kessler Topaz Meltzer & Check, LLP",
       "url": "https://www.prnewswire.com/news-releases/servicenow-inc-now-investors-have-opportunity-to-lead-securities-fraud-class-action-lawsuit---kessler-topaz-meltzer--check-llp-302974366.html",

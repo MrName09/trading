@@ -1,7 +1,304 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T01:50:58Z",
+  "generated_at": "2026-12-28T23:18:40Z",
   "candidates": [
+    {
+      "accession": "0001999371-26-028636",
+      "form": "SC TO-C",
+      "filed_date": "2026-12-28",
+      "company_name": "DESTINATION XL GROUP, INC.",
+      "cik": 813298,
+      "ticker": "DXLG",
+      "all_tickers": [
+        "DXLG"
+      ],
+      "filer_name": "FBB Holdings I, Inc.",
+      "filer_cik": 1771792,
+      "filer_ticker": null,
+      "items": [],
+      "score": 16,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "per share in cash",
+        "agreement and plan of merger",
+        "offer to purchase"
+      ],
+      "snippet": "SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE TO Tender Offer Statement Under Section 14(d)(1) or 13(e)(1) of the Securities Exchange Act of 1934 DESTINATION XL GROUP, INC. (Name of Subject Company) FBB HOLDINGS I, INC., CHARLESBANK CAPITAL PARTNERS, LLC, CERBERUS CAPITAL MANAGEMENT, L.P., ARBOUR LANE CAPITAL MANAGEMENT, L.P., OAKTREE CAPITAL MANAGEMENT, L.P. and DEUTSCHE BANK AG, NEW YORK BRANCH (Name of Filing Persons (Offerors)) Common Stock, par value $0.01 per share (Title of Class of Securities) 25065K104 (CUSIP Number of Class of Securities) Jim Fogarty FBB Holdings I, Inc. One New York Plaza New York, NY 10004 (212) 613-9500 (Name, Address and Telephone Number of Person Authorized to Receive Notices and Communications on Behalf of Filing Persons) Copy to: Benet J. O’Reilly, Esq. Helena K. Grannis, Esq. Timothy J. Saviola, Esq. Cleary Gottlieb Steen & Hamilton LLP One Liberty Plaza New York, New York 10006 (212) 225-2000 Brian Bolin, Esq. Thomas V. de la Bastide III, Esq. Christodoulos Kaoutzanis, Esq. Samita K. Ahmad, Esq. Paul, Weiss, Rifkind, Wharton & Garrison LLP 1345 Avenue of the Americas New York, New York 10105 (212) 373-3000 ☐ Check the box if any part of the fee is offset as provided by Rule 0-11(a)(2) and identify the filing with which the offsetting fee was previously paid. Identify the previous filing by registration statement number, or the Form or Schedule and date of its filing. Amount Previously Paid: N/A Filing Party: N/A Form or Registration No.: N/A Date Filed: N/A ☒ Check the box if the filing relates solely to preliminary communications made before the commencement of a tender offer. Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to Rule 13e-3. ☐ amendment to Schedule 13D under Rule 13d-2. Check the following box if the filing is a final a",
+      "context": "…ommon stock, par value $0.01 per share (the “ Shares ”), of Destination XL Group, Inc., a Delaware corporation (the “ Company ”), at a price of $0.85 per Share in cash, with the number of Shares sought and the price per Share to be adjusted proportionately to reflect any reverse stock split effected…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/813298/000199937126028636/0001999371-26-028636-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/813298/0001999371-26-028636.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-28T23:18:39Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001999371-26-028543",
+      "form": "SC TO-C",
+      "filed_date": "2026-12-28",
+      "company_name": "DESTINATION XL GROUP, INC.",
+      "cik": 813298,
+      "ticker": "DXLG",
+      "all_tickers": [
+        "DXLG"
+      ],
+      "filer_name": "FBB Holdings I, Inc.",
+      "filer_cik": 1771792,
+      "filer_ticker": null,
+      "items": [],
+      "score": 16,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "per share in cash",
+        "agreement and plan of merger",
+        "offer to purchase"
+      ],
+      "snippet": "SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE TO Tender Offer Statement Under Section 14(d)(1) or 13(e)(1) of the Securities Exchange Act of 1934 DESTINATION XL GROUP, INC. (Name of Subject Company) FBB HOLDINGS I, INC., CHARLESBANK CAPITAL PARTNERS, LLC, CERBERUS CAPITAL MANAGEMENT, L.P., ARBOUR LANE CAPITAL MANAGEMENT, L.P. and OAKTREE CAPITAL MANAGEMENT, L.P. (Name of Filing Persons (Offerors)) Common Stock, par value $0.01 per share (Title of Class of Securities) 25065K104 (CUSIP Number of Class of Securities) Jim Fogarty FBB Holdings I, Inc. One New York Plaza New York, NY 10004 (212) 613-9500 (Name, Address and Telephone Number of Person Authorized to Receive Notices and Communications on Behalf of Filing Persons) Copy to: Benet J. O’Reilly, Esq. Helena K. Grannis, Esq. Timothy J. Saviola, Esq. Cleary Gottlieb Steen & Hamilton LLP One Liberty Plaza New York, New York 10006 (212) 225-2000 Brian Bolin, Esq. Thomas V. de la Bastide III, Esq. Christodoulos Kaoutzanis, Esq. Samita K. Ahmad, Esq. Paul, Weiss, Rifkind, Wharton & Garrison LLP 1345 Avenue of the Americas New York, New York 10105 (212) 373-3000 ☐ Check the box if any part of the fee is offset as provided by Rule 0-11(a)(2) and identify the filing with which the offsetting fee was previously paid. Identify the previous filing by registration statement number, or the Form or Schedule and date of its filing. Amount Previously Paid: N/A Filing Party: N/A Form or Registration No.: N/A Date Filed: N/A ☒ Check the box if the filing relates solely to preliminary communications made before the commencement of a tender offer. Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to Rule 13e-3. ☐ amendment to Schedule 13D under Rule 13d-2. Check the following box if the filing is a final amendment reporting the results of t",
+      "context": "…ommon stock, par value $0.01 per share (the “ Shares ”), of Destination XL Group, Inc., a Delaware corporation (the “ Company ”), at a price of $0.85 per Share in cash, with the number of Shares sought and the price per Share to be adjusted proportionately to reflect any reverse stock split effected…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/813298/000199937126028543/0001999371-26-028543-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/813298/0001999371-26-028543.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-28T23:18:40Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001477932-26-007770",
+      "form": "425",
+      "filed_date": "2026-12-28",
+      "company_name": "Piermont Valley Acquisition Corp",
+      "cik": 1865248,
+      "ticker": "CMCAF",
+      "all_tickers": [
+        "CMCAF",
+        "CMCUF",
+        "CMCWF"
+      ],
+      "filer_name": "Tigerless AI Holdings Inc.",
+      "filer_cik": 2125566,
+      "filer_ticker": "TGAI",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "document.htm UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, DC 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 28, 2026 Piermont Valley Acquisition Corp (Exact Name of Registrant as Specified in Charter) Cayman Islands 001-41108 98-1598114 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 732 S 6 th Street, #5386, Las Vegas, Nevada 89101 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: (929) 792-5788 _____________________________________________ (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425). ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12). ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)). ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)). Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Units, each consisting of one Class A ordinary share, par value $0.0001, and one-half of one redeemable warrant CMCAU None Class A ordinary share, par value $0.0001 per share CMCAF None Warrants, exercisable for one Class A ordinary share at an exercise price of $11.50 CMCAW None Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this c",
+      "context": "…ntry Into a Material Definitive Agreement. As previously disclosed, on April 17, 2026, Piermont Valley Acquisition Corp. (“Piermont”) entered into an Agreement and Plan of Merger (“ Business Combination Agreement ”) with Tigerless Health, Inc., a New York corporation (“ Tigerless ”), Tigerless AI Ho…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007770/0001477932-26-007770-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1865248/0001477932-26-007770.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-28T23:18:28Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001477932-26-007769",
+      "form": "8-K",
+      "filed_date": "2026-12-28",
+      "company_name": "Piermont Valley Acquisition Corp",
+      "cik": 1865248,
+      "ticker": "CMCAF",
+      "all_tickers": [
+        "CMCAF",
+        "CMCUF",
+        "CMCWF"
+      ],
+      "filer_name": "Piermont Valley Acquisition Corp",
+      "filer_cik": 1865248,
+      "filer_ticker": "CMCAF",
+      "items": [
+        "1.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "cmca_8k.htm UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, DC 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 28, 2026 Piermont Valley Acquisition Corp (Exact Name of Registrant as Specified in Charter) Cayman Islands 001-41108 98-1598114 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 732 S 6th Street , #5386 , Las Vegas , Nevada 89101 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: ( 929 ) 792-5788 _____________________________________________ (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425). ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12). ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)). ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)). Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Units, each consisting of one Class A ordinary share, par value $0.0001, and one-half of one redeemable warrant CMCAU None Class A ordinary share, par value $0.0001 per share CMCAF None Warrants, exercisable for one Class A ordinary share at an exercise price of $11.50 CMCAW None Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of thi",
+      "context": "…ntry Into a Material Definitive Agreement. As previously disclosed, on April 17, 2026, Piermont Valley Acquisition Corp. (“Piermont”) entered into an Agreement and Plan of Merger (“ Business Combination Agreement ”) with Tigerless Health, Inc., a New York corporation (“ Tigerless ”), Tigerless AI Ho…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007769/0001477932-26-007769-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1865248/0001477932-26-007769.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-28T23:18:34Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193805-26-001684",
+      "form": "SC TO-C",
+      "filed_date": "2026-12-28",
+      "company_name": "Hyperscale Data, Inc.",
+      "cik": 896493,
+      "ticker": "GPUS",
+      "all_tickers": [
+        "GPUS",
+        "GPUS-PD"
+      ],
+      "filer_name": "Hyperscale Data, Inc.",
+      "filer_cik": 896493,
+      "filer_ticker": "GPUS",
+      "items": [],
+      "score": 5,
+      "matched_keywords": [
+        "tender offer",
+        "offer to purchase"
+      ],
+      "snippet": "SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 Hyperscale Data, Inc. (Name of Subject Company (Issuer)) Hyperscale Data, Inc. (Names of Filing Persons (Issuer and Offeror)) Class A Common Stock, $0.001 par value per share (Title of Class of Securities) 09175M879 (CUSIP Number of Class of Securities) Henry Nisser President and General Counsel Hyperscale Data, Inc. 11411 Southern Highlands Pkwy, Suite 190 Las Vegas, NV 89141 Telephone: (949) 444-5464 (Name, Address and Telephone Number of Person Authorized to Receive Notices and Communications on Behalf of Filing Persons) With copies to: Spencer G. Feldman, Esq. Kenneth A. Schlesinger, Esq. Olshan Frome Wolosky LLP 1325 Avenue of the Americas, 15 th Floor New York, New York 10019 Tel: (212) 451-2300 ☒ Check the box if the filing relates solely to preliminary communications made before the commencement of a tender offer. Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to Rule 13e-3. ☐ amendment to Schedule 13D under Rule 13d-2. Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: ☐ Rule 13e-4(i) (Cross-Border Issuer Tender Offer) ☐ Rule 14d-1(d) (Cross-Border Third-Party Tender Offer) Hyperscale Data Announces Intent to Launch a Cash Tender Offer to Acquire Up to $5,000,000 of Outstanding Shares at $0.19 Per Share Company Moves to Address Significant Gap Between Market Value and Balance Sheet Strength LAS VEGAS--(PR NEWSWIRE) – December 24, 2026 – Hyperscale Data, Inc. (NYSE American: GPUS), an artificial intelligence (“ AI ”) data center company (“ Hyperscale Data ”",
+      "context": "SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 Hyperscale Data, Inc. (Name of Subject Company (Issuer)) Hyperscale Data, Inc. (Names of Filing Persons (Issuer and Offeror)) Class A…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/896493/000119380526001684/0001193805-26-001684-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/896493/0001193805-26-001684.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-28T23:18:40Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-510752",
+      "form": "SC TO-C",
+      "filed_date": "2026-12-28",
+      "company_name": "DESTINATION XL GROUP, INC.",
+      "cik": 813298,
+      "ticker": "DXLG",
+      "all_tickers": [
+        "DXLG"
+      ],
+      "filer_name": "DESTINATION XL GROUP, INC.",
+      "filer_cik": 813298,
+      "filer_ticker": "DXLG",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "termination fee"
+      ],
+      "snippet": "SC TO-C UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 SCHEDULE TO (Rule 13e-4) TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 DESTINATION XL GROUP, INC. (Name of Subject Company (Issuer)) Common Stock, $0.01 par value per share (Title of Class of Securities) 25065K104 (CUSIP Number of Class of Securities (Underlying Common Stock)) Peter H. Stratton, Jr. Executive Vice President, Chief Financial Officer and Secretary Destination XL Group, Inc. 555 Turnpike Street Canton, Massachusetts 02021 (781) 828-9300 (Name, Address, and Telephone Number of Person Authorized to Receive Notices and Communications on Behalf of Filing Person) Copies to: Brian H. Blaney Katherine A. Beck Greenberg Traurig, LLP 2375 E. Camelback Rd., Suite 800 Phoenix, AZ 85016 (602) 445-8000 ☐ Check the box if any part of the fee is offset as provided by Rule 0-11(a)(2) and identify the filing with which the offsetting fee was previously paid. Identify the previous filing by registration statement number, or the Form or Schedule and date of its filing. Amount Previously Paid: N/A Filing Party: N/A Form or Registration No.: N/A Date Filed: N/A ☒ Check the box if the filing relates solely to preliminary communications made before the commencement of a tender offer. Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to Rule 13e-3. ☐ amendment to Schedule 13D under Rule 13d-2. Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: ☐ Rule 13e-4(i) (Cross-Border Issuer Tender Offer) ☐ Rule 14d-1(d) (Cross-Border Third-Party Tender Offer) Destination XL Group Board Reiterates Recommendation Against Full",
+      "context": "…ng to the proposed merger with FullBeauty, including the pending litigation and temporary restraining order, the Company's inability to terminate the merger agreement while the order remains in effect, the costs of the litigation, any termination fee or expense reimbursement that may become payable,…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/813298/000119312526510752/0001193125-26-510752-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/813298/0001193125-26-510752.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-28T23:18:40Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-508978",
+      "form": "SC TO-C",
+      "filed_date": "2026-12-28",
+      "company_name": "Commerce.com, Inc.",
+      "cik": 1626450,
+      "ticker": "CMRC",
+      "all_tickers": [
+        "CMRC"
+      ],
+      "filer_name": "Apollo H Merger Sub, Inc.",
+      "filer_cik": 2171169,
+      "filer_ticker": null,
+      "items": [],
+      "score": 13,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger",
+        "offer to purchase",
+        "hart-scott-rodino"
+      ],
+      "snippet": "SC TO-C UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE TO TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 Commerce.com, Inc. (Name of Subject Company (Issuer)) Apollo H Merger Sub, Inc. (Name of Filing Person—Offeror) Apollo H Parent, Inc. Haveli Investments, L.P. (Names of Filing Persons—Other) Series 1 Common Stock, par value $0.0001 per share, and associated rights to purchase Series A Junior Participating Preferred Stock, par value $0.0001 per share (Title of Class of Securities) 08975P108 (CUSIP Number of Class of Securities) Della P. Richardson 405 Colorado Street, Suite 1600 Austin, TX 78701 512-987-7314 (Name, Address and Telephone Number of Person Authorized to Receive Notices and Communications on Behalf of Filing Persons) Copy to: Jeffrey D. Marell Cullen L. Sinclair Peter Byrne Paul, Weiss, Rifkind, Wharton & Garrison LLP 1345 Avenue of the Americas New York, NY 10105 (212) 373-3000 ☒ Check the box if the filing relates solely to preliminary communications made before the commencement of a tender offer. Check the appropriate boxes below to designate any transactions to which the statement relates: ☒ Third-party tender offer subject to Rule 14d-1. ☐ Issuer tender offer subject to Rule 13e-4. ☐ Going-private transaction subject to Rule 13e-3. ☐ Amendment to Schedule 13D under Rule 13d-2. Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: ☐ Rule 13e-4(i) (Cross-Border Issuer Tender Offer) ☐ Rule 14d-1(d) (Cross-Border Third-Party Tender Offer) This filing relates solely to preliminary communications made before the commencement of a planned tender offer by Apollo H Merger Sub, Inc., a Delaware corporation (“Merger Sub”) and a wholly-owned subsidiary of Apollo H Parent, Inc., a Delaware corporation (“Parent”), for a",
+      "context": "…December 23, 2026, between Commerce.com and Equiniti Trust Company, LLC, as rights agent. Such planned tender offer will be commenced pursuant to the Agreement and Plan of Merger (the “Merger Agreement”), dated as of December 23, 2026, among Parent, Merger Sub and Commerce.com. Parent and Merger Sub…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508978/0001193125-26-508978-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1626450/0001193125-26-508978.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-28T23:18:40Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-508932",
+      "form": "SC TO-C",
+      "filed_date": "2026-12-28",
+      "company_name": "DESTINATION XL GROUP, INC.",
+      "cik": 813298,
+      "ticker": "DXLG",
+      "all_tickers": [
+        "DXLG"
+      ],
+      "filer_name": "DESTINATION XL GROUP, INC.",
+      "filer_cik": 813298,
+      "filer_ticker": "DXLG",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "termination fee"
+      ],
+      "snippet": "SC TO-C UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 SCHEDULE TO (Rule 13e-4) TENDER OFFER STATEMENT UNDER SECTION 14(d)(1) OR 13(e)(1) OF THE SECURITIES EXCHANGE ACT OF 1934 DESTINATION XL GROUP, INC. (Name of Subject Company (Issuer)) Common Stock, $0.01 par value per share (Title of Class of Securities) 25065K104 (CUSIP Number of Class of Securities (Underlying Common Stock)) Peter H. Stratton, Jr. Executive Vice President, Chief Financial Officer and Secretary Destination XL Group, Inc. 555 Turnpike Street Canton, Massachusetts 02021 (781) 828-9300 (Name, Address, and Telephone Number of Person Authorized to Receive Notices and Communications on Behalf of Filing Person) Copies to: Brian H. Blaney Katherine A. Beck Greenberg Traurig, LLP 2375 E. Camelback Rd., Suite 800 Phoenix, AZ 85016 (602) 445-8000 ☐ Check the box if any part of the fee is offset as provided by Rule 0-11(a)(2) and identify the filing with which the offsetting fee was previously paid. Identify the previous filing by registration statement number, or the Form or Schedule and date of its filing. Amount Previously Paid: N/A Filing Party: N/A Form or Registration No.: N/A Date Filed: N/A ☒ Check the box if the filing relates solely to preliminary communications made before the commencement of a tender offer. Check the appropriate boxes below to designate any transactions to which the statement relates: ☐ third-party tender offer subject to Rule 14d-1. ☒ issuer tender offer subject to Rule 13e-4. ☐ going-private transaction subject to Rule 13e-3. ☐ amendment to Schedule 13D under Rule 13d-2. Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: ☐ Rule 13e-4(i) (Cross-Border Issuer Tender Offer) ☐ Rule 14d-1(d) (Cross-Border Third-Party Tender Offer) Destination XL Group Board Continues to Recommend Against FullBea",
+      "context": "…ng to the proposed merger with FullBeauty, including the pending litigation and temporary restraining order, the Company's inability to terminate the merger agreement while the order remains in effect, the costs of the litigation, any termination fee or expense reimbursement that may become payable,…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/813298/000119312526508932/0001193125-26-508932-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/813298/0001193125-26-508932.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-28T23:18:40Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001140361-26-049638",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-28",
+      "company_name": "PENSKE AUTOMOTIVE GROUP, INC.",
+      "cik": 1019849,
+      "ticker": "PAG",
+      "all_tickers": [
+        "PAG"
+      ],
+      "filer_name": "PENSKE AUTOMOTIVE GROUP, INC.",
+      "filer_cik": 1019849,
+      "filer_ticker": "PAG",
+      "items": [],
+      "score": 19,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "per share in cash",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "termination fee",
+        "hart-scott-rodino"
+      ],
+      "snippet": "TABLE OF CONTENTS UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE 14A Proxy Statement Pursuant to Section 14(a) of the Securities Exchange Act of 1934 Filed by the Registrant ☒ Filed by a Party other than the Registrant ☐ Check the appropriate box: ☐ Preliminary Proxy Statement ☐ Confidential, for Use of the Commission Only (as permitted by Rule 14a-6(e)(2)) ☒ Definitive Proxy Statement ☐ Definitive Additional Materials ☐ Soliciting Material under §240.14a-12 Penske Automotive Group, Inc. (Name of Registrant as Specified In Its Charter) (Name of Person(s) Filing Proxy Statement, if other than the Registrant) Payment of Filing Fee (Check all boxes that apply): ☐ No fee required. ☒ Fee paid previously with preliminary materials. ☐ Fee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11. TABLE OF CONTENTS Penske Automotive Group, Inc. 2555 Telegraph Road Bloomfield Hills, Michigan 48302 To the Stockholders of Penske Automotive Group, Inc.: You are cordially invited to attend a special meeting of stockholders (together with any adjournment, postponement, or other delay thereof, the “ Special Meeting ”) of Penske Automotive Group, Inc., a Delaware corporation (the “ Company ”). The Special Meeting will be held on February 2, 2027 at 8:00 a.m., Eastern time. You may attend the Special Meeting via a live interactive webcast at www.virtualshareholdermeeting.com/PAG2027SM. You will be able to listen to the Special Meeting live and vote online. We believe that a virtual meeting provides expanded access, improved communication and cost savings for our stockholders, without the inconvenience and environmental impact of travel. At the Special Meeting, you will be asked to consider and vote on a proposal to adopt the Agreement and Plan of Merger (as it may be amended, supplemented or modified from time to time, the “ Merger Agreement ”), dated as of October 15, 2026, by and between Motown Acquisition Cor",
+      "context": "…f the General Corporation Law of the State of Delaware (the “ DGCL ”)) will be automatically canceled and converted into the right to receive $212.00 per share in cash; provided that each such share will retain the right to receive any dividends or distributions with a record date prior to the Effec…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1019849/0001140361-26-049638.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-28T23:18:39Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001140361-26-049559",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-28",
+      "company_name": "INSMED Inc",
+      "cik": 1104506,
+      "ticker": "INSM",
+      "all_tickers": [
+        "INSM"
+      ],
+      "filer_name": "INSMED Inc",
+      "filer_cik": 1104506,
+      "filer_ticker": "INSM",
+      "items": [],
+      "score": 12,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "termination fee",
+        "hart-scott-rodino"
+      ],
+      "snippet": "TABLE OF CONTENTS UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 SCHEDULE 14A Proxy Statement Pursuant to Section 14(a) of the Securities Exchange Act of 1934 Filed by the Registrant ☒ Filed by a party other than the Registrant ☐ Check the appropriate box: ☐ Preliminary Proxy Statement ☐ Confidential, for use of the Commission Only (as permitted by Rule 14a-6(e)(2)) ☒ Definitive Proxy Statement ☐ Definitive Additional Materials ☐ Soliciting Material Under Rule 14a-12 INSMED INCORPORATED (Name of Registrant as Specified In Its Charter) Payment of Filing Fee (Check the appropriate box): ☐ No fee required. ☒ Fee paid previously with preliminary materials. ☐ Fee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11. TABLE OF CONTENTS Insmed Incorporated December 28, 2026 To our Shareholders: You are cordially invited to attend a special meeting of shareholders of Insmed Incorporated, a Virginia corporation (the “Company”, “Insmed”, “we”, “us” and “our”), which will be held virtually via the Internet at www.virtualshareholdermeeting.com/INSM2027SM, on February 9, 2027 at 9:00 a.m. Eastern Time, and at any adjournment or postponement thereof. The special meeting will be a completely virtual meeting of shareholders. For purposes of attendance at the special meeting, all references in the enclosed proxy statement to “present” and “in person” shall mean virtually present at the special meeting. On November 23, 2026, the Company entered into an Agreement and Plan of Merger (the “merger agreement”) with Sanofi, a French société anonyme (“Parent”), and Polaris Merger Sub, Inc., a Delaware corporation and a wholly owned subsidiary of Parent (“Merger Sub”), providing for, on the terms and subject to the conditions of the merger agreement and the plan of merger attached as Exhibit B to the merger agreement (the “plan of merger”), the acquisition of the Company by Parent at a price of $175.00 in cash, without intere",
+      "context": "…d proxy statement to “present” and “in person” shall mean virtually present at the special meeting. On November 23, 2026, the Company entered into an Agreement and Plan of Merger (the “merger agreement”) with Sanofi, a French société anonyme (“Parent”), and Polaris Merger Sub, Inc., a Delaware corpo…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126049559/0001140361-26-049559-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1104506/0001140361-26-049559.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-28T23:18:39Z",
+      "status": "new"
+    },
     {
       "accession": "0001999371-26-028366",
       "form": "SC TO-C",

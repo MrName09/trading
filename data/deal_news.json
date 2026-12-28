@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T01:51:03Z",
+  "generated_at": "2026-12-28T23:18:47Z",
   "deals": {
     "PRTH-2026-09": {
       "ticker": "PRTH",
@@ -9,6 +9,47 @@
         "priority technology"
       ],
       "items": [
+        {
+          "id": "e27460f876f790ba",
+          "title": "Are SGRY, PAG, PRTH Obtaining Fair Deals for their Shareholders?",
+          "source": "prnewswire-all",
+          "published": "2026-12-28T21:45:00Z",
+          "url": "https://www.prnewswire.com/news-releases/are-sgry-pag-prth-obtaining-fair-deals-for-their-shareholders-302975450.html",
+          "summary": "On behalf of shareholders, Halper Sadeh LLC may seek additional compensation, additional disclosures, or other relief and benefits. Insiders may stand to receive substantial financial benefits not available to ordinary shareholders. The proposed transactions may contain terms that could...",
+          "match_score": 3,
+          "match_reasons": [
+            "ticker în titlu"
+          ],
+          "risk_tags": [
+            {
+              "category": "investigation",
+              "label": "Investigații / avocați",
+              "severity": "low",
+              "keyword": "on behalf of shareholders"
+            }
+          ]
+        },
+        {
+          "id": "fad94d7981781843",
+          "title": "SGRY, PAG, CBNK and PRTH Shareholders: Amparo Law Firm PLLC Is Investigating Whether Four Pending Sales Deliver the Best Value for Shareholders",
+          "source": "globenewswire-ma",
+          "published": "2026-12-28T16:58:00Z",
+          "url": "https://www.globenewswire.com/news-release/2026/12/28/3427786/0/en/sgry-pag-cbnk-and-prth-shareholders-amparo-law-firm-pllc-is-investigating-whether-four-pending-sales-deliver-the-best-value-for-shareholders.html",
+          "summary": "Amparo Law Firm PLLC, through its Amparo Investor Rights practice, is investigating whether the announced prices are the best prices shareholders of Surgery Partners, Inc. (Nasdaq: SGRY), Penske Automotive Group, Inc. (NYSE: PAG), Capital Bancorp, Inc. (Nasdaq: CBNK) and Priority Technology...",
+          "match_score": 6,
+          "match_reasons": [
+            "ticker în titlu",
+            "nume în rezumat: priority technology"
+          ],
+          "risk_tags": [
+            {
+              "category": "investigation",
+              "label": "Investigații / avocați",
+              "severity": "low",
+              "keyword": "investigating"
+            }
+          ]
+        },
         {
           "id": "https://finnhub.io/api/news?id=363cc531318fe23e9ffa76ba8af0e87b6c99625f5f9ff28e8e6d440c0b4c9fac",
           "title": "Columbus Blue Jackets Tap Priority Commerce for Ticket Payments and Treasury Services",
@@ -24,8 +65,17 @@
         }
       ],
       "risk_summary": {
-        "categories": {},
-        "highest": null
+        "categories": {
+          "investigation": {
+            "label": "Investigații / avocați",
+            "severity": "low",
+            "count": 2,
+            "last_published": "2026-12-28T21:45:00Z",
+            "last_title": "Are SGRY, PAG, PRTH Obtaining Fair Deals for their Shareholders?",
+            "last_url": "https://www.prnewswire.com/news-releases/are-sgry-pag-prth-obtaining-fair-deals-for-their-shareholders-302975450.html"
+          }
+        },
+        "highest": "low"
       }
     },
     "RXO-2026-10": {
@@ -135,7 +185,7 @@
     }
   },
   "finnhub_last": {
-    "PRTH": "2026-12-26T01:51:03Z",
-    "RXO": "2026-12-26T01:51:03Z"
+    "PRTH": "2026-12-28T23:18:47Z",
+    "RXO": "2026-12-28T23:18:47Z"
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T01:51:04Z",
+  "generated_at": "2026-12-28T23:18:48Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,257 @@
     }
   },
   "alerts": [
+    {
+      "id": "6d1915463bb4",
+      "key": "candidate:0001999371-26-028636",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: DESTINATION XL GROUP, INC. (DXLG)",
+      "message": "SC TO-C din 2026-12-28, scor 16; cuvinte: merger agreement, tender offer, per share in cash, agreement and plan of merger, offer to purchase",
+      "ticker": "DXLG",
+      "link": "https://www.sec.gov/Archives/edgar/data/813298/000199937126028636/0001999371-26-028636-index.htm",
+      "created_at": "2026-12-28T23:18:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 10,
+        "ntfy": true
+      },
+      "score": 16,
+      "form": "SC TO-C"
+    },
+    {
+      "id": "8e2cc72207e1",
+      "key": "candidate:0001999371-26-028543",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: DESTINATION XL GROUP, INC. (DXLG)",
+      "message": "SC TO-C din 2026-12-28, scor 16; cuvinte: merger agreement, tender offer, per share in cash, agreement and plan of merger, offer to purchase",
+      "ticker": "DXLG",
+      "link": "https://www.sec.gov/Archives/edgar/data/813298/000199937126028543/0001999371-26-028543-index.htm",
+      "created_at": "2026-12-28T23:18:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 10,
+        "ntfy": true
+      },
+      "score": 16,
+      "form": "SC TO-C"
+    },
+    {
+      "id": "e5d89a6f353f",
+      "key": "candidate:0001477932-26-007770",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Piermont Valley Acquisition Corp (CMCAF)",
+      "message": "425 din 2026-12-28, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "CMCAF",
+      "link": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007770/0001477932-26-007770-index.htm",
+      "created_at": "2026-12-28T23:18:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 10,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "f8964d05f479",
+      "key": "candidate:0001477932-26-007769",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Piermont Valley Acquisition Corp (CMCAF)",
+      "message": "8-K din 2026-12-28, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "CMCAF",
+      "link": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007769/0001477932-26-007769-index.htm",
+      "created_at": "2026-12-28T23:18:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 10,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "8fd21b4a64bd",
+      "key": "candidate:0001193805-26-001684",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Hyperscale Data, Inc. (GPUS)",
+      "message": "SC TO-C din 2026-12-28, scor 5; cuvinte: tender offer, offer to purchase",
+      "ticker": "GPUS",
+      "link": "https://www.sec.gov/Archives/edgar/data/896493/000119380526001684/0001193805-26-001684-index.htm",
+      "created_at": "2026-12-28T23:18:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 10,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "SC TO-C"
+    },
+    {
+      "id": "9a87da552513",
+      "key": "candidate:0001193125-26-510752",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: DESTINATION XL GROUP, INC. (DXLG)",
+      "message": "SC TO-C din 2026-12-28, scor 7; cuvinte: merger agreement, tender offer, termination fee",
+      "ticker": "DXLG",
+      "link": "https://www.sec.gov/Archives/edgar/data/813298/000119312526510752/0001193125-26-510752-index.htm",
+      "created_at": "2026-12-28T23:18:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 10,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "SC TO-C"
+    },
+    {
+      "id": "d15ba05275a0",
+      "key": "candidate:0001193125-26-508978",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Commerce.com, Inc. (CMRC)",
+      "message": "SC TO-C din 2026-12-28, scor 13; cuvinte: merger agreement, tender offer, agreement and plan of merger, offer to purchase, hart-scott-rodino",
+      "ticker": "CMRC",
+      "link": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508978/0001193125-26-508978-index.htm",
+      "created_at": "2026-12-28T23:18:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 10,
+        "ntfy": true
+      },
+      "score": 13,
+      "form": "SC TO-C"
+    },
+    {
+      "id": "eca275f31307",
+      "key": "candidate:0001193125-26-508932",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: DESTINATION XL GROUP, INC. (DXLG)",
+      "message": "SC TO-C din 2026-12-28, scor 7; cuvinte: merger agreement, tender offer, termination fee",
+      "ticker": "DXLG",
+      "link": "https://www.sec.gov/Archives/edgar/data/813298/000119312526508932/0001193125-26-508932-index.htm",
+      "created_at": "2026-12-28T23:18:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 10,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "SC TO-C"
+    },
+    {
+      "id": "308c316e0eff",
+      "key": "candidate:0001140361-26-049638",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: PENSKE AUTOMOTIVE GROUP, INC. (PAG)",
+      "message": "DEFM14A din 2026-12-28, scor 19; cuvinte: merger agreement, tender offer, per share in cash, agreement and plan of merger, in cash, without interest, termination fee",
+      "ticker": "PAG",
+      "link": "https://www.sec.gov/Archives/edgar/data/1019849/000114036126049638/0001140361-26-049638-index.htm",
+      "created_at": "2026-12-28T23:18:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 10,
+        "ntfy": true
+      },
+      "score": 19,
+      "form": "DEFM14A"
+    },
+    {
+      "id": "f681c63b2ec7",
+      "key": "candidate:0001140361-26-049559",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: INSMED Inc (INSM)",
+      "message": "DEFM14A din 2026-12-28, scor 12; cuvinte: merger agreement, agreement and plan of merger, in cash, without interest, termination fee, hart-scott-rodino",
+      "ticker": "INSM",
+      "link": "https://www.sec.gov/Archives/edgar/data/1104506/000114036126049559/0001140361-26-049559-index.htm",
+      "created_at": "2026-12-28T23:18:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 10,
+        "ntfy": true
+      },
+      "score": 12,
+      "form": "DEFM14A"
+    },
+    {
+      "id": "2e8976cbaef2",
+      "key": "spread_negative:PRTH-2026-09:2026-12-28",
+      "type": "spread_negative",
+      "severity": "warning",
+      "title": "PRTH: spread negativ (-0.37%)",
+      "message": "Prețul a depășit oferta – piața poate anticipa o ofertă mai mare sau datele sunt greșite.",
+      "ticker": "PRTH",
+      "link": null,
+      "created_at": "2026-12-28T23:18:48Z",
+      "notify": [
+        "ntfy"
+      ],
+      "notified": {}
+    },
+    {
+      "id": "e3e899dc74a6",
+      "key": "news:98c595e5dac3508e",
+      "type": "news",
+      "severity": "info",
+      "title": "Știre despre GPUS",
+      "message": "Hyperscale Data Announces Intent to Launch a Cash Tender Offer to Acquire Up to $5,000,000 of Outstanding Shares at $0.19 Per Share",
+      "ticker": "GPUS",
+      "link": "https://www.prnewswire.com/news-releases/hyperscale-data-announces-intent-to-launch-a-cash-tender-offer-to-acquire-up-to-5-000-000-of-outstanding-shares-at-0-19-per-share-302974663.html",
+      "created_at": "2026-12-28T23:18:48Z",
+      "notify": [],
+      "notified": {}
+    },
+    {
+      "id": "b51dc5748ce3",
+      "key": "news:1a3b7d3c848d200c",
+      "type": "news",
+      "severity": "info",
+      "title": "Știre despre PAG",
+      "message": "NYSE: PAG: Kessler Topaz Meltzer & Check, LLP is Investigating Take Private Transaction and Encourages Penske Automotive Group, Inc. (NYSE: PAG) Investors to Contact the Firm",
+      "ticker": "PAG",
+      "link": "https://www.prnewswire.com/news-releases/nyse-pag-kessler-topaz-meltzer--check-llp-is-investigating-take-private-transaction-and-encourages-penske-automotive-group-inc-nyse-pag-investors-to-contact-the-firm-302974547.html",
+      "created_at": "2026-12-28T23:18:48Z",
+      "notify": [],
+      "notified": {}
+    },
     {
       "id": "72c50976a1c7",
       "key": "spread_negative:PRTH-2026-09:2026-12-26",
