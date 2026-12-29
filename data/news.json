@@ -1,15 +1,936 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T04:02:25Z",
+  "generated_at": "2026-12-29T20:43:40Z",
   "feeds": {
-    "businesswire-all": "ok (16)",
+    "businesswire-all": "ok (13)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
     "globenewswire-public": "ok (20)",
-    "finnhub": "ok (32)"
+    "finnhub": "ok (27)"
   },
   "items": [
+    {
+      "title": "Statement of Senegal's Steering Committee of Bondholders",
+      "url": "https://www.prnewswire.com/news-releases/statement-of-senegals-steering-committee-of-bondholders-302976069.html",
+      "published": "2026-12-29T20:38:00Z",
+      "summary": "LONDON and NEW YORK, Dec. 29, 2026 /PRNewswire/ -- Following Senegal's announcement of a Debt Treatment Plan on September 1, 2026, the Steering Committee of the Ad Hoc Group of Senegal's Eurobonds (the \"Steering Committee\"), holding approximately US$3.2 billion face value (across both USD...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0bba65d11293b8c8",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Students Can Explore Careers in BusyBee Chats, Now Past 600,000 Messages",
+      "url": "https://www.prnewswire.com/news-releases/students-can-explore-careers-in-busybee-chats-now-past-600-000-messages-302976064.html",
+      "published": "2026-12-29T20:31:00Z",
+      "summary": "Teachers can set up AI conversations for their students, from practice interviews about any career to debates and writing help. LEHI, Utah, Dec. 29, 2026 /PRNewswire/ -- Picture a high school student deciding what to do after graduation. Nursing, welding and environmental science all...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "41b2a3d2f4f57ac5",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Transactions in connection with share buy-back program",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428206/0/en/transactions-in-connection-with-share-buy-back-program.html",
+      "published": "2026-12-29T20:25:00Z",
+      "summary": "ANNOUNCEMENT",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c8b09a4c70ff5b52",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Transaktioner i henhold til aktietilbagekøbsprogram",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428206/0/da/transaktioner-i-henhold-til-aktietilbagek%C3%B8bsprogram.html",
+      "published": "2026-12-29T20:25:00Z",
+      "summary": "SELSKABSMEDDELELSE",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a07a87550c0831d4",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "In HelloNation, Tax Expert Joshua Case, CPA, explains when to Outsource Payroll for a Growing Business",
+      "url": "https://www.prnewswire.com/news-releases/in-hellonation-tax-expert-joshua-case-cpa-explains-when-to-outsource-payroll-for-a-growing-business-302832091.html",
+      "published": "2026-12-29T20:07:00Z",
+      "summary": "The article outlines how increasing payroll complexity can affect efficiency, compliance, and business growth. FRANKLIN, Ind., Dec. 29, 2026 /PRNewswire/ -- When should a small business outsource payroll? HelloNation answers that question in an article featuring insights from the American...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4bcc9da12b55b3d8",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Seyond Surpasses One Million LiDAR Units Produced in 2026: A New Era of Industrial-Scale Manufacturing",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428200/0/en/seyond-surpasses-one-million-lidar-units-produced-in-2026-a-new-era-of-industrial-scale-manufacturing.html",
+      "published": "2026-12-29T20:00:00Z",
+      "summary": "Seyond produced more than one million LiDAR units in 2026, a company first for annual production, as LiDAR adoption grows across industries.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "23dac65c9ae5be7d",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Orrön Energy secures 4 GW of grid connections in Germany and increases its capital expenditure guidance for 2026",
+      "url": "https://www.prnewswire.com/news-releases/orron-energy-secures-4-gw-of-grid-connections-in-germany-and-increases-its-capital-expenditure-guidance-for-2026-302976058.html",
+      "published": "2026-12-29T19:54:00Z",
+      "summary": "STOCKHOLM, Dec. 29, 2026 /PRNewswire/ -- Orrön Energy AB (publ) (\"Orrön Energy\" or \"the Company\") is pleased to announce that it has accepted all of the recently received grid offers in Germany, totalling 4 GW of data centre and battery projects. Following acceptance of the offers, the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "09c5ca95bd1b9b19",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "What Does Fervo Energy Company's 71% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/what-does-fervo-energy-companys-71-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302975969.html",
+      "published": "2026-12-29T19:50:00Z",
+      "summary": "Suit alleges Fervo Energy Company failed to disclose key facts to investors in connection with its initial public offering; lead plaintiff deadline is January 19, 2027 BENSALEM TOWNSHIP, Pa., Dec. 29, 2026 /PRNewswire/ -- The Law Offices of Howard G. Smith today reported that a securities...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ab9e09f5f633e624",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Senate Federal Donates $70,000 to Nonprofits in Year-End Giving Initiative",
+      "url": "https://www.prnewswire.com/news-releases/senate-federal-donates-70-000-to-nonprofits-in-year-end-giving-initiative-302976056.html",
+      "published": "2026-12-29T19:45:00Z",
+      "summary": "ALEXANDRIA, Va., Dec. 29, 2026 /PRNewswire/ -- United States Senate Federal Credit Union (Senate Federal) has donated $70,000 to six nonprofit organizations across the Washington metropolitan area and beyond as part of its year-end giving initiative. Throughout the final weeks of the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2b37b7b2429e7d62",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Generational Group Advises Keystone Fur Dressing, Inc. and Mass Expediting Inc. on its Sale to Next Bend Group",
+      "url": "http://www.businesswire.com/news/home/20261229198479/en/Generational-Group-Advises-Keystone-Fur-Dressing-Inc.-and-Mass-Expediting-Inc.-on-its-Sale-to-Next-Bend-Group/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-29T19:43:00Z",
+      "summary": "DALLAS--(BUSINESS WIRE)--Generational Group facilitates the sale of a provider of hide and fur tanning services for the taxidermy industry to Next Bend Group.",
+      "source": "finnhub:BusinessWire",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f762446dd86afa59",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "What Does NVIDIA Corporation's 4.34% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/what-does-nvidia-corporations-4-34-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302975960.html",
+      "published": "2026-12-29T19:40:00Z",
+      "summary": "Suit alleges NVIDIA Corporation failed to disclose key facts to investors from December 19, 2024 through November 12, 2026; lead plaintiff deadline is January 8, 2027 Shareholders with losses of $50,000 or more are encouraged to contact the firm. BENSALEM, Pa., Dec. 29, 2026 /PRNewswire/...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "47ca3e2f915fb6e2",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Hagens Berman Sobol Shapiro LLP Announces Proposed Class Action Settlement on Behalf of Purchasers of Securities of Humacyte, Inc. - HUMA",
+      "url": "https://www.prnewswire.com/news-releases/hagens-berman-sobol-shapiro-llp-announces-proposed-class-action-settlement-on-behalf-of-purchasers-of-securities-of-humacyte-inc---huma-302976048.html",
+      "published": "2026-12-29T19:37:00Z",
+      "summary": "WINSTON-SALEM, N.C., Dec. 29, 2026 /PRNewswire/ -- Hagens Berman Sobol Shapiro LLP announces that the United States District Court for the Middle District of North Carolina has approved the following announcement of a proposed class action settlement that would benefit purchasers of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "8eb51934b3cc095a",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "ORGANIZE: Ways & Means Investigation Suggests Organ Donation Corruption, Bringing Patients and Whistleblowers Closer to Justice",
+      "url": "https://www.prnewswire.com/news-releases/organize-ways--means-investigation-suggests-organ-donation-corruption-bringing-patients-and-whistleblowers-closer-to-justice-302976050.html",
+      "published": "2026-12-29T19:37:00Z",
+      "summary": "ORGANIZE calls on the Trump administration to immediately launch its Organ Donation Corruption and Safety Task Force and accelerate the replacement of failing and unsafe organ contractors. WASHINGTON, Dec. 29, 2026 /PRNewswire/ -- Today, the House Ways and Means Committee released the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "885d74c9a695b6af",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "Chubb Names Zachary Korman Vice President, Underwriting Officer for AI Liability and Chairman, Global Cyber Insurance",
+      "url": "https://www.prnewswire.com/news-releases/chubb-names-zachary-korman-vice-president-underwriting-officer-for-ai-liability-and-chairman-global-cyber-insurance-302976043.html",
+      "published": "2026-12-29T19:32:00Z",
+      "summary": "ZURICH, Dec. 29, 2026 /PRNewswire/ -- Chubb Limited (NYSE: CB) today announced the appointment of Zachary Korman as Vice President, Underwriting Officer for AI Liability, and Chairman, Global Cyber Insurance, effective January 4, 2027. Mr. Korman will be based in New York and will report...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CB"
+      ],
+      "id": "40ccded6603c5f12",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Goodyear Showcases Ultra-High Performance with Eagle F1 Tires and Frankie Muniz Revving up Excitement at the Goodyear Cotton Bowl Classic",
+      "url": "https://www.prnewswire.com/news-releases/goodyear-showcases-ultra-high-performance-with-eagle-f1-tires-and-frankie-muniz-revving-up-excitement-at-the-goodyear-cotton-bowl-classic-302976012.html",
+      "published": "2026-12-29T19:30:00Z",
+      "summary": "Actor and racecar driver Frankie Muniz to join coin toss, emphasizing speed and passion for performance Eagle ultra-high-performance tires and fan experiences featured at the 91st Goodyear Cotton Bowl Classic AKRON, Ohio and ARLINGTON, Texas, Dec. 29, 2026 /PRNewswire/ -- Goodyear...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "88cc65dfc75f7332",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "What Does Arbor Realty Trust, Inc.'s 29.14% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/what-does-arbor-realty-trust-incs-29-14-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302975962.html",
+      "published": "2026-12-29T19:30:00Z",
+      "summary": "Suit alleges Arbor Realty Trust, Inc. failed to disclose key facts to investors from February 21, 2025 through October 30, 2026; lead plaintiff deadline is January 8, 2027 BENSALEM TOWNSHIP, Pa., Dec. 29, 2026 /PRNewswire/ -- The Law Offices of Howard G. Smith today reported that a...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a14670b4d59507c6",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Who Is the Best Facelift Surgeon for Me? Dr. Michael Byun Explains How to Evaluate a Surgeon Beyond the Rankings",
+      "url": "https://www.prnewswire.com/news-releases/who-is-the-best-facelift-surgeon-for-me-dr-michael-byun-explains-how-to-evaluate-a-surgeon-beyond-the-rankings-302976044.html",
+      "published": "2026-12-29T19:30:00Z",
+      "summary": "The Chicago plastic surgeon discusses what national rankings measure, why the direction of a facelift matters, and what patients can learn from photographs taken years after surgery. CHICAGO, Dec. 29, 2026 /PRNewswire/ -- \"I'm willing to travel anywhere in the United States for a facelift....",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "444db1eb982a752b",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "What Does Lululemon Athletica, Inc's 17.38% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/what-does-lululemon-athletica-incs-17-38-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302975959.html",
+      "published": "2026-12-29T19:20:00Z",
+      "summary": "Suit alleges Lululemon Athletica, Inc failed to disclose key facts to investors from December 6, 2024 through September 3, 2026; lead plaintiff deadline is January 4, 2027 BENSALEM TOWNSHIP, Pa., Dec. 29, 2026 /PRNewswire/ -- The Law Offices of Howard G. Smith today reported that a...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "98048bf38e4a854e",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Medline Inc. (MDLN) Class Action Lawsuit Seeks Recovery for Investors; January 25, 2027 Deadline- Contact Kessler Topaz Meltzer & Check, LLP",
+      "url": "https://www.prnewswire.com/news-releases/medline-inc-mdln-class-action-lawsuit-seeks-recovery-for-investors-january-25-2027-deadline--contact-kessler-topaz-meltzer--check-llp-302974374.html",
+      "published": "2026-12-29T19:13:00Z",
+      "summary": "Did you buy MDLN common stock between December 16, 2025 and August 4, 2026? Affected MDLN Investor Summary Who: Medline Inc. (NASDAQ: MDLN) What: Securities fraud class action lawsuit filed Class Period: December 16, 2025 through August 4, 2026 Deadline to Seek Lead Plaintiff Status:...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "MDLN"
+      ],
+      "id": "6bd05170d6f4a30b",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "What Should Build-A-Bear Workshop, Inc. Investors Know After 27.26% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/what-should-build-a-bear-workshop-inc-investors-know-after-27-26-stock-drop-the-law-offices-of-frank-r-cruz-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302975956.html",
+      "published": "2026-12-29T19:10:00Z",
+      "summary": "Lawsuit alleges Build-A-Bear Workshop, Inc. made misleading statements to investors from May 28, 2026 to August 26, 2026; lead plaintiff motions are due January 19, 2027 LOS ANGELES, Dec. 29, 2026 /PRNewswire/ -- The Law Offices of Frank R. Cruz today announced a class action lawsuit...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "11a67e6722beaeb3",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Algorhythm Refinances $1.2 Million in Convertible Debt, Further Reducing Dilution Risk",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428188/0/en/algorhythm-refinances-1-2-million-in-convertible-debt-further-reducing-dilution-risk.html",
+      "published": "2026-12-29T19:00:00Z",
+      "summary": "Company Has Repaid or Refinanced Almost 75% of All Convertible Debt",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "aeb24d69e9d0fdf3",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Tradr Announces Liquidation of 11 Leveraged ETFs",
+      "url": "https://www.prnewswire.com/news-releases/tradr-announces-liquidation-of-11-leveraged-etfs-302976006.html",
+      "published": "2026-12-29T18:50:00Z",
+      "summary": "NEW YORK, Dec. 29, 2026 /PRNewswire/ -- Tradr ETFs, a provider of ETFs designed for sophisticated investors and professional traders, today announced that a plan of liquidation has been approved for the following funds: Tradr 2X Short AMZN Daily ETF (Cboe: AMZO) Tradr 2X Short APLD Daily...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ea73a8cf70e44b1f",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Rosen Law Firm Encourages BillionToOne, Inc. Investors to Inquire About Securities Class Action Investigation - BLLN",
+      "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-billiontoone-inc-investors-to-inquire-about-securities-class-action-investigation---blln-302975898.html",
+      "published": "2026-12-29T18:43:00Z",
+      "summary": "NEW YORK, Dec. 29, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of BillionToOne, Inc. (NASDAQ: BLLN) resulting from allegations that BillionToOne may have issued materially...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BLLN"
+      ],
+      "id": "dd3bcca51efdd990",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Korein Tillery LLC Announces Filing of Securities Class Action Against Kalshi Klear LLC on Behalf of Purchasers of Index and Issuer Contracts; Lead Plaintiff Deadline Is February 27, 2027",
+      "url": "https://www.prnewswire.com/news-releases/korein-tillery-llc-announces-filing-of-securities-class-action-against-kalshi-klear-llc-on-behalf-of-purchasers-of-index-and-issuer-contracts-lead-plaintiff-deadline-is-february-27-2027-302976002.html",
+      "published": "2026-12-29T18:43:00Z",
+      "summary": "CHICAGO, Dec. 29, 2026 /PRNewswire/ -- Korein Tillery LLC announces that a class action lawsuit has been filed in the United States District Court for the Southern District of New York, captioned Gatej, et al. v. Kalshi Klear LLC, Case No. 1:26-cv-11060 (S.D.N.Y.), filed December 15, 2026....",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7ab887a0efe9c36b",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Rosen Law Firm Encourages DraftKings Inc. Investors to Inquire About Securities Class Action Investigation - DKNG",
+      "url": "https://www.prnewswire.com/news-releases/rosen-law-firm-encourages-draftkings-inc-investors-to-inquire-about-securities-class-action-investigation--dkng-302975894.html",
+      "published": "2026-12-29T18:40:00Z",
+      "summary": "NEW YORK, Dec. 29, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, continues to investigate potential securities claims on behalf of shareholders of DraftKings Inc. (NASDAQ: DKNG) resulting from allegations that DraftKings may have issued materially misleading...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "DKNG"
+      ],
+      "id": "ab9fdf60186be717",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Claritev Corporation Announces Participation in 29th Annual Needham Growth Conference",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428171/0/en/claritev-corporation-announces-participation-in-29th-annual-needham-growth-conference.html",
+      "published": "2026-12-29T18:00:00Z",
+      "summary": "MCLEAN, Va., Dec. 29, 2026 (GLOBE NEWSWIRE) -- Claritev Corporation (“Claritev” or the “Company”) (NYSE: CTEV), a healthcare technology, data, and insights company, today announced that members of its management team will participate in the 29th Annual Needham Growth Conference on Thursday, January 14, 2027, including virtual one-on-one meetings and a fireside chat at 4:30 p.m. EST. For one-on-one meetings, please contact a representative at the host firm.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CTEV"
+      ],
+      "id": "12d9fb913f96bc08",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Quanome Advances Plans for Scalable Multi-Site Data Center Access in Florida and Massachusetts to Support Over $300 Million in Contracted and Proposed AI Computing Demand",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428173/0/en/quanome-advances-plans-for-scalable-multi-site-data-center-access-in-florida-and-massachusetts-to-support-over-300-million-in-contracted-and-proposed-ai-computing-demand.html",
+      "published": "2026-12-29T18:00:00Z",
+      "summary": "Company Executes Strategic LOI with US Based Data Center Operator,",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f589a87f3d2fcb45",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Wolters Kluwer completes acquisition of clinical decision support platform AgileMD",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428170/0/en/wolters-kluwer-completes-acquisition-of-clinical-decision-support-platform-agilemd.html",
+      "published": "2026-12-29T17:59:00Z",
+      "summary": "Wolters Kluwer Health has today completed the previously (13 November 2026) announced acquisition of AgileMD, an AI healthcare technology company.",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "73c05ab7af8149e8",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Hall Lidar and Velodyne Space Acquire 80,000-Square-Foot Montana Headquarters, Bringing High-Tech Manufacturing and Hundreds of Jobs to the State",
+      "url": "https://www.prnewswire.com/news-releases/hall-lidar-and-velodyne-space-acquire-80-000-square-foot-montana-headquarters-bringing-high-tech-manufacturing-and-hundreds-of-jobs-to-the-state-302975896.html",
+      "published": "2026-12-29T17:56:00Z",
+      "summary": "New facility in Manhattan, Montana, will support advanced drone defense and next-generation space launch technologies, with operations beginning in the first quarter of 2027.MANHATTAN, Mont., Dec. 29, 2026 /PRNewswire/ -- Hall Lidar and Velodyne Space, high-tech sister companies founded...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "89162622daff6922",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Major Gold to Commence Trading on the TSX Venture Exchange Under Symbol “MJOR”",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428168/0/en/major-gold-to-commence-trading-on-the-tsx-venture-exchange-under-symbol-mjor.html",
+      "published": "2026-12-29T17:49:00Z",
+      "summary": "Company enters the public market with more than 120,000 hectares across eight projects in Quebec’s Chibougamau Gold Camp",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "05069640d4dc593f",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TCM Group enters into agreements concerning three Svane stores",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428165/0/en/tcm-group-enters-into-agreements-concerning-three-svane-stores.html",
+      "published": "2026-12-29T17:41:00Z",
+      "summary": "COMPANY ANNOUNCEMENT",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5ea59d80aee76d79",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TCM Group indgår aftaler vedrørende tre Svane-butikker",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428165/0/da/tcm-group-indg%C3%A5r-aftaler-vedr%C3%B8rende-tre-svane-butikker.html",
+      "published": "2026-12-29T17:41:00Z",
+      "summary": "SELSKABSMEDDELELSE",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "242c9b0d4e60432b",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Itelyum finalise l’acquisition des activités françaises de Veolia dans la régénération des huiles et le recyclage des pneumatiques",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428164/0/fr/itelyum-finalise-l-acquisition-des-activit%C3%A9s-fran%C3%A7aises-de-veolia-dans-la-r%C3%A9g%C3%A9n%C3%A9ration-des-huiles-et-le-recyclage-des-pneumatiques.html",
+      "published": "2026-12-29T17:38:00Z",
+      "summary": "L’acquisition de 100 % du capital d’Osilub, de Sevia et de Faure Collecte d’Huiles a été finalisée à l’issue du bon déroulement des procédures de consultation des représentants du personnel. Une étude de faisabilité portant sur la modernisation technologique de l’usine Osilub est déjà en cours.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "670613b8e299a96d",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Ledjr AI, Inc. Issues Letter to Shareholders Outlining 2027 Strategy",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428163/0/en/ledjr-ai-inc-issues-letter-to-shareholders-outlining-2027-strategy.html",
+      "published": "2026-12-29T17:32:00Z",
+      "summary": "Ledjr AI outlines its 2027 strategy, targeting AI-powered ERP, industry-specific agents, customer expansion and SEC reporting status",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ae8a231f18384027",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CRCAM Alpes Provence : déclarations_Hebdomadaires_CAAP_S52-2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428159/0/fr/crcam-alpes-provence-d%C3%A9clarations_hebdomadaires_caap_s52-2026.html",
+      "published": "2026-12-29T17:15:00Z",
+      "summary": "CAISSE REGIONALE DE CREDIT AGRICOLE MUTUEL ALPES PROVENCE",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1f0ca025290a413d",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Newron announces EUR 5.5 million share subscription, bringing total proceeds raised to EUR 26 million, as part of up to EUR 38 million total funding",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428145/0/en/newron-announces-eur-5-5-million-share-subscription-bringing-total-proceeds-raised-to-eur-26-million-as-part-of-up-to-eur-38-million-total-funding.html",
+      "published": "2026-12-29T16:45:00Z",
+      "summary": "Financing supports advancement of evenamide as a potential first add-on therapy for treatment-resistant schizophrenia and Newron’s anticipated cash runway beyond pivotal 12- and 26-week Phase 3 data readouts in 2027 Financing supports advancement of evenamide as a potential first add-on therapy for treatment-resistant schizophrenia and Newron’s anticipated cash runway beyond pivotal 12- and 26-week Phase 3 data readouts in 2027",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a42edd131619da31",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "VINCI: Disclosure of transactions on shares from December 21, 2026, to December 23, 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428146/0/en/vinci-disclosure-of-transactions-on-shares-from-december-21-2026-to-december-23-2026.html",
+      "published": "2026-12-29T16:45:00Z",
+      "summary": "Nanterre, December 29, 2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c9641811109bb39d",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "VINCI : Déclaration des transactions sur actions propres du 21 décembre au 23 décembre 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428146/0/fr/vinci-d%C3%A9claration-des-transactions-sur-actions-propres-du-21-d%C3%A9cembre-au-23-d%C3%A9cembre-2026.html",
+      "published": "2026-12-29T16:45:00Z",
+      "summary": "Nanterre, le 29 décembre 2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4341f5386ad1ccd4",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CREDIT AGRICOLE NORD DE FRANCE : déclaration hebdomadaire - Rachats réalisés dans les conditions de l'article 5 du Règlement MAR",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428142/0/fr/credit-agricole-nord-de-france-d%C3%A9claration-hebdomadaire-rachats-r%C3%A9alis%C3%A9s-dans-les-conditions-de-l-article-5-du-r%C3%A8glement-mar.html",
+      "published": "2026-12-29T16:36:00Z",
+      "summary": "CAISSE REGIONALE DE CREDIT AGRICOLE MUTUEL NORD DE FRANCE",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f361adc9b32ec80f",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Correction: ACTEOS : Rapport financier semestriel S1 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428140/0/fr/correction-acteos-rapport-financier-semestriel-s1-2026.html",
+      "published": "2026-12-29T16:35:00Z",
+      "summary": "Rapport Financier Semestriel",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "392e4ea0aef71ff6",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CREDIT AGRICOLE NORD DE FRANCE : déclaration hebdomadaire - Rachats réalisés dans les conditions de l'article 5 du Règlement MAR",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428138/0/fr/credit-agricole-nord-de-france-d%C3%A9claration-hebdomadaire-rachats-r%C3%A9alis%C3%A9s-dans-les-conditions-de-l-article-5-du-r%C3%A8glement-mar.html",
+      "published": "2026-12-29T16:31:00Z",
+      "summary": "CAISSE REGIONALE DE CREDIT AGRICOLE MUTUEL NORD DE FRANCE",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d7c3891dc37b96ab",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "OSB GROUP PLC - Admission to Trading: Update",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428131/0/en/osb-group-plc-admission-to-trading-update.html",
+      "published": "2026-12-29T16:09:00Z",
+      "summary": "LEI: 213800ZBKL9BHSL2K459",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "52948a88d69dc3a9",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DSV, 1190 - MAJOR SHAREHOLDER ANNOUNCEMENT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428130/0/en/dsv-1190-major-shareholder-announcement.html",
+      "published": "2026-12-29T16:06:00Z",
+      "summary": "Company Announcement No. 1190 Pursuant to section 30 of the Danish Capital Markets Act it is hereby announced that BlackRock, Inc. (BlackRock) has informed DSV A/S (DSV) that BlackRock has changed its holding of shares/voting rights and of other financial instruments acc. to section 39(2) of the Danish Capital Markets Act in DSV as follows: 1. change as of 22 December 2026:",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "62ad5da75c1b6eab",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Foretravel's Longtime Owners Sell Texas Luxury Motorcoach Manufacturer to Meridian Luxury Group",
+      "url": "https://www.prnewswire.com/news-releases/foretravels-longtime-owners-sell-texas-luxury-motorcoach-manufacturer-to-meridian-luxury-group-302975510.html",
+      "published": "2026-12-29T15:12:00Z",
+      "summary": "Meridian co-founder and new Foretravel CEO Chris Cantrell comes from three generations of Foretravel coach owners; Viking Mergers & Acquisitions advised the sellers. NACOGDOCHES, Texas, Dec. 29, 2026 /PRNewswire/ -- Meridian Luxury Group has successfully completed its acquisition of...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "00925752565c941b",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completed its acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Active Thermal Solutions Purchases Key Assets of Thermal Solutions Manufacturing Including its Heavy Duty Division",
+      "url": "https://www.prnewswire.com/news-releases/active-thermal-solutions-purchases-key-assets-of-thermal-solutions-manufacturing-including-its-heavy-duty-division-302975848.html",
+      "published": "2026-12-29T15:00:00Z",
+      "summary": "Creates America's Largest Aftermarket Heavy-Duty Cooling Products Manufacturer NASHVILLE, Tenn. and PHILADELPHIA, Dec. 29, 2026 /PRNewswire/ -- Active Thermal Solutions (\"Active\"), a national leader in heavy-duty heat exchanger aftermarket and service, today announced that its operating...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "31d7c723e917df66",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Wand AI Acquires Quantillium to Accelerate Autonomous Financial Intelligence and Expand Its AI Workforce Capabilities",
+      "url": "https://www.prnewswire.com/news-releases/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-intelligence-and-expand-its-ai-workforce-capabilities-302975555.html",
+      "published": "2026-12-29T14:30:00Z",
+      "summary": "Acquisition combines global financial data infrastructure with Wand AI's autonomous agent platform, enabling financial institutions and enterprises to deploy AI workers capable of performing complex financial research, analysis, decision-support workflows, and autonomous investments. PALO...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "deae8b62ae098a83",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Sentinel Capital Partners Sells Total Military Management",
+      "url": "https://www.prnewswire.com/news-releases/sentinel-capital-partners-sells-total-military-management-302975852.html",
+      "published": "2026-12-29T14:17:00Z",
+      "summary": "Exits Leader in Military Relocation Services NEW YORK, Dec. 29, 2026 /PRNewswire/ -- Sentinel Capital Partners today announced the sale of Total Military Management (TMM), a technology-enabled, asset-light provider of household relocation services for U.S. military personnel, to private...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "246e9d3b841e58e0",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Fortune 500 Oil and Gas Company Saves $800,000 in First Year With Forward",
+      "url": "http://www.businesswire.com/news/home/20261229465133/en/Fortune-500-Oil-and-Gas-Company-Saves-800000-in-First-Year-With-Forward/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-29T14:00:00Z",
+      "summary": "SANTA CLARA, Calif.--(BUSINESS WIRE)--Forward, the company making safe autonomous networking possible, today announced that a Fortune 500 oil and gas company saved $800,000 in its first year using Forward Enterprise. The company used the platform’s mathematically accurate network digital twin to verify which devices were in use and eliminate service fees for those not in use. The network team also used Forward Enterprise to find and fix a change-related issue that could have disrupted around-the",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a85afbf93ba56756",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Great Outdoors Group Announces Commencement of Tender Offer to Acquire Sportsman's Warehouse Holdings, Inc.",
+      "url": "https://www.prnewswire.com/news-releases/great-outdoors-group-announces-commencement-of-tender-offer-to-acquire-sportsmans-warehouse-holdings-inc-302975530.html",
+      "published": "2026-12-29T13:45:00Z",
+      "summary": "SPRINGFIELD, Mo., Dec. 29, 2026 /PRNewswire/ -- Great Outdoors Group, LLC (\"Great Outdoors Group\") today announced that Summit Purchaser Sub, Inc., a wholly owned subsidiary of Great Outdoors Group (\"Purchaser\"), has commenced a tender offer to purchase all of the issued and outstanding...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "tender offer"
+      ],
+      "tickers": [],
+      "id": "274187459a040aac",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "QoEAgent Delivers the Complete AI Quality of Earnings, With CPA Review Built In",
+      "url": "https://www.prnewswire.com/news-releases/qoeagent-delivers-the-complete-ai-quality-of-earnings-with-cpa-review-built-in-302975812.html",
+      "published": "2026-12-29T13:41:00Z",
+      "summary": "Built by an MIT-trained AI scientist and a team of CPAs, QoEAgent delivers a finished, reviewed quality of earnings for M&A advisors, private equity, SBA lenders and transaction advisory firms. DENVER, Dec. 29, 2026 /PRNewswire/ -- QoEAgent, a Denver-based AI quality of earnings firm and...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "67bd37f70aa0af73",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "BOS Submits Non-Binding Proposal to Acquire Dangot Computers Ltd., a Subsidiary of OMNIQ Corp., as Part of Proposed Debt Arrangement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428011/10669/en/bos-submits-non-binding-proposal-to-acquire-dangot-computers-ltd-a-subsidiary-of-omniq-corp-as-part-of-proposed-debt-arrangement.html",
+      "published": "2026-12-29T13:04:00Z",
+      "summary": "Proposal contemplates acquisition of 100% of Dangot through a share allotment under a court-supervised stay of proceedings and debt arrangement Proposal contemplates acquisition of 100% of Dangot through a share allotment under a court-supervised stay of proceedings and debt arrangement",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "eeffbe0781a205c3",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "WorldQuant University Launches Free Essential Courses in Linear Algebra, Statistics, and Python",
+      "url": "http://www.businesswire.com/news/home/20261229436127/en/WorldQuant-University-Launches-Free-Essential-Courses-in-Linear-Algebra-Statistics-and-Python/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-29T13:00:00Z",
+      "summary": "WASHINGTON--(BUSINESS WIRE)--WorldQuant University (“WQU”) has launched three new courses for people who want to pursue data science, AI, or other technical careers and need to build or refresh underlying skills. The entirely free, self-paced online courses have no application, tuition, or other fees and have rolling admissions for Linear Algebra Essentials, Statistics Essentials, and Python Essentials.The curriculum is designed for learners new to these subjects or working professionals who wan",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "db8e1511ff7561af",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Wealth Enhancement Expands Retirement Planning and Tax Planning Capabilities Through Two Strategic Partnerships",
+      "url": "https://www.prnewswire.com/news-releases/wealth-enhancement-expands-retirement-planning-and-tax-planning-capabilities-through-two-strategic-partnerships-302975610.html",
+      "published": "2026-12-29T13:00:00Z",
+      "summary": "Advisory teams bring specialized experience to help clients navigate retirement and business succession. MINNEAPOLIS, Dec. 29, 2026 /PRNewswire/ -- Wealth Enhancement, a national independent wealth management firm, is expanding its specialized planning capabilities through partnerships...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "418d74255d694955",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CMRC Shareholders: Amparo Law Firm PLLC Is Investigating Whether Commerce.com's $4.15-Per-Share Sale to Haveli Investments Delivers the Best Value for Shareholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428009/0/en/cmrc-shareholders-amparo-law-firm-pllc-is-investigating-whether-commerce-com-s-4-15-per-share-sale-to-haveli-investments-delivers-the-best-value-for-shareholders.html",
+      "published": "2026-12-29T13:00:00Z",
+      "summary": "Amparo Law Firm PLLC, through its Amparo Investor Rights practice, is investigating whether $4.15 per share is the best price Commerce.com, Inc. (Nasdaq: CMRC) shareholders could obtain, whether the board ran a sale process designed to get it, and whether shareholders may have claims for...",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CMRC"
+      ],
+      "id": "6b8d24fbff13fd2b",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "Surf Air Mobility to buy Tuvoli for up to ~$30.7M",
+      "url": "https://seekingalpha.com/news/4687139-surf-air-mobility-to-buy-tuvoli-for-up-to-307m?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-29T11:48:44Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c4ea55d2d8fe495b",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Dimensional Fund Advisors Ltd. : Form 8.3 - PROLOGIS INC - Ordinary Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3427957/0/en/dimensional-fund-advisors-ltd-form-8-3-prologis-inc-ordinary-shares.html",
+      "published": "2026-12-29T11:39:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "17bd5af00cbbe8f1",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "International Petroleum Corporation Announces Results of Normal Course Issuer Bid",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3427933/0/en/international-petroleum-corporation-announces-results-of-normal-course-issuer-bid.html",
+      "published": "2026-12-29T09:30:00Z",
+      "summary": "International Petroleum Corporation (IPC or the Corporation) (TSX, Nasdaq Stockholm: IPCO) is pleased to announce that IPC repurchased a total of 271,476 IPC common shares (ISIN: CA46016U1084) during the period of December 21 to 28, 2026 under IPC’s previously announced normal course issuer bid / share repurchase program (NCIB).",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "47840e6969665c84",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - RHI Magnesita N.V.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3427922/0/en/man-group-plc-form-8-3-rhi-magnesita-n-v.html",
+      "published": "2026-12-29T08:46:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5885920b3af8a04d",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Man Group PLC : Form 8.3 - Vesuvius Plc",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3427921/0/en/man-group-plc-form-8-3-vesuvius-plc.html",
+      "published": "2026-12-29T08:44:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "582233094567e5a9",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - [ANDRADA MINING LIMITED - 24 12 2026 - OPENING DISCLOSURE] - (CGAML)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3427920/0/en/form-8-3-andrada-mining-limited-24-12-2026-opening-disclosure-cgaml.html",
+      "published": "2026-12-29T08:37:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3b3cc73eb1e87a4d",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.5 (EPT/RI) - Kore Potash Plc - AMENDED",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3427913/0/en/form-8-5-ept-ri-kore-potash-plc-amended.html",
+      "published": "2026-12-29T07:51:00Z",
+      "summary": "FORM 8.5 (EPT/RI)",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "10ff5dbe313ecdf1",
+      "fetched_at": "2026-12-29T20:43:39Z",
+      "risk_tags": []
+    },
     {
       "title": "TAT announces twin flagship New Year countdowns at Bangkok's Wat Arun and Ayutthaya Historical Park",
       "url": "https://www.prnewswire.com/news-releases/tat-announces-twin-flagship-new-year-countdowns-at-bangkoks-wat-arun-and-ayutthaya-historical-park-302975634.html",
@@ -1165,6 +2086,21 @@
       "tickers": [],
       "id": "647198beca3387f6",
       "fetched_at": "2026-12-28T23:18:46Z",
+      "risk_tags": []
+    },
+    {
+      "title": "J&J enhances ophthalmology portfolio as it completes $2.2B Ollin acquisition",
+      "url": "https://seekingalpha.com/news/4687017-johnson-johnson-enhances-ophthalmology-portfolio-completes-22b-ollin-acquisition?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+      "published": "2026-12-28T19:34:40Z",
+      "summary": "",
+      "source": "finnhub:SeekingAlpha",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "f662bb9a48d45111",
+      "fetched_at": "2026-12-29T20:43:39Z",
       "risk_tags": []
     },
     {

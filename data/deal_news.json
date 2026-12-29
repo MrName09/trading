@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T04:02:25Z",
+  "generated_at": "2026-12-29T20:43:40Z",
   "deals": {
     "PRTH-2026-09": {
       "ticker": "PRTH",
@@ -102,6 +102,19 @@
               "keyword": "investigating"
             }
           ]
+        },
+        {
+          "id": "https://finnhub.io/api/news?id=8c249de42c082c11ab36b3eed89c0dc8126cccaec7cfc265901c99a243ea53fd",
+          "title": "Uber Stock's Biggest Risk Is Drivers, Not Riders",
+          "source": "finnhub:Yahoo",
+          "published": "2026-12-28T14:00:13Z",
+          "url": "https://finnhub.io/api/news?id=8c249de42c082c11ab36b3eed89c0dc8126cccaec7cfc265901c99a243ea53fd",
+          "summary": "Uber Technologies has no trouble finding customers. Management said on its November 4 call that 215 million people a month were using its apps. What it ran short of in several international markets in the quarter that ended in September was drivers, and we think that is the biggest risk to the stock",
+          "match_score": 3,
+          "match_reasons": [
+            "Finnhub (știri pe companie)"
+          ],
+          "risk_tags": []
         },
         {
           "id": "https://finnhub.io/api/news?id=2478f77d029afb592b4f1e9d228935f555c6b23cbb2e5faf4d0b9138bf2bfc4e",
@@ -214,7 +227,7 @@
     }
   },
   "finnhub_last": {
-    "PRTH": "2026-12-28T23:18:47Z",
-    "RXO": "2026-12-28T23:18:47Z"
+    "PRTH": "2026-12-29T20:43:40Z",
+    "RXO": "2026-12-29T20:43:40Z"
   }
 }

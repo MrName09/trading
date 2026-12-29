@@ -1,7 +1,217 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T04:02:21Z",
+  "generated_at": "2026-12-29T20:43:33Z",
   "candidates": [
+    {
+      "accession": "0001628280-26-081397",
+      "form": "PREM14A",
+      "filed_date": "2026-12-29",
+      "company_name": "HARTE HANKS INC",
+      "cik": 45919,
+      "ticker": "HHS",
+      "all_tickers": [
+        "HHS"
+      ],
+      "filer_name": "HARTE HANKS INC",
+      "filer_cik": 45919,
+      "filer_ticker": "HHS",
+      "items": [],
+      "score": 17,
+      "matched_keywords": [
+        "merger agreement",
+        "per share in cash",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "go-shop",
+        "termination fee",
+        "hart-scott-rodino"
+      ],
+      "snippet": "Document UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE 14A Proxy Statement Pursuant to Section 14(a) of the Securities Exchange Act of 1934 (Amendment No.___) Filed by the Registrant ☒ Filed by a Party other than the Registrant ☐ Check the appropriate box: ☒ Preliminary Proxy Statement ☐ Confidential, for Use of the Commission Only (as permitted by Rule 14a-6(e)(2)) ☐ Definitive Proxy Statement ☐ Definitive Additional Materials ☐ Soliciting Material Pursuant to §240.14a-12 HARTE HANKS, INC. (Name of Registrant as Specified In Its Charter) (Name of Person(s) Filing Proxy Statement, if other than the Registrant) Payment of Filing Fee (Check the appropriate box): ☐ No fee required. ☐ Fee paid previously with preliminary materials. ☒ Fee computed on table in exhibit required by item 25(c) per Exchange Act Rules 14a-6(i)(1) and 0-11. 1 PRELIMINARY PROXY STATEMENT - SUBJECT TO COMPLETION Harte Hanks, Inc. 1 Executive Drive, Suite #303 Chelmsford, MA 01824 [ • ] Dear Fellow Stockholders: You are cordially invited to attend a special meeting of stockholders of Harte Hanks, Inc., a Delaware corporation (“Harte Hanks”, the “Company”, “we”, “us” and “our”), to be held on [ • ] at [ • ], Eastern Time (unless the special meeting is adjourned or postponed). The special meeting will be held exclusively online via live webcast. You will be able to virtually attend and vote at the special meeting by visiting www.virtualshareholdermeeting.com/HHS2027SM and using the 16-digit control number included in the proxy materials. For purposes of attendance at the special meeting, all references in the enclosed proxy statement to “present” shall mean virtually present or represented by proxy at the special meeting. As previously announced, on December 1, 2026, Harte Hanks entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Stran & Company, Inc., a Nevada corporation (“Stran”), and Stran Merger Sub, Inc., a Delaware corporation and a wh",
+      "context": "…ent”). During and following the go-shop process under the Star Merger Agreement, Stran submitted an all-cash proposal that was later revised to $4.60 per share in cash. After consultation with its financial advisor and outside legal counsel, the board of directors of Harte Hanks determined that the…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/45919/000162828026081397/0001628280-26-081397-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/45919/0001628280-26-081397.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-29T20:43:32Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001628280-26-081359",
+      "form": "425",
+      "filed_date": "2026-12-29",
+      "company_name": "Criteo S.A.",
+      "cik": 1576427,
+      "ticker": "CRTO",
+      "all_tickers": [
+        "CRTO"
+      ],
+      "filer_name": "Criteo Holdings, Inc.",
+      "filer_cik": 2144230,
+      "filer_ticker": null,
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "Criteo 425 - 12.29.2026 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 December 29, 2026 Date of Report (Date of earliest event reported) CRITEO S.A. (Exact name of registrant as specified in its charter) Grand Duchy of Luxembourg 001-36153 Not Applicable (State or other jurisdiction of incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 5 Place de la Garre, L-1616 Luxemborg L-1616 Grand Duchy of Luxembourg (Address of principal executive offices) (Zip Code) +352 27866850 Registrant’s telephone number, including area code Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Ordinary Shares, nominal value €0.025 per share CRTO Nasdaq Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided p",
+      "context": "…3, as the independent expert referred to, and prepared in accordance with, Article 1021-6 of the Luxembourg Companies Law, (b) executed copies of the Agreement and Plan of Merger (the “ Merger Agreement ”) and Common Draft Terms of Cross-Border Merger (the “ Draft Terms ”), in each case, dated as of…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1576427/000162828026081359/0001628280-26-081359-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1576427/0001628280-26-081359.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-29T20:43:25Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001628280-26-081354",
+      "form": "8-K",
+      "filed_date": "2026-12-29",
+      "company_name": "Criteo S.A.",
+      "cik": 1576427,
+      "ticker": "CRTO",
+      "all_tickers": [
+        "CRTO"
+      ],
+      "filer_name": "Criteo S.A.",
+      "filer_cik": 1576427,
+      "filer_ticker": "CRTO",
+      "items": [
+        "5.02",
+        "5.07",
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "crto-20261229 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 December 29, 2026 Date of Report (Date of earliest event reported) CRITEO S.A. (Exact name of registrant as specified in its charter) Grand Duchy of Luxembourg 001-36153 Not Applicable (State or other jurisdiction of incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 5 Place de la Garre, L-1616 Luxemborg L-1616 Grand Duchy of Luxembourg (Address of principal executive offices) (Zip Code) + 352 27866850 Registrant’s telephone number, including area code Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Ordinary Shares, nominal value €0.025 per share CRTO Nasdaq Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant t",
+      "context": "…3, as the independent expert referred to, and prepared in accordance with, Article 1021-6 of the Luxembourg Companies Law, (b) executed copies of the Agreement and Plan of Merger (the “ Merger Agreement ”) and Common Draft Terms of Cross-Border Merger (the “ Draft Terms ”), in each case, dated as of…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1576427/000162828026081354/0001628280-26-081354-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1576427/0001628280-26-081354.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-29T20:43:30Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-511410",
+      "form": "SC 14D9",
+      "filed_date": "2026-12-29",
+      "company_name": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
+      "cik": 1132105,
+      "ticker": "SPWH",
+      "all_tickers": [
+        "SPWH"
+      ],
+      "filer_name": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
+      "filer_cik": 1132105,
+      "filer_ticker": "SPWH",
+      "items": [],
+      "score": 20,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "per share in cash",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "offer to purchase",
+        "termination fee"
+      ],
+      "snippet": "SC 14D9 Table of Contents UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE 14D-9 (Rule 14d-101) SOLICITATION/RECOMMENDATION STATEMENT UNDER SECTION 14(d)(4) OF THE SECURITIES EXCHANGE ACT OF 1934 SPORTSMAN’S WAREHOUSE HOLDINGS, INC. (Name of Subject Company) SPORTSMAN’S WAREHOUSE HOLDINGS, INC. (Name of Person(s) Filing Statement) Common stock, $0.01 par value per share (Title of Class of Securities) 84920Y106 (CUSIP Number of Class of Securities) Paul Stone President and Chief Executive Officer Sportsman’s Warehouse Holdings, Inc. 1475 West 9000 South, Suite A West Jordan, Utah 84088 (801) 566-6681 (Name, address, and telephone number of person authorized to receive notices and communications on behalf of the persons filing statement) With copies to: John-Paul Motley Bill Roegge Cooley LLP 350 South Grand Avenue, Suite 3200 Los Angeles, CA 90071 (213) 561-3250 ☐ Check the box if the filing relates solely to preliminary communications made before the commencement of a tender offer. Table of Contents TABLE OF CONTENTS Page Item 1. Subject Company Information. 1 Item 2. Identity and Background of Filing Person. 1 Item 3. Past Contacts, Transactions, Negotiations and Agreements. 4 Item 4. The Solicitation or Recommendation. 15 Item 5. Person/Assets, Retained, Employed, Compensated or Used. 50 Item 6. Interest in Securities of the Subject Company. 50 Item 7. Purposes of the Transaction and Plans or Proposals. 50 Item 8. Additional Information. 51 Item 9. Exhibits 57 Annex I – Opinion of Robert W. Baird & Co. Incorporated Annex I –1 Annex II - Section 262 of the Delaware General Corporation Law; Appraisal Rights Annex II -1 i Table of Contents Item 1. Subject Company Information. (a) Name and Address. The name of the subject company to which this Solicitation/Recommendation Statement on Schedule 14D-9 (together with any exhibits and annexes attached hereto, as it may be amended or supplemented, this “Schedule 14D-9”) relates is Sportsman’s",
+      "context": "…which, subject to the satisfaction or waiver of certain conditions, the Company would be acquired by a subsidiary of Great Outdoors Group for $18.00 per share in cash. On December 2, 2021, the Company, Great Outdoors Group and the other parties thereto entered into a Termination Agreement (the “Ter…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526511410/0001193125-26-511410-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1132105/0001193125-26-511410.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-29T20:43:33Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-141163",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-29",
+      "company_name": "Summit Healthcare REIT, Inc",
+      "cik": 1310383,
+      "ticker": null,
+      "all_tickers": [],
+      "filer_name": "Summit Healthcare REIT, Inc",
+      "filer_cik": 1310383,
+      "filer_ticker": null,
+      "items": [],
+      "score": 4,
+      "matched_keywords": [
+        "merger agreement",
+        "termination fee"
+      ],
+      "snippet": "tm2631883-7_nonfiling - block - 11.9563561s Table of Contents UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 SCHEDULE 14A Proxy Statement Pursuant to Section 14(a) of the Securities Exchange Act of 1934 Filed by the Registrant ☒ Filed by a Party other than the Registrant ☐ Check the appropriate box: ​ ☐ Preliminary Proxy Statement ​ ☐ Confidential, for Use of the Commission Only (as permitted by Rule 14a-6(e)(2)) ​ ​ ☒ Definitive Proxy Statement ​ ☐ Definitive Additional Materials ​ ☐ Soliciting Material under §240.14a-12 ​ SUMMIT HEALTHCARE REIT, INC. ​ (Name of Registrant as Specified In Its Charter) ​ (Name of Person(s) Filing Proxy Statement, if other than the Registrant) ​ Payment of Filing Fee (Check all boxes that apply): ☐ No fee required ​ ​ ☒ Fee paid previously with preliminary materials ​ ​ ☐ Fee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11 ​ Table of Contents SUMMIT HEALTHCARE REIT, INC. 27201 Puerta Real, Suite 300 Mission Viejo, California 92691 (800) 978-8136 December 29, 2026 Dear Stockholder: You are cordially invited to attend a special meeting of stockholders in lieu of the 2027 annual meeting of stockholders (the “ special meeting ”) of Summit Healthcare REIT, Inc. (the “ Company ,” “ Summit ,” “ we ,” “ us ” or “ our ”), to be held on Tuesday, March 23, 2027, at 9:00 a.m., Pacific time, at the offices of the Company, 27201 Puerta Real, Suite 300, Mission Viejo, California 92691. At the special meeting, you will be asked to consider and vote on the following important matters: • a proposal to elect (“ Proposal No. 1 ” or the “ Director Election Proposal ”) Elizabeth A. Pagliarini, J. Steven Roush and Suzanne Koenig as directors; ​ • a proposal to approve (“ Proposal No. 2 ” or the “ Asset Sale Proposal ”) the sale of substantially all of the Company’s assets to Browns Ln Capital LLC, a New Jersey limited liability company (“ Buyer ”) pursuant to the Purchase Agreement, d",
+      "context": "…lity company, is a newly formed entity that has not previously completed an acquisition. Buyer was formed solely for the purpose of entering into the merger agreement and completing the transactions contemplated thereby, and has not engaged in any business activities other than those incidental to i…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1310383/000110465926141163/0001104659-26-141163-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1310383/0001104659-26-141163.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-29T20:43:32Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-141162",
+      "form": "SC TO-T",
+      "filed_date": "2026-12-29",
+      "company_name": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
+      "cik": 1132105,
+      "ticker": "SPWH",
+      "all_tickers": [
+        "SPWH"
+      ],
+      "filer_name": "Great Outdoors Group, LLC",
+      "filer_cik": 2167201,
+      "filer_ticker": null,
+      "items": [],
+      "score": 16,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "per share in cash",
+        "agreement and plan of merger",
+        "offer to purchase"
+      ],
+      "snippet": "tm2632524-1_sctoc - none - 1.2187639s ​ ​ ​ UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 SCHEDULE TO Tender Offer Statement Pursuant to Section 14(d)(1) or 13(e)(1) of the Securities Exchange Act of 1934 SPORTSMAN’S WAREHOUSE HOLDINGS, INC. (Name of Subject Company) SUMMIT PURCHASER SUB, INC. and GREAT OUTDOORS GROUP, LLC (Name of Filing Persons (Offerors)) COMMON STOCK, PAR VALUE $0.01 PER SHARE (Title of Class of Securities) 84920Y106 (CUSIP Number of Class of Securities) Colby Irving General Counsel Great Outdoors Group, LLC 2500 East Kearney St. Springfield, Missouri 65898 (417) 873-5000 (Name, address and telephone number of person authorized to receive notices and communications on behalf of filing persons) with copies to: Keith M. Townsend Robert J. Leclerc King & Spalding LLP 1180 Peachtree St NE Atlanta, Georgia 30309 (404) 572-4600 ☐ Check the box if the filing relates solely to preliminary communications made before the commencement of a tender offer. ​ Check the appropriate boxes below to designate any transactions to which the statement relates: ☒ Third-party tender offer subject to Rule 14d-1. ​ ☐ Issuer tender offer subject to Rule 13e-4. ​ ☐ Going-private transaction subject to Rule 13e-3. ​ ☐ Amendment to Schedule 13D under Rule 13d-2. ​ Check the following box if the filing is a final amendment reporting the results of the tender offer: ☐ If applicable, check the appropriate box(es) below to designate the appropriate rule provision(s) relied upon: ☐ Rule 13e-4(i) (Cross-Border Issuer Tender Offer) ​ ☐ Rule 14d-1(d) (Cross-Border Third-Party Tender Offer) ​ ​ ​ ​ This Tender Offer Statement on Schedule TO (together with any amendments and supplements hereto, this “ Schedule TO ”) is filed by Great Outdoors Group, LLC, a Delaware limited liability company (“ Great Outdoors Group ”), and Summit Purchaser Sub, Inc., a Delaware corporation and a wholly owned subsidiary of Great Outdoors Group (“ Purchaser ”). This Schedule TO ",
+      "context": "…“ Share ” and, collectively, the “ Shares ”), of Sportsman’s Warehouse Holdings, Inc., a Delaware corporation (“ Sportsman’s Warehouse ”), for $3.05 per Share in cash (such amount or any higher amount per share paid pursuant to the Offer, being the “ Offer Price ”), without interest, subject to any…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1132105/000110465926141162/0001104659-26-141162-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1132105/0001104659-26-141162.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-29T20:43:33Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-141098",
+      "form": "8-K",
+      "filed_date": "2026-12-29",
+      "company_name": "Spark I Acquisition Corp",
+      "cik": 1884046,
+      "ticker": "SPKLF",
+      "all_tickers": [
+        "SPKLF",
+        "SPKUF",
+        "SPKWF"
+      ],
+      "filer_name": "Spark I Acquisition Corp",
+      "filer_cik": 1884046,
+      "filer_ticker": "SPKLF",
+      "items": [
+        "5.07",
+        "8.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 28, 2026 SPARK I ACQUISITION CORPORATION (Exact name of registrant as specified in its charter) Cayman Islands 001-41825 87-1738866 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 3790 El Camino Real , Unit #570 Palo Alto , CA 94306 (Address of principal executive offices, including zip code) Registrant’s telephone number, including area code: ( 650 ) 353-7082 Not Applicable (Former name or former address, if changed since last report) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Units, each consisting of one Class A ordinary share, $0.0001 par value, and one-half of one redeemable warrant SPKUF OTC Pink Limited Market Class A ordinary shares, $0.0001 par value SPKLF OTC Pink Limited Market Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share SPKWF OTC Pink Limited Market Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ¨ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ¨ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ¨ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ¨ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-",
+      "context": "…Holders. As previously announced, on June 11, 2026, Spark I Acquisition Corporation, a Cayman Islands exempted company (“ Spark I ”), entered into an Agreement and Plan of Merger and Reorganization (the “ Merger Agreement ”), by and among Spark I, Spark I Acquisition Corporation Sub I Inc., a Delawa…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926141098/0001104659-26-141098-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1884046/0001104659-26-141098.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-29T20:43:31Z",
+      "status": "new"
+    },
     {
       "accession": "0001999371-26-028636",
       "form": "SC TO-C",
