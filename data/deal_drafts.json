@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T23:18:42Z",
+  "generated_at": "2026-12-29T03:37:17Z",
   "processed": {
     "0001213900-26-128465": {
       "status": "ok",
@@ -297,10 +297,122 @@
     "0001140361-26-049559": {
       "status": "ok",
       "at": "2026-12-28T23:18:42Z"
+    },
+    "0001493152-26-058245": {
+      "status": "ok",
+      "at": "2026-12-29T03:37:16Z"
+    },
+    "0001376339-26-000099": {
+      "status": "ok",
+      "at": "2026-12-29T03:37:16Z"
+    },
+    "0001104659-26-140786": {
+      "status": "ok",
+      "at": "2026-12-29T03:37:17Z"
     }
   },
   "extractor_version": 1,
   "drafts": [
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "NON INVASIVE MONITORING SYSTEMS INC /FL/",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/0001493152-26-058245-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "NIMU",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/0001493152-26-058245-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "NON INVASIVE MONITORING SYSTEMS INC /FL/",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/0001493152-26-058245-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/0001493152-26-058245-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/0001493152-26-058245-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/0001493152-26-058245-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": "2026-12-28",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/0001493152-26-058245-index.htm",
+        "note": "Estimată din data depunerii 8-K (Item 1.01)."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/0001493152-26-058245-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/0001493152-26-058245-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data anunțului: încredere mic – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001493152-26-058245",
+      "form": "8-K",
+      "filed_date": "2026-12-28",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/0001493152-26-058245-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/720762/0001493152-26-058245.txt",
+      "origin": "candidate",
+      "cik": 720762,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2026-12-29T03:37:16Z"
+    },
     {
       "extractor_version": 1,
       "target_name": {
@@ -400,6 +512,105 @@
       "is_amendment": false,
       "truncated": false,
       "created_at": "2026-12-28T23:18:41Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "MIMEDX GROUP, INC.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "MDXG",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "MIMEDX GROUP, INC.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": "Hayfin Capital Management",
+        "snippet": "a combination of cash on hand and a new committed debt financing in the form of a $300 million term loan from Hayfin Capital Management, LLP. Advisors Exhibit 99.1 Centerview Partners LLC served",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+        "note": "Sursă de finanțare menționată în document."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "stock",
+        "snippet": "the terms of the agreement, Sanara shareholders received $33.00 in cash and 0.4735 shares of MIMEDX common stock for each share of Sanara common stock they own, which shares represented a value of",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+        "note": null
+      },
+      "consideration_label": "acțiuni",
+      "announced_date": {
+        "value": "2026-12-28",
+        "snippet": "Regenerative Medicine Company Focused on Helping Humans Heal MARIETTA, Ga. and FORT WORTH, Tx., December 28, 2026 -- MiMedx Group, Inc. (Nasdaq: MDXG) (“MIMEDX” or the “Company”) today",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+        "note": "Data din antetul comunicatului de presă."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație acțiuni – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001376339-26-000099",
+      "form": "8-K",
+      "filed_date": "2026-12-28",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1376339/0001376339-26-000099.txt",
+      "origin": "candidate",
+      "cik": 1376339,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-29T03:37:16Z"
     },
     {
       "extractor_version": 1,
@@ -685,6 +896,117 @@
       "is_amendment": false,
       "truncated": true,
       "created_at": "2026-12-28T23:18:42Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "XPLR Infrastructure, LP",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/0001104659-26-140786-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "XIFR",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/0001104659-26-140786-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Ares",
+        "snippet": "Vice President & Secretary 15 \n Exhibit 99.3 FOR IMMEDIATE RELEASE XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash All-cash transaction accelerates XPLR",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/0001104659-26-140786-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": "Ares Core Infrastructure Fund",
+        "snippet": "certificates from Buyer and XPLR. Financing Buyer has received and accepted (i) an equity financing commitment letter from Ares Core Infrastructure Fund (the “Equity Investor” and, such",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/0001104659-26-140786-index.htm",
+        "note": "Sursă de finanțare menționată în document."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/0001104659-26-140786-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": null,
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/0001104659-26-140786-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-12-24",
+        "snippet": "this Current Report on Form 8-K and is incorporated herein by reference. On December 24, 2026, XPLR issued a press release announcing the execution of the Merger Agreement. A copy of the press",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/0001104659-26-140786-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": "second quarter of 2027",
+        "snippet": "for a period of 45 days post-signing. The transaction is expected to close in the second quarter of 2027, subject to approval by a majority of the outstanding common units held by unaffiliated",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/0001104659-26-140786-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-06-30",
+        "snippet": "for a period of 45 days post-signing. The transaction is expected to close in the second quarter of 2027, subject to approval by a majority of the outstanding common units held by unaffiliated",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/0001104659-26-140786-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Cumpărătorul: încredere mediu – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "XIFR-2026-12",
+        "target_ticker": "XIFR",
+        "target_name": "XPLR Infrastructure, LP",
+        "acquirer_name": "Ares (finanțare: Ares Core Infrastructure Fund)",
+        "offer_price_cash": null,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-12-24",
+        "expected_close_date": "2027-06-30",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/0001104659-26-140786-index.htm",
+        "notes": "Draft automat din 8-K 0001104659-26-140786 – DE VERIFICAT: Prețul ofertei: negăsit – completează manual.; Tipul contraprestației: încredere mediu – verifică.; Cumpărătorul: încredere mediu – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001104659-26-140786",
+      "form": "8-K",
+      "filed_date": "2026-12-28",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/0001104659-26-140786-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1603145/0001104659-26-140786.txt",
+      "origin": "candidate",
+      "cik": 1603145,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-29T03:37:17Z"
     },
     {
       "extractor_version": 1,

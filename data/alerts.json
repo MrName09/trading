@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T23:18:48Z",
+  "generated_at": "2026-12-29T03:37:22Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,107 @@
     }
   },
   "alerts": [
+    {
+      "id": "f55d0a7be937",
+      "key": "candidate:0001493152-26-058245",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: NON INVASIVE MONITORING SYSTEMS INC /FL/ (NIMU)",
+      "message": "8-K din 2026-12-28, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "NIMU",
+      "link": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/0001493152-26-058245-index.htm",
+      "created_at": "2026-12-29T03:37:22Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 11,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "4e900a42e0cd",
+      "key": "candidate:0001376339-26-000099",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: MIMEDX GROUP, INC. (MDXG)",
+      "message": "8-K din 2026-12-28, scor 10; cuvinte: merger agreement, agreement and plan of merger, in cash, without interest",
+      "ticker": "MDXG",
+      "link": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+      "created_at": "2026-12-29T03:37:22Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 11,
+        "ntfy": true
+      },
+      "score": 10,
+      "form": "8-K"
+    },
+    {
+      "id": "f1b34ac7a39c",
+      "key": "candidate:0001104659-26-140804",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Surgery Partners, Inc. (SGRY)",
+      "message": "8-K din 2026-12-28, scor 5; cuvinte: merger agreement, offer to purchase",
+      "ticker": "SGRY",
+      "link": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140804/0001104659-26-140804-index.htm",
+      "created_at": "2026-12-29T03:37:22Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 11,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "cd84264567f9",
+      "key": "candidate:0001104659-26-140786",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: XPLR Infrastructure, LP (XIFR)",
+      "message": "8-K din 2026-12-28, scor 10; cuvinte: merger agreement, agreement and plan of merger, go-shop, termination fee, hart-scott-rodino",
+      "ticker": "XIFR",
+      "link": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/0001104659-26-140786-index.htm",
+      "created_at": "2026-12-29T03:37:22Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 11,
+        "ntfy": true
+      },
+      "score": 10,
+      "form": "8-K"
+    },
+    {
+      "id": "83f4dfd18ec6",
+      "key": "spread_negative:PRTH-2026-09:2026-12-29",
+      "type": "spread_negative",
+      "severity": "warning",
+      "title": "PRTH: spread negativ (-0.37%)",
+      "message": "Prețul a depășit oferta – piața poate anticipa o ofertă mai mare sau datele sunt greșite.",
+      "ticker": "PRTH",
+      "link": null,
+      "created_at": "2026-12-29T03:37:22Z",
+      "notify": [
+        "ntfy"
+      ],
+      "notified": {
+        "ntfy": true
+      }
+    },
     {
       "id": "6d1915463bb4",
       "key": "candidate:0001999371-26-028636",

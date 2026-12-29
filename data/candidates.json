@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T23:18:40Z",
+  "generated_at": "2026-12-29T03:37:15Z",
   "candidates": [
     {
       "accession": "0001999371-26-028636",
@@ -63,6 +63,36 @@
       "status": "new"
     },
     {
+      "accession": "0001493152-26-058245",
+      "form": "8-K",
+      "filed_date": "2026-12-28",
+      "company_name": "NON INVASIVE MONITORING SYSTEMS INC /FL/",
+      "cik": 720762,
+      "ticker": "NIMU",
+      "all_tickers": [
+        "NIMU"
+      ],
+      "filer_name": "NON INVASIVE MONITORING SYSTEMS INC /FL/",
+      "filer_cik": 720762,
+      "filer_ticker": "NIMU",
+      "items": [
+        "1.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of The Securities Exchange Act of 1934 Date of report (Date of earliest event reported): December 21, 2026 NON INVASIVE MONITORING SYSTEMS INC /FL/ Non-Invasive Monitoring Systems, Inc. (Exact Name of Registrant as Specified in Its Charter) Florida 000-13176 59-2007840 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 4400 Biscayne Blvd. , Suite 180 , Miami , Florida 33137 (Address of Principal Executive Offices) (Zip Code) (305) 575-4200 (Registrant’s Telephone Number, Including Area Code) N/A (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name on each exchange on which registered None N/A N/A Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a M",
+      "context": "…ger Agreement As previously reported, on March 6, 2026, Non-Invasive Monitoring Systems, Inc., a Florida corporation (the “Company”), entered into an Agreement and Plan of Merger and Reorganization (the “Merger Agreement”) with Gravitics Merger Sub, Inc., a Delaware corporation and direct wholly own…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/720762/000149315226058245/0001493152-26-058245-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/720762/0001493152-26-058245.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-29T03:37:10Z",
+      "status": "new"
+    },
+    {
       "accession": "0001477932-26-007770",
       "form": "425",
       "filed_date": "2026-12-28",
@@ -121,6 +151,41 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1865248/0001477932-26-007769.txt",
       "source": "current-feed",
       "found_at": "2026-12-28T23:18:34Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001376339-26-000099",
+      "form": "8-K",
+      "filed_date": "2026-12-28",
+      "company_name": "MIMEDX GROUP, INC.",
+      "cik": 1376339,
+      "ticker": "MDXG",
+      "all_tickers": [
+        "MDXG"
+      ],
+      "filer_name": "MIMEDX GROUP, INC.",
+      "filer_cik": 1376339,
+      "filer_ticker": "MDXG",
+      "items": [
+        "1.01",
+        "1.02",
+        "2.01",
+        "7.01",
+        "8.01",
+        "9.01"
+      ],
+      "score": 10,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "in cash, without interest"
+      ],
+      "snippet": "mdxg-20261228 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, DC 20549 ____________________ FORM 8-K ____________________ CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 28, 2026 MIMEDX GROUP, INC. (Exact name of registrant as specified in charter) Florida 001-35887 26-2792552 (State or other jurisdiction (Commission (IRS Employer of incorporation) File Number) Identification No.) 1775 West Oak Commons Ct., NE , Marietta GA 30062 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: ( 770 ) 651-9100 ____________________ Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below): ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.001 par value per share MDXG The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the ",
+      "context": "…lorida corporation (“MiMedx”), completed its previously announced acquisition of Sanara MedTech Inc., a Texas corporation (“Sanara”), pursuant to the Agreement and Plan of Merger, dated as of July 29, 2026 (the “Merger Agreement”), by and among MiMedx, Mustang Merger Sub, Inc., a Texas corporation a…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1376339/0001376339-26-000099.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-29T03:37:08Z",
       "status": "new"
     },
     {
@@ -297,6 +362,70 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1104506/0001140361-26-049559.txt",
       "source": "current-feed",
       "found_at": "2026-12-28T23:18:39Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-140804",
+      "form": "8-K",
+      "filed_date": "2026-12-28",
+      "company_name": "Surgery Partners, Inc.",
+      "cik": 1638833,
+      "ticker": "SGRY",
+      "all_tickers": [
+        "SGRY"
+      ],
+      "filer_name": "Surgery Partners, Inc.",
+      "filer_cik": 1638833,
+      "filer_ticker": "SGRY",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 5,
+      "matched_keywords": [
+        "merger agreement",
+        "offer to purchase"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 28, 2026 SURGERY PARTNERS, INC. (Exact name of registrant as specified in its charter) Delaware 001-37576 47-3620923 (State or other jurisdiction of incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 340 Seven Springs Way , Suite 600 Brentwood , Tennessee 37027 (Address of principal executive offices, including zip code) ( 615 ) 234-5900 (Registrant’s telephone number, including area code) Not Applicable (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ¨ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ¨ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ¨ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ¨ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading symbol(s) Name of each exchange on which registered Common Stock, $0.01 par value per share SGRY The Nasdaq Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b- 2 of this chapter). Emerging growth company ¨ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of t",
+      "context": "…the proposed Transactions; (h) the occurrence of any event, change or other circumstance or condition that could give rise to the termination of the Merger Agreement; (i) the Company’s ability to implement its business strategy; (j) significant transaction costs associated with the proposed Transac…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140804/0001104659-26-140804-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1638833/0001104659-26-140804.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-29T03:37:15Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-140786",
+      "form": "8-K",
+      "filed_date": "2026-12-28",
+      "company_name": "XPLR Infrastructure, LP",
+      "cik": 1603145,
+      "ticker": "XIFR",
+      "all_tickers": [
+        "XIFR"
+      ],
+      "filer_name": "XPLR Infrastructure, LP",
+      "filer_cik": 1603145,
+      "filer_ticker": "XIFR",
+      "items": [
+        "1.01",
+        "8.01",
+        "9.01"
+      ],
+      "score": 10,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "go-shop",
+        "termination fee",
+        "hart-scott-rodino"
+      ],
+      "snippet": "United States Securities and Exchange Commission WASHINGTON, DC 20549 Form 8-K Current Report Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of earliest event reported: December 23, 2026 Commission File Number Exact name of registrant as specified in its charter, address of principal executive offices and registrant’s telephone number IRS Employer Identification Number 1-36518 XPLR INFRASTRUCTURE, LP 30-0818558 700 Universe Boulevard Juno Beach , Florida 33408 ( 561 ) 694-4700 State or other jurisdiction of incorporation or organization: Delaware Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ¨ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) x Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ¨ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ¨ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol Name of each exchange on which registered Common Units XIFR New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ¨ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ¨ Item 1.01. Entry into a Material Definitive Agreement. Agreement and Plan of Merger On December 23, 2026, XPLR Infrastructure, LP, a Delaware limited partnershi",
+      "context": "…vised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ¨ Item 1.01. Entry into a Material Definitive Agreement. Agreement and Plan of Merger On December 23, 2026, XPLR Infrastructure, LP, a Delaware limited partnership ( “XPLR”), XPLR Infrastructure Partners GP,…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/0001104659-26-140786-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1603145/0001104659-26-140786.txt",
+      "source": "daily-index",
+      "found_at": "2026-12-29T03:37:15Z",
       "status": "new"
     },
     {

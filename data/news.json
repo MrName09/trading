@@ -1,15 +1,440 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T23:18:47Z",
+  "generated_at": "2026-12-29T03:37:22Z",
   "feeds": {
     "businesswire-all": "ok (16)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
     "globenewswire-public": "ok (20)",
-    "finnhub": "ok (33)"
+    "finnhub": "ok (32)"
   },
   "items": [
+    {
+      "title": "Physical AI's Great Re-rating: Value Migrates to Hardware as Cash Flow Becomes King",
+      "url": "https://www.prnewswire.com/news-releases/physical-ais-great-re-rating-value-migrates-to-hardware-as-cash-flow-becomes-king-302975646.html",
+      "published": "2026-12-29T03:22:00Z",
+      "summary": "SHENZHEN, China, Dec. 28, 2026 /PRNewswire/ -- The humanoid robotics trade is entering a decisive new valuation regime. Speaking at Gelonghui's 2027 Global Investment Carnival, Jimmy Zhang, Chief Financial Officer and Board Secretary of UBTECH Robotics (9880.HK), outlined a structural...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cb445830b8076c38",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LG ELECTRONICS TO UNVEIL LG GRAM PRO LINEUP LED BY WORLD'S LIGHTEST 17-INCH AEROMINUM LAPTOP AT CES 2027",
+      "url": "https://www.prnewswire.com/news-releases/lg-electronics-to-unveil-lg-gram-pro-lineup-led-by-worlds-lightest-17-inch-aerominum-laptop-at-ces-2027-302975643.html",
+      "published": "2026-12-29T03:18:00Z",
+      "summary": "Aerominum Construction Enables Exceptional Portability Without Compromising Performance, Complemented by On-Device AI and Built-in Security News Summary LG Electronics will unveil its 2027 LG gram Pro lineup at CES 2027, led by the world's lightest 17-inch Aerominum laptop with GeForce...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6e16e0449f0c4e1c",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Beyond the Terracotta Warriors: Discover a Different Kind of Winter Getaway in Shaanxi",
+      "url": "https://www.prnewswire.com/news-releases/beyond-the-terracotta-warriors-discover-a-different-kind-of-winter-getaway-in-shaanxi-302975635.html",
+      "published": "2026-12-29T03:12:00Z",
+      "summary": "XI'AN, China, Dec. 28, 2026 /PRNewswire/ -- This winter, Shaanxi Province in northwestern China has introduced three winter tourism routes spanning 10 cities. Beyond the world-famous Terracotta Warriors, travelers can marvel at spectacular ice formations along the Yellow River, explore...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9e4886ad324c1adc",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Photos With Geiko (Geisha) Haruha in Kanazawa, Ishikawa: A Winter Keepsake in Front of a Gold Folding Screen",
+      "url": "https://www.prnewswire.com/news-releases/photos-with-geiko-geisha-haruha-in-kanazawa-ishikawa-a-winter-keepsake-in-front-of-a-gold-folding-screen-302975626.html",
+      "published": "2026-12-29T02:32:00Z",
+      "summary": "KANAZAWA, Japan, Dec. 28, 2026 /PRNewswire/ -- Kanazawa Biyori, a regional media outlet rooted in the Hokuriku region, on the Sea of Japan coast of central Japan, reports on the food, culture and traditions of the area, not only its famous sights. On Monday, January 18, 2027, the Kanazawa...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "049570f903f5d45b",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CTVA Investors Have Opportunity to Lead Corteva, Inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/ctva-investors-have-opportunity-to-lead-corteva-inc-securities-fraud-lawsuit-302975526.html",
+      "published": "2026-12-29T02:20:00Z",
+      "summary": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, announces a class action lawsuit on behalf of purchasers of securities of Corteva, Inc. (NYSE: CTVA) between February 3, 2026 and November 11, 2026, both dates inclusive (the \"Class Period\"). A...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CTVA"
+      ],
+      "id": "420765e48eea7d2b",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Robbins LLP Urges EYPT Stockholders to Contact the Firm for Information About the EyePoint, Inc. Class Action Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-eypt-stockholders-to-contact-the-firm-for-information-about-the-eyepoint-inc-class-action-lawsuit-302975571.html",
+      "published": "2026-12-29T02:11:00Z",
+      "summary": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired EyePoint, Inc. (NASDAQ: EYPT) securities between May 27, 2025 and August 14, 2026, both dates...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "EYPT"
+      ],
+      "id": "e47e74b8836829d2",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Robbins LLP Urges BBW Stockholders to Contact the Firm for Information About the Build-A-Bear Workshop, Inc. Class Action Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-bbw-stockholders-to-contact-the-firm-for-information-about-the-build-a-bear-workshop-inc-class-action-lawsuit-302975569.html",
+      "published": "2026-12-29T02:06:00Z",
+      "summary": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Build-A-Bear Workshop, Inc. (NYSE: BBW) securities between May 28, 2026 and August 26, 2026,...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "BBW"
+      ],
+      "id": "6730e196b9f032bc",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Global Times: China a partner helps Global South chart development path",
+      "url": "https://www.prnewswire.com/news-releases/global-times-china-a-partner-helps-global-south-chart-development-path-302975614.html",
+      "published": "2026-12-29T02:01:00Z",
+      "summary": "BEIJING, Dec. 28, 2026 /PRNewswire/ -- China doesn't seek to export China model. Academic institutions and research centers in the Global South are witnessing a growing focus on studying and analyzing the Chinese development model, to explore its economic and political aspects as a...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "569376aa3ec08b8e",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ASUS ROG to Unveil Next-Generation Gaming Technologies and Preview Zephyrus at CES 2027",
+      "url": "https://www.prnewswire.com/news-releases/asus-rog-to-unveil-next-generation-gaming-technologies-and-preview-zephyrus-at-ces-2027-302975613.html",
+      "published": "2026-12-29T02:01:00Z",
+      "summary": "ROG to showcase next-generation graphics cards, power solutions, Zephyrus gaming laptops, ROG Swift OLED displays, and immersive XR experiences KEY POINTS Next-generation platform innovation: Breakthrough technologies designed to redefine gaming performance, power delivery, and system...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fcc3c830edbb7961",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": []
+    },
+    {
+      "title": "RSVR, NUS, MOD and RXO Shareholders: Amparo Law Firm PLLC Is Investigating Whether Four Pending Sales Deliver the Best Value for Shareholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3427893/0/en/rsvr-nus-mod-and-rxo-shareholders-amparo-law-firm-pllc-is-investigating-whether-four-pending-sales-deliver-the-best-value-for-shareholders.html",
+      "published": "2026-12-29T02:00:00Z",
+      "summary": "Amparo Law Firm PLLC, through its Amparo Investor Rights practice, is investigating whether the announced prices are the best prices shareholders of Reservoir Media, Inc. (Nasdaq: RSVR), Nu Skin Enterprises, Inc. (NYSE: NUS), Modexus Solutions, Inc. (NYSE: MOD) and RXO, Inc. (NYSE: RXO) could...",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "MOD",
+        "NUS",
+        "RSVR",
+        "RXO"
+      ],
+      "id": "d11697a9a20b158b",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "Nasdaq Halts Megan Holdings Limited",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3427894/6948/en/nasdaq-halts-megan-holdings-limited.html",
+      "published": "2026-12-29T02:00:00Z",
+      "summary": "NEW YORK, Dec. 28, 2026 (GLOBE NEWSWIRE) -- The Nasdaq Stock Market ® (Nasdaq: NDAQ) announced that trading is halted in Megan Holdings Limited (Nasdaq: MGN) for additional information requested from the company. Previously, the Securities and Exchange Commission effected a trading suspension in MGN from 20:00:00 on December 14, 2026 to 19:59:00 on December 28, 2026. The last sale price of the company’s shares was $5.23.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "MGN",
+        "NDAQ"
+      ],
+      "id": "4fa3401242fcb0a9",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IASO Bio's Global Expansion: Saudi Arabia | Saudi Food and Drug Authority (SFDA) Approves Equecabtagene Autoleucel Injection (FUCASO)",
+      "url": "https://www.prnewswire.com/news-releases/iaso-bios-global-expansion-saudi-arabia--saudi-food-and-drug-authority-sfda-approves-equecabtagene-autoleucel-injection-fucaso-302975612.html",
+      "published": "2026-12-29T01:53:00Z",
+      "summary": "SHANGHAI, NANJING, China and PLEASANTON, Calif., Dec. 28, 2026 /PRNewswire/ -- IASO Biotechnology (\"IASO Bio\"), a commercial-stage biopharmaceutical company focused on the discovery, development, manufacturing, and commercialization of novel cell therapies and biologics for hematologic...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "decf8f5babe2cbc1",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Robbins LLP Urges PTLO Stockholders to Contact the Firm for Information About the Portillo's Inc. Class Action Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-ptlo-stockholders-to-contact-the-firm-for-information-about-the-portillos-inc-class-action-lawsuit-302975554.html",
+      "published": "2026-12-29T01:21:00Z",
+      "summary": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors it has filed a class action lawsuit on behalf of all purchasers of Portillo's Inc. (\"Portillo's\") (NASDAQ: PTLO) common stock between September 19, 2023 and May 4, 2026, inclusive (the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "PTLO"
+      ],
+      "id": "0b5510727143b022",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "NuScale Power Corporation Class Action Reminder - Robbins LLP Encourages SMR Investors to Contact the Firm for Information About Their Rights",
+      "url": "https://www.prnewswire.com/news-releases/nuscale-power-corporation-class-action-reminder---robbins-llp-encourages-smr-investors-to-contact-the-firm-for-information-about-their-rights-302975558.html",
+      "published": "2026-12-29T01:16:00Z",
+      "summary": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired NuScale Power Corporation (NYSE: SMR) securities between February 27, 2026 and September 10, 2026,...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "SMR"
+      ],
+      "id": "71f9dd4b92254d19",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Robbins LLP Urges MDLN Stockholders Who Lost Money Investing in Medline Inc. to Contact the Firm for Information About Leading the Class Action",
+      "url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-mdln-stockholders-who-lost-money-investing-in-medline-inc-to-contact-the-firm-for-information-about-leading-the-class-action-302975547.html",
+      "published": "2026-12-29T01:10:00Z",
+      "summary": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Medline Inc. (NASDAQ: MDLN) Class A common stock between December 16, 2025 and August 4, 2026,...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "MDLN"
+      ],
+      "id": "5d65b65b390ce44d",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Robbins LLP Urges MNTK Stockholders Who Lost Money Investing in Montauk Renewables, Inc. to Contact the Firm for Information About Leading the Class Action",
+      "url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-mntk-stockholders-who-lost-money-investing-in-montauk-renewables-inc-to-contact-the-firm-for-information-about-leading-the-class-action-302975552.html",
+      "published": "2026-12-29T01:08:00Z",
+      "summary": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Montauk Renewables, Inc. (NASDAQ: MNTK) securities between August 5, 2026 and November 9, 2026,...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "MNTK"
+      ],
+      "id": "a31f9496ee5c0b85",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Sun Home Saunas Warranty Now Covers Up to 7 Years of Parts and Labor on Infrared Heaters",
+      "url": "https://www.prnewswire.com/news-releases/sun-home-saunas-warranty-now-covers-up-to-7-years-of-parts-and-labor-on-infrared-heaters-302975598.html",
+      "published": "2026-12-29T01:03:00Z",
+      "summary": "Sun Home extends repair labor coverage from 90 days to the full warranty term of each covered part on Eclipse, Pod and Luminar saunas. SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Sun Home Saunas now covers parts and professional repair labor for up to seven years on the infrared heaters and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5efe47602227c388",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DMG Blockchain Solutions Provides Year-End Update, Q4 Filings",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3427891/0/en/dmg-blockchain-solutions-provides-year-end-update-q4-filings.html",
+      "published": "2026-12-29T01:02:00Z",
+      "summary": "DMG Blockchain Solutions Provides Year-End Update, Q4 Filings",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "36356fc09d6f0011",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hangzhou: Building a Vibrant City Through Smart Urban Governance",
+      "url": "https://www.prnewswire.com/news-releases/hangzhou-building-a-vibrant-city-through-smart-urban-governance-302975246.html",
+      "published": "2026-12-29T01:00:00Z",
+      "summary": "HANGZHOU, China, Dec. 28, 2026 /PRNewswire/ -- A news report from en.qstheory.cn: Cities flourish because of their people. During his 2019 inspection tour of Shanghai, General Secretary Xi Jinping put forward the important vision that people's cities are built by the people and for the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f0aa51e5972fd386",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Youlife Group Inc.'s Lanyu Xingtu and Galbot's AstraData Enter into Strategic Cooperation to Advance Global Embodied AI Data Collection",
+      "url": "https://www.prnewswire.com/news-releases/youlife-group-incs-lanyu-xingtu-and-galbots-astradata-enter-into-strategic-cooperation-to-advance-global-embodied-ai-data-collection-302975236.html",
+      "published": "2026-12-29T01:00:00Z",
+      "summary": "SHANGHAI, Dec. 28, 2026 /PRNewswire/ -- Youlife Group Inc. (\"Youlife\" or the \"Company\") (NASDAQ: YOUL), a leading blue-collar lifetime service provider in China, today announced that Lanyu Xingtu, its embodied AI data brand, and AstraData, the embodied AI data infrastructure platform of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "YOUL"
+      ],
+      "id": "05ab00b031948331",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Kinross Gold Corporation Class Action Reminder - Robbins LLP Encourages KGC Investors to Contact the Firm Before January 5 for Information About Their Rights",
+      "url": "https://www.prnewswire.com/news-releases/kinross-gold-corporation-class-action-reminder---robbins-llp-encourages-kgc-investors-to-contact-the-firm-before-january-5-for-information-about-their-rights-302975553.html",
+      "published": "2026-12-29T01:00:00Z",
+      "summary": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Kinross Gold Corporation (NYSE: KGC) common stock between February 18, 2026 and September 23, 2026,...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "KGC"
+      ],
+      "id": "7359270389a8478e",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "VZMORE stellt AX9 Max Gen 2 auf der CES 2027 vor und bringt LPCAMM2-Arbeitsspeicher in Mini-PCs",
+      "url": "https://www.prnewswire.com/news-releases/vzmore-stellt-ax9-max-gen-2-auf-der-ces-2027-vor-und-bringt-lpcamm2-arbeitsspeicher-in-mini-pcs-302975582.html",
+      "published": "2026-12-29T00:23:00Z",
+      "summary": "Mit dem kommenden AX9 Max (Gen 2) integriert VZMORE modularen LPCAMM2-Arbeitsspeicher mit 8.533 MT/s in einen kompakten Desktop-PC und läutet damit die Abkehr von fest verlötetem RAM und platzintensiven SO-DIMM-Modulen ein. LAS VEGAS, 29. Dezember 2026 /PRNewswire/ -- VZMORE wird auf der...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "973c50f963e3e1b6",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": []
+    },
+    {
+      "title": "My Plates Reveals Its Best-Selling Texas Specialty Plates of 2026",
+      "url": "https://www.prnewswire.com/news-releases/my-plates-reveals-its-best-selling-texas-specialty-plates-of-2026-302975531.html",
+      "published": "2026-12-29T00:05:00Z",
+      "summary": "Black & White Premium Embossed holds the No. 1 spot with 18,680 plates sold AUSTIN, Texas, Dec. 28, 2026 /PRNewswire/ -- My Plates sold 82,776 specialty license plates in the 12 months ending December 9, 2026. Black & White Premium Embossed topped the rankings for a second year, selling...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "60ead05593462e61",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SBC Medical Completes Acquisition of Sakura Vision, Management Support Provider to Sakura Eye Clinic",
+      "url": "http://www.businesswire.com/news/home/20261228774104/en/SBC-Medical-Completes-Acquisition-of-Sakura-Vision-Management-Support-Provider-to-Sakura-Eye-Clinic/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-29T00:00:00Z",
+      "summary": "IRVINE, Calif.--(BUSINESS WIRE)---- $SBC #EyeCare--SBC Medical Group Holdings Incorporated (Nasdaq: SBC) (“The Company” or “SBC Medical”), a Medical Services Organization (MSO) providing management support across a wide range of healthcare fields, today announced that its wholly owned subsidiary, SBC Medical Group Co., Ltd., acquired all outstanding shares of Sakura Vision Co., Ltd. on December 28, 2026. Sakura Vision provides management support to Keishokai Medical Corporation, which operates four Sakura Eye Cl",
+      "source": "finnhub:BusinessWire",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [
+        "SBC"
+      ],
+      "id": "d93a591330764b5a",
+      "fetched_at": "2026-12-29T03:37:20Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
     {
       "title": "XIFR Unitholders: Amparo Law Firm PLLC Is Investigating Whether XPLR Infrastructure's $11.00-Per-Unit Sale to Ares Delivers the Best Value for Unitholders",
       "url": "https://www.globenewswire.com/news-release/2026/12/28/3427885/0/en/xifr-unitholders-amparo-law-firm-pllc-is-investigating-whether-xplr-infrastructure-s-11-00-per-unit-sale-to-ares-delivers-the-best-value-for-unitholders.html",

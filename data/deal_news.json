@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T23:18:47Z",
+  "generated_at": "2026-12-29T03:37:22Z",
   "deals": {
     "PRTH-2026-09": {
       "ticker": "PRTH",
@@ -83,6 +83,26 @@
       "target_name": "RXO, Inc.",
       "aliases": [],
       "items": [
+        {
+          "id": "d11697a9a20b158b",
+          "title": "RSVR, NUS, MOD and RXO Shareholders: Amparo Law Firm PLLC Is Investigating Whether Four Pending Sales Deliver the Best Value for Shareholders",
+          "source": "globenewswire-ma",
+          "published": "2026-12-29T02:00:00Z",
+          "url": "https://www.globenewswire.com/news-release/2026/12/29/3427893/0/en/rsvr-nus-mod-and-rxo-shareholders-amparo-law-firm-pllc-is-investigating-whether-four-pending-sales-deliver-the-best-value-for-shareholders.html",
+          "summary": "Amparo Law Firm PLLC, through its Amparo Investor Rights practice, is investigating whether the announced prices are the best prices shareholders of Reservoir Media, Inc. (Nasdaq: RSVR), Nu Skin Enterprises, Inc. (NYSE: NUS), Modexus Solutions, Inc. (NYSE: MOD) and RXO, Inc. (NYSE: RXO) could...",
+          "match_score": 5,
+          "match_reasons": [
+            "ticker de bursă"
+          ],
+          "risk_tags": [
+            {
+              "category": "investigation",
+              "label": "Investigații / avocați",
+              "severity": "low",
+              "keyword": "investigating"
+            }
+          ]
+        },
         {
           "id": "https://finnhub.io/api/news?id=2478f77d029afb592b4f1e9d228935f555c6b23cbb2e5faf4d0b9138bf2bfc4e",
           "title": "RXO: Attractively Valued As C.H. Robinson Deal Progresses",
@@ -179,8 +199,17 @@
         }
       ],
       "risk_summary": {
-        "categories": {},
-        "highest": null
+        "categories": {
+          "investigation": {
+            "label": "Investigații / avocați",
+            "severity": "low",
+            "count": 1,
+            "last_published": "2026-12-29T02:00:00Z",
+            "last_title": "RSVR, NUS, MOD and RXO Shareholders: Amparo Law Firm PLLC Is Investigating Whether Four Pending Sales Deliver the Best Value for Shareholders",
+            "last_url": "https://www.globenewswire.com/news-release/2026/12/29/3427893/0/en/rsvr-nus-mod-and-rxo-shareholders-amparo-law-firm-pllc-is-investigating-whether-four-pending-sales-deliver-the-best-value-for-shareholders.html"
+          }
+        },
+        "highest": "low"
       }
     }
   },
