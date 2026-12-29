@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T03:37:22Z",
+  "generated_at": "2026-12-29T04:02:25Z",
   "feeds": {
     "businesswire-all": "ok (16)",
     "prnewswire-ma": "ok (20)",
@@ -10,6 +10,56 @@
     "finnhub": "ok (32)"
   },
   "items": [
+    {
+      "title": "TAT announces twin flagship New Year countdowns at Bangkok's Wat Arun and Ayutthaya Historical Park",
+      "url": "https://www.prnewswire.com/news-releases/tat-announces-twin-flagship-new-year-countdowns-at-bangkoks-wat-arun-and-ayutthaya-historical-park-302975634.html",
+      "published": "2026-12-29T04:00:00Z",
+      "summary": "Thai cultural heritage meets contemporary creativity and technology as nationwide celebrations drive the Festival Economy, promote Night Tourism and stimulate high-season travel BANGKOK, Dec. 28, 2026 /PRNewswire/ -- The Tourism Authority of Thailand (TAT) has announced Amazing Thailand...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9968cef52757db39",
+      "fetched_at": "2026-12-29T04:02:25Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Robbins LLP Urges BA Stockholders Who Lost Money Investing in The Boeing Company to Contact the Firm for Information About Leading the Class Action",
+      "url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-ba-stockholders-who-lost-money-investing-in-the-boeing-company-to-contact-the-firm-for-information-about-leading-the-class-action-302975619.html",
+      "published": "2026-12-29T03:45:00Z",
+      "summary": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons and entities that purchased or otherwise acquired The Boeing Company (NYSE: BA) common stock, and/or purchased or sold options on...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "BA"
+      ],
+      "id": "fa61c1c865789e4f",
+      "fetched_at": "2026-12-29T04:02:25Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "On-site Visit for AACSB Accreditation at Fudan International School of Finance Successfully Completed",
+      "url": "https://www.prnewswire.com/news-releases/on-site-visit-for-aacsb-accreditation-at-fudan-international-school-of-finance-successfully-completed-302975654.html",
+      "published": "2026-12-29T03:35:00Z",
+      "summary": "SHANGHAI, Dec. 28, 2026 /PRNewswire/ -- From 9 to 11 November 2026, the AACSB Peer Review Team (PRT) conducted a three-day on-site visit to the International School of Finance, Fudan University(FISF). The visiting PRT was chaired by Professor Andrew Karolyi, Dean of the SC Johnson School...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a6325e4c910fd950",
+      "fetched_at": "2026-12-29T04:02:25Z",
+      "risk_tags": []
+    },
     {
       "title": "Physical AI's Great Re-rating: Value Migrates to Hardware as Cash Flow Becomes King",
       "url": "https://www.prnewswire.com/news-releases/physical-ais-great-re-rating-value-migrates-to-hardware-as-cash-flow-becomes-king-302975646.html",
