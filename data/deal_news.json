@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T02:17:46Z",
+  "generated_at": "2026-12-30T20:10:48Z",
   "deals": {
     "PRTH-2026-09": {
       "ticker": "PRTH",
@@ -83,6 +83,19 @@
       "target_name": "RXO, Inc.",
       "aliases": [],
       "items": [
+        {
+          "id": "https://finnhub.io/api/news?id=2d55ce95a86b807517a1b42ca0ad1501d1da32469d398b9a845d0ceb779c0f33",
+          "title": "These 3 Freight Dividend Stocks Have More Than 70 Combined Years of Consecutive Dividend Growth",
+          "source": "finnhub:Yahoo",
+          "published": "2026-12-29T16:17:21Z",
+          "url": "https://finnhub.io/api/news?id=2d55ce95a86b807517a1b42ca0ad1501d1da32469d398b9a845d0ceb779c0f33",
+          "summary": "One freight broker's cash flow just collapsed while it prepares a $5.80 billion acquisition, yet its dividend streak keeps climbing. Which of these three payers has the safest cushion, and which faces the sharpest risk?",
+          "match_score": 3,
+          "match_reasons": [
+            "Finnhub (știri pe companie)"
+          ],
+          "risk_tags": []
+        },
         {
           "id": "d11697a9a20b158b",
           "title": "RSVR, NUS, MOD and RXO Shareholders: Amparo Law Firm PLLC Is Investigating Whether Four Pending Sales Deliver the Best Value for Shareholders",
@@ -227,7 +240,7 @@
     }
   },
   "finnhub_last": {
-    "PRTH": "2026-12-29T20:43:40Z",
-    "RXO": "2026-12-29T20:43:40Z"
+    "PRTH": "2026-12-30T20:10:48Z",
+    "RXO": "2026-12-30T20:10:48Z"
   }
 }

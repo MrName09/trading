@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T02:17:46Z",
+  "generated_at": "2026-12-30T20:10:49Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,124 @@
     }
   },
   "alerts": [
+    {
+      "id": "a6e0291c0c16",
+      "key": "candidate:0001753926-26-002532",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Vivani Medical, Inc. (VANI)",
+      "message": "8-K din 2026-12-30, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "VANI",
+      "link": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002532/0001753926-26-002532-index.htm",
+      "created_at": "2026-12-30T20:10:49Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 12,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "dffa4756bad9",
+      "key": "candidate:0001753926-26-002528",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: CLEARONE INC (CLRO)",
+      "message": "8-K din 2026-12-30, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "CLRO",
+      "link": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002528/0001753926-26-002528-index.htm",
+      "created_at": "2026-12-30T20:10:49Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 12,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "f956ec6a0dce",
+      "key": "candidate:0001213900-26-133826",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Jasper Therapeutics, Inc. (JSPR)",
+      "message": "8-K din 2026-12-30, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "JSPR",
+      "link": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026133826/0001213900-26-133826-index.htm",
+      "created_at": "2026-12-30T20:10:49Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 12,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "80e813c541c3",
+      "key": "candidate:0001171843-26-008314",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: FIRST MID BANCSHARES, INC. (FMBH)",
+      "message": "425 din 2026-12-30, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "FMBH",
+      "link": "https://www.sec.gov/Archives/edgar/data/700565/000117184326008314/0001171843-26-008314-index.htm",
+      "created_at": "2026-12-30T20:10:49Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 12,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "4da77135162a",
+      "key": "candidate:0001171843-26-008313",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: FIRST MID BANCSHARES, INC. (FMBH)",
+      "message": "8-K din 2026-12-30, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "FMBH",
+      "link": "https://www.sec.gov/Archives/edgar/data/700565/000117184326008313/0001171843-26-008313-index.htm",
+      "created_at": "2026-12-30T20:10:49Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 12,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "8900698f7f1d",
+      "key": "news:1a8ad5b4f1a86f8d",
+      "type": "news",
+      "severity": "info",
+      "title": "Știre despre CLRO, VANI",
+      "message": "ClearOne and Vivani Medical Extend Merger Agreement for Cortigent",
+      "ticker": "CLRO",
+      "link": "http://www.businesswire.com/news/home/20261230019524/en/ClearOne-and-Vivani-Medical-Extend-Merger-Agreement-for-Cortigent/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "created_at": "2026-12-30T20:10:49Z",
+      "notify": [],
+      "notified": {}
+    },
     {
       "id": "d39b0fed6f12",
       "key": "candidate:0001628280-26-081433",

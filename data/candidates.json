@@ -1,7 +1,153 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T02:17:41Z",
+  "generated_at": "2026-12-30T20:10:42Z",
   "candidates": [
+    {
+      "accession": "0001753926-26-002532",
+      "form": "8-K",
+      "filed_date": "2026-12-30",
+      "company_name": "Vivani Medical, Inc.",
+      "cik": 1266806,
+      "ticker": "VANI",
+      "all_tickers": [
+        "VANI"
+      ],
+      "filer_name": "Vivani Medical, Inc.",
+      "filer_cik": 1266806,
+      "filer_ticker": "VANI",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of The Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 23, 2026 Vivani Medical, Inc. (Exact name of registrant as specified in its charter) Delaware 001-36747 02-0692322 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 1350 S. Loop Road Alameda , California 94502 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: ( 415 ) 506-8462 N/A (Former name or former address, if changed since last report.) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share VANI The Nasdaq Capital Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01 . Other Events. As p",
+      "context": "…of the Exchange Act. ☐ Item 8.01 . Other Events. As previously disclosed, on July 1, 2026, Vivani Medical, Inc. (“Vivani”) entered into a definitive agreement and plan of merger (the “Merger Agreement”) among its wholly owned subsidiary Cortigent, Inc. (“Cortigent”), ClearOne, Inc. (“ClearOne”), a…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002532/0001753926-26-002532-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1266806/0001753926-26-002532.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-30T20:10:38Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001753926-26-002528",
+      "form": "8-K",
+      "filed_date": "2026-12-30",
+      "company_name": "CLEARONE INC",
+      "cik": 840715,
+      "ticker": "CLRO",
+      "all_tickers": [
+        "CLRO"
+      ],
+      "filer_name": "CLEARONE INC",
+      "filer_cik": 840715,
+      "filer_ticker": "CLRO",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "clro-20261230.htm UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of the Securities Exchange Act of 1934 Date of report (Date of earliest event reported): December 30, 2026 (December 23, 2026) ClearOne, Inc. (Exact name of registrant as specified in its charter) Nevada 001-33660 87-0398877 (State or Other Jurisdiction of Incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 7533 S Center View Ct. # 5311 , West Jordan , Utah 84084 (Address of principal executive offices) (Zip Code) +1 ( 801 ) 975-7200 (Registrant’s telephone number, including area code) Not applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communication pursuant to Rule 13e-4 (c) under the Exchange Act (17 CFR 240.13e-4 (c) ) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Securities Registered Pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.001 CLRO The NASDAQ Capit",
+      "context": "…0.001 CLRO The NASDAQ Capital Market Item 8.01 Other Events. As previously disclosed, on July 1, 2026, ClearOne, Inc. (the “Company”) entered into an Agreement and Plan of Merger (the “Merger Agreement”) by and among the Company, CLRO Merger Sub, Inc., a wholly owned subsidiary of the Company, Corti…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002528/0001753926-26-002528-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/840715/0001753926-26-002528.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-30T20:10:38Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-133826",
+      "form": "8-K",
+      "filed_date": "2026-12-30",
+      "company_name": "Jasper Therapeutics, Inc.",
+      "cik": 1788028,
+      "ticker": "JSPR",
+      "all_tickers": [
+        "JSPR"
+      ],
+      "filer_name": "Jasper Therapeutics, Inc.",
+      "filer_cik": 1788028,
+      "filer_ticker": "JSPR",
+      "items": [
+        "5.07",
+        "8.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 29, 2026 JASPER THERAPEUTICS, INC. (Exact Name of Registrant as Specified in its Charter) Delaware 001-39138 84-2984849 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 2200 Bridge Pkwy Suite #102 Redwood City , California 94065 (Address of Principal Executive Offices) (Zip Code) ( 650 ) 549-1400 Registrant’s telephone number, including area code N/A (Former Name, or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Exchange Act: (Title of each class) (Trading Symbol) (Name of exchange on which registered) Voting Common Stock, par value $0.0001 per share JSPR The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Ac",
+      "context": "…convertible preferred stock (the “Preferred Stock”) issued in connection with the acquisition of Kira Pharmaceuticals, Inc. (“Kira”) pursuant to the Agreement and Plan of Merger dated July 16, 2026 (the “Merger Agreement”), among the Company, Kira and Kira Holdco Inc., a Delaware corporation and a…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026133826/0001213900-26-133826-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1788028/0001213900-26-133826.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-30T20:10:41Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001171843-26-008314",
+      "form": "425",
+      "filed_date": "2026-12-30",
+      "company_name": "FIRST MID BANCSHARES, INC.",
+      "cik": 700565,
+      "ticker": "FMBH",
+      "all_tickers": [
+        "FMBH"
+      ],
+      "filer_name": "FIRST MID BANCSHARES, INC.",
+      "filer_cik": 700565,
+      "filer_ticker": "FMBH",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of Earliest Event Reported): December 28, 2026 FIRST MID BANCSHARES, INC. (Exact Name of Registrant as Specified in its Charter) Delaware 001-36434 37-1103704 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 1421 CHARLESTON AVENUE MATTOON, IL 61938 (Address of Principal Executive Offices) (Zip Code) (217) 234-7454 (Registrant’s Telephone Number, including Area Code) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17CFR 240.13e-4(c)) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b–2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock FMBH Nasdaq Global Market Item 8.01. Other Events. As previously announced, on October 28, 2026, First Mid Bancshares, Inc. (“First Mid”) and Raven Sub LLC, a",
+      "context": "…, Inc. (“First Mid”) and Raven Sub LLC, a Missouri limited liability company and wholly owned subsidiary of First Mid (“Merger Sub”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Evergreen Bancshares, Inc., a Missouri corporation (“Evergreen”), pursuant to which, among…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/700565/000117184326008314/0001171843-26-008314-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/700565/0001171843-26-008314.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-30T20:10:32Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001171843-26-008313",
+      "form": "8-K",
+      "filed_date": "2026-12-30",
+      "company_name": "FIRST MID BANCSHARES, INC.",
+      "cik": 700565,
+      "ticker": "FMBH",
+      "all_tickers": [
+        "FMBH"
+      ],
+      "filer_name": "FIRST MID BANCSHARES, INC.",
+      "filer_cik": 700565,
+      "filer_ticker": "FMBH",
+      "items": [
+        "8.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of Earliest Event Reported): December 28, 2026 FIRST MID BANCSHARES, INC. (Exact Name of Registrant as Specified in its Charter) Delaware 001-36434 37-1103704 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 1421 CHARLESTON AVENUE MATTOON , IL 61938 (Address of Principal Executive Offices) (Zip Code) (217) 234-7454 (Registrant’s Telephone Number, including Area Code) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17CFR 240.13e-4(c)) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b–2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock FMBH Nasdaq Global Market Item 8.01. Other Events. As previously announced, on October 28, 2026, First Mid Bancshares, Inc. (“First Mid”) and Raven Sub LLC, ",
+      "context": "…, Inc. (“First Mid”) and Raven Sub LLC, a Missouri limited liability company and wholly owned subsidiary of First Mid (“Merger Sub”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Evergreen Bancshares, Inc., a Missouri corporation (“Evergreen”), pursuant to which, among…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/700565/000117184326008313/0001171843-26-008313-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/700565/0001171843-26-008313.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-30T20:10:35Z",
+      "status": "new"
+    },
     {
       "accession": "0001628280-26-081433",
       "form": "8-K",
