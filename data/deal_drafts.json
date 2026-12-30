@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:43:35Z",
+  "generated_at": "2026-12-30T01:50:42Z",
   "processed": {
     "0001213900-26-128465": {
       "status": "ok",
@@ -329,6 +329,10 @@
     "0001104659-26-141098": {
       "status": "ok",
       "at": "2026-12-29T20:43:35Z"
+    },
+    "0001193125-26-513445": {
+      "status": "ok",
+      "at": "2026-12-30T01:50:42Z"
     }
   },
   "extractor_version": 1,
@@ -560,6 +564,156 @@
       "is_amendment": false,
       "truncated": false,
       "created_at": "2026-12-29T20:43:34Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "BILL Holdings, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "BILL",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "group of investors led by TPG",
+        "snippet": "trading day before media reports that BILL was in acquisition discussions with a group of investors led by TPG; • 51% to $41.92, the closing price of BILL Common Stock on September 29, 2026,",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": "Parent. BILL",
+        "snippet": "Financing of the Merger (see page 90 ) The Merger is not conditioned upon receipt of financing by Parent. BILL anticipates that the total amount of funds necessary to consummate the Merger and the",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+        "note": "Sursă de finanțare menționată în document."
+      },
+      "offer_price_cash": {
+        "value": 63.25,
+        "snippet": "19, 2026 and based upon and subject to the factors and assumptions set forth therein, the $63.25 in cash per share of BILL Common Stock to be paid to the holders (other than Parent and its",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "19, 2026 and based upon and subject to the factors and assumptions set forth therein, the $63.25 in cash per share of BILL Common Stock to be paid to the holders (other than Parent and its",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-11-19",
+        "snippet": "delivered the Debt Commitment Letter. After the close of trading on November 19, 2026, the parties issued a joint press release announcing the transaction and Corpay issued a separate press",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": "first half of 2027",
+        "snippet": "the Merger as soon as practicable and currently expect the Merger to be completed in the first half of 2027, subject to the satisfaction or waiver of customary closing conditions, including the",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-06-30",
+        "snippet": "the Merger as soon as practicable and currently expect the Merger to be completed in the first half of 2027, subject to the satisfaction or waiver of customary closing conditions, including the",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [
+        {
+          "snippet": "6220 America Center Drive, Suite 100 San Jose, CA 95002 NOTICE OF SPECIAL MEETING OF STOCKHOLDERS TO BE HELD ON FEBRUARY 2, 2027 Dear BILL Holdings, Inc. Stockholder: This is a notice that the",
+          "confidence": "mare",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+          "note": null,
+          "type": "shareholder_meeting",
+          "label": "Adunarea acționarilor",
+          "date": null
+        },
+        {
+          "snippet": "Uniform Antitrust Premerger Act filings in two states. The HSR Act waiting period will expire on January 19, 2027, at 11:59 p.m., Eastern Time, unless otherwise terminated or extended. Parent and",
+          "confidence": "mediu",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+          "note": null,
+          "type": "hsr_expiry",
+          "label": "Expirarea perioadei de așteptare HSR",
+          "date": "2027-01-19"
+        },
+        {
+          "snippet": "complying with or modifying any requests for additional information (including any “second request”) by any governmental authority; • proffering, negotiating, committing to and effecting, by",
+          "confidence": "mic",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+          "note": "Menționat fără dată – poate fi doar un risc descris, nu un fapt.",
+          "type": "second_request",
+          "label": "„Second request” (cerere suplimentară antitrust)",
+          "date": null
+        },
+        {
+          "snippet": "order or law has become final and nonappealable; • the Merger has not been consummated by 11:59 p.m. Eastern Time on November 19, 2027 (referred to as the “Outside Date”); provided that this right",
+          "confidence": "mediu",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+          "note": null,
+          "type": "outside_date",
+          "label": "Data limită din contract (outside date)",
+          "date": "2027-11-19"
+        }
+      ],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Cumpărătorul: încredere mediu – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "BILL-2026-11",
+        "target_ticker": "BILL",
+        "target_name": "BILL Holdings, Inc.",
+        "acquirer_name": "group of investors led by TPG (finanțare: Parent. BILL)",
+        "offer_price_cash": 63.25,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-11-19",
+        "expected_close_date": "2027-06-30",
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+        "notes": "Draft automat din DEFM14A 0001193125-26-513445 – DE VERIFICAT: Cumpărătorul: încredere mediu – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001193125-26-513445",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-29",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1786352/0001193125-26-513445.txt",
+      "origin": "candidate",
+      "cik": 1786352,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2026-12-30T01:50:42Z"
     },
     {
       "extractor_version": 1,

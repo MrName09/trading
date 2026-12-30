@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:43:41Z",
+  "generated_at": "2026-12-30T01:50:46Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,86 @@
     }
   },
   "alerts": [
+    {
+      "id": "d39b0fed6f12",
+      "key": "candidate:0001628280-26-081433",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Dream Finders Homes, Inc. (DFH)",
+      "message": "8-K din 2026-12-29, scor 4; cuvinte: agreement and plan of merger",
+      "ticker": "DFH",
+      "link": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026081433/0001628280-26-081433-index.htm",
+      "created_at": "2026-12-30T01:50:46Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 12,
+        "ntfy": true
+      },
+      "score": 4,
+      "form": "8-K"
+    },
+    {
+      "id": "432266b2a892",
+      "key": "candidate:0001193125-26-513492",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Werewolf Therapeutics, Inc. (HOWL)",
+      "message": "8-K din 2026-12-29, scor 5; cuvinte: merger agreement, agreement and plan of merger, exchange ratio",
+      "ticker": "HOWL",
+      "link": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/0001193125-26-513492-index.htm",
+      "created_at": "2026-12-30T01:50:46Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 12,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "9a0ca6651fd7",
+      "key": "candidate:0001193125-26-513445",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: BILL Holdings, Inc. (BILL)",
+      "message": "DEFM14A din 2026-12-29, scor 19; cuvinte: merger agreement, tender offer, per share in cash, agreement and plan of merger, in cash, without interest, termination fee",
+      "ticker": "BILL",
+      "link": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+      "created_at": "2026-12-30T01:50:46Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 12,
+        "ntfy": true
+      },
+      "score": 19,
+      "form": "DEFM14A"
+    },
+    {
+      "id": "a29d615e6b66",
+      "key": "spread_negative:PRTH-2026-09:2026-12-30",
+      "type": "spread_negative",
+      "severity": "warning",
+      "title": "PRTH: spread negativ (-0.56%)",
+      "message": "Prețul a depășit oferta – piața poate anticipa o ofertă mai mare sau datele sunt greșite.",
+      "ticker": "PRTH",
+      "link": null,
+      "created_at": "2026-12-30T01:50:46Z",
+      "notify": [
+        "ntfy"
+      ],
+      "notified": {
+        "ntfy": true
+      }
+    },
     {
       "id": "c873b2231ef7",
       "key": "candidate:0001628280-26-081397",

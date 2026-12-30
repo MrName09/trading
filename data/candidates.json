@@ -1,7 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:43:33Z",
+  "generated_at": "2026-12-30T01:50:41Z",
   "candidates": [
+    {
+      "accession": "0001628280-26-081433",
+      "form": "8-K",
+      "filed_date": "2026-12-29",
+      "company_name": "Dream Finders Homes, Inc.",
+      "cik": 1825088,
+      "ticker": "DFH",
+      "all_tickers": [
+        "DFH"
+      ],
+      "filer_name": "Dream Finders Homes, Inc.",
+      "filer_cik": 1825088,
+      "filer_ticker": "DFH",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "score": 4,
+      "matched_keywords": [
+        "agreement and plan of merger"
+      ],
+      "snippet": "dream-20261229 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (date of earliest event reported): December 29, 2026 Dream Finders Homes, Inc. (Exact name of registrant as specified in its charter) Texas 001-39916 85-2983036 (State or other jurisdiction of incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 14701 Philips Highway , Suite 300 Jacksonville , Florida 32256 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: ( 904 ) 644-7670 Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2): ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A Common Stock DFH NYSE Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 or Rule 12b-2 of the Securities Exchange Act of 1934. Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01 Other Events. As previously disclosed in a Current Report on Form 8-K, on October 20, 2026, Dream Finders Homes, Inc.,",
+      "context": "…y”), completed its previously announced acquisition (the “Transaction”) of Beazer Homes USA, Inc., a Delaware corporation (“Beazer”), pursuant to the Agreement and Plan of Merger, dated as of August 6, 2026. Following the consummation of the Transaction, Beazer became a wholly owned subsidiary of th…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026081433/0001628280-26-081433-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1825088/0001628280-26-081433.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-30T01:50:34Z",
+      "status": "new"
+    },
     {
       "accession": "0001628280-26-081397",
       "form": "PREM14A",
@@ -91,6 +120,79 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1576427/0001628280-26-081354.txt",
       "source": "current-feed",
       "found_at": "2026-12-29T20:43:30Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-513492",
+      "form": "8-K",
+      "filed_date": "2026-12-29",
+      "company_name": "Werewolf Therapeutics, Inc.",
+      "cik": 1785530,
+      "ticker": "HOWL",
+      "all_tickers": [
+        "HOWL",
+        "AMBX"
+      ],
+      "filer_name": "Werewolf Therapeutics, Inc.",
+      "filer_cik": 1785530,
+      "filer_ticker": "HOWL",
+      "items": [
+        "1.01",
+        "2.01",
+        "2.02",
+        "3.02",
+        "3.03",
+        "5.01",
+        "5.02",
+        "5.03",
+        "5.05",
+        "7.01",
+        "9.01"
+      ],
+      "score": 5,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "exchange ratio"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of The Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 28, 2026 AMBROS THERAPEUTICS, INC. (Exact name of registrant as specified in its charter) Delaware 001-40366 82-3523180 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 4435 Eastgate Mall , Suite No. 100 San Diego , California (Address of principal executive offices) 92121 (Zip Code) Registrant’s telephone number, including area code: ( 949 ) 508-0173 Werewolf Therapeutics, Inc. 303 Wyman Street , Suite 300 Waltham , Massachusetts 02451 (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2.): ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share AMBX The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying",
+      "context": "…ration (“ Werewolf ”), completed its previously announced merger with Ambros Therapeutics, Inc., a Delaware corporation (“ Ambros ”), pursuant to the Agreement and Plan of Merger, dated as of August 21, 2026 (the “ Merger Agreement ”), by and among Werewolf, Ambros and Wave Atlantis Merger Sub, Inc.…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/0001193125-26-513492-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1785530/0001193125-26-513492.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-30T01:50:36Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-513445",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-29",
+      "company_name": "BILL Holdings, Inc.",
+      "cik": 1786352,
+      "ticker": "BILL",
+      "all_tickers": [
+        "BILL"
+      ],
+      "filer_name": "BILL Holdings, Inc.",
+      "filer_cik": 1786352,
+      "filer_ticker": "BILL",
+      "items": [],
+      "score": 19,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "per share in cash",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "termination fee",
+        "hart-scott-rodino"
+      ],
+      "snippet": "DEFM14A Table of Contents UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE 14A Proxy Statement Pursuant to Section 14(a) of the Securities Exchange Act of 1934 Filed by the Registrant ☒ Filed by a Party other than the Registrant ☐ Check the appropriate box: ☐ Preliminary Proxy Statement ☐ Confidential, for Use of the Commission Only (as permitted by Rule 14a-6(e)(2)) ☒ Definitive Proxy Statement ☐ Definitive Additional Materials ☐ Soliciting Material under § 240.14a-12 BILL HOLDINGS, INC. (Name of Registrant as Specified In Its Charter) (Name of Person(s) Filing Proxy Statement, if other than the Registrant) Payment of Filing Fee (Check the appropriate box): ☐ No fee required. ☐ Fee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11. ☒ Fee paid previously with preliminary materials. Table of Contents MERGER PROPOSED—YOUR VOTE IS VERY IMPORTANT Dear BILL Holdings, Inc. Stockholder: On November 19, 2026, BILL Holdings, Inc. (referred to as “BILL,” “we,” “us” or “our”), Blizzard Borrower 2026, Inc. (referred to as “Parent”) and Blizzard Merger Sub 2026, Inc., a wholly owned subsidiary of Parent (referred to as “Merger Sub”), entered into an Agreement and Plan of Merger that provides for the acquisition of BILL by Parent (such agreement, as it may be amended from time to time, referred to as the “Merger Agreement”). Pursuant to the terms of the Merger Agreement, Merger Sub will merge with and into BILL (referred to as the “Merger”), with BILL surviving the Merger as a wholly owned subsidiary of Parent. Parent and Merger Sub are entities affiliated with funds managed by affiliates of TPG, the global alternative asset management firm (referred to as “TPG”), and Corpay, Inc. (referred to as “Corpay”) will also be a direct or indirect investor in Parent. The board of directors of BILL has unanimously approved the Merger Agreement and the Merger. Upon the terms and subject to the conditions of the M",
+      "context": "…act as its financial advisor in connection with a potential transaction such as the Merger and to evaluate whether the Merger Consideration of $63.25 per share in cash, without interest, to be received by the holders of shares of BILL Common Stock (other than Parent or any affiliate of Parent) pursu…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1786352/000119312526513445/0001193125-26-513445-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1786352/0001193125-26-513445.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-30T01:50:41Z",
       "status": "new"
     },
     {

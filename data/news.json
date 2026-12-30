@@ -1,15 +1,636 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:43:40Z",
+  "generated_at": "2026-12-30T01:50:46Z",
   "feeds": {
     "businesswire-all": "ok (13)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
     "globenewswire-public": "ok (20)",
-    "finnhub": "ok (27)"
+    "finnhub": "ok (26)"
   },
   "items": [
+    {
+      "title": "New book offers insights into China's innovation-driven development, scholars in Mexico say",
+      "url": "https://www.prnewswire.com/news-releases/new-book-offers-insights-into-chinas-innovation-driven-development-scholars-in-mexico-say-302976168.html",
+      "published": "2026-12-30T01:36:00Z",
+      "summary": "BEIJING, Dec. 29, 2026 /PRNewswire/ -- This is a report by China.org.cn: Two scholars at Mexico's Veracruzana University have reviewed a new book, \"Keywords to Understand China: New Quality Productive Forces,\" highlighting its insights into China's efforts to overcome technological...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "98bf6991dc9c6219",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Caliway Initiates CBL-514 China Trial Enrollment, Advancing Global Clinical Development",
+      "url": "https://www.prnewswire.com/news-releases/caliway-initiates-cbl-514-china-trial-enrollment-advancing-global-clinical-development-302976163.html",
+      "published": "2026-12-30T01:21:00Z",
+      "summary": "CBL-0102 Trial Enrollment Initiated—Caliway has initiated enrollment in CBL-0102, its clinical study of CBL-514 in China. The trial is expected to be completed and yield top-line data in the second quarter of 2027, supporting subsequent development and regulatory activities. Multiple...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2e9f4f851291ab1e",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Kuehn Law Encourages Investors of Coastal Financial Corporation to Contact Law Firm",
+      "url": "https://www.prnewswire.com/news-releases/kuehn-law-encourages-investors-of-coastal-financial-corporation-to-contact-law-firm-302976118.html",
+      "published": "2026-12-30T01:16:00Z",
+      "summary": "NEW YORK, Dec. 29, 2026 /PRNewswire/ -- Kuehn Law, PLLC, a shareholder litigation law firm, is investigating whether certain officers and directors of Coastal Financial Corporation (NASDAQ: CCB) breached their fiduciary duties to shareholders. According to a federal securities lawsuit,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CCB"
+      ],
+      "id": "d33cda4b96a94bed",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "Pacific Surfliner Service Canceled Between Los Angeles and San Luis Obispo Dec. 31 and Jan. 1",
+      "url": "https://www.prnewswire.com/news-releases/pacific-surfliner-service-canceled-between-los-angeles-and-san-luis-obispo-dec-31-and-jan-1-302976160.html",
+      "published": "2026-12-30T01:13:00Z",
+      "summary": "Pacific Surfliner trains will be paused north of Los Angeles as heavy rain and potential flooding are expected in the area. ORANGE, Calif., Dec. 29, 2026 /PRNewswire/ -- The Los Angeles – San Diego – San Luis Obispo (LOSSAN) Rail Corridor Agency, which manages the Amtrak® Pacific...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "ad65432f8b73ba74",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hampton Financial Corporation Announces 4th Quarter and Full Year Results for 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428341/0/en/hampton-financial-corporation-announces-4th-quarter-and-full-year-results-for-2026.html",
+      "published": "2026-12-30T01:07:00Z",
+      "summary": "NOT FOR DISTRIBUTION TO U.S. NEWSWIRE SERVICES OR FOR DISSEMINATION IN THE UNITED STATES",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d4c1fce970ee91bc",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "United Breast Cancer Foundation upgrades holiday presence with 3-screen Times Square display",
+      "url": "https://www.prnewswire.com/news-releases/united-breast-cancer-foundation-upgrades-holiday-presence-with-3-screen-times-square-display-302976110.html",
+      "published": "2026-12-30T00:50:00Z",
+      "summary": "NEW YORK, Dec. 29, 2026 /PRNewswire/ -- The United Breast Cancer Foundation (UBCF) has upgraded one of its two holiday billboards to a prominent 3-screen display in the center of Times Square, New York. This move places the foundation's presence in one of the world's most-visited...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d0ba20c64b4ef0e7",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "PG&E Mobilizes 4,000 Personnel for Powerful Winter Storm",
+      "url": "https://www.prnewswire.com/news-releases/pge-mobilizes-4-000-personnel-for-powerful-winter-storm-302976154.html",
+      "published": "2026-12-30T00:44:00Z",
+      "summary": "With strong winds, heavy rain and mountain snow expected beginning Tuesday, PG&E is positioning crews and resources to respond to potential power outages OAKLAND, Calif., Dec. 29, 2026 /PRNewswire/ -- Pacific Gas and Electric Company (PG&E) has mobilized approximately 4,000 personnel,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c215898367861ae8",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Bitmine Immersion Technologies (BMNR) maakt bekend dat zijn ETH-bezit 6,117 miljoen tokens bedraagt en dat de totale waarde van zijn cryptobezittingen, liquide middelen en verhandelbare effecten 10,1 miljard dollar bedraagt",
+      "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-maakt-bekend-dat-zijn-eth-bezit-6-117-miljoen-tokens-bedraagt-en-dat-de-totale-waarde-van-zijn-cryptobezittingen-liquide-middelen-en-verhandelbare-effecten-10-1-miljard-dollar-bedraagt-302976150.html",
+      "published": "2026-12-30T00:25:00Z",
+      "summary": "Bitmine bezit 5,00% van het totale ETH-aanbod van 122,3 miljoen tokens en heeft in slechts 17 maanden 100% van zijn doelstelling 'Alchemy of 5%' bereikt. Bitmine heeft de afgelopen week 2 miljoen gewone aandelen (NYSE: BMNR) ingekocht tegen een gemiddelde prijs van 13,48 dollar, voor een...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BMNR"
+      ],
+      "id": "6369349228de747c",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "City of Atlanta and Operation HOPE set 100-point credit score goal in neighborhood reinvestment push",
+      "url": "https://www.prnewswire.com/news-releases/city-of-atlanta-and-operation-hope-set-100-point-credit-score-goal-in-neighborhood-reinvestment-push-302976104.html",
+      "published": "2026-12-30T00:20:00Z",
+      "summary": "Expanded partnership, unveiled onstage at the 2026 HOPE Global Forums, pairs city investment in neighborhoods with financial coaching at no cost to residents ATLANTA, Dec. 29, 2026 /PRNewswire/ -- Operation HOPE and the City of Atlanta aim to raise participating residents' credit scores...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "714a160cceb30e30",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Bitmine Immersion Technologies (BMNR) annuncia che le partecipazioni in ETH hanno raggiunto 6.117.000 token e che il valore complessivo delle disponibilità in criptovalute, liquidità e titoli negoziabili ammonta a 10,1 miliardi di dollari",
+      "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annuncia-che-le-partecipazioni-in-eth-hanno-raggiunto-6-117-000-token-e-che-il-valore-complessivo-delle-disponibilita-in-criptovalute-liquidita-e-titoli-negoziabili-ammonta-a-10-1-miliardi-di-302976144.html",
+      "published": "2026-12-30T00:12:00Z",
+      "summary": "Bitmine possiede il 5,00% dell'offerta complessiva di ETH, pari a 122,3 milioni di token, raggiungendo in soli 17 mesi il 100% dell'obiettivo \"Alchemy of 5%\" Bitmine ha riacquistato 2 milioni di azioni ordinarie (NYSE: BMNR) nella scorsa settimana, a un prezzo medio di 13,48 dollari per...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BMNR"
+      ],
+      "id": "721ee7f3ebcbca97",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "De grote herwaardering van Physical AI: Waarde verschuift naar hardware nu kasstromen doorslaggevend worden",
+      "url": "https://www.prnewswire.com/news-releases/de-grote-herwaardering-van-physical-ai-waarde-verschuift-naar-hardware-nu-kasstromen-doorslaggevend-worden-302976139.html",
+      "published": "2026-12-30T00:02:00Z",
+      "summary": "SHENZHEN, China, 30 december 2026 /PRNewswire/ -- Het beleggingsthema humanoïde robotica betreedt een nieuw, beslissend waarderingsregime. Tijdens het Global Investment Carnival 2027 van Gelonghui schetste Jimmy Zhang, Chief Financial Officer en secretaris van de raad van bestuur van...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b6a98821ed5b039f",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Lynk Pharmaceuticals Announces First Patient Dosed in Phase II Clinical Trial of LNK01004 Ointment for Chronic Hand Eczema",
+      "url": "https://www.prnewswire.com/news-releases/lynk-pharmaceuticals-announces-first-patient-dosed-in-phase-ii-clinical-trial-of-lnk01004-ointment-for-chronic-hand-eczema-302975859.html",
+      "published": "2026-12-30T00:00:00Z",
+      "summary": "HANGZHOU, China and SHANGHAI and BOSTON, Dec. 29, 2026 /PRNewswire/ -- Lynk Pharmaceuticals Co., Ltd. (\"Lynk Pharmaceuticals\"), a clinical-stage innovative drug development company focused on immune and inflammatory diseases, today announced that the first patient was successfully dosed...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "23a5911d1943d005",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Artisans of Leisure Awarded Best Luxury Tour Operator, Top Travel Specialist and Other Accolades by Leading Travel Publications",
+      "url": "https://www.prnewswire.com/news-releases/artisans-of-leisure-awarded-best-luxury-tour-operator-top-travel-specialist-and-other-accolades-by-leading-travel-publications-302976138.html",
+      "published": "2026-12-29T23:59:00Z",
+      "summary": "Travel + Leisure, Condé Nast Traveler, Rolling Stone, Robb Report and Men's Journal confer top travel awards on luxury travel company NEW YORK, Dec. 29, 2026 /PRNewswire/ -- Artisans of Leisure, the New York-based luxury travel company known for its private, customized tours, was awarded...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bcdce8cd3ea51614",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Corgi Appoints Jessica Caris, Former Bloomberg Reporter, CNN Producer and Walmart Executive, as Chief Communications Officer",
+      "url": "https://www.prnewswire.com/news-releases/corgi-appoints-jessica-caris-former-bloomberg-reporter-cnn-producer-and-walmart-executive-as-chief-communications-officer-302976132.html",
+      "published": "2026-12-29T23:43:00Z",
+      "summary": "Caris brings more than 20 years of experience spanning financial journalism, corporate communications and executive strategy as Corgi accelerates its growth SAN FRANCISCO, Dec. 29, 2026 /PRNewswire/ -- Corgi, an AI-native financial infrastructure company using proprietary technology to...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0a22828c37e1b05f",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
+      "url": "https://www.prnewswire.com/news-releases/ibm-to-collaborate-with-state-of-california-to-advance-its-quantum-ecosystem-302976134.html",
+      "published": "2026-12-29T23:43:00Z",
+      "summary": "State of California will draw on IBM's quantum leadership to fuel quantum innovation, workforce development, and economic growth across the state YORKTOWN HEIGHTS, N.Y. and SACRAMENTO, Calif., Dec. 29, 2026 /PRNewswire/ -- IBM (NYSE: IBM) today announced that the State of California has...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "IBM"
+      ],
+      "id": "6008983d64356aa7",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "$1 MILLION AND CLIMBING AT HARRAH'S NORTHERN CALIFORNIA!",
+      "url": "https://www.prnewswire.com/news-releases/1-million-and-climbing-at-harrahs-northern-california-302976129.html",
+      "published": "2026-12-29T23:32:00Z",
+      "summary": "Table Games ULTRA Progressive Jackpot Surpasses Seven Figures, Bringing Million-Dollar Excitement to the Gaming Floor! IONE, Calif., Dec. 29, 2026 /PRNewswire/ -- The excitement is reaching new heights at Harrah's Northern California! The casino's Table Games ULTRA Progressive jackpot has...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9836edb6ffc37d1b",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "TriStar Bank Marks 2026 With Award-Winning Volunteerism, Veteran and First Responder Support, and Investment in Education",
+      "url": "https://www.prnewswire.com/news-releases/tristar-bank-marks-2026-with-award-winning-volunteerism-veteran-and-first-responder-support-and-investment-in-education-302976128.html",
+      "published": "2026-12-29T23:31:00Z",
+      "summary": "DICKSON, Tenn., Dec. 29, 2026 /PRNewswire/ -- TriStar Bank is closing out 2026 with a year of service, sponsorship and partnership across the communities it serves, highlighted by the 2026 Volunteerism Award from United Way of Middle Tennessee and a Best Banks to Work For honor from the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c95a70cf80cac98c",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CCAPP unveils compliance system saving treatment providers $11,500 annually",
+      "url": "https://www.prnewswire.com/news-releases/ccapp-unveils-compliance-system-saving-treatment-providers-11-500-annually-302976127.html",
+      "published": "2026-12-29T23:20:00Z",
+      "summary": "SACRAMENTO, Calif., Dec. 29, 2026 /PRNewswire/ -- The California Consortium of Addiction Programs and Professionals (CCAPP) today introduced the Employer Compliance System (ECS), a digital dashboard designed to centralize credential tracking, health records, and mandatory training. This...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f39b764977c44825",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Plato Gold Corp. Confirms Completion of $645,000 Critical-Mineral Flow-Through Private Placement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428335/0/en/plato-gold-corp-confirms-completion-of-645-000-critical-mineral-flow-through-private-placement.html",
+      "published": "2026-12-29T23:16:00Z",
+      "summary": "/ NOT FOR DISTRIBUTION TO UNITED STATES NEWS WIRE SERVICES OR FOR DISSEMINATION IN THE UNITED STATES / / NOT FOR DISTRIBUTION TO UNITED STATES NEWS WIRE SERVICES OR FOR DISSEMINATION IN THE UNITED STATES /",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4d74517f20cc991c",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Phoenix Metals Completes Acquisition of Greenwood Property Claims",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428323/0/en/phoenix-metals-completes-acquisition-of-greenwood-property-claims.html",
+      "published": "2026-12-29T22:44:00Z",
+      "summary": "Phoenix Metals Announces Closing of the Greenwood Property Claim Acquisition",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "4d22af5341e615a2",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "Local Bounti Responds to NYSE Delisting Notice and Intends to Appeal",
+      "url": "https://www.prnewswire.com/news-releases/local-bounti-responds-to-nyse-delisting-notice-and-intends-to-appeal-302976116.html",
+      "published": "2026-12-29T22:28:00Z",
+      "summary": "Business operations continue as Company integrates the Revol Greens acquisition and advances its growth plan with support of its existing strategic investors HAMILTON, Mont., Dec. 29, 2026 /PRNewswire/ -- Local Bounti Corporation (NYSE: LOCL) (\"Local Bounti\" or the \"Company\"), a...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "LOCL"
+      ],
+      "id": "b9e1e479b045de9f",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DealerFire Helps Dealerships Adapt to the Rise of Zero-Click Searches",
+      "url": "https://www.prnewswire.com/news-releases/dealerfire-helps-dealerships-adapt-to-the-rise-of-zero-click-searches-302976019.html",
+      "published": "2026-12-29T22:22:00Z",
+      "summary": "Dealerships Can Make the Most of Zero-Click Searches with DealerFire Websites Dealerships can strengthen online visibility through SEO, local search optimization and AI-focused digital marketing strategies. WESTLAKE, Texas, Dec. 29, 2026 /PRNewswire/ -- As zero-click searches and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "95bbb5b642a4f8b5",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SBC Medical تُكمل استحواذها على Sakura Vision، مزوّد الدعم الإداري لعيادة Sakura Eye Clinic",
+      "url": "http://www.businesswire.com/news/home/20261228354243/ar/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-29T22:22:00Z",
+      "summary": "إيرفين، كاليفورنيا--(BUSINESS WIRE)--أعلنت SBC Medical Group Holdings Incorporated (المدرجة في بورصة ناسداك تحت الرمز: SBC) (يشار إليها هنا باسم «الشركة» أو «SBC Medical»)، وهي منظمة للخدمات الطبية (MSO) تقدّم الدعم الإداري عبر طيف واسع من مجالات الرعاية الصحية، اليوم أن شركتها التابعة المملوكة بالكامل، SBC Medical Group Co., Ltd.، استحوذت على كامل الأسهم القائمة في Sakura Vision Co., Ltd. بتاريخ 28 ديسمبر 2026. وتقدّم Sakura Vision الدعم الإداري إلى Keishokai Medical Corporation، التي تدير أربع",
+      "source": "finnhub:BusinessWire",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c6207a4a885d0803",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Kettering Health reaches new agreement with Anthem, ensuring patients can maintain in-network access to care",
+      "url": "https://www.prnewswire.com/news-releases/kettering-health-reaches-new-agreement-with-anthem-ensuring-patients-can-maintain-in-network-access-to-care-302976113.html",
+      "published": "2026-12-29T22:14:00Z",
+      "summary": "DAYTON, Ohio, Dec. 29, 2026 /PRNewswire/ -- Kettering Health has reached an agreement with Anthem that ensures no disruption in care for patients with Medicare Advantage, MyCare, Medicaid, Marketplace Exchange, and commercial (employer sponsored) plans. The agreement follows months of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9f3850031b86ecc9",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Kane Announces $500,000 Insider Loan",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428268/0/en/kane-announces-500-000-insider-loan.html",
+      "published": "2026-12-29T22:05:00Z",
+      "summary": "Unsecured, non-interest-bearing loan provides additional working capital support Unsecured, non-interest-bearing loan provides additional working capital support",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "62bb145956420102",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Fairfax Announces Acquisition of Additional Helios Fairfax Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428265/0/en/fairfax-announces-acquisition-of-additional-helios-fairfax-shares.html",
+      "published": "2026-12-29T22:02:00Z",
+      "summary": "TORONTO, Dec. 29, 2026 (GLOBE NEWSWIRE) -- Fairfax Financial Holdings Limited (“Fairfax”) (TSX: FFH and FFH.U) announces that it has acquired, through an affiliate, 1,420,000 subordinate voting shares (the “Subordinate Voting Shares”) of Helios Fairfax Partners Corporation (TSX: HFPC.U) (“HFP”), representing 2.68% of the issued and outstanding Subordinate Voting Shares of HFP, from an existing shareholder at a price of US$2.00 (C$2.87) per Subordinate Voting Share for an aggregate purchase price of approximately US$2.8 million (C$4.1 million) (the “Share Purchase”).",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "acquire",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "49496d07b471407f",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Partners Value Investments L.P. Announces Renewal of Normal Course Issuer Bids",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428262/0/en/partners-value-investments-l-p-announces-renewal-of-normal-course-issuer-bids.html",
+      "published": "2026-12-29T22:00:00Z",
+      "summary": "TORONTO, Dec. 29, 2026 (GLOBE NEWSWIRE) -- Partners Value Investments L.P. (the “Partnership”) (TSX VENTURE: PVF) announced today that it has received approval from the TSX Venture Exchange (the “Exchange”) to renew its normal course issuer bids (collectively, the “Bids”) to purchase: (i) up to 35,896,562 of its non‐voting equity limited partnership units (the “Equity LP Units”), representing approximately 5% of its currently outstanding Equity LP Units; (ii) and up to 798,722 of its non‐voting Class A preferred limited partnership units, Series 1 (the “Preferred LP Units”), representing appro",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e24bf19eced43fe8",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Blossom Gold Provides 2026 Year-End Update and 2027 Outlook",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428263/0/en/blossom-gold-provides-2026-year-end-update-and-2027-outlook.html",
+      "published": "2026-12-29T22:00:00Z",
+      "summary": "TORONTO, Dec. 29, 2026 (GLOBE NEWSWIRE) -- Blossom Gold Inc. (“ Blossom ” or the “ Company ”) (TSX: BGAU, OTCQX: BGAUF) is pleased to provide a review of its first year at the Rosebud Project (“Rosebud” or the “Project”) in Pershing County, Nevada, and outlines its priorities for 2027. The Company is targeting an updated Mineral Resource Estimate (MRE) at the end of the first quarter and the start of an open-pit Feasibility Study in the second quarter.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "24e549f410a21d4c",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Capital City Bank Establishes Risk Division to Support Enterprise-Wide Risk Management",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428259/9284/en/capital-city-bank-establishes-risk-division-to-support-enterprise-wide-risk-management.html",
+      "published": "2026-12-29T21:58:00Z",
+      "summary": "Strategic Organizational Realignment Builds on Established Risk Management Practices and Supports Long-Term Growth Strategic Organizational Realignment Builds on Established Risk Management Practices and Supports Long-Term Growth",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6c439fed8ebfc5d6",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LeonaBio Reports Inducement Grant Under Nasdaq Listing Rule 5635(c)(4)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428244/0/en/leonabio-reports-inducement-grant-under-nasdaq-listing-rule-5635-c-4.html",
+      "published": "2026-12-29T21:46:00Z",
+      "summary": "BOTHELL, Wash., Dec. 29, 2026 (GLOBE NEWSWIRE) -- LeonaBio, Inc. (NASDAQ: LONA), a clinical-stage biopharmaceutical company dedicated to the development of novel therapeutics for diseases with high unmet medical needs, today reported, as required by Nasdaq Listing Rule 5635(c)(4) (the “Nasdaq Rule”), an equity inducement award to Dawn Carter Bir, LeonaBio’s President and Chief Executive Officer.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "LONA"
+      ],
+      "id": "18ecd525e52fb1bc",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ASSA ABLOY's sale of PKI business unit to Vista Equity Partners completed",
+      "url": "https://www.prnewswire.com/news-releases/assa-abloys-sale-of-pki-business-unit-to-vista-equity-partners-completed-302976096.html",
+      "published": "2026-12-29T21:31:00Z",
+      "summary": "STOCKHOLM, Dec. 29, 2026 /PRNewswire/ -- ASSA ABLOY's sale of HID's PKI business unit to Vista Equity Partners has been completed. The sale is expected to result in a divestment gain totaling about MSEK 850 before income taxes. The divestment gain will be booked in Q4 2026 in the Global...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "52817cf87fcaede3",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "21shares Announces Closure and Liquidation of Three U.S. ETFs",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428234/0/en/21shares-announces-closure-and-liquidation-of-three-u-s-etfs.html",
+      "published": "2026-12-29T21:30:00Z",
+      "summary": "NEW YORK, December 29, 2026 – 21shares, one of the world’s largest issuers of digital asset exchange-traded funds (ETFs), today announced that it will close and liquidate three U.S.-listed ETFs (each a “Trust” and collectively the “Trusts”). The decision follows a routine review of 21shares’ U.S. product suite.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7a910dd6f28d6be1",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "BJ’s Restaurants, Inc. to Participate at the ICR Conference",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428236/12013/en/bj-s-restaurants-inc-to-participate-at-the-icr-conference.html",
+      "published": "2026-12-29T21:30:00Z",
+      "summary": "HUNTINGTON BEACH, Calif., Dec. 29, 2026 (GLOBE NEWSWIRE) -- BJ’s Restaurants, Inc. (NASDAQ: BJRI) announced today that the management team will be participating in a fireside discussion at the ICR Conference on Tuesday, January 12, 2027, starting at 8:00 AM ET. The Company will also meet with institutional investors during the conference, which will be held in Orlando, FL.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BJRI"
+      ],
+      "id": "77e7e9431cac8d14",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Norwood Financial Corp Announces Timing of Fourth Quarter 2026 Earnings Release and Conference Call",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428237/20770/en/norwood-financial-corp-announces-timing-of-fourth-quarter-2026-earnings-release-and-conference-call.html",
+      "published": "2026-12-29T21:30:00Z",
+      "summary": "Norwood Financial Corp Announces Timing of Fourth Quarter 2026 Earnings Release and Conference Call",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "c51d08b33ce5a0a6",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "OTTAWA BANCORP, INC. CONFIRMS $0.15 SPECIAL CASH DIVIDEND AMOUNT IN CONNECTION WITH MERGER WITH PONTIAC BANCORP, INC.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428238/0/en/ottawa-bancorp-inc-confirms-0-15-special-cash-dividend-amount-in-connection-with-merger-with-pontiac-bancorp-inc.html",
+      "published": "2026-12-29T21:30:00Z",
+      "summary": "OTTAWA, Ill., Dec. 29, 2026 (GLOBE NEWSWIRE) -- Ottawa Bancorp, Inc. (OTCQX: OTTW) (the “Company”), the parent company of OSB Community Bank, confirmed today that the final amount of its previously announced special cash dividend is $0.15 per share of Company common stock. As previously announced, the special cash dividend is expected to be paid on December 31, 2026 to stockholders of record of the Company as of the close of business on December 23, 2026.",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "1d59017d638a983c",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ASSA ABLOY's sale of PKI business unit to Vista Equity Partners completed",
+      "url": "https://www.prnewswire.com/news-releases/assa-abloys-sale-of-pki-business-unit-to-vista-equity-partners-completed-302976093.html",
+      "published": "2026-12-29T21:26:00Z",
+      "summary": "STOCKHOLM, Dec. 29, 2026 /PRNewswire/ -- ASSA ABLOY's sale of HID's PKI business unit to Vista Equity Partners has been completed. The sale is expected to result in a divestment gain totaling about MSEK 850 before income taxes. The divestment gain will be booked in Q4 2026 in the Global...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e176a80408f9a230",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Concord Medical Announces Entry into Share Purchase Agreement for the Sale of Ascendium Group Limited",
+      "url": "https://www.prnewswire.com/news-releases/concord-medical-announces-entry-into-share-purchase-agreement-for-the-sale-of-ascendium-group-limited-302976018.html",
+      "published": "2026-12-29T21:15:00Z",
+      "summary": "BEIJING, Dec. 29, 2026 /PRNewswire/ -- Concord Medical Services Holdings Limited (NYSE: CCM) (\"Concord Medical\" or the \"Company\") today announced that it has entered into a share purchase agreement dated December 29, 2026 (the \"SPA\") with Concord Merger Sub Limited (the \"Purchaser\"), a...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [
+        "CCM"
+      ],
+      "id": "fa0631ea5a067635",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Arbutus Biopharma and Genevant Sciences Provide Update on Federal Circuit Decision in Moderna Litigation",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428230/34323/en/arbutus-biopharma-and-genevant-sciences-provide-update-on-federal-circuit-decision-in-moderna-litigation.html",
+      "published": "2026-12-29T21:15:00Z",
+      "summary": "WARMINSTER, Pa., Dec. 29, 2026 (GLOBE NEWSWIRE) -- Arbutus Biopharma Corporation (Nasdaq: ABUS) and Genevant Sciences, a Roivant (Nasdaq: ROIV) company, today provided an update on today’s decision by the U.S. Court of Appeals for the Federal Circuit in Moderna’s appeal of the U.S. District Court’s ruling concerning its government contractor defense under 28 U.S.C. § 1498 (Section 1498).",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ABUS",
+        "ROIV"
+      ],
+      "id": "aeffbc26125ed194",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Arbutus Biopharma and Genevant Sciences Provide Update on Federal Circuit Decision in Moderna Litigation",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428231/14025/en/arbutus-biopharma-and-genevant-sciences-provide-update-on-federal-circuit-decision-in-moderna-litigation.html",
+      "published": "2026-12-29T21:15:00Z",
+      "summary": "WARMINSTER, Pa., Dec. 29, 2026 (GLOBE NEWSWIRE) -- Arbutus Biopharma Corporation (Nasdaq: ABUS) and Genevant Sciences, a Roivant (Nasdaq: ROIV) company, today provided an update on today’s decision by the U.S. Court of Appeals for the Federal Circuit in Moderna’s appeal of the U.S. District Court’s ruling concerning its government contractor defense under 28 U.S.C. § 1498 (Section 1498).",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ABUS",
+        "ROIV"
+      ],
+      "id": "a8b70e59cb54e30b",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Kayne Anderson Announces Monthly Distributions for Kayne Energy Equity ETF (KEI) and Kayne Power Equity ETF (KGRD)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428227/0/en/kayne-anderson-announces-monthly-distributions-for-kayne-energy-equity-etf-kei-and-kayne-power-equity-etf-kgrd.html",
+      "published": "2026-12-29T21:10:00Z",
+      "summary": "HOUSTON, Dec. 29, 2026 (GLOBE NEWSWIRE) -- Kayne Anderson Capital Advisors, L.P. (the “Adviser”) announced today monthly distributions for Kayne Energy Equity ETF (NYSE Arca: KEI) and Kayne Power Equity ETF (NYSE Arca: KGRD) as shown in the table below.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "35a82c3eea64543f",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SRX Global Announces Intent to Pursue Distribution of EMJX Shares to SRX Stockholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428223/0/en/srx-global-announces-intent-to-pursue-distribution-of-emjx-shares-to-srx-stockholders.html",
+      "published": "2026-12-29T21:05:00Z",
+      "summary": "Proposed spin-out would establish EMJX as an independent, publicly traded asset management platform Proposed spin-out would establish EMJX as an independent, publicly traded asset management platform",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "64ca58bbbce0c06b",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Polar Power Announces Reverse Stock Split",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428224/0/en/polar-power-announces-reverse-stock-split.html",
+      "published": "2026-12-29T21:05:00Z",
+      "summary": "GARDENA, Calif., Dec. 29, 2026 (GLOBE NEWSWIRE) -- Polar Power, Inc. (NASDAQ: POLA) (the “Company” and “Polar”), a provider of DC power generation and integrated energy solutions, today announced that it will implement a reverse stock split of its common stock, par value $0.0001 per share (the “Common Stock”), at a ratio of 1-for-15 (the “Reverse Stock Split”). The Reverse Stock Split was approved by the Company’s stockholders at the Company’s Annual Meeting of Stockholders held on October 14, 2026, with the final ratio subsequently determined by the Company’s Board of Directors on November 25",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "POLA"
+      ],
+      "id": "536f1d0581a43cd8",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Results of Operations for the Three Months Ended September 30, 2026 - American Overseas Group Limited Announces Net Income Of $2.1 Million For the Three Months Ended September 30, 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428225/25554/en/results-of-operations-for-the-three-months-ended-september-30-2026-american-overseas-group-limited-announces-net-income-of-2-1-million-for-the-three-months-ended-september-30-2026.html",
+      "published": "2026-12-29T21:05:00Z",
+      "summary": "HAMILTON, Bermuda, Dec. 29, 2026 (GLOBE NEWSWIRE) -- American Overseas Group Limited (BSX: AORE.BH) (Pink Sheets: AOREF.PK) (“AOG” or the “Company”) today reported consolidated net income available to common shareholders of $2.1 million, or $44.69 per diluted share, for the three months ended September 30, 2026. This compares to consolidated net income available to common shareholders of $2.8 million, or $60.56 per diluted share, for the three months ended September 30, 2025. Book value per weighted share at September 30, 2026 was $1,370.78, an increase from the book value per weighted share o",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a4b7c1efe62d9979",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Nano Dimension Announces Results of 2026 Annual General Meeting of Shareholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428226/0/en/nano-dimension-announces-results-of-2026-annual-general-meeting-of-shareholders.html",
+      "published": "2026-12-29T21:05:00Z",
+      "summary": "Shareholders Overwhelmingly Approve All Seven Proposals and Support All Board Recommendations Shareholders Overwhelmingly Approve All Seven Proposals and Support All Board Recommendations",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "870467276e75f56a",
+      "fetched_at": "2026-12-30T01:50:45Z",
+      "risk_tags": []
+    },
     {
       "title": "Statement of Senegal's Steering Committee of Bondholders",
       "url": "https://www.prnewswire.com/news-releases/statement-of-senegals-steering-committee-of-bondholders-302976069.html",
