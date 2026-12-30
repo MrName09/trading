@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T01:50:46Z",
+  "generated_at": "2026-12-30T02:17:46Z",
   "feeds": {
     "businesswire-all": "ok (13)",
     "prnewswire-ma": "ok (20)",
@@ -10,6 +10,109 @@
     "finnhub": "ok (26)"
   },
   "items": [
+    {
+      "title": "Kuehn Law Encourages Investors of Duolingo, Inc. to Contact Law Firm",
+      "url": "https://www.prnewswire.com/news-releases/kuehn-law-encourages-investors-of-duolingo-inc-to-contact-law-firm-302976115.html",
+      "published": "2026-12-30T02:15:00Z",
+      "summary": "NEW YORK, Dec. 29, 2026 /PRNewswire/ -- Kuehn Law, PLLC, a shareholder litigation law firm, is investigating whether certain officers and directors of Duolingo, Inc. (NASDAQ: DUOL) breached their fiduciary duties to shareholders. According to a federal securities lawsuit, Duolingo, Inc....",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "DUOL"
+      ],
+      "id": "601659d37b9d9fcd",
+      "fetched_at": "2026-12-30T02:17:45Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigating"
+        }
+      ]
+    },
+    {
+      "title": "ORVANA RELEASES UPDATED MINERAL RESERVES AND LIFE-OF-MINE PLANS FOR SPAIN AND BOLIVIA",
+      "url": "https://www.prnewswire.com/news-releases/orvana-releases-updated-mineral-reserves-and-life-of-mine-plans-for-spain-and-bolivia-302976174.html",
+      "published": "2026-12-30T02:10:00Z",
+      "summary": "TSX:ORV FY2026 AIF Filed; Don Mario Ramp-Up Outlook Updated TORONTO, Dec. 29, 2026 /PRNewswire/ -- Orvana Minerals Corp. (TSX: ORV) (OTCQX: ORVMF) (the \"Company\" or \"Orvana\") announces the filing of its Annual Information Form for the fiscal year ended September 30, 2026 (the \"FY2026...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "76fcef3409a80c86",
+      "fetched_at": "2026-12-30T02:17:45Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Intel Corporation Class Action Reminder - Robbins LLP Encourages INTC Investors to Contact the Firm for Information About Their Rights Before the January 12, 2027 Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/intel-corporation-class-action-reminder---robbins-llp-encourages-intc-investors-to-contact-the-firm-for-information-about-their-rights-before-the-january-12-2027-lead-plaintiff-deadline-302976131.html",
+      "published": "2026-12-30T02:08:00Z",
+      "summary": "SAN DIEGO, Dec. 29, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all purchasers of Intel Corporation (NASDAQ: INTC) common stock between July 23, 2026 and October 29, 2026, inclusive (the \"Class Period\"). Intel...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "INTC"
+      ],
+      "id": "89e2f6647474a70d",
+      "fetched_at": "2026-12-30T02:17:45Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Lennar Corporation Class Action Reminder - Robbins LLP Encourages LEN Investors to Contact the Firm for Information About Their Rights Before the January 11, 2027 Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/lennar-corporation-class-action-reminder---robbins-llp-encourages-len-investors-to-contact-the-firm-for-information-about-their-rights-before-the-january-11-2027-lead-plaintiff-deadline-302976124.html",
+      "published": "2026-12-30T01:59:00Z",
+      "summary": "SAN DIEGO, Dec. 29, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Lennar Corporation (NYSE: LEN) common stock between February 7, 2025 and October 2, 2026, inclusive...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "LEN"
+      ],
+      "id": "6c19332eae86bf4f",
+      "fetched_at": "2026-12-30T02:17:45Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "NOW Investors Have Opportunity to Lead ServiceNow, Inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/now-investors-have-opportunity-to-lead-servicenow-inc-securities-fraud-lawsuit-302976082.html",
+      "published": "2026-12-30T01:59:00Z",
+      "summary": "NEW YORK, Dec. 29, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of ServiceNow, Inc. (NYSE: NOW) between July 22, 2026 and October 28, 2026, both dates inclusive (the \"Class Period\"), of the important February 11, 2027 lead...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NOW"
+      ],
+      "id": "e63fe0422f3f2bbd",
+      "fetched_at": "2026-12-30T02:17:45Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "securities fraud"
+        }
+      ]
+    },
     {
       "title": "New book offers insights into China's innovation-driven development, scholars in Mexico say",
       "url": "https://www.prnewswire.com/news-releases/new-book-offers-insights-into-chinas-innovation-driven-development-scholars-in-mexico-say-302976168.html",
