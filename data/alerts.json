@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T20:10:49Z",
+  "generated_at": "2026-12-31T01:16:48Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,183 @@
     }
   },
   "alerts": [
+    {
+      "id": "2fba46113aa3",
+      "key": "candidate:0001818502-26-000111",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: OppFi Inc. (OPFI)",
+      "message": "8-K din 2026-12-30, scor 8; cuvinte: merger agreement, agreement and plan of merger, termination fee",
+      "ticker": "OPFI",
+      "link": "https://www.sec.gov/Archives/edgar/data/1818502/000181850226000111/0001818502-26-000111-index.htm",
+      "created_at": "2026-12-31T01:16:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 13,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "8-K"
+    },
+    {
+      "id": "e971b17ec480",
+      "key": "candidate:0001213900-26-134057",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: VARONIS SYSTEMS INC (VRNS)",
+      "message": "8-K din 2026-12-30, scor 10; cuvinte: merger agreement, agreement and plan of merger, in cash, without interest",
+      "ticker": "VRNS",
+      "link": "https://www.sec.gov/Archives/edgar/data/1361113/000121390026134057/0001213900-26-134057-index.htm",
+      "created_at": "2026-12-31T01:16:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 13,
+        "ntfy": true
+      },
+      "score": 10,
+      "form": "8-K"
+    },
+    {
+      "id": "257c0611f9a0",
+      "key": "candidate:0001193125-26-515459",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: SURF AIR MOBILITY INC. (SRFM)",
+      "message": "8-K din 2026-12-30, scor 8; cuvinte: merger agreement, agreement and plan of merger, termination fee",
+      "ticker": "SRFM",
+      "link": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/0001193125-26-515459-index.htm",
+      "created_at": "2026-12-31T01:16:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 13,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "8-K"
+    },
+    {
+      "id": "5f2aef6b3221",
+      "key": "candidate:0001193125-26-515392",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: EagleRock Land, LLC (EROK)",
+      "message": "425 din 2026-12-30, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "EROK",
+      "link": "https://www.sec.gov/Archives/edgar/data/2104882/000119312526515392/0001193125-26-515392-index.htm",
+      "created_at": "2026-12-31T01:16:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 13,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "3c60f5328307",
+      "key": "candidate:0001193125-26-515386",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: EagleRock Land, LLC (EROK)",
+      "message": "8-K din 2026-12-30, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "EROK",
+      "link": "https://www.sec.gov/Archives/edgar/data/2104882/000119312526515386/0001193125-26-515386-index.htm",
+      "created_at": "2026-12-31T01:16:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 13,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "51a8b79112b2",
+      "key": "candidate:0001140361-26-049886",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: New Titan Holdings, Inc.",
+      "message": "S-4 din 2026-12-30, scor 10; cuvinte: merger agreement, tender offer, agreement and plan of merger, termination fee, hart-scott-rodino, exchange ratio",
+      "ticker": null,
+      "link": "https://www.sec.gov/Archives/edgar/data/2170196/000114036126049886/0001140361-26-049886-index.htm",
+      "created_at": "2026-12-31T01:16:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 13,
+        "ntfy": true
+      },
+      "score": 10,
+      "form": "S-4"
+    },
+    {
+      "id": "4374c09b7b9b",
+      "key": "candidate:0001104659-26-141742",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: FIRST CAPITAL INC (FCAP)",
+      "message": "S-4 din 2026-12-30, scor 9; cuvinte: merger agreement, tender offer, agreement and plan of merger, termination fee, exchange ratio",
+      "ticker": "FCAP",
+      "link": "https://www.sec.gov/Archives/edgar/data/1070296/000110465926141742/0001104659-26-141742-index.htm",
+      "created_at": "2026-12-31T01:16:48Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 13,
+        "ntfy": true
+      },
+      "score": 9,
+      "form": "S-4"
+    },
+    {
+      "id": "518fcde7e652",
+      "key": "spread_negative:PRTH-2026-09:2026-12-31",
+      "type": "spread_negative",
+      "severity": "warning",
+      "title": "PRTH: spread negativ (-0.49%)",
+      "message": "Prețul a depășit oferta – piața poate anticipa o ofertă mai mare sau datele sunt greșite.",
+      "ticker": "PRTH",
+      "link": null,
+      "created_at": "2026-12-31T01:16:48Z",
+      "notify": [
+        "ntfy"
+      ],
+      "notified": {
+        "ntfy": true
+      }
+    },
+    {
+      "id": "a8846a6bc420",
+      "key": "news:3a554c3db121065c",
+      "type": "news",
+      "severity": "info",
+      "title": "Știre despre CCC",
+      "message": "CCC Intelligent Solutions Stockholders Approve Acquisition by GTCR and Elliott",
+      "ticker": "CCC",
+      "link": "https://www.globenewswire.com/news-release/2026/12/30/3428654/0/en/ccc-intelligent-solutions-stockholders-approve-acquisition-by-gtcr-and-elliott.html",
+      "created_at": "2026-12-31T01:16:48Z",
+      "notify": [],
+      "notified": {}
+    },
     {
       "id": "a6e0291c0c16",
       "key": "candidate:0001753926-26-002532",

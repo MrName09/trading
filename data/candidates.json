@@ -1,7 +1,39 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T20:10:42Z",
+  "generated_at": "2026-12-31T01:16:43Z",
   "candidates": [
+    {
+      "accession": "0001818502-26-000111",
+      "form": "8-K",
+      "filed_date": "2026-12-30",
+      "company_name": "OppFi Inc.",
+      "cik": 1818502,
+      "ticker": "OPFI",
+      "all_tickers": [
+        "OPFI"
+      ],
+      "filer_name": "OppFi Inc.",
+      "filer_cik": 1818502,
+      "filer_ticker": "OPFI",
+      "items": [
+        "1.01",
+        "1.02",
+        "9.01"
+      ],
+      "score": 8,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee"
+      ],
+      "snippet": "opfi-20261229 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 DATE OF REPORT (Date of earliest event reported): December 29, 2026 OppFi Inc. (Exact Name of Registrant as Specified in its Charter) Delaware 001-39550 85-1648122 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 130 E. Randolph Street , Suite 3400 Chicago , Illinois 60601 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: ( 312 ) 212-8079 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d- 2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e- 4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbol Name of Each Exchange on Which Registered Class A common stock, par value $0.0001 per share OPFI The New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entry into a ",
+      "context": "…mination of a Material Definitive Agreement. As previously reported, on April 28, 2026, OppFi Inc., a Delaware corporation (“OppFi”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with BNCCORP, Inc., a Delaware corporation (“BNCC”), and Birch Merger Sub, LLC, a Delaware limit…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1818502/000181850226000111/0001818502-26-000111-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1818502/0001818502-26-000111.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-31T01:16:40Z",
+      "status": "new"
+    },
     {
       "accession": "0001753926-26-002532",
       "form": "8-K",
@@ -63,6 +95,47 @@
       "status": "new"
     },
     {
+      "accession": "0001213900-26-134057",
+      "form": "8-K",
+      "filed_date": "2026-12-30",
+      "company_name": "VARONIS SYSTEMS INC",
+      "cik": 1361113,
+      "ticker": "VRNS",
+      "all_tickers": [
+        "VRNS"
+      ],
+      "filer_name": "VARONIS SYSTEMS INC",
+      "filer_cik": 1361113,
+      "filer_ticker": "VRNS",
+      "items": [
+        "1.01",
+        "1.02",
+        "2.01",
+        "2.03",
+        "2.04",
+        "3.01",
+        "3.03",
+        "5.01",
+        "5.02",
+        "5.03",
+        "7.01",
+        "9.01"
+      ],
+      "score": 10,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "in cash, without interest"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 28, 2026 VARONIS SYSTEMS, INC. (Exact name of registrant as specified in its charter) Delaware 001-36324 57-1222280 (State or Other Jurisdiction of Incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 801 Brickell Avenue Miami , Florida 33131 (Address of Principal Executive Offices) (Zip Code) ( 877 ) 292-8767 (Registrant’s telephone number, including area code) N/A (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.001 per share VRNS The NASDAQ Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Introductory Note As previou",
+      "context": "…expressly set forth by specific reference in such filing. Item 9.01. Financial Statements and Exhibits. (d) Exhibits Exhibit Number Description 2.1* Agreement and Plan of Merger, dated as of October 15, 2026, by and among Varonis Systems, Inc., Proofpoint, Inc. and Vail Merger Sub, Inc. (incorporat…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1361113/000121390026134057/0001213900-26-134057-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1361113/0001213900-26-134057.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-31T01:16:39Z",
+      "status": "new"
+    },
+    {
       "accession": "0001213900-26-133826",
       "form": "8-K",
       "filed_date": "2026-12-30",
@@ -90,6 +163,99 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1788028/0001213900-26-133826.txt",
       "source": "current-feed",
       "found_at": "2026-12-30T20:10:41Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-515459",
+      "form": "8-K",
+      "filed_date": "2026-12-30",
+      "company_name": "SURF AIR MOBILITY INC.",
+      "cik": 1936224,
+      "ticker": "SRFM",
+      "all_tickers": [
+        "SRFM"
+      ],
+      "filer_name": "SURF AIR MOBILITY INC.",
+      "filer_cik": 1936224,
+      "filer_ticker": "SRFM",
+      "items": [
+        "1.01",
+        "1.02",
+        "2.03",
+        "3.02",
+        "7.01",
+        "9.01"
+      ],
+      "score": 8,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 23, 2026 SURF AIR MOBILITY INC. (Exact name of registrant as specified in its charter) Delaware 001-41759 36-5025592 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 5080 Spectrum Drive, STE 250W Addison , TX 75001 (Address of principal executive offices, including zip code) Registrant’s telephone number, including area code: ( 4 24 ) 3 32-5480 (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of Each Class: Trading Symbol(s) Name of Each Exchange on Which Registered: Common stock, par value $0.0001 per share SRFM New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01 Entr",
+      "context": "…☐ Item 1.01 Entry into a Material Definitive Agreement. Merger Agreement On December 28, 2026, Surf Air Mobility Inc. (the “Company”) entered into an Agreement and Plan of Merger (the “Merger Agreement”) by and among the Company, SAMTH Merger Sub I, Inc., a Delaware corporation and a wholly owned su…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526515459/0001193125-26-515459-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1936224/0001193125-26-515459.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-31T01:16:34Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-515392",
+      "form": "425",
+      "filed_date": "2026-12-30",
+      "company_name": "EagleRock Land, LLC",
+      "cik": 2104882,
+      "ticker": "EROK",
+      "all_tickers": [
+        "EROK"
+      ],
+      "filer_name": "EagleRock Land, LLC",
+      "filer_cik": 2104882,
+      "filer_ticker": "EROK",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "425 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of the Securities Exchange Act of 1934 Date of report (Date of earliest event reported): December 30, 2026 EagleRock Land, LLC (Exact name of registrant as specified in its charter) Texas 001-43288 41-3142321 (State or other jurisdiction of incorporation or organization) (Commission File Number) (I.R.S. Employer Identification No.) 9655 Katy Freeway, Suite 375 Houston, Texas 77024 (Address of principal executive offices) (Zip Code) Registrant’s Telephone Number, including Area Code: (713) 280-7002 Former Name or Former Address, if changed since last report: Not Applicable Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A shares representing limited liability company interests EROK New York Stock Exchange and NYSE Texas, Inc. Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuan",
+      "context": "…“EagleRock”), and EagleRock Land Operating, LLC, a Texas limited liability company and a subsidiary of the Company (“Company Opco”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Texas Pacific Land Corporation, a Texas corporation (“Parent”), New Titan Holdings, Inc., a…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2104882/000119312526515392/0001193125-26-515392-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2104882/0001193125-26-515392.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-31T01:16:33Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-515386",
+      "form": "8-K",
+      "filed_date": "2026-12-30",
+      "company_name": "EagleRock Land, LLC",
+      "cik": 2104882,
+      "ticker": "EROK",
+      "all_tickers": [
+        "EROK"
+      ],
+      "filer_name": "EagleRock Land, LLC",
+      "filer_cik": 2104882,
+      "filer_ticker": "EROK",
+      "items": [
+        "7.01",
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of the Securities Exchange Act of 1934 Date of report (Date of earliest event reported): December 30, 2026 EagleRock Land, LLC (Exact name of registrant as specified in its charter) Texas 001-43288 41-3142321 (State or other jurisdiction of incorporation or organization) (Commission File Number) (I.R.S. Employer Identification No.) 9655 Katy Freeway , Suite 375 Houston , Texas 77024 (Address of principal executive offices) (Zip Code) Registrant’s Telephone Number, including Area Code: ( 713 ) 280-7002 Former Name or Former Address, if changed since last report: Not Applicable Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A shares representing limited liability company interests EROK New York Stock Exchange and NYSE Texas, Inc. Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pur",
+      "context": "…“EagleRock”), and EagleRock Land Operating, LLC, a Texas limited liability company and a subsidiary of the Company (“Company Opco”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Texas Pacific Land Corporation, a Texas corporation (“Parent”), New Titan Holdings, Inc., a…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2104882/000119312526515386/0001193125-26-515386-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2104882/0001193125-26-515386.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-31T01:16:36Z",
       "status": "new"
     },
     {
@@ -146,6 +312,65 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/700565/0001171843-26-008313.txt",
       "source": "current-feed",
       "found_at": "2026-12-30T20:10:35Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001140361-26-049886",
+      "form": "S-4",
+      "filed_date": "2026-12-30",
+      "company_name": "New Titan Holdings, Inc.",
+      "cik": 2170196,
+      "ticker": null,
+      "all_tickers": [],
+      "filer_name": "New Titan Holdings, Inc.",
+      "filer_cik": 2170196,
+      "filer_ticker": null,
+      "items": [],
+      "score": 10,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger",
+        "termination fee",
+        "hart-scott-rodino",
+        "exchange ratio"
+      ],
+      "snippet": "TABLE OF CONTENTS As filed with the U.S. Securities and Exchange Commission on December 30, 2026 Registration Statement No. 333- UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM S-4 REGISTRATION STATEMENT UNDER THE SECURITIES ACT OF 1933 New Titan Holdings, Inc. (Exact name of registrant as specified in its charter) Texas 6792 43-3503960 (State or other jurisdiction of incorporation or organization) (Primary Standard Industrial Classification Code Number) (I.R.S. Employer Identification Number) 2699 Howell Street, Suite 800 Dallas, Texas 75204 (214) 969-5530 (Address, including zip code, and telephone number, including area code, of registrant’s principal executive offices) Micheal W. Dobbs SVP, General Counsel and Secretary 2699 Howell Street, Suite 800 Dallas, Texas 75204 (214) 969-5530 (Name, address, including zip code, and telephone number, including area code, of agent for service) Copies of all communications, including communications sent to agent for service, should be sent to: George J. Vlahakos Adam Cromie David Grubman Sidley Austin LLP 1000 Louisiana Street, Suite 5900 Houston, Texas 77002 (713) 495-4500 Greg Pipkin Jr. Chief Executive Officer EagleRock Land, LLC 9655 Katy Freeway, Suite 375 Houston, Texas 77024 (713) 280-7002 Michael S. Telle Lande A. Spottswood Scott D. Rubinsky Vinson & Elkins L.L.P. 845 Texas Avenue, Suite 4700 Houston, Texas 77002 (713) 758-2222 Approximate date of commencement of proposed sale of the securities to the public : As soon as practicable after this Registration Statement becomes effective and all other conditions to the proposed merger described in the enclosed proxy statement/prospectus have been satisfied or waived. If the securities being registered on this Form are being offered in connection with the formation of a holding company and there is compliance with General Instruction G, check the following box. ☐ If this Form is filed to register additional securities for an offering pursuan",
+      "context": "…k Shareholders”) take certain actions. On November 22, 2026, EagleRock and EagleRock Land Operating, LLC (“EagleRock Opco”) entered into that certain Agreement and Plan of Merger (the “Merger Agreement”) with TPL, New Titan Holdings, Inc. (“New TPL”), Titan Acquisition Corp. (“TPL Merger Sub”), Edin…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2170196/000114036126049886/0001140361-26-049886-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2170196/0001140361-26-049886.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-31T01:16:43Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001104659-26-141742",
+      "form": "S-4",
+      "filed_date": "2026-12-30",
+      "company_name": "FIRST CAPITAL INC",
+      "cik": 1070296,
+      "ticker": "FCAP",
+      "all_tickers": [
+        "FCAP"
+      ],
+      "filer_name": "FIRST CAPITAL INC",
+      "filer_cik": 1070296,
+      "filer_ticker": "FCAP",
+      "items": [],
+      "score": 9,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger",
+        "termination fee",
+        "exchange ratio"
+      ],
+      "snippet": "tm2628925-1_s4 - none - 35.9070427s Table of Contents As filed with the Securities and Exchange Commission on December 30, 2026 Registration No. 333-[ • ] ​ ​ ​ UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM S-4 REGISTRATION STATEMENT UNDER THE SECURITIES ACT OF 1933 ​ First Capital, Inc. (Exact name of registrant as specified in its charter) ​ Indiana ​ ​ ​ 6022 ​ ​ ​ 35-2056949 ​ ​ ​ (State or other jurisdiction of incorporation or organization) ​ ​ (Primary Standard Industrial Classification Code Number) ​ ​ (I.R.S. Employer Identification Number) ​ 220 Federal Drive NW, Corydon, Indiana 47112, (812) 738-2198 (Address, including zip code, and telephone number, including area code, of registrant’s principal executive offices) ​ Michael C. Frederick President and Chief Executive Officer First Capital, Inc. 220 Federal Drive NW, P.O. Box 130, Corydon, Indiana 47112 (812) 738-2198 (Name, address, including zip code, and telephone number, including area code, of agent for service) ​ Copies to : ​ Michael J. Messaglia, Esq. Krieg DeVault LLP One Indiana Square, Suite 2800 Indianapolis, Indiana 46204 ​ ​ Edward G. Olifer, Esq. Kilpatrick Townsend & Stockton LLP 701 Pennsylvania Avenue, NW, Suite 200 Washington, D.C. 20004 ​ Approximate date of commencement of proposed sale of the securities to the public: As soon as practicable after this Registration Statement becomes effective and upon satisfaction or waiver of all other conditions under the Merger Agreement described herein. If the securities being registered on this Form are being offered in connection with the formation of a holding company and there is compliance with General Instruction G, check the following box. ☐ If this Form is filed to register additional securities for an offering pursuant to Rule 462(b) under the Securities Act, check the following box and list the Securities Act registration statement number of the earlier effective registration statement for the same offerin",
+      "context": "…Indiana, Inc.: The boards of directors of First Bancorp of Indiana, Inc. (“First Bancorp”) and First Capital, Inc. (“First Capital”) have approved an Agreement and Plan of Merger, dated as of November 4, 2026 (the “Merger Agreement”), under which First Bancorp will merge with and into First Capital…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1070296/000110465926141742/0001104659-26-141742-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1070296/0001104659-26-141742.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-31T01:16:42Z",
       "status": "new"
     },
     {

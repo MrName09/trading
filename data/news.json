@@ -1,15 +1,748 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T20:10:48Z",
+  "generated_at": "2026-12-31T01:16:48Z",
   "feeds": {
-    "businesswire-all": "ok (3)",
+    "businesswire-all": "ok (5)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
     "globenewswire-public": "ok (20)",
-    "finnhub": "ok (28)"
+    "finnhub": "ok (26)"
   },
   "items": [
+    {
+      "title": "Robbins LLP Urges NOW Stockholders Who Lost Money Investing in ServiceNow, Inc. to Contact the Firm for Information About Leading the Class Action",
+      "url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-now-stockholders-who-lost-money-investing-in-servicenow-inc-to-contact-the-firm-for-information-about-leading-the-class-action-302976665.html",
+      "published": "2026-12-31T01:13:00Z",
+      "summary": "SAN DIEGO, Dec. 30, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a securities class action was filed on behalf of persons and entities that purchased or otherwise acquired ServiceNow, Inc. (NYSE: NOW) securities between July 22, 2026 and October 28,...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "NOW"
+      ],
+      "id": "de2c46d6e9e4c8d7",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Robbins LLP Urges RCAT Stockholders Who Lost Money Investing in Red Cat Holdings, Inc. to Contact the Firm for Information About Leading the Class Action",
+      "url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-rcat-stockholders-who-lost-money-investing-in-red-cat-holdings-inc-to-contact-the-firm-for-information-about-leading-the-class-action-302976662.html",
+      "published": "2026-12-31T01:09:00Z",
+      "summary": "SAN DIEGO, Dec. 30, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all investors who purchased or otherwise acquired Red Cat Holdings, Inc. (NASDAQ: RCAT) common stock between May 7, 2026 and November 16, 2026,...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "RCAT"
+      ],
+      "id": "0090c18b80eb51db",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Robbins LLP Urges INOD Stockholders Who Lost Money Investing in Innodata Inc. to Contact the Firm for Information About Leading the Class Action",
+      "url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-inod-stockholders-who-lost-money-investing-in-innodata-inc-to-contact-the-firm-for-information-about-leading-the-class-action-302976658.html",
+      "published": "2026-12-31T01:06:00Z",
+      "summary": "SAN DIEGO, Dec. 30, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all investors who purchased or otherwise acquired Innodata Inc. (NASDAQ: INOD) securities between February 26, 2026 and November 5, 2026. Innodata...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "INOD"
+      ],
+      "id": "115fe83def1aa12b",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "NASDAQ: HUBG INVESTIGATION ALERT: Hub Group, Inc. Investors are Encouraged to Contact Kessler Topaz Meltzer & Check, LLP",
+      "url": "https://www.prnewswire.com/news-releases/nasdaq-hubg-investigation-alert-hub-group-inc-investors-are-encouraged-to-contact-kessler-topaz-meltzer--check-llp-302976653.html",
+      "published": "2026-12-31T01:05:00Z",
+      "summary": "RADNOR, Pa., Dec. 30, 2026 /PRNewswire/ -- Kessler Topaz Meltzer & Check, LLP (www.ktmc.com), a nationally recognized securities litigation law firm, is investigating potential violations of the federal securities laws by Hub Group, Inc. (\"Hub\") (NASDAQ: HUBG) on behalf of investors who...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "HUBG"
+      ],
+      "id": "e960c688e192f74d",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "low",
+          "keyword": "investigation"
+        }
+      ]
+    },
+    {
+      "title": "CTVA INVESTOR DEADLINE: Corteva, Inc. Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before February 22, 2027 Deadline",
+      "url": "https://www.prnewswire.com/news-releases/ctva-investor-deadline-corteva-inc-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-february-22-2027-deadline-302976074.html",
+      "published": "2026-12-31T01:00:00Z",
+      "summary": "SAN DIEGO, Dec. 30, 2026 /PRNewswire/ -- Robbins Geller Rudman & Dowd LLP announces that purchasers or acquirers of Corteva, Inc. (NYSE: CTVA) securities between February 3, 2026 and November 11, 2026, both dates inclusive (the \"Class Period\"), have until February 22, 2027 to seek...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "CTVA"
+      ],
+      "id": "3c93e828d816cdcf",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "LG ELECTRONICS TO UNVEIL LG ONSPIRE AT CES 2027, PUTTING AI AT THE HEART OF THE VEHICLE",
+      "url": "https://www.prnewswire.com/news-releases/lg-electronics-to-unveil-lg-onspire-at-ces-2027-putting-ai-at-the-heart-of-the-vehicle-302975684.html",
+      "published": "2026-12-31T01:00:00Z",
+      "summary": "LG's AI Native Mobility Solutions Unify Intelligence Across the Vehicle, Accelerating the Transition From Software-Defined to AI-Defined Vehicles News Summary LG Electronics will introduce LG Onspire at CES® 2027, a new umbrella identity for its AI Native Mobility Solutions that connects...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9aa4897a76bba198",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "LG ELECTRONICS TO UNVEIL LG ONSPIRE AT CES 2027, PUTTING AI AT THE HEART OF THE VEHICLE",
+      "url": "https://www.prnewswire.com/news-releases/lg-electronics-to-unveil-lg-onspire-at-ces-2027-putting-ai-at-the-heart-of-the-vehicle-302975686.html",
+      "published": "2026-12-31T01:00:00Z",
+      "summary": "LG's AI Native Mobility Solutions Unify Intelligence Across the Vehicle, Accelerating the Transition From Software-Defined to AI-Defined Vehicles News Summary LG Electronics will introduce LG Onspire at CES® 2027, a new umbrella identity for its AI Native Mobility Solutions that connects...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "2599846828956028",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NMPA Accepts Leads Biolabs' IND Application for Innovative Trispecific Antibody LBL-066, Advancing Next-Generation 4-1BB Co-Stimulation Immuno-Oncology Pipeline Toward Clinical Development",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428712/0/en/nmpa-accepts-leads-biolabs-ind-application-for-innovative-trispecific-antibody-lbl-066-advancing-next-generation-4-1bb-co-stimulation-immuno-oncology-pipeline-toward-clinical-devel.html",
+      "published": "2026-12-31T00:57:00Z",
+      "summary": "NANJING, China, Dec. 30, 2026 (GLOBE NEWSWIRE) -- Nanjing Leads Biolabs Co., Ltd. (\"Leads Biolabs\" or the \"Company,\" Stock Code: 9887.HK) today announced that China's National Medical Products Administration (NMPA) has accepted its investigational new drug (IND) application for LBL-066, a trispecific antibody for solid tumors, moving the company's next-generation 4-1BB co-stimulation innovative candidate one step closer to clinical evaluation.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4247aca04e602c62",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Nootropics Depot Explains the Fermentation Science Behind InfiniFiber's Eleven-Fiber Formula",
+      "url": "https://www.prnewswire.com/news-releases/nootropics-depot-explains-the-fermentation-science-behind-infinifibers-eleven-fiber-formula-302976728.html",
+      "published": "2026-12-31T00:40:00Z",
+      "summary": "The company breaks down where each fiber ferments in the colon, what gut bacteria make from it, and a clinical trial replicated this fall on the formula's lead ingredient. TEMPE, Ariz., Dec. 30, 2026 /PRNewswire/ -- Fiber supplements are usually compared by a single number, grams per...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cae78ca89de753a6",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Dallas Private Jeweler Hartley Vandar Emerges as a Global Social Media Sensation",
+      "url": "https://www.prnewswire.com/news-releases/dallas-private-jeweler-hartley-vandar-emerges-as-a-global-social-media-sensation-302976727.html",
+      "published": "2026-12-31T00:32:00Z",
+      "summary": "The independent fine and high jewelry house is captivating millions worldwide, cultivating a devoted international following by pulling back the curtain on one of the world's most traditionally discreet industries. DALLAS, Dec. 30, 2026 /PRNewswire/ -- A once discreet, referral-only...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "839613974d910432",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "INVESTOR DEADLINE: Cerebras Systems Inc. (CBRS) Investors with Substantial Losses May Seek to Lead the Cerebras Class Action Lawsuit Before February 22, 2027 Deadline",
+      "url": "https://www.prnewswire.com/news-releases/investor-deadline-cerebras-systems-inc-cbrs-investors-with-substantial-losses-may-seek-to-lead-the-cerebras-class-action-lawsuit-before-february-22-2027-deadline-302976072.html",
+      "published": "2026-12-31T00:30:00Z",
+      "summary": "SAN DIEGO, Dec. 30, 2026 /PRNewswire/ -- Robbins Geller Rudman & Dowd LLP announces that purchasers of Cerebras Systems Inc. (NASDAQ: CBRS) Class A common stock pursuant or traceable to the registration statement issued in connection with Cerebras's May 14, 2026 initial public offering...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CBRS"
+      ],
+      "id": "4eb164aa01d3d78f",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Did FMC Corporation Insiders Breach their Fiduciary Duties to Shareholders?",
+      "url": "https://www.prnewswire.com/news-releases/did-fmc-corporation-insiders-breach-their-fiduciary-duties-to-shareholders-302976624.html",
+      "published": "2026-12-31T00:09:00Z",
+      "summary": "Long-term FMC shareholders are encouraged to click here to learn about their rights and options. Shareholders are urged to contact the firm immediately at no cost or obligation, as there may be limited time to enforce your rights. We would handle the matter on a contingent fee basis,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e5fda73c13f57fd8",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Applied Aerospace & Defense, Inc. (AADX) Class Action Lawsuit Seeks Recovery for Investors; February 22, 2027 Deadline- Contact Kessler Topaz Meltzer & Check, LLP",
+      "url": "https://www.prnewswire.com/news-releases/applied-aerospace--defense-inc-aadx-class-action-lawsuit-seeks-recovery-for-investors-february-22-2027-deadline--contact-kessler-topaz-meltzer--check-llp-302976654.html",
+      "published": "2026-12-31T00:05:00Z",
+      "summary": "Did you buy AADX common stock pursuant and/or traceable to the Registration Statement issued in connection with the June 3, 2026 IPO? Affected AADX Investor Summary Who: Applied Aerospace & Defense, Inc. (NYSE: AADX) What: Securities fraud class action lawsuit filed Class Period: Pursuant...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "AADX"
+      ],
+      "id": "625f33372cf442be",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Blaize Closes $2.3 Million Senior Secured Convertible Note Financing",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428704/0/en/blaize-closes-2-3-million-senior-secured-convertible-note-financing.html",
+      "published": "2026-12-31T00:00:00Z",
+      "summary": "Blaize announced a senior secured convertible note financing of approximately $2.3 million from existing investors to support liquidity.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d8dde817611fdc2a",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ATREG Announces Completion of Stratacache's Eugene, Oregon Fab Sale to Analog Devices",
+      "url": "http://www.businesswire.com/news/home/20261221648061/en/ATREG-Announces-Completion-of-Stratacaches-Eugene-Oregon-Fab-Sale-to-Analog-Devices/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2026-12-30T23:40:00Z",
+      "summary": "SEATTLE--(BUSINESS WIRE)-- #acquisition--ATREG, Inc. today announced the sale of Stratacache's semiconductor manufacturing facility in Eugene, Oregon, to Analog Devices, Inc. (ADI).",
+      "source": "finnhub:BusinessWire",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "4d2a0e7e3f685a3a",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Former Dealership General Manager Launches AI Shopping Agent to Give Everyone a Friend in the Car Business",
+      "url": "https://www.prnewswire.com/news-releases/former-dealership-general-manager-launches-ai-shopping-agent-to-give-everyone-a-friend-in-the-car-business-302976720.html",
+      "published": "2026-12-30T23:28:00Z",
+      "summary": "After nearly 24 years teaching people how to sell cars, automotive executive Chris J. Martinez is using artificial intelligence to help consumers understand how to buy them. SAN ANTONIO, Dec. 29, 2026 /PRNewswire/ -- CarLocal.io today announced the launch of Ask CarLocal, an AI-powered...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "930777febffd5518",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Historic Law Makes Epilepsy a National Priority: President Trump Signs National Plan for Epilepsy Act",
+      "url": "https://www.prnewswire.com/news-releases/historic-law-makes-epilepsy-a-national-priority-president-trump-signs-national-plan-for-epilepsy-act-302976712.html",
+      "published": "2026-12-30T23:17:00Z",
+      "summary": "Epilepsy community celebrates a bipartisan law and looks ahead to implementation WASHINGTON, Dec. 30, 2026 /PRNewswire/ -- Today, President Trump signed the National Plan for Epilepsy Act (S. 494) into law, a historic milestone for the nearly 3.4 million Americans living with epilepsy,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "edf4dbd22f6cf93a",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Grey Matters Health Announces Delay in Filing Annual Financial Statements",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428701/0/en/grey-matters-health-announces-delay-in-filing-annual-financial-statements.html",
+      "published": "2026-12-30T23:17:00Z",
+      "summary": "VANCOUVER, British Columbia, Dec. 30, 2026 (GLOBE NEWSWIRE) -- Grey Matters Health Inc. (the “ Company ” or “ Grey Matters ”) (CSE: GREY) (FRANKFURT: AGW0) (OTC: AGNPF), a Canadian healthcare company, announces that its audited annual financial statements for the year ended August 31, 2026, the related management’s discussion and analysis and the related Chief Executive Officer and Chief Financial Officer certifications (collectively, the “ Annual Filings ”) has not been filed as required under Canadian securities legislation by the required filing deadline of December 29, 2026 (the “ Filing D",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "cf0727b56d31650a",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "BNCCORP and OppFi Mutually Terminate Acquisition Agreement",
+      "url": "https://www.prnewswire.com/news-releases/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-302976697.html",
+      "published": "2026-12-30T23:01:00Z",
+      "summary": "BISMARCK, N.D., Dec. 30, 2026 /PRNewswire/ -- BNCCORP, INC. (OTCQX Markets: BNCC) (\"BNCC\") announced today that it had entered into a mutual termination agreement and release (\"Termination Agreement\") with OppFi, Inc. (\"OppFi\") and Birch Merger Sub, LLC (\"Merger Sub\") regarding the...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "dc3fe9f9a5e1e1b0",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Trinzic and Caris Life Sciences Set to Join S&P SmallCap 600",
+      "url": "https://www.prnewswire.com/news-releases/trinzic-and-caris-life-sciences-set-to-join-sp-smallcap-600-302976693.html",
+      "published": "2026-12-30T22:57:00Z",
+      "summary": "NEW YORK, Dec. 30, 2026 /PRNewswire/ -- S&P Dow Jones Indices will make the following changes to the S&P SmallCap 600: Trinzic, Inc. (NYSE: TZIC) will be added to the S&P SmallCap 600 effective prior to the opening of trading on Monday, January 4, 2027, replacing Papa John's International...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "TZIC"
+      ],
+      "id": "bafe4e46531f4ef1",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html",
+      "published": "2026-12-30T22:45:00Z",
+      "summary": "MINNEAPOLIS, Dec. 30, 2026 /PRNewswire/ -- Luminate Bank today announced it has entered into an agreement to acquire strategic assets of Interlinc Mortgage Services, LLC, the Houston-based national mortgage lender known for its loan originator network, high customer satisfaction and...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [],
+      "id": "ae1a9f9c672534f5",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Stryker Corporation (SYK) Faces Securities Class Action Amid Questions About Inari Being \"Fully Operational\"",
+      "url": "https://www.prnewswire.com/news-releases/stryker-corporation-syk-faces-securities-class-action-amid-questions-about-inari-being-fully-operational-302976567.html",
+      "published": "2026-12-30T22:45:00Z",
+      "summary": "SAN FRANCISCO, Dec. 30, 2026 /PRNewswire/ -- Stryker Corporation (NYSE: SYK) and certain of its executives face a securities class action lawsuit after the company revealed ongoing problems with Inari Medical, the clot-removal device company Stryker bought in February 2025 for about $80...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "SYK"
+      ],
+      "id": "6f8976fef6ebc8b6",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "NVDA DEADLINE ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors on New Reporting Regarding Extended Payment Terms Amid Securities Class Action and Regulatory Scrutiny",
+      "url": "https://www.prnewswire.com/news-releases/nvda-deadline-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302976563.html",
+      "published": "2026-12-30T22:38:00Z",
+      "summary": "SAN FRANCISCO, Dec. 30, 2026 /PRNewswire/ -- Hagens Berman alerts investors in NVIDIA Corporation (NASDAQ: NVDA) to new reporting examining Nvidia's use of extended payment terms—including agreements giving major customers up to 364 days to pay for high-end AI chips—as the firm continues...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NVDA"
+      ],
+      "id": "555b4e831054c7bd",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "ServiceNow (NOW) Faces Securities Class Action Amid Surprise cRPO Sequential Growth Slowdown, $42 Billion Market Value Erased - Hagens Berman",
+      "url": "https://www.prnewswire.com/news-releases/servicenow-now-faces-securities-class-action-amid-surprise-crpo-sequential-growth-slowdown-42-billion-market-value-erased--hagens-berman-302976565.html",
+      "published": "2026-12-30T22:33:00Z",
+      "summary": "SAN FRANCISCO, Dec. 30, 2026 /PRNewswire/ -- ServiceNow (NYSE: NOW) and certain executives face a securities class action in the wake of a massive 27% fall in the price of the stock on October 29, 2026. The move lower wiped out roughly $42 billion of the company's market value in a single...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NOW"
+      ],
+      "id": "843dfe5a767a10c8",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Veea and NovaGen Longevity Complete Combination to Build an AI-Powered Longevity and Regenerative Medicine Platform",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428688/0/en/veea-and-novagen-longevity-complete-combination-to-build-an-ai-powered-longevity-and-regenerative-medicine-platform.html",
+      "published": "2026-12-30T22:15:00Z",
+      "summary": "NovaGen’s cellular rejuvenation science joins Veea’s edge AI technology; first clinic opening and digital health pilot targeted for 2027 NovaGen’s cellular rejuvenation science joins Veea’s edge AI technology; first clinic opening and digital health pilot targeted for 2027",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "dafe6e9a9d512995",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "First Digital and First Digital Acquisition Corp Announce Confidential Submission of Draft Registration Statement on Form F-4 in Connection with Proposed Business Combination",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428685/0/en/first-digital-and-first-digital-acquisition-corp-announce-confidential-submission-of-draft-registration-statement-on-form-f-4-in-connection-with-proposed-business-combination.html",
+      "published": "2026-12-30T22:05:00Z",
+      "summary": "HONG KONG SAR and NEW YORK, Dec. 30, 2026 (GLOBE NEWSWIRE) -- First Digital Group Limited (together with its subsidiaries, “First Digital”) and First Digital Acquisition Corp Ltd. (Nasdaq: FDGX) (“FDGX”), formerly known as CSLM Digital Asset Acquisition Corp III, Ltd, today announced the confidential submission of a draft registration statement on Form F-4 (the “Registration Statement”) with the U.S. Securities and Exchange Commission (the “SEC”) by CSLM III Holdings, LTD, a newly formed Cayman Islands exempted company (the “Listed Company”). First Digital is the group behind the FDUSD stablec",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "FDGX"
+      ],
+      "id": "861348651063b27c",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "EnCharge AI's Analog Core Exceeds 300 TOPS/W, Over 10 Times the Efficiency of Digital Cores",
+      "url": "http://www.businesswire.com/news/home/20261230148191/en/EnCharge-AIs-Analog-Core-Exceeds-300-TOPSW-Over-10-Times-the-Efficiency-of-Digital-Cores/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-30T22:03:00Z",
+      "summary": "SANTA CLARA, Calif.--(BUSINESS WIRE)--EnCharge AI announced that its EN3T, the company’s first 3 nm analog in-memory computing test chip, achieved over 300 TOPS/W (trillions of operations per second per watt) in the compute core. At 8-bit precision, this represents well beyond 10 times the compute efficiency of comparable digital technology at the same node, and is about three times the compute-core efficiency of the company's 16 nm EN100 silicon, while providing the bit-level accuracy required",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "af853a1c9cc6c5e0",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "MARKSMEN ANNOUNCES CREATION OF NEW CONTROL PERSON AND DEBT SETTLEMENT",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428683/36633/en/marksmen-announces-creation-of-new-control-person-and-debt-settlement.html",
+      "published": "2026-12-30T22:01:00Z",
+      "summary": "CALGARY, ALBERTA, Dec. 30, 2026 (GLOBE NEWSWIRE) -- Marksmen Energy Inc. (\" Marksmen \" or the \" Company \") announces that, further to its news releases of August 7 and September 21, 2026, the TSX Venture Exchange (\" TSXV \") conditionally accepted a proposed debt settlement (the \" Debt Settlement \") with Conex Services Inc. (\" Conex \"), a company wholly owned by Glenn Walsh, an insider of the Company, subject to receipt of the approval of the disinterested shareholders of the Company to the creation of Glenn Walsh as a \"Control Person\" (as such term is defined in the policies of the TSXV) of Ma",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f8d481148b6e8126",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Patagonia Gold Announces Increase to Loan Facility, Extension of Maturity Date and Capitalization of Interest",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428679/0/en/patagonia-gold-announces-increase-to-loan-facility-extension-of-maturity-date-and-capitalization-of-interest.html",
+      "published": "2026-12-30T22:00:00Z",
+      "summary": "VANCOUVER, British Columbia, Dec. 30, 2026 (GLOBE NEWSWIRE) -- Patagonia Gold Corp. (“Patagonia” or the “Company”) (TSXV: PGDC) is pleased to announce that it has entered into an agreement with Cantomi Capital Ltd. (“Cantomi”) to increase the maximum aggregate amount of the Cantomi Loan (as defined below) to US$65 million, extend its maturity date to December 31, 2028, and capitalize accrued and unpaid interest as at December 31, 2026.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bbb50438087156cc",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Opus One Announces Closing of $2.16 Million Flow-Through Unit Private Placement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428680/0/en/opus-one-announces-closing-of-2-16-million-flow-through-unit-private-placement.html",
+      "published": "2026-12-30T22:00:00Z",
+      "summary": "MONTREAL, Dec. 30, 2026 (GLOBE NEWSWIRE) -- Opus One Gold Corporation (OOR: TSXV) ( “Opus One” or the “Company” ), is pleased to announce that it has completed a closing under the non-brokered private placement previously announced on December 11, 2026 (the “Offering” ). In this closing, the Company issued 43,200,000 flow-through units (the “FT Units” ) at a price of $0.05 per FT Unit for aggregate gross proceeds of $2,160,000. No hard cash units were issued in this closing. Each FT Unit is comprised of one common share of the Company issued on a flow-through basis (an “FT Share” ) and one-hal",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "1c1dd6ecd0c6e5af",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Osisko Gold Announces Resumption of MSC Construction Activities at the Cariboo Gold Project",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428681/0/en/osisko-gold-announces-resumption-of-msc-construction-activities-at-the-cariboo-gold-project.html",
+      "published": "2026-12-30T22:00:00Z",
+      "summary": "TORONTO, Dec. 30, 2026 (GLOBE NEWSWIRE) -- Osisko Gold Group Inc. (NYSE: OGG, TSXV: OGG) (\" Osisko Gold \" or the \" Company \") is pleased to announce the resumption of certain construction activities at the Mine Site Complex (the \" MSC \") at the Cariboo Gold Project (the \" Project \") following receipt of an authorization from the British Columbia Ministry of Energy, Mines and Petroleum Resources (the \" EMPR \"). This follows the temporary pause announced by the Company on December 15, 2026.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fca4bc808d855b90",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hub Group Receives Nasdaq Approval for Continued Listing and Extension to Complete Delayed Filings",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428682/0/en/hub-group-receives-nasdaq-approval-for-continued-listing-and-extension-to-complete-delayed-filings.html",
+      "published": "2026-12-30T22:00:00Z",
+      "summary": "Announces Formal Engagement of BDO as Independent Auditor for 2026 Announces Formal Engagement of BDO as Independent Auditor for 2026",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "4fdcff2318b5e2aa",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ContextLogic Advances gChem Acquisition with Launch of Backstopped $650 Million Rights Offering Priced at $9.00 per Share",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428676/0/en/contextlogic-advances-gchem-acquisition-with-launch-of-backstopped-650-million-rights-offering-priced-at-9-00-per-share.html",
+      "published": "2026-12-30T21:46:00Z",
+      "summary": "OAKLAND, Calif., Dec. 30, 2026 (GLOBE NEWSWIRE) -- ContextLogic Holdings Inc. (OTCQB: LOGC) (the “ Company ,” “ we ” or “ our ”) today announced the launch of a $650 million rights offering to holders of its common stock, par value $0.0001 per share (“ ContextLogic Common Stock ”) at $9.00 per share (the “ Rights Offering ”). The proceeds of the Rights Offering will be used to fund a portion of the purchase price for the Company’s previously announced acquisition of EagleTree-Gaylord Holdings Corp. and its subsidiaries (collectively, “ gChem ”), the Company’s second platform acquisition follow",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "75de0f2eda10d5d3",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Falco Announces Closing of Its Senior Debt Transactions",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428675/0/en/falco-announces-closing-of-its-senior-debt-transactions.html",
+      "published": "2026-12-30T21:46:00Z",
+      "summary": "MONTRÉAL, Dec. 30, 2026 (GLOBE NEWSWIRE) -- Falco Resources Ltd. (TSX.V: FPC) (“ Falco ” or the “ Corporation ”) confirms that the transactions previously announced on November 30, 2026 and December 1, 2026, with each of OR Royalties Inc. (“ OR Royalties ”) and Glencore Canada Corporation (“ Glencore ”) have successfully closed and will be effective as of December 31, 2026.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "62fed4d5d471439c",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Falco annonce la clôture de transactions visant ses dettes de premier rang",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428675/0/fr/falco-annonce-la-cl%C3%B4ture-de-transactions-visant-ses-dettes-de-premier-rang.html",
+      "published": "2026-12-30T21:46:00Z",
+      "summary": "MONTRÉAL, 30 déc. 2026 (GLOBE NEWSWIRE) -- Ressources Falco Ltée (TSX.V : FPC) (« Falco » ou la « Société ») confirme que les transactions annoncées le 30 novembre 2026 et le 1er décembre 2026 et devant intervenir avec Redevances OR Inc. (« Redevances OR ») et Glencore Canada Corporation (« Glencore ») ont été conclues avec succès, avec prise d’effet le 31 décembre 2026.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bfe314828717815b",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "American Industrial Technologies Executes Definitive Merger Agreement to Go Public on Nasdaq Through $450 Million Merger with SIM Acquisition Corp. I",
+      "url": "https://www.prnewswire.com/news-releases/american-industrial-technologies-executes-definitive-merger-agreement-to-go-public-on-nasdaq-through-450-million-merger-with-sim-acquisition-corp-i-302976632.html",
+      "published": "2026-12-30T21:45:00Z",
+      "summary": "All-stock merger values American Industrial Technologies, Inc.'s (\"AIT\") equity at $450 million: 45,000,000 shares of SIM Acquisition Corp. I (\"SIMA\") to be issued to AIT holders at a valuation of $10.00 per share Combined company to be renamed AIT Group, Inc. and expected to trade on...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "a2940e3fc745a984",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Innospec Schedules Fourth Quarter 2026 Earnings Release and Conference Call",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428674/0/en/innospec-schedules-fourth-quarter-2026-earnings-release-and-conference-call.html",
+      "published": "2026-12-30T21:45:00Z",
+      "summary": "ENGLEWOOD, Colo., Dec. 30, 2026 (GLOBE NEWSWIRE) -- Innospec Inc. (NASDAQ: IOSP) today announced that it will release fourth quarter 2026 earnings results on Thursday, February 11, 2027 after market close. Following the release of its results, Patrick S. Williams, President and Chief Executive Officer, and Ian Cleminson, Executive Vice President and Chief Financial Officer, will host an interactive conference call on Friday, February 12, 2027, at 9:00 a.m. ET.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "IOSP"
+      ],
+      "id": "101e310b1b7a6358",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SRX Global Announces Date of 2027 Annual Stockholders Meeting",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428672/0/en/srx-global-announces-date-of-2027-annual-stockholders-meeting.html",
+      "published": "2026-12-30T21:35:00Z",
+      "summary": "TAMPA, Fla., Dec. 30, 2026 (GLOBE NEWSWIRE) -- SRX Global Inc. (NYSE American: SRXH) (the “Company” or \" SRX \" ) , today announced that its 2027 Annual Meeting of Stockholders (the “Annual Meeting”) will be held on Friday, April 16, 2027.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "SRXH"
+      ],
+      "id": "92aebe153694d2c7",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Winning Catering Group, Inc. Completes Merger with Operator of Wing Nin Cart Noodles",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428667/0/en/winning-catering-group-inc-completes-merger-with-operator-of-wing-nin-cart-noodles.html",
+      "published": "2026-12-30T21:30:00Z",
+      "summary": "HONG KONG, Dec. 30, 2026 (GLOBE NEWSWIRE) -- Winning Catering Group, Inc. (formerly LiquidValue Development Inc.) (OTC: WNHK) (the “Company”) today announced completion of its previously announced merger (the “Merger”) with Winning Catering Management Limited, a British Virgin Islands company (“WCML”) that operates Wing Nin Cart Noodles (“Wing Nin”). Under the Acquisition Agreement and Plan of Merger dated May 30, 2025, LVD Merger Corp., a wholly owned subsidiary of the Company, merged into WCML, which survived as a wholly owned subsidiary. Wing Nin is now the Company’s principal business.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "0b17548bbc0561cf",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Winning Catering Group, Inc. 完成與「永年士多」車仔麵營運商之合併",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428667/0/zh-hant/winning-catering-group-inc-%E5%AE%8C%E6%88%90%E8%88%87-%E6%B0%B8%E5%B9%B4%E5%A3%AB%E5%A4%9A-%E8%BB%8A%E4%BB%94%E9%BA%B5%E7%87%9F%E9%81%8B%E5%95%86%E4%B9%8B%E5%90%88%E4%BD%B5.html",
+      "published": "2026-12-30T21:30:00Z",
+      "summary": "香港, Dec. 31, 2026 (GLOBE NEWSWIRE) -- Winning Catering Group, Inc.（前稱 LiquidValue Development Inc.）（場外交易市場代碼：WNHK）（下稱「本公司」）今日宣佈，已完成先前公佈與英屬維爾京群島公司 Winning Catering Management Limited（下稱「WCML」）之合併交易（下稱「合併」）。WCML 負責營運香港車仔麵品牌「永年士多」（Wing Nin Cart Noodles，下稱「永年車仔麵」）。根據日期為2025年5月30日之《收購協議及合併計劃》，本公司旗下全資附屬公司 LVD Merger Corp. 已併入 WCML，而 WCML 作為存續公司並成為本公司之全資附屬公司。永年車仔麵現為本公司之主要業務。",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [],
+      "id": "c25f04899bb92289",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NIP Group Inc. Issues 2027 Letter to Shareholders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428666/0/en/nip-group-inc-issues-2027-letter-to-shareholders.html",
+      "published": "2026-12-30T21:30:00Z",
+      "summary": "Building a Stronger Foundation on Our Path to Profitability Building a Stronger Foundation on Our Path to Profitability",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "d739d04252d7abee",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Winning Catering Group, Inc. Completes Merger with Operator of Wing Nin Cart Noodles",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428669/0/en/winning-catering-group-inc-completes-merger-with-operator-of-wing-nin-cart-noodles.html",
+      "published": "2026-12-30T21:30:00Z",
+      "summary": "HONG KONG, Dec. 30, 2026 (GLOBE NEWSWIRE) -- Winning Catering Group, Inc. (formerly LiquidValue Development Inc.) (OTC: WNHK) (the “Company”) today announced completion of its previously announced merger (the “Merger”) with Winning Catering Management Limited, a British Virgin Islands company (“WCML”) that operates Wing Nin Cart Noodles (“Wing Nin”). Under the Acquisition Agreement and Plan of Merger dated May 30, 2025, LVD Merger Corp., a wholly owned subsidiary of the Company, merged into WCML, which survived as a wholly owned subsidiary. Wing Nin is now the Company’s principal business.",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "25c362177358ba1c",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NIP Group Inc. Reports First Half of Fiscal Year 2026 Unaudited Financial Results",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428670/0/en/nip-group-inc-reports-first-half-of-fiscal-year-2026-unaudited-financial-results.html",
+      "published": "2026-12-30T21:30:00Z",
+      "summary": "Net Revenues of US$44.9 Million and Net Loss Narrows by 68.4% Year over Year Esports Teams Operation Revenue Grew 14.5% with Improved Gross Margin as NIP Group Advances Mining Fleet Upgrades",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a2dace9b8658d951",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "BGL Announces the Sale of Total Military Management to Third Harbor Partners",
+      "url": "https://www.prnewswire.com/news-releases/bgl-announces-the-sale-of-total-military-management-to-third-harbor-partners-302976623.html",
+      "published": "2026-12-30T21:19:00Z",
+      "summary": "Tech-enabled logistics platform supporting U.S. servicemember relocation programs CLEVELAND, Dec. 30, 2026 /PRNewswire/ -- Brown Gibbons Lang & Company (BGL), a leading independent investment bank and financial advisory firm, is pleased to announce the sale of Total Military Management...",
+      "source": "prnewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "101f209734c75340",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Backblaze to Participate in the 29th Annual Needham Growth Conference",
+      "url": "http://www.businesswire.com/news/home/20261230378496/en/Backblaze-to-Participate-in-the-29th-Annual-Needham-Growth-Conference/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-30T21:08:00Z",
+      "summary": "SAN FRANCISCO--(BUSINESS WIRE)--Backblaze, Inc. (Nasdaq: BLZE), the capacity tier for AI, today announced participation in the following investor conference: 29th Annual Needham Growth Conference, Virtual. Marc Suidan, CFO of Backblaze, will participate in one-on-one meetings on Friday, January 15, 2027. About Backblaze Backblaze is the capacity tier for AI, providing object storage with the throughput and economics required for AI data pipelines. Two decades of hardware, software, and operatio",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "BLZE"
+      ],
+      "id": "c53428214e295fae",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
+    {
+      "title": "CCC Intelligent Solutions Stockholders Approve Acquisition by GTCR and Elliott",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428654/0/en/ccc-intelligent-solutions-stockholders-approve-acquisition-by-gtcr-and-elliott.html",
+      "published": "2026-12-30T21:05:00Z",
+      "summary": "CHICAGO, Dec. 30, 2026 (GLOBE NEWSWIRE) -- CCC Intelligent Solutions Holdings Inc. (NASDAQ:CCC) (“CCC” or the “Company”), a leading SaaS and AI platform provider for the multi-trillion-dollar insurance economy, today announced that its stockholders voted to approve the proposed merger led by GTCR, a leading private equity firm, with participation from Elliott Investment Management L.P., at a special meeting of the Company’s stockholders.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger",
+        "acquisition"
+      ],
+      "tickers": [
+        "CCC"
+      ],
+      "id": "3a554c3db121065c",
+      "fetched_at": "2026-12-31T01:16:48Z",
+      "risk_tags": []
+    },
     {
       "title": "TRIPLE ONE METALS SIGNS DEFINITIVE AGREEMENT TO ACQUIRE 300 MINERAL CLAIMS COVERING 7,500 HECTARES, MORE THAN DOUBLING ITS CALEDONIA BROOK PROJECT IN CENTRAL NEWFOUNDLAND",
       "url": "https://www.globenewswire.com/news-release/2026/12/30/3428638/0/en/triple-one-metals-signs-definitive-agreement-to-acquire-300-mineral-claims-covering-7-500-hectares-more-than-doubling-its-caledonia-brook-project-in-central-newfoundland.html",
