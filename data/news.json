@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T01:16:48Z",
+  "generated_at": "2026-12-31T01:38:57Z",
   "feeds": {
     "businesswire-all": "ok (5)",
     "prnewswire-ma": "ok (20)",
@@ -10,6 +10,56 @@
     "finnhub": "ok (26)"
   },
   "items": [
+    {
+      "title": "Ameren Missouri proposes fuel cell projects to support growing energy needs",
+      "url": "https://www.prnewswire.com/news-releases/ameren-missouri-proposes-fuel-cell-projects-to-support-growing-energy-needs-302976738.html",
+      "published": "2026-12-31T01:36:00Z",
+      "summary": "Key Takeaways Ameren Missouri is proposing three fuel cell generation facilities in St. Louis, Jefferson and St. Francois counties. Fuel cells provide around-the-clock electricity through an electrochemical process rather than combustion. The proposed facilities would operate quietly and...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0f31cb4c4505cb75",
+      "fetched_at": "2026-12-31T01:38:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "DFSK Marks a Decade in Tunisia, Reaffirms Long-Term Commitment to the Market",
+      "url": "https://www.prnewswire.com/news-releases/dfsk-marks-a-decade-in-tunisia-reaffirms-long-term-commitment-to-the-market-302976736.html",
+      "published": "2026-12-31T01:27:00Z",
+      "summary": "The anniversary celebration brought together customers, dealers and industry partners to reflect on 10 years of growth and discuss the evolving needs of Tunisian drivers. TUNIS, Tunisia, Dec. 31, 2026 /PRNewswire/ -- DFSK celebrated its 10th anniversary in Tunisia at its showroom in Aïn...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bc4ee3091260cc47",
+      "fetched_at": "2026-12-31T01:38:56Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Robbins LLP Urges SRXH Stockholders Who Lost Money Investing in SRX Global Inc. to Contact the Firm for Information About Leading the Class Action",
+      "url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-srxh-stockholders-who-lost-money-investing-in-srx-global-inc-to-contact-the-firm-for-information-about-leading-the-class-action-302976670.html",
+      "published": "2026-12-31T01:16:00Z",
+      "summary": "SAN DIEGO, Dec. 30, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons and entities that purchased or otherwise acquired SRX Global Inc. f/k/a SRx Health Solutions, Inc. (NYSE American: SRXH) common stock...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "SRXH"
+      ],
+      "id": "31a482b0d8972558",
+      "fetched_at": "2026-12-31T01:38:56Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
     {
       "title": "Robbins LLP Urges NOW Stockholders Who Lost Money Investing in ServiceNow, Inc. to Contact the Firm for Information About Leading the Class Action",
       "url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-now-stockholders-who-lost-money-investing-in-servicenow-inc-to-contact-the-firm-for-information-about-leading-the-class-action-302976665.html",
