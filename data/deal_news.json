@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T01:59:37Z",
+  "generated_at": "2026-12-31T20:29:34Z",
   "deals": {
     "PRTH-2026-09": {
       "ticker": "PRTH",
@@ -83,6 +83,20 @@
       "target_name": "RXO, Inc.",
       "aliases": [],
       "items": [
+        {
+          "id": "https://finnhub.io/api/news?id=6395ce0ffec0950dae719febffd226a4b28f1f48653efe4519e95658504a492a",
+          "title": "RXO (NYSE:RXO) Breakout Setup: Strong Technical Trend Meets Tight Consolidation",
+          "source": "finnhub:ChartMill",
+          "published": "2026-12-31T12:40:32Z",
+          "url": "https://finnhub.io/api/news?id=6395ce0ffec0950dae719febffd226a4b28f1f48653efe4519e95658504a492a",
+          "summary": "RXO stock pairs a ChartMill 10/10 technical rating with a tight breakout setup near resistance, offering defined support and risk levels for traders.",
+          "match_score": 5,
+          "match_reasons": [
+            "ticker în titlu",
+            "Finnhub (știri pe companie)"
+          ],
+          "risk_tags": []
+        },
         {
           "id": "https://finnhub.io/api/news?id=2d55ce95a86b807517a1b42ca0ad1501d1da32469d398b9a845d0ceb779c0f33",
           "title": "These 3 Freight Dividend Stocks Have More Than 70 Combined Years of Consecutive Dividend Growth",
@@ -240,7 +254,7 @@
     }
   },
   "finnhub_last": {
-    "PRTH": "2026-12-30T20:10:48Z",
-    "RXO": "2026-12-30T20:10:48Z"
+    "PRTH": "2026-12-31T20:29:34Z",
+    "RXO": "2026-12-31T20:29:34Z"
   }
 }

@@ -1,7 +1,167 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T01:59:31Z",
+  "generated_at": "2026-12-31T20:29:28Z",
   "candidates": [
+    {
+      "accession": "0001753926-26-002554",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "company_name": "CLEARONE INC",
+      "cik": 840715,
+      "ticker": "CLRO",
+      "all_tickers": [
+        "CLRO"
+      ],
+      "filer_name": "CLEARONE INC",
+      "filer_cik": 840715,
+      "filer_ticker": "CLRO",
+      "items": [
+        "7.01",
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "clro-20261231.htm UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of the Securities Exchange Act of 1934 Date of report (Date of earliest event reported): December 31, 2026 ( December 30, 2026) ClearOne, Inc. (Exact name of registrant as specified in its charter) Nevada 001-33660 87-0398877 (State or Other Jurisdiction of Incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 7533 S Center View Ct. # 5311 , West Jordan , Utah 84084 (Address of principal executive offices) (Zip Code) +1 ( 801 ) 975-7200 (Registrant’s telephone number, including area code) Not applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communication pursuant to Rule 13e-4 (c) under the Exchange Act (17 CFR 240.13e-4 (c) ) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Securities Registered Pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.001 CLRO The NASDAQ Capi",
+      "context": "…ion of the Company’s pending merger with Cortigent, Inc. (“Cortigent”), a wholly owned subsidiary of Vivani Medical, Inc. (“Vivani”), pursuant to the Agreement and Plan of Merger dated as of July 1, 2026 (the “Merger Agreement”). Nasdaq has reserved the ticker symbol “CRGT” for the combined company’…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002554/0001753926-26-002554-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/840715/0001753926-26-002554.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-31T20:29:26Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-134194",
+      "form": "425",
+      "filed_date": "2026-12-31",
+      "company_name": "SIM Acquisition Corp. I",
+      "cik": 2014982,
+      "ticker": "SIMA",
+      "all_tickers": [
+        "SIMA",
+        "SIMAW",
+        "SIMAU"
+      ],
+      "filer_name": "SIM Acquisition Corp. I",
+      "filer_cik": 2014982,
+      "filer_ticker": "SIMA",
+      "items": [],
+      "score": 8,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 24, 2026 SIM Acquisition Corp. I (Exact name of registrant as specified in its charter) Cayman Islands 001-42164 35-2838851 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 725 Fifth Avenue, 22nd Floor, New York, New York 10022 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (833) 746-2001 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Units, each consisting of one Class A ordinary share and one-half of one redeemable warrant SIMAU The Nasdaq Stock Market LLC Class A ordinary shares, par value $0.0001 per share SIMA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share SIMAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapte",
+      "context": "…p. I, a Cayman Islands exempted company (together with its successors, including after the Domestication (as defined below), “ SIM ”) entered into an Agreement and Plan of Merger (the “ Merger Agreement ”) with AIT Merger Sub Inc., a Nevada corporation and a wholly-owned subsidiary of SIM ( “ Merger…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026134194/0001213900-26-134194-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2014982/0001213900-26-134194.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-31T20:29:22Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-134192",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "company_name": "SIM Acquisition Corp. I",
+      "cik": 2014982,
+      "ticker": "SIMA",
+      "all_tickers": [
+        "SIMA",
+        "SIMAW",
+        "SIMAU"
+      ],
+      "filer_name": "SIM Acquisition Corp. I",
+      "filer_cik": 2014982,
+      "filer_ticker": "SIMA",
+      "items": [
+        "1.01",
+        "7.01",
+        "9.01"
+      ],
+      "score": 8,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 24, 2026 SIM Acquisition Corp. I (Exact name of registrant as specified in its charter) Cayman Islands 001-42164 35-2838851 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 725 Fifth Avenue , 22nd Floor , New York , New York 10022 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: ( 833 ) 746-2001 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Units, each consisting of one Class A ordinary share and one-half of one redeemable warrant SIMAU The Nasdaq Stock Market LLC Class A ordinary shares, par value $0.0001 per share SIMA The Nasdaq Stock Market LLC Warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share SIMAW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this c",
+      "context": "…p. I, a Cayman Islands exempted company (together with its successors, including after the Domestication (as defined below), “ SIM ”) entered into an Agreement and Plan of Merger (the “ Merger Agreement ”) with AIT Merger Sub Inc., a Nevada corporation and a wholly-owned subsidiary of SIM ( “ Merger…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026134192/0001213900-26-134192-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2014982/0001213900-26-134192.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-31T20:29:28Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-515956",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "company_name": "BCB BANCORP INC",
+      "cik": 1228454,
+      "ticker": "BCBP",
+      "all_tickers": [
+        "BCBP"
+      ],
+      "filer_name": "BCB BANCORP INC",
+      "filer_cik": 1228454,
+      "filer_ticker": "BCBP",
+      "items": [
+        "3.03",
+        "5.03",
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "8-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 30, 2026 BCB BANCORP, INC. (Exact name of registrant as specified in its charter) Delaware 0-50275 26-0065262 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 104-110 Avenue C Bayonne , New Jersey 07002 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (800) 680-6872 Not Applicable (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.01 par value BCBP The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Introductory Note. On December 30, 2026, BCB Bancorp",
+      "context": "…t of the Reincorporation Merger, BCB Delaware continues to be named “BCB Bancorp, Inc.” The rights and obligations of the parties are set forth in an Agreement and Plan of Merger and Reincorporation, dated as of December 30, 2026, by and between BCB New Jersey and BCB Delaware (the “Merger Agreement…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1228454/000119312526515956/0001193125-26-515956-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1228454/0001193125-26-515956.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-31T20:29:24Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-515557",
+      "form": "S-4",
+      "filed_date": "2026-12-31",
+      "company_name": "Targa Resources Corp.",
+      "cik": 1389170,
+      "ticker": "TRGP",
+      "all_tickers": [
+        "TRGP"
+      ],
+      "filer_name": "Targa Resources Corp.",
+      "filer_cik": 1389170,
+      "filer_ticker": "TRGP",
+      "items": [],
+      "score": 15,
+      "matched_keywords": [
+        "merger agreement",
+        "tender offer",
+        "agreement and plan of merger",
+        "in cash, without interest",
+        "to be acquired by",
+        "termination fee",
+        "hart-scott-rodino",
+        "exchange ratio"
+      ],
+      "snippet": "S-4 Table of Contents As filed with the Securities and Exchange Commission on December 30, 2026 Registration No. 333- SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 Form S-4 REGISTRATION STATEMENT UNDER THE SECURITIES ACT OF 1933 TARGA RESOURCES CORP. (Exact name of registrant as specified in its charter) Delaware 4922 20-3701075 (State or other jurisdiction of incorporation or organization) (Primary Standard Industrial Classification Code Number) (I.R.S. Employer Identification Number) 811 Louisiana St., Suite 2100 Houston, Texas 77002 (713) 584-1000 (Address, including zip code, and telephone number, including area code, of registrant’s principal executive offices) Benjamin J. Branstetter Chief Financial Officer Targa Resources Corp. 811 Louisiana St., Suite 2100 Houston, Texas 77002 (713) 584-1000 (Name, address, including zip code, and telephone number, including area code, of agent for service) With copies to: Ryan J. Maierson Clayton M. Heery Latham & Watkins LLP 811 Main Street, Suite 3700 Houston, Texas 77002 (713) 546-5400 Lindsay Ellis General Counsel, Chief Compliance Officer & Corporate Secretary Kinetik Holdings Inc. 2700 Post Oak Blvd., Suite 300 Houston, Texas 77056 (713) 621-7330 Keith Fullenweider Scott D. Rubinsky Sang Hun Lee Vinson & Elkins L.L.P. 845 Texas Avenue, Suite 4700 Houston, Texas 77002 (713) 758-2222 Approximate date of commencement of proposed sale of the securities to the public : As soon as practicable after this registration statement is declared effective and the satisfaction or waiver of all other conditions to the closing of the mergers described herein. If the securities being registered on this Form are being offered in connection with the formation of a holding company and there is compliance with General Instruction G, check the following box: ☐ If this Form is filed to register additional securities for an offering pursuant to Rule 462(b) under the Securities Act, check the following box and list the Securities A",
+      "context": "…VERY IMPORTANT Dear Stockholder of Kinetik Holdings Inc.: Kinetik Holdings Inc. (“Kinetik”) and Targa Resources Corp. (“Targa”) have entered into an Agreement and Plan of Merger, dated as of November 29, 2026 (the “Merger Agreement”), which provides for Kinetik and Kinetik Holdings LP (“Kinetik Opc…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526515557/0001193125-26-515557-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1389170/0001193125-26-515557.txt",
+      "source": "current-feed",
+      "found_at": "2026-12-31T20:29:28Z",
+      "status": "new"
+    },
     {
       "accession": "0001818502-26-000111",
       "form": "8-K",

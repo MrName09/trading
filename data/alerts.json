@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T01:59:37Z",
+  "generated_at": "2026-12-31T20:29:35Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,124 @@
     }
   },
   "alerts": [
+    {
+      "id": "e23949b0bc7f",
+      "key": "candidate:0001753926-26-002554",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: CLEARONE INC (CLRO)",
+      "message": "8-K din 2026-12-31, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "CLRO",
+      "link": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002554/0001753926-26-002554-index.htm",
+      "created_at": "2026-12-31T20:29:35Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 13,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "546cf691a53d",
+      "key": "candidate:0001213900-26-134194",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: SIM Acquisition Corp. I (SIMA)",
+      "message": "425 din 2026-12-31, scor 8; cuvinte: merger agreement, agreement and plan of merger, termination fee",
+      "ticker": "SIMA",
+      "link": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026134194/0001213900-26-134194-index.htm",
+      "created_at": "2026-12-31T20:29:35Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 13,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "425"
+    },
+    {
+      "id": "208fa8894ee7",
+      "key": "candidate:0001213900-26-134192",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: SIM Acquisition Corp. I (SIMA)",
+      "message": "8-K din 2026-12-31, scor 8; cuvinte: merger agreement, agreement and plan of merger, termination fee",
+      "ticker": "SIMA",
+      "link": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026134192/0001213900-26-134192-index.htm",
+      "created_at": "2026-12-31T20:29:35Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 13,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "8-K"
+    },
+    {
+      "id": "c10a0056b6bb",
+      "key": "candidate:0001193125-26-515956",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: BCB BANCORP INC (BCBP)",
+      "message": "8-K din 2026-12-31, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "BCBP",
+      "link": "https://www.sec.gov/Archives/edgar/data/1228454/000119312526515956/0001193125-26-515956-index.htm",
+      "created_at": "2026-12-31T20:29:35Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 13,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "1453771b80da",
+      "key": "candidate:0001193125-26-515557",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Targa Resources Corp. (TRGP)",
+      "message": "S-4 din 2026-12-31, scor 15; cuvinte: merger agreement, tender offer, agreement and plan of merger, in cash, without interest, to be acquired by, termination fee",
+      "ticker": "TRGP",
+      "link": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526515557/0001193125-26-515557-index.htm",
+      "created_at": "2026-12-31T20:29:35Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 13,
+        "ntfy": true
+      },
+      "score": 15,
+      "form": "S-4"
+    },
+    {
+      "id": "8462cdd2e9c4",
+      "key": "news:2d08556103280ab1",
+      "type": "news",
+      "severity": "info",
+      "title": "Știre despre BPAC",
+      "message": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination",
+      "ticker": "BPAC",
+      "link": "https://www.prnewswire.com/news-releases/blueport-acquisition-ltd-and-singauto-inc-announce-shareholder-approval-of-business-combination-302976778.html",
+      "created_at": "2026-12-31T20:29:35Z",
+      "notify": [],
+      "notified": {}
+    },
     {
       "id": "2fba46113aa3",
       "key": "candidate:0001818502-26-000111",
