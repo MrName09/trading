@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T01:38:57Z",
+  "generated_at": "2026-12-31T01:59:37Z",
   "feeds": {
     "businesswire-all": "ok (5)",
     "prnewswire-ma": "ok (20)",
@@ -10,6 +10,19 @@
     "finnhub": "ok (26)"
   },
   "items": [
+    {
+      "title": "Variation to CEO Employment Agreement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428714/0/en/variation-to-ceo-employment-agreement.html",
+      "published": "2026-12-31T01:39:00Z",
+      "summary": "PERTH, Australia, Dec. 31, 2026 (GLOBE NEWSWIRE) -- FireFly Metals Ltd (ASX, TSX: FFM, OTCQX: FFMFF) ( FireFly or the Company ) advises, in accordance with ASX Listing Rule 3.16.4, that it has entered into a variation to the employment agreement of its Chief Executive Officer, Darren Cooke.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0c89a904041ec5af",
+      "fetched_at": "2026-12-31T01:59:36Z",
+      "risk_tags": []
+    },
     {
       "title": "Ameren Missouri proposes fuel cell projects to support growing energy needs",
       "url": "https://www.prnewswire.com/news-releases/ameren-missouri-proposes-fuel-cell-projects-to-support-growing-energy-needs-302976738.html",

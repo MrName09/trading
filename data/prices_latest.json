@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T01:38:53Z",
+  "generated_at": "2026-12-31T01:59:33Z",
   "prices": {
     "AAPL": {
       "ticker": "AAPL",
@@ -79,7 +79,7 @@
       "price": 8.09,
       "source": "alpaca",
       "quote_time": "2026-12-30T20:59:53.24405619Z",
-      "fetched_at": "2026-12-31T01:38:53Z",
+      "fetched_at": "2026-12-31T01:59:32Z",
       "cross_check": {
         "source": "finnhub",
         "price": 8.1,
@@ -92,7 +92,7 @@
       "price": 29.64,
       "source": "alpaca",
       "quote_time": "2026-12-30T20:59:42.262240396Z",
-      "fetched_at": "2026-12-31T01:38:53Z",
+      "fetched_at": "2026-12-31T01:59:32Z",
       "cross_check": {
         "source": "finnhub",
         "price": 29.63,
