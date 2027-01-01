@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T01:52:10Z",
+  "generated_at": "2027-01-01T02:14:03Z",
   "feeds": {
     "businesswire-all": "ok (1)",
     "prnewswire-ma": "ok (20)",
@@ -10,6 +10,32 @@
     "finnhub": "ok (30)"
   },
   "items": [
+    {
+      "title": "Li Auto Inc. December 2026 Delivery Update",
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3428964/0/en/li-auto-inc-december-2026-delivery-update.html",
+      "published": "2027-01-01T02:10:00Z",
+      "summary": "BEIJING, China, Jan. 01, 2027 (GLOBE NEWSWIRE) -- Li Auto Inc. (“Li Auto” or the “Company”) (Nasdaq: LI; HKEX: 2015), a leader in China’s new energy vehicle market, today announced that it delivered 41,553 vehicles in December 2026, bringing its full-year deliveries to 409,264. As of December 31, 2026, Li Auto’s cumulative deliveries reached 1,949,479.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "38ffdce319e96aef",
+      "fetched_at": "2027-01-01T02:14:02Z",
+      "risk_tags": []
+    },
+    {
+      "title": "XPENG Announces Vehicle Delivery Results for December and Full Year 2026",
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3428963/0/en/xpeng-announces-vehicle-delivery-results-for-december-and-full-year-2026.html",
+      "published": "2027-01-01T02:07:00Z",
+      "summary": "GUANGZHOU, China, Dec. 31, 2026 (GLOBE NEWSWIRE) -- XPeng Inc. (“XPENG” or the “Company,” NYSE: XPEV and HKEX: 9868), a leading global Physical AI company, today announced its vehicle delivery results for December and full year 2026.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "af30e4d6599b1fb6",
+      "fetched_at": "2027-01-01T02:14:02Z",
+      "risk_tags": []
+    },
     {
       "title": "CVRX Deadline: CVRX Investors Have Opportunity to Lead CVRx, Inc. Securities Fraud Lawsuit",
       "url": "https://www.prnewswire.com/news-releases/cvrx-deadline-cvrx-investors-have-opportunity-to-lead-cvrx-inc-securities-fraud-lawsuit-302977153.html",
