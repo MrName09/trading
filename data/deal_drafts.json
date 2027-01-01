@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T20:29:29Z",
+  "generated_at": "2027-01-01T01:35:38Z",
   "processed": {
     "0001213900-26-128465": {
       "status": "ok",
@@ -377,6 +377,30 @@
     "0001193125-26-515956": {
       "status": "ok",
       "at": "2026-12-31T20:29:29Z"
+    },
+    "0001628280-26-081611": {
+      "status": "ok",
+      "at": "2027-01-01T01:35:37Z"
+    },
+    "0001477932-26-007858": {
+      "status": "ok",
+      "at": "2027-01-01T01:35:37Z"
+    },
+    "0001213900-26-134660": {
+      "status": "ok",
+      "at": "2027-01-01T01:35:37Z"
+    },
+    "0001213900-26-134616": {
+      "status": "ok",
+      "at": "2027-01-01T01:35:37Z"
+    },
+    "0001193125-26-516382": {
+      "status": "ok",
+      "at": "2027-01-01T01:35:38Z"
+    },
+    "0001108426-26-000076": {
+      "status": "ok",
+      "at": "2027-01-01T01:35:38Z"
     }
   },
   "extractor_version": 1,
@@ -483,6 +507,405 @@
     {
       "extractor_version": 1,
       "target_name": {
+        "value": "GoPro, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/0001628280-26-081611-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "GPRO",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/0001628280-26-081611-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Action Acquisitions LLC",
+        "snippet": "its previously announced merger with Starman Optical, Inc., a subsidiary of Action Acquisitions LLC (“Parent”), pursuant to the Agreement and Plan of Merger, dated September 1, 2026, by and",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/0001628280-26-081611-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/0001628280-26-081611-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/0001628280-26-081611-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/0001628280-26-081611-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": "2026-12-31",
+        "snippet": "1.01 is incorporated herein by reference. Item 8.01. Other Events. On December 31, 2026, the Company issued a press release announcing that the special meeting of Company stockholders (the",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/0001628280-26-081611-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/0001628280-26-081611-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/0001628280-26-081611-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001628280-26-081611",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/0001628280-26-081611-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1500435/0001628280-26-081611.txt",
+      "origin": "candidate",
+      "cik": 1500435,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2027-01-01T01:35:37Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "ASP Isotopes Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007858/0001477932-26-007858-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "ASPI",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007858/0001477932-26-007858-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "ASP Isotopes Inc.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007858/0001477932-26-007858-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007858/0001477932-26-007858-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007858/0001477932-26-007858-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007858/0001477932-26-007858-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": "2026-12-31",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007858/0001477932-26-007858-index.htm",
+        "note": "Estimată din data depunerii 8-K (Item 1.01)."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007858/0001477932-26-007858-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007858/0001477932-26-007858-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data anunțului: încredere mic – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001477932-26-007858",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007858/0001477932-26-007858-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1921865/0001477932-26-007858.txt",
+      "origin": "candidate",
+      "cik": 1921865,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2027-01-01T01:35:37Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Zoned Properties, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "ZDPY",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Zoned Properties, Inc.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": "Skylark",
+        "snippet": "– (1,258 ) Net Cash Used In Investing Activities – (1,258 ) Cash Flows From Financing Activities: Proceeds from Skylark loan - net 94,200 95,000 Proceeds from notes payable 83,919 50,000 Repayment",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm",
+        "note": "Sursă de finanțare menționată în document."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": "2026-12-18",
+        "snippet": "“Signing 8-K”) by Zoned Properties, Inc. (the “Company”), on December 18, 2026, the Company entered into an Agreement and Plan of Merger (the “Merger Agreement”), dated as of December 18, 2026, by",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm",
+        "note": "Data semnării acordului; anunțul public poate fi în ziua lucrătoare următoare."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data anunțului: încredere mediu – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001213900-26-134660",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1279620/0001213900-26-134660.txt",
+      "origin": "candidate",
+      "cik": 1279620,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2027-01-01T01:35:37Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "ENDRA Life Sciences Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026134616/0001213900-26-134616-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "NDRA",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026134616/0001213900-26-134616-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "ENDRA Life Sciences Inc.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026134616/0001213900-26-134616-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026134616/0001213900-26-134616-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026134616/0001213900-26-134616-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "unknown",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026134616/0001213900-26-134616-index.htm",
+        "note": "Nu s-a putut stabili tipul contraprestației."
+      },
+      "consideration_label": "necunoscut",
+      "announced_date": {
+        "value": "2026-12-31",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026134616/0001213900-26-134616-index.htm",
+        "note": "Estimată din data depunerii 8-K (Item 1.01)."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026134616/0001213900-26-134616-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026134616/0001213900-26-134616-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mic – verifică.",
+        "Data anunțului: încredere mic – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație necunoscut – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001213900-26-134616",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026134616/0001213900-26-134616-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1681682/0001213900-26-134616.txt",
+      "origin": "candidate",
+      "cik": 1681682,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2027-01-01T01:35:37Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
         "value": "SIM Acquisition Corp. I",
         "snippet": null,
         "confidence": "mare",
@@ -584,6 +1007,138 @@
     {
       "extractor_version": 1,
       "target_name": {
+        "value": "Shoals Technologies Group, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526516382/0001193125-26-516382-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "SHLS",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526516382/0001193125-26-516382-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Blackstone Inc.",
+        "snippet": "alternatives. In August 2021, Array obtained a commitment from funds managed by an affiliate of Blackstone Inc. (“Blackstone”) to purchase up to $500 million of Array preferred stock. Array drew",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526516382/0001193125-26-516382-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526516382/0001193125-26-516382-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526516382/0001193125-26-516382-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”. Formulări speciale: range."
+      },
+      "consideration_type": {
+        "value": "stock",
+        "snippet": "prior to the effective time of the Merger (the “Effective Time”), 1.6931 shares (the “Exchange Ratio”) of common stock, par value $0.001 per share, of Array (“Array common stock”), with cash",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526516382/0001193125-26-516382-index.htm",
+        "note": null
+      },
+      "consideration_label": "acțiuni",
+      "announced_date": {
+        "value": "2026-11-04",
+        "snippet": "executed Amendment No. 6 to the Array Credit Agreement. Later on November 4, 2026, the parties issued a joint press release announcing the transaction and held an announcement webcast. On the",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526516382/0001193125-26-516382-index.htm",
+        "note": "Data comunicatului de presă care anunță tranzacția."
+      },
+      "closing_period": {
+        "value": "first quarter of 2027",
+        "snippet": "stockholders at the Array Special Meeting, the transaction is expected to close in the first quarter of 2027. However, neither Array nor Shoals can predict the actual date on which the Merger will",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526516382/0001193125-26-516382-index.htm",
+        "note": null
+      },
+      "proposed_close_date": {
+        "value": "2027-03-31",
+        "snippet": "stockholders at the Array Special Meeting, the transaction is expected to close in the first quarter of 2027. However, neither Array nor Shoals can predict the actual date on which the Merger will",
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526516382/0001193125-26-516382-index.htm",
+        "note": "Estimare prudentă: sfârșitul perioadei menționate."
+      },
+      "milestones": [
+        {
+          "snippet": "are cordially invited to attend a virtual-only special meeting of stockholders of Array Technologies, Inc. (“Array”) to be held on February 3, 2027, at 10:00 a.m. Eastern Time (the “Array Special",
+          "confidence": "mare",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526516382/0001193125-26-516382-index.htm",
+          "note": null,
+          "type": "shareholder_meeting",
+          "label": "Adunarea acționarilor",
+          "date": "2027-02-03"
+        },
+        {
+          "snippet": "(the “HSR Act”) (which waiting period the Federal Trade Commission (the “FTC”) terminated effective December 3, 2026), and any commitment to, or agreement with, any governmental entity to delay",
+          "confidence": "mare",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526516382/0001193125-26-516382-index.htm",
+          "note": null,
+          "type": "hsr_expiry",
+          "label": "Expirarea perioadei de așteptare HSR",
+          "date": "2026-12-03"
+        },
+        {
+          "snippet": "consent. Either company may also terminate the Merger Agreement if the Merger has not been completed by May 4, 2027 (the “initial outside date”). However, if on the initial outside date all of",
+          "confidence": "mediu",
+          "verify": true,
+          "url": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526516382/0001193125-26-516382-index.htm",
+          "note": null,
+          "type": "outside_date",
+          "label": "Data limită din contract (outside date)",
+          "date": "2027-05-04"
+        }
+      ],
+      "flags": [
+        "range"
+      ],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Documentul conține un interval de preț (ex. „$6.00 – $6.15”) – de obicei o propunere, nu oferta finală.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație acțiuni – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001193125-26-516382",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-31",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526516382/0001193125-26-516382-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1831651/0001193125-26-516382.txt",
+      "origin": "candidate",
+      "cik": 1831651,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": true,
+      "created_at": "2027-01-01T01:35:38Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
         "value": "BCB BANCORP INC",
         "snippet": null,
         "confidence": "mare",
@@ -679,6 +1234,106 @@
       "is_amendment": false,
       "truncated": false,
       "created_at": "2026-12-31T20:29:29Z"
+    },
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "TXNM ENERGY INC",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1108426/000110842626000076/0001108426-26-000076-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "TXNM",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1108426/000110842626000076/0001108426-26-000076-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Troy ParentCo, LLC",
+        "snippet": "or are being converted. As previously disclosed, on May 18, 2025, the Company, Troy ParentCo, LLC (the “Parent”), and Troy Merger Sub Inc. (the “Merger Sub”), entered into an Agreement and Plan",
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1108426/000110842626000076/0001108426-26-000076-index.htm",
+        "note": "Nume extras automat – verifică identitatea cumpărătorului."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1108426/000110842626000076/0001108426-26-000076-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1108426/000110842626000076/0001108426-26-000076-index.htm",
+        "note": "Nu am găsit o formulare clară de tipul „$X per share in cash”."
+      },
+      "consideration_type": {
+        "value": "stock",
+        "snippet": "Period”). The Convertible Notes are convertible at a conversion rate of 22.5789 shares of common stock per $1,000 principal amount of Convertible Notes, which is equivalent to a conversion",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1108426/000110842626000076/0001108426-26-000076-index.htm",
+        "note": null
+      },
+      "consideration_label": "acțiuni",
+      "announced_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1108426/000110842626000076/0001108426-26-000076-index.htm",
+        "note": "Nu am găsit data anunțului."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1108426/000110842626000076/0001108426-26-000076-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1108426/000110842626000076/0001108426-26-000076-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: negăsit – completează manual.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Data anunțului: negăsit – completează manual.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": null,
+      "excluded_reason": "Contraprestație acțiuni – exclusă din calcul (doar tranzacțiile 100% cash primesc propunere).",
+      "accession": "0001108426-26-000076",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1108426/000110842626000076/0001108426-26-000076-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1108426/0001108426-26-000076.txt",
+      "origin": "candidate",
+      "cik": 1108426,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2027-01-01T01:35:38Z"
     },
     {
       "extractor_version": 1,

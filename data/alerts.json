@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T20:29:35Z",
+  "generated_at": "2027-01-01T01:35:42Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,284 @@
     }
   },
   "alerts": [
+    {
+      "id": "00488990b8eb",
+      "key": "candidate:0001829126-26-014041",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: OceanLight Acquisition Corp (OCLT)",
+      "message": "425 din 2026-12-31, scor 4; cuvinte: agreement and plan of merger",
+      "ticker": "OCLT",
+      "link": "https://www.sec.gov/Archives/edgar/data/2137679/000182912626014041/0001829126-26-014041-index.htm",
+      "created_at": "2027-01-01T01:35:42Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 14,
+        "ntfy": true
+      },
+      "score": 4,
+      "form": "425"
+    },
+    {
+      "id": "4b7424d8759f",
+      "key": "candidate:0001829126-26-014040",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: OceanLight Acquisition Corp (OCLT)",
+      "message": "8-K din 2026-12-31, scor 4; cuvinte: agreement and plan of merger",
+      "ticker": "OCLT",
+      "link": "https://www.sec.gov/Archives/edgar/data/2137679/000182912626014040/0001829126-26-014040-index.htm",
+      "created_at": "2027-01-01T01:35:42Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 14,
+        "ntfy": true
+      },
+      "score": 4,
+      "form": "8-K"
+    },
+    {
+      "id": "a37ab31bd8ef",
+      "key": "candidate:0001628280-26-081611",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: GoPro, Inc. (GPRO)",
+      "message": "8-K din 2026-12-31, scor 8; cuvinte: merger agreement, agreement and plan of merger, termination fee",
+      "ticker": "GPRO",
+      "link": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/0001628280-26-081611-index.htm",
+      "created_at": "2027-01-01T01:35:42Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 14,
+        "ntfy": true
+      },
+      "score": 8,
+      "form": "8-K"
+    },
+    {
+      "id": "8553da6a04b8",
+      "key": "candidate:0001493152-26-059136",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Eos SENOLYTIX, Inc. (MTXL)",
+      "message": "8-K din 2026-12-31, scor 5; cuvinte: merger agreement, agreement and plan of merger, exchange ratio",
+      "ticker": "MTXL",
+      "link": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226059136/0001493152-26-059136-index.htm",
+      "created_at": "2027-01-01T01:35:42Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 14,
+        "ntfy": true
+      },
+      "score": 5,
+      "form": "8-K"
+    },
+    {
+      "id": "2a45c99329d1",
+      "key": "candidate:0001477932-26-007859",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: ENDRA Life Sciences Inc. (NDRA)",
+      "message": "425 din 2026-12-31, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "NDRA",
+      "link": "https://www.sec.gov/Archives/edgar/data/1681682/000147793226007859/0001477932-26-007859-index.htm",
+      "created_at": "2027-01-01T01:35:42Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 14,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "4c73a1156b8f",
+      "key": "candidate:0001477932-26-007858",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: ASP Isotopes Inc. (ASPI)",
+      "message": "8-K din 2026-12-31, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "ASPI",
+      "link": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007858/0001477932-26-007858-index.htm",
+      "created_at": "2027-01-01T01:35:42Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 14,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "0a8295cfbc6e",
+      "key": "candidate:0001213900-26-134660",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Zoned Properties, Inc. (ZDPY)",
+      "message": "8-K din 2026-12-31, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "ZDPY",
+      "link": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm",
+      "created_at": "2027-01-01T01:35:42Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 14,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "23a90813f268",
+      "key": "candidate:0001213900-26-134620",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: ENDRA Life Sciences Inc. (NDRA)",
+      "message": "425 din 2026-12-31, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "NDRA",
+      "link": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026134620/0001213900-26-134620-index.htm",
+      "created_at": "2027-01-01T01:35:42Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 14,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "cd195aea7e88",
+      "key": "candidate:0001213900-26-134616",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: ENDRA Life Sciences Inc. (NDRA)",
+      "message": "8-K din 2026-12-31, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "NDRA",
+      "link": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026134616/0001213900-26-134616-index.htm",
+      "created_at": "2027-01-01T01:35:42Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 14,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
+    {
+      "id": "84b616ed59dc",
+      "key": "candidate:0001193125-26-516382",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Shoals Technologies Group, Inc. (SHLS)",
+      "message": "DEFM14A din 2026-12-31, scor 7; cuvinte: merger agreement, agreement and plan of merger, termination fee, hart-scott-rodino, exchange ratio",
+      "ticker": "SHLS",
+      "link": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526516382/0001193125-26-516382-index.htm",
+      "created_at": "2027-01-01T01:35:42Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 14,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "DEFM14A"
+    },
+    {
+      "id": "97562447d41f",
+      "key": "candidate:0001193125-26-516374",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: SYNLOGIC, INC. (SYBX)",
+      "message": "425 din 2026-12-31, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "SYBX",
+      "link": "https://www.sec.gov/Archives/edgar/data/1527599/000119312526516374/0001193125-26-516374-index.htm",
+      "created_at": "2027-01-01T01:35:42Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 14
+      },
+      "score": 7,
+      "form": "425"
+    },
+    {
+      "id": "516b8a0fbe72",
+      "key": "candidate:0001108426-26-000076",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: TXNM ENERGY INC (TXNM)",
+      "message": "8-K din 2026-12-31, scor 10; cuvinte: merger agreement, agreement and plan of merger, in cash, without interest",
+      "ticker": "TXNM",
+      "link": "https://www.sec.gov/Archives/edgar/data/1108426/000110842626000076/0001108426-26-000076-index.htm",
+      "created_at": "2027-01-01T01:35:42Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 14
+      },
+      "score": 10,
+      "form": "8-K"
+    },
+    {
+      "id": "effd4b9d5b41",
+      "key": "spread_negative:PRTH-2026-09:2027-01-01",
+      "type": "spread_negative",
+      "severity": "warning",
+      "title": "PRTH: spread negativ (-0.25%)",
+      "message": "Prețul a depășit oferta – piața poate anticipa o ofertă mai mare sau datele sunt greșite.",
+      "ticker": "PRTH",
+      "link": null,
+      "created_at": "2027-01-01T01:35:42Z",
+      "notify": [
+        "ntfy"
+      ],
+      "notified": {}
+    },
+    {
+      "id": "022c6f210086",
+      "key": "news:4410317eb1665467",
+      "type": "news",
+      "severity": "info",
+      "title": "Știre despre GPRO",
+      "message": "GoPro Postpones Stockholders' Meeting to February 18, 2027, Sets New Record Date and Will Supplement Proxy Statement",
+      "ticker": "GPRO",
+      "link": "https://www.prnewswire.com/news-releases/gopro-postpones-stockholders-meeting-to-february-18-2027-sets-new-record-date-and-will-supplement-proxy-statement-302977146.html",
+      "created_at": "2027-01-01T01:35:42Z",
+      "notify": [],
+      "notified": {}
+    },
     {
       "id": "e23949b0bc7f",
       "key": "candidate:0001753926-26-002554",

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T20:29:34Z",
+  "generated_at": "2027-01-01T01:35:42Z",
   "feeds": {
-    "businesswire-all": "ok (5)",
+    "businesswire-all": "ok (1)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
@@ -10,6 +10,497 @@
     "finnhub": "ok (30)"
   },
   "items": [
+    {
+      "title": "Chalio's Celebrates National Restaurant Association's 2027 What's Hot Culinary Forecast Highlighting Birria as a Dish Focused on \"Comfort, Reimagined\"",
+      "url": "https://www.prnewswire.com/news-releases/chalios-celebrates-national-restaurant-associations-2027-whats-hot-culinary-forecast-highlighting-birria-as-a-dish-focused-on-comfort-reimagined-302977155.html",
+      "published": "2027-01-01T01:10:00Z",
+      "summary": "The Luis family, known as the original birrieros of Los Angeles, has served traditional birria since the 1970s FORT WORTH, Texas, Dec. 31, 2026 /PRNewswire/ -- Birrieria Chalio Mexican Restaurant (Chalio's), recognized as the birthplace of traditional birria in the United States, is...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "09837fa9c5f87aff",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Baylor Scott & White Health Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Social Security Numbers of Approximately 8.7 Million People Are Exposed",
+      "url": "https://www.prnewswire.com/news-releases/baylor-scott--white-health-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-social-security-numbers-of-approximately-8-7-million-people-are-exposed-302977168.html",
+      "published": "2027-01-01T00:00:00Z",
+      "summary": "National class action law firm offers free, confidential case evaluations to individuals who received a Baylor Scott & White Health data breach notice. DALLAS, Dec. 31, 2026 /PRNewswire/ -- Edelson Lechtzin LLP, a national class action law firm, is investigating potential data privacy...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "14b450beca0425d4",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Total Metals gibt den Abschluss der dritten und letzten Tranche einer Privatplatzierung bekannt",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428959/0/de/total-metals-gibt-den-abschluss-der-dritten-und-letzten-tranche-einer-privatplatzierung-bekannt.html",
+      "published": "2026-12-31T23:53:00Z",
+      "summary": "TORONTO, Jan. 01, 2027 (GLOBE NEWSWIRE) -- Total Metals Corp. („ Total Metals “ oder das „ Unternehmen “) ( TSX-V: TT ) (OTCQB: TTTMF) (FSE: O4N) gibt bekannt, dass das Unternehmen die dritte und letzte Tranche (die „ dritte Tranche “) der zuvor angekündigten Privatplatzierung ohne Einschaltung eines Brokers (das „ Angebot “) abgeschlossen hat (siehe Pressemitteilungen vom 2. Dezember 2026, 11. Dezember 2026 und 21. Dezember 2026). Im Rahmen der dritten Tranche gab das Unternehmen 145.850 Flow-Through Units (jeweils eine „ FT Unit “) zu einem Preis von 0,24 CAD je FT Unit sowie 375.000 Hard Do",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a86b61fc697f55f2",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "In Parting Gift to State Farm, Lara Lets Insurer Review Its Own Wildfire Claims Handling, Says Consumer Watchdog",
+      "url": "https://www.prnewswire.com/news-releases/in-parting-gift-to-state-farm-lara-lets-insurer-review-its-own-wildfire-claims-handling-says-consumer-watchdog-302977162.html",
+      "published": "2026-12-31T23:43:00Z",
+      "summary": "Consumer Watchdog calls on incoming Commissioner Jane Kim to set aside the deal before it takes effect January 29 LOS ANGELES, Dec. 31, 2026 /PRNewswire/ -- State Farm will be allowed to decide for itself whether it shortchanged survivors of the Eaton and Palisades fires, under a...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "84ae06828b532f1a",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "County Approval and Resilient Aquarium's Early Payment Preserve Miami Seaquarium Lease Transfer",
+      "url": "https://www.prnewswire.com/news-releases/county-approval-and-resilient-aquariums-early-payment-preserve-miami-seaquarium-lease-transfer-302977158.html",
+      "published": "2026-12-31T23:24:00Z",
+      "summary": "Statement from MS Leisure and Its Affiliated Debtors in Possession MIAMI, Dec. 31, 2026 /PRNewswire/ -- MS Leisure and its affiliated debtors in possession express their appreciation to the Miami-Dade County Commission for its timely approval of the amended Miami Seaquarium lease on...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3370d47bfc1d792f",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "MY DR NOW Brings Argyle a Family Doctor Who's Open Seven Days a Week",
+      "url": "https://www.prnewswire.com/news-releases/my-dr-now-brings-argyle-a-family-doctor-whos-open-seven-days-a-week-302977156.html",
+      "published": "2026-12-31T23:10:00Z",
+      "summary": "ARGYLE, Texas, Dec. 31, 2026 /PRNewswire/ -- Argyle families can start the new year with one doctor's office for the whole family, from a baby's first checkup to a grandparent's annual physical. MY DR NOW opens its Argyle clinic at 8 a.m. Monday, Jan. 4, with family medicine, pediatrics...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e4c442a49ba29bef",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Generational Group Advises Quality Communications, Inc. on its Sale to Second Flight Holdings LLC",
+      "url": "http://www.businesswire.com/news/home/20261231451860/en/Generational-Group-Advises-Quality-Communications-Inc.-on-its-Sale-to-Second-Flight-Holdings-LLC/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+      "published": "2026-12-31T22:47:00Z",
+      "summary": "DALLAS--(BUSINESS WIRE)--Generational Group announces the sale of a provider of structured cabling and communications infrastructure solutions to Second Flight Holdings LLC.",
+      "source": "businesswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0546e02dfee0106a",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Vydanie informačného systému pre správu fariem OpenAgri s technológiou AgStack",
+      "url": "https://www.prnewswire.com/news-releases/vydanie-informaneho-systemu-pre-spravu-fariem-openagri-s-technologiou-agstack-302977149.html",
+      "published": "2026-12-31T22:10:00Z",
+      "summary": "Úspešné pilotné projekty v deviatich krajinách ukazujú, ako môže zdieľaná digitálna infraštruktúra pomôcť firmám sprístupniť nástroje na riadenie fariem a ochranu plodín väčšiemu počtu pestovateľov. BRUSEL, 31. decembra 2026 /PRNewswire/ -- Po skončení trojročného projektu OpenAgri...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f48109de9a84278b",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Gran Tierra Energy Inc. Announces Appointment of New Director",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428955/0/en/gran-tierra-energy-inc-announces-appointment-of-new-director.html",
+      "published": "2026-12-31T22:05:00Z",
+      "summary": "CALGARY, Alberta, Dec. 31, 2026 (GLOBE NEWSWIRE) -- Gran Tierra Energy Inc. ( “Gran Tierra” or the “Company” ) ( NYSE American:GTE ) ( TSX:GTE ) ( LSE:GTE ) is pleased to announce the appointment of Murray Suey to the Company’s Board of Directors (the “ Board ”) as an independent director, effective January 1, 2027. Mr. Suey has also been appointed as Chair of the Audit Committee.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e6775d0b73607cc6",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "GFL Environmental Inc. Announces Resignation of Director",
+      "url": "https://www.prnewswire.com/news-releases/gfl-environmental-inc-announces-resignation-of-director-302977148.html",
+      "published": "2026-12-31T22:00:00Z",
+      "summary": "MIAMI BEACH, FL, Dec. 31, 2026 /PRNewswire/ -- GFL Environmental Inc. (NYSE: GFL) (TSX: GFL) (\"GFL\" or the \"Company\") today announced that Ven Poole has stepped down from the Company's Board of Directors for unexpected health reasons. Mr. Poole has served on GFL's Board since 2018,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "GFL"
+      ],
+      "id": "f9709c92fa4df0e9",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "A2Z Extends Share Repurchase Program",
+      "url": "https://www.prnewswire.com/news-releases/a2z-extends-share-repurchase-program-302976977.html",
+      "published": "2026-12-31T22:00:00Z",
+      "summary": "TORONTO, Dec. 31, 2026 /PRNewswire/ -- A2Z Cust2Mate Solutions Corp. (NASDAQ: AZ) (\"A2Z\" or \"A2Z Cust2Mate\" or the \"Company\"), a global leader in smart retail technology, today announces that its Board of Directors has extended its previously approved share repurchase plan authorizing the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "AZ"
+      ],
+      "id": "90d9486f0e9deb6d",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ServiceNow, Inc. (NOW) Investors: February 11, 2027, Filing Deadline in Securities Fraud Class Action - Contact Kessler Topaz Meltzer & Check, LLP",
+      "url": "https://www.prnewswire.com/news-releases/servicenow-inc-now-investors-february-11-2027-filing-deadline-in-securities-fraud-class-action---contact-kessler-topaz-meltzer--check-llp-302976079.html",
+      "published": "2026-12-31T21:59:00Z",
+      "summary": "Did you buy NOW securities between July 22, 2026 and October 28, 2026? Affected NOW Investor Summary Who: ServiceNow, Inc. (NYSE: NOW) What: Securities fraud class action lawsuit filed Class Period: July 22, 2026 through October 28, 2026 Deadline to Seek Lead Plaintiff Status: February...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NOW"
+      ],
+      "id": "8dbe6a24ba702729",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Foothill Gold Line Construction Authority Highlights Successes in 2026 to Ready Pomona to Claremont A Line Extension for Construction",
+      "url": "https://www.prnewswire.com/news-releases/foothill-gold-line-construction-authority-highlights-successes-in-2026-to-ready-pomona-to-claremont-a-line-extension-for-construction-302977147.html",
+      "published": "2026-12-31T21:48:00Z",
+      "summary": "This past year, the agency hired critical project teams, advanced final design and engaged corridor communities ahead of major construction beginning in late 2027 MONROVIA, Calif., Dec. 31, 2026 /PRNewswire/ -- The Foothill Gold Line Construction Authority (Construction Authority) has...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "0d3e6fd142d75bfd",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "OpenGov Accelerates Enterprise Asset Management Momentum with 117 Customer Go-Lives in 2026",
+      "url": "https://www.prnewswire.com/news-releases/opengov-accelerates-enterprise-asset-management-momentum-with-117-customer-go-lives-in-2026-302977144.html",
+      "published": "2026-12-31T21:45:00Z",
+      "summary": "AI-powered product innovations, connected infrastructure data, and product expansion underscore growing demand for OpenGov's Public Service Platform SAN FRANCISCO, Dec. 31, 2026 /PRNewswire/ -- OpenGov, the leader in AI-powered software for local and state government, today announced that...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "382d70a9a6caeda3",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Arbor Realty Trust Receives NYSE Continued Listing Standards Notice",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428951/0/en/arbor-realty-trust-receives-nyse-continued-listing-standards-notice.html",
+      "published": "2026-12-31T21:45:00Z",
+      "summary": "UNIONDALE, N.Y., Dec. 31, 2026 (GLOBE NEWSWIRE) -- Arbor Realty Trust, Inc. (NYSE: ABR) (the “Company”), today announced that it received a written notice (the “Notice”) from the New York Stock Exchange (the “NYSE”) on December 29, 2026 indicating that the Company is not in compliance with Section 802.01C of the NYSE Listed Company Manual because the average closing price of the Company's common stock was less than $1.00 per share over a consecutive 30-trading-day period (the “Price Criteria”).",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ABR"
+      ],
+      "id": "af8df1b183ab1482",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "GoPro Postpones Stockholders' Meeting to February 18, 2027, Sets New Record Date and Will Supplement Proxy Statement",
+      "url": "https://www.prnewswire.com/news-releases/gopro-postpones-stockholders-meeting-to-february-18-2027-sets-new-record-date-and-will-supplement-proxy-statement-302977146.html",
+      "published": "2026-12-31T21:44:00Z",
+      "summary": "SAN MATEO, Calif., Dec. 31, 2026 /PRNewswire/ -- GoPro, Inc. (Nasdaq: GPRO) today announced that it has postponed its special meeting of stockholders (the \"Stockholders' Meeting\") to approve the proposals related to the proposed merger with Starman Optical, Inc. (\"Starman\"). The meeting,...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [
+        "GPRO"
+      ],
+      "id": "4410317eb1665467",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ASI Names Canvas Tote Bags 2026 Promotional Product of the Year",
+      "url": "https://www.prnewswire.com/news-releases/asi-names-canvas-tote-bags-2026-promotional-product-of-the-year-302977145.html",
+      "published": "2026-12-31T21:33:00Z",
+      "summary": "Viral mini-totes and squishies drive demand for branded merch as consumer trends reshape the promotional products industry TREVOSE, Pa., Dec. 31, 2026 /PRNewswire/ -- Canvas tote bags are the 2026 Promotional Product of the Year, fueled by the viral popularity of Trader Joe's mini-totes,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "79e3eed2da271afe",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NEUBERGER REAL ESTATE SECURITIES INCOME FUND ANNOUNCES MONTHLY DISTRIBUTION",
+      "url": "https://www.prnewswire.com/news-releases/neuberger-real-estate-securities-income-fund-announces-monthly-distribution-302975464.html",
+      "published": "2026-12-31T21:30:00Z",
+      "summary": "NEW YORK, December 31, 2026 /PRNewswire/ -- Neuberger Real Estate Securities Income Fund Inc. (NYSE American: NRO) (the \"Fund\") has announced a distribution declaration of $0.0312 per share of common stock. The distribution announced today is payable on January 29, 2027, has a record date...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NRO"
+      ],
+      "id": "6006dad87bd3bc3a",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NEUBERGER HIGH YIELD STRATEGIES FUND ANNOUNCES MONTHLY DISTRIBUTION",
+      "url": "https://www.prnewswire.com/news-releases/neuberger-high-yield-strategies-fund-announces-monthly-distribution-302975417.html",
+      "published": "2026-12-31T21:30:00Z",
+      "summary": "NEW YORK, December 31, 2026 /PRNewswire/ -- Neuberger High Yield Strategies Fund Inc. (NYSE American: NHS) (the \"Fund\") has announced a distribution declaration of $0.0905 per share of common stock. The distribution announced today is payable on January 29, 2027, has a record date of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NHS"
+      ],
+      "id": "a45f03c9870dbd20",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NEUBERGER NEXT GENERATION CONNECTIVITY FUND ANNOUNCES MONTHLY DISTRIBUTION",
+      "url": "https://www.prnewswire.com/news-releases/neuberger-next-generation-connectivity-fund-announces-monthly-distribution-302975411.html",
+      "published": "2026-12-31T21:30:00Z",
+      "summary": "NEW YORK, December 31, 2026 /PRNewswire/ -- Neuberger Next Generation Connectivity Fund Inc. (NYSE: NBXG) (the \"Fund\") has announced a distribution declaration of $0.132 per share of common stock. The distribution announced today is payable on January 29, 2027, has a record date of...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NBXG"
+      ],
+      "id": "3ccbc64c88cddea3",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NEUBERGER ENERGY INFRASTRUCTURE AND INCOME FUND ANNOUNCES MONTHLY DISTRIBUTION",
+      "url": "https://www.prnewswire.com/news-releases/neuberger-energy-infrastructure-and-income-fund-announces-monthly-distribution-302975425.html",
+      "published": "2026-12-31T21:30:00Z",
+      "summary": "NEW YORK, December 31, 2026 /PRNewswire/ -- Neuberger Energy Infrastructure and Income Fund Inc. (NYSE American: NML) (the \"Fund\") has announced a distribution declaration of $0.07008 per share of common stock. The distribution announced today is payable on January 29, 2027, has a record...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NML"
+      ],
+      "id": "cb4d265ced24ad0b",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NEUBERGER NEXT GENERATION CONNECTIVITY FUND INC.",
+      "url": "https://www.prnewswire.com/news-releases/neuberger-next-generation-connectivity-fund-inc-302975400.html",
+      "published": "2026-12-31T21:30:00Z",
+      "summary": "NOTICE TO SHAREHOLDERS - SOURCES OF DISTRIBUTION UNDER SECTION 19(a) NEW YORK, Dec. 31, 2026 /PRNewswire/ -- This announcement provides stockholders of (NYSE: NBXG) (the \"Fund\") with important information concerning the sources of distribution declared in November 2026, as required by the...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NBXG"
+      ],
+      "id": "6cd4f4bf13d2793c",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "American Water and Essential Utilities Proposed Merger Progresses with Approval from the North Carolina Utilities Commission",
+      "url": "https://www.prnewswire.com/news-releases/american-water-and-essential-utilities-proposed-merger-progresses-with-approval-from-the-north-carolina-utilities-commission-302977135.html",
+      "published": "2026-12-31T21:15:00Z",
+      "summary": "CAMDEN, N.J. and BRYN MAWR, Pa., Dec. 31, 2026 /PRNewswire/ -- American Water Works Company, Inc. (NYSE: AWK) (\"American Water\") and Essential Utilities, Inc. (NYSE: WTRG) (\"Essential Utilities\") today announced that the North Carolina Utilities Commission (NCUC) issued an order approving...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "merger"
+      ],
+      "tickers": [
+        "AWK",
+        "WTRG"
+      ],
+      "id": "0975865307d05872",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Associated Banc-Corp to Announce Fourth Quarter 2026 Earnings and Hold Conference Call on January 21, 2027",
+      "url": "https://www.prnewswire.com/news-releases/associated-banc-corp-to-announce-fourth-quarter-2026-earnings-and-hold-conference-call-on-january-21-2027-302977142.html",
+      "published": "2026-12-31T21:15:00Z",
+      "summary": "GREEN BAY, Wis., Dec. 31, 2026 /PRNewswire/ -- Associated Banc-Corp (NYSE: ASB) today announced it expects to release fourth quarter 2026 financial results on Thursday, January 21, 2027, after the close of regular trading hours. The Company also expects to host a conference call for...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ASB"
+      ],
+      "id": "f0b4f00565cc7884",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Pool Corporation Completes Team Horner Acquisition",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428945/10055/en/pool-corporation-completes-team-horner-acquisition.html",
+      "published": "2026-12-31T21:05:00Z",
+      "summary": "COVINGTON, La., Dec. 31, 2026 (GLOBE NEWSWIRE) -- Pool Corporation (Nasdaq: POOL) announced today that it has completed its previously announced acquisition of Team Horner Group, Inc. (“Team Horner”), a Fort Lauderdale, Florida-based wholesale distributor of swimming pool products. Team Horner's wholesale distribution business, which operates as HornerXpress, has 18 sales centers, 17 in Florida and one in New York.",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [
+        "POOL"
+      ],
+      "id": "732a1c89af705ed9",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Oculis Announces Topline Results from PREDICT-1 Trial of Licaminlimab in Dry Eye Disease",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
+      "published": "2026-12-31T21:05:00Z",
+      "summary": "ZUG, Switzerland, December 31, 2026 -- Oculis Holding AG (Nasdaq: OCS / XICE: OCS) (Oculis), a global biopharmaceutical company focused on breakthrough innovations to address significant unmet medical needs in neuro-ophthalmology and neurology, today announced topline results from its PREDICT-1 genotype-guided registrational trial in dry eye disease (DED), evaluating Licaminlimab, a novel topical anti-TNFα eye drop.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9e754d6c6289a66d",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Seer, Inc. Announces Final Results of Modified Dutch Auction Tender Offer",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428944/0/en/seer-inc-announces-final-results-of-modified-dutch-auction-tender-offer.html",
+      "published": "2026-12-31T21:05:00Z",
+      "summary": "REDWOOD CITY, Calif., Dec. 31, 2026 (GLOBE NEWSWIRE) -- Seer, Inc. (Nasdaq: SEER) (“Seer”), the pioneer and trusted partner for deep, unbiased proteomic insights, today announced the final results of its “modified Dutch auction” tender offer for shares of its Class A common stock, which expired at 5:00 p.m., New York City time, on December 29, 2026.",
+      "source": "globenewswire-public",
+      "ma": true,
+      "ma_keywords": [
+        "tender offer"
+      ],
+      "tickers": [
+        "SEER"
+      ],
+      "id": "a39a0b3b48f848d6",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Global Crossing Airlines Announces Annual Meeting Results",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428946/0/en/global-crossing-airlines-announces-annual-meeting-results.html",
+      "published": "2026-12-31T21:05:00Z",
+      "summary": "MIAMI, Dec. 31, 2026 (GLOBE NEWSWIRE) -- Global Crossing Airlines Group Inc. ( Cboe CA: JET, Cboe CA: JET.B, OTCQB: JETMF ) (the “ Company ” or “ GlobalX ”), North America's Fastest Growing Charter Airline®, today announced that the Company’s stockholders (i) elected six directors to the board of directors and (ii) ratified the appointment of Rosenberg Rich Baker Berman P.A. as the Company’s independent registered public accounting firm for the fiscal year ending December 31, 2026. Stockholders at the Annual Meeting voted in favor of the six director nominees, and the detailed results of such ",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "147148383c33357b",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "America's Car-Mart Announces Intention to Complete Delisting of Common Stock from Nasdaq",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428947/9718/en/america-s-car-mart-announces-intention-to-complete-delisting-of-common-stock-from-nasdaq.html",
+      "published": "2026-12-31T21:05:00Z",
+      "summary": "ROGERS, Ark., Dec. 31, 2026 (GLOBE NEWSWIRE) -- America's Car-Mart, Inc. (OTC: CRMTQ) (the \"Company\") today announced its intention to voluntarily delist its common stock, par value $0.01 per share (the \"common stock\"), from The Nasdaq Stock Market LLC (\"Nasdaq\") and to deregister the common stock under Section 12(b) of the Securities Exchange Act of 1934, as amended (the \"Exchange Act\") by filing a Form 25 with the Securities and Exchange Commission (the “SEC”) on or about January 11, 2027. The Company also provided written notice of the same to Nasdaq. The Company has determined to file its ",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a320357e43f98e72",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "EuroDry Ltd. Announces Publication of 2025 Environmental, Social and Governance (ESG) Report",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428948/0/en/eurodry-ltd-announces-publication-of-2025-environmental-social-and-governance-esg-report.html",
+      "published": "2026-12-31T21:05:00Z",
+      "summary": "ATHENS, Greece, Dec. 31, 2026 (GLOBE NEWSWIRE) -- EuroDry Ltd. (NASDAQ: EDRY, the “Company” or “EuroDry”), an owner and operator of bulk carrier vessels and provider of seaborne transportation for bulk cargoes, announced today the publication of its 2025 Environment, Social and Governance (ESG) Report.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "36e6b1130999e248",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "SunScout Provides Response to Unusual Market Action",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428949/0/en/sunscout-provides-response-to-unusual-market-action.html",
+      "published": "2026-12-31T21:05:00Z",
+      "summary": "Palmerston North, New Zealand, Dec. 31, 2026 (GLOBE NEWSWIRE) -- SunScout Holding Limited (NYSE American/NYSE Texas: SNSC) (\"SunScout\" or the \"Company\"), a clean-technology company developing and commercializing autonomous, solar-powered robotic mowers and related solar energy solutions, today announced that the Company became aware of unusual trading activity in its Class A ordinary shares on the NYSE American on December 30, 2026. The Company is issuing this press release pursuant to Section 401(d) of the NYSE American Company Guide. Following its internal review, the Company confirms that i",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "55d478e01c00e554",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
+    {
+      "title": "IPG Photonics Completes Acquisition of Lumibird Medical, Creating a Scaled IPG Medical Business",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428940/0/en/ipg-photonics-completes-acquisition-of-lumibird-medical-creating-a-scaled-ipg-medical-business.html",
+      "published": "2026-12-31T21:00:00Z",
+      "summary": "The Acquisition Accelerates IPG’s Strategic Expansion in Advanced Solutions",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "980f27e51820579e",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": [
+        {
+          "category": "positive",
+          "label": "Semnale pozitive",
+          "severity": "positive",
+          "keyword": "completes acquisition"
+        }
+      ]
+    },
+    {
+      "title": "AIBotics and Empulser Amend Acquisition Agreement, Extending Contractual Closing Deadline",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428941/0/en/aibotics-and-empulser-amend-acquisition-agreement-extending-contractual-closing-deadline.html",
+      "published": "2026-12-31T21:00:00Z",
+      "summary": "Both companies remain committed to completing the transaction as Empulser prepares its financial statements for audit Both companies remain committed to completing the transaction as Empulser prepares its financial statements for audit",
+      "source": "globenewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "f324fa1ff5d0215b",
+      "fetched_at": "2027-01-01T01:35:41Z",
+      "risk_tags": []
+    },
     {
       "title": "CORRECTION – JPMorgan Asset Management (Canada) Inc.",
       "url": "https://www.globenewswire.com/news-release/2026/12/31/3428939/0/en/correction-jpmorgan-asset-management-canada-inc.html",

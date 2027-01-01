@@ -1,7 +1,68 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T20:29:28Z",
+  "generated_at": "2027-01-01T01:35:36Z",
   "candidates": [
+    {
+      "accession": "0001829126-26-014041",
+      "form": "425",
+      "filed_date": "2026-12-31",
+      "company_name": "OceanLight Acquisition Corp",
+      "cik": 2137679,
+      "ticker": "OCLT",
+      "all_tickers": [
+        "OCLT",
+        "OCLTR",
+        "OCLTW",
+        "OCLTU"
+      ],
+      "filer_name": "OceanLight Acquisition Corp",
+      "filer_cik": 2137679,
+      "filer_ticker": "OCLT",
+      "items": [],
+      "score": 4,
+      "matched_keywords": [
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or Section 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 30, 2026 OceanLight Acquisition Corporation (Exact name of registrant as specified in its charter) Cayman Islands 001-43440 N/A 00-0000000 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 1185 Avenue of the Americas , Suite 337 New York, NY 10036 10036 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (212) 574-4425 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation to the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of exchange on which registered Units, each consisting of one ordinary share, par value $0.0001, one warrant, and one right entitling the holder to receive one-fourth (1/4) of one ordinary share OCLTU The Nasdaq Stock Market LLC Ordinary Shares, $0.0001 par value OCLT The Nasdaq Stock Market LLC Rights to receive one-fourth (1/4) of one ordinary share OCLTR The Nasdaq Stock Market LLC Warrants, each exercisable for one ordinary share at an exercise price of $11.50 per share OCLTW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as define",
+      "context": "…sh success fee of $1,500,000 upon the closing of a qualifying transaction. As previously disclosed, on September 28, 2026, OceanLight entered into an Agreement and Plan of Merger with AIRE, AIRE Global Group Inc. (“PubCo”) and the other parties thereto in connection with the proposed business combin…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2137679/000182912626014041/0001829126-26-014041-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2137679/0001829126-26-014041.txt",
+      "source": "current-feed",
+      "found_at": "2027-01-01T01:35:25Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001829126-26-014040",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "company_name": "OceanLight Acquisition Corp",
+      "cik": 2137679,
+      "ticker": "OCLT",
+      "all_tickers": [
+        "OCLT",
+        "OCLTR",
+        "OCLTW",
+        "OCLTU"
+      ],
+      "filer_name": "OceanLight Acquisition Corp",
+      "filer_cik": 2137679,
+      "filer_ticker": "OCLT",
+      "items": [
+        "1.01",
+        "9.01"
+      ],
+      "score": 4,
+      "matched_keywords": [
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or Section 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 30, 2026 OceanLight Acquisition Corporation (Exact name of registrant as specified in its charter) Cayman Islands 001-43440 N/A 00-0000000 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 1185 Avenue of the Americas , Suite 337 New York , NY 10036 10036 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (212) 574-4425 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation to the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of exchange on which registered Units, each consisting of one ordinary share, par value $0.0001 , one warrant, and one right entitling the holder to receive one-fourth (1/4) of one ordinary share OCLTU The Nasdaq Stock Market LLC Ordinary Shares, $0.0001 par value OCLT The Nasdaq Stock Market LLC Rights to receive one-fourth (1/4) of one ordinary share OCLTR The Nasdaq Stock Market LLC Warrants, each exercisable for one ordinary share at an exercise price of $11.50 per share OCLTW The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defi",
+      "context": "…sh success fee of $1,500,000 upon the closing of a qualifying transaction. As previously disclosed, on September 28, 2026, OceanLight entered into an Agreement and Plan of Merger with AIRE, AIRE Global Group Inc. (“PubCo”) and the other parties thereto in connection with the proposed business combin…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/2137679/000182912626014040/0001829126-26-014040-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/2137679/0001829126-26-014040.txt",
+      "source": "current-feed",
+      "found_at": "2027-01-01T01:35:32Z",
+      "status": "new"
+    },
     {
       "accession": "0001753926-26-002554",
       "form": "8-K",
@@ -31,6 +92,230 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/840715/0001753926-26-002554.txt",
       "source": "current-feed",
       "found_at": "2026-12-31T20:29:26Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001628280-26-081611",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "company_name": "GoPro, Inc.",
+      "cik": 1500435,
+      "ticker": "GPRO",
+      "all_tickers": [
+        "GPRO"
+      ],
+      "filer_name": "GoPro, Inc.",
+      "filer_cik": 1500435,
+      "filer_ticker": "GPRO",
+      "items": [
+        "1.01",
+        "2.03",
+        "8.01",
+        "9.01"
+      ],
+      "score": 8,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee"
+      ],
+      "snippet": "gpro-20261231 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 31, 2026 GOPRO, INC. (Exact name of registrant as specified in its charter) Delaware 001-36514 77-0629474 (State or Other Jurisdiction of Incorporation) (Commission File No.) (I.R.S. Employer Identification No.) 3025 Clearview Way , San Mateo , CA 94402 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: (650) 332-7600 N/A (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A common stock, par value $0.0001 GPRO NASDAQ Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01. Entry into a Materia",
+      "context": "…either (i) consummate its previously announced merger with Starman Optical, Inc., a subsidiary of Action Acquisitions LLC (“Parent”), pursuant to the Agreement and Plan of Merger, dated September 1, 2026, by and among the Company, Parent and Starman Optical, Inc. (as amended by Amendment No. 1 to th…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/0001628280-26-081611-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1500435/0001628280-26-081611.txt",
+      "source": "current-feed",
+      "found_at": "2027-01-01T01:35:28Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001493152-26-059136",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "company_name": "Eos SENOLYTIX, Inc.",
+      "cik": 1574235,
+      "ticker": "MTXL",
+      "all_tickers": [
+        "MTXL",
+        "PULM"
+      ],
+      "filer_name": "Eos SENOLYTIX, Inc.",
+      "filer_cik": 1574235,
+      "filer_ticker": "MTXL",
+      "items": [
+        "1.01",
+        "1.02",
+        "2.01",
+        "3.02",
+        "3.03",
+        "5.01",
+        "5.02",
+        "5.03",
+        "7.01",
+        "9.01"
+      ],
+      "score": 5,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "exchange ratio"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 24, 2026 EOS SENOLYTIX, INC. (Exact name of registrant as specified in its charter) Delaware 001-36199 46-1821392 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 2710 Reed Road Suite 160 Houston , Texas 77051 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: (305) 809-6920 Pulmatrix, Inc. 945 Concord Street, Suite 1217 Framingham , MA 01701 (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.0001 per share MTXL The NASDAQ Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to ",
+      "context": "…Company ”), completed its previously announced merger with Eos SENOLYTIX, Inc., a Delaware corporation (“ Eos ”), in accordance with the terms of the Agreement and Plan of Merger and Reorganization, dated as of March 26, 2026 (as amended, the “ Merger Agreement ”), by and among the Company, PUOS Mer…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226059136/0001493152-26-059136-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1574235/0001493152-26-059136.txt",
+      "source": "current-feed",
+      "found_at": "2027-01-01T01:35:25Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001477932-26-007859",
+      "form": "425",
+      "filed_date": "2026-12-31",
+      "company_name": "ENDRA Life Sciences Inc.",
+      "cik": 1681682,
+      "ticker": "NDRA",
+      "all_tickers": [
+        "NDRA"
+      ],
+      "filer_name": "ASP Isotopes Inc.",
+      "filer_cik": 1921865,
+      "filer_ticker": "ASPI",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "document.htm UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 __________________________ FORM 8-K __________________________ CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 31, 2026 __________________________ ASP Isotopes Inc. (Exact name of Registrant as Specified in Its Charter) __________________________ Delaware 001-41555 87-2618235 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 2200 Ross Avenue Suite 4575E Dallas, Texas 75201 (Address of Principal Executive Offices) (Zip Code) Registrant’s Telephone Number, Including Area Code: (214) 432-8219 Not Applicable (Former Name or Former Address, if Changed Since Last Report) __________________________ Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.01 ASPI The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for comply",
+      "context": "…Material Definitive Agreement. As previously disclosed, on June 25, 2026, ASP Isotopes Inc., a Delaware corporation (the “Company”), entered into an Agreement and Plan of Merger (as amended, the “Merger Agreement”), by and among the Company, Noble Africa LLC, a Delaware limited liability company an…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1681682/000147793226007859/0001477932-26-007859-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1681682/0001477932-26-007859.txt",
+      "source": "current-feed",
+      "found_at": "2027-01-01T01:35:24Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001477932-26-007858",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "company_name": "ASP Isotopes Inc.",
+      "cik": 1921865,
+      "ticker": "ASPI",
+      "all_tickers": [
+        "ASPI"
+      ],
+      "filer_name": "ASP Isotopes Inc.",
+      "filer_cik": 1921865,
+      "filer_ticker": "ASPI",
+      "items": [
+        "1.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "aspi_8k.htm UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 __________________________ FORM 8-K __________________________ CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 31, 2026 __________________________ ASP Isotopes Inc. (Exact name of Registrant as Specified in Its Charter) __________________________ Delaware 001-41555 87-2618235 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) 2200 Ross Avenue Suite 4575E Dallas , Texas 75201 (Address of Principal Executive Offices) (Zip Code) Registrant’s Telephone Number, Including Area Code: ( 214 ) 432-8219 Not Applicable (Former Name or Former Address, if Changed Since Last Report) __________________________ Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, par value $0.01 ASPI The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☒ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for comp",
+      "context": "…Material Definitive Agreement. As previously disclosed, on June 25, 2026, ASP Isotopes Inc., a Delaware corporation (the “Company”), entered into an Agreement and Plan of Merger (as amended, the “Merger Agreement”), by and among the Company, Noble Africa LLC, a Delaware limited liability company an…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007858/0001477932-26-007858-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1921865/0001477932-26-007858.txt",
+      "source": "current-feed",
+      "found_at": "2027-01-01T01:35:26Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-134660",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "company_name": "Zoned Properties, Inc.",
+      "cik": 1279620,
+      "ticker": "ZDPY",
+      "all_tickers": [
+        "ZDPY"
+      ],
+      "filer_name": "Zoned Properties, Inc.",
+      "filer_cik": 1279620,
+      "filer_ticker": "ZDPY",
+      "items": [
+        "1.01",
+        "2.01",
+        "3.02",
+        "3.03",
+        "5.01",
+        "5.02",
+        "5.03",
+        "8.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, DC 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 31, 2026 Zoned Properties, Inc. (Exact Name of Registrant as Specified in its Charter) Nevada (State or Other Jurisdiction of Incorporation) 000-51640 46-5198242 (Commission File Number) (IRS Employer Identification No.) 5227 N. 7th St ., Ste. 70241 Phoenix , AZ 85014 (Address of Principal Executive Offices) (Zip Code) (Registrant’s telephone number, including area code): ( 877 ) 360-8839 N/A (Former name, former address and former fiscal year, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2.) ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered N/A N/A N/A Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR §230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR §240.12b-2). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Forward-Looking Statements This Current Report on Form 8",
+      "context": "…Form 8-K filed on December 18, 2026 (the “Signing 8-K”) by Zoned Properties, Inc. (the “Company”), on December 18, 2026, the Company entered into an Agreement and Plan of Merger (the “Merger Agreement”), dated as of December 18, 2026, by and among the Company, Z-R Merger Sub, Inc. (“Merger Sub”), a…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1279620/0001213900-26-134660.txt",
+      "source": "current-feed",
+      "found_at": "2027-01-01T01:35:26Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-134620",
+      "form": "425",
+      "filed_date": "2026-12-31",
+      "company_name": "ENDRA Life Sciences Inc.",
+      "cik": 1681682,
+      "ticker": "NDRA",
+      "all_tickers": [
+        "NDRA"
+      ],
+      "filer_name": "ENDRA Life Sciences Inc.",
+      "filer_cik": 1681682,
+      "filer_ticker": "NDRA",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 31, 2026 ENDRA Life Sciences Inc. (Exact name of registrant as specified in its charter) Delaware 001-37969 26-0579295 (State or other jurisdiction of incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 3600 Green Court, Suite 350 Ann Arbor, MI 48105 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: (734) 335-0468 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.0001 par value per share NDRA The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01.",
+      "context": "…unting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01. Entry into a Material Definitive Agreement. Second Amendment to Agreement and Plan of Merger As previously disclosed, on June 25, 2026, ENDRA Life Sciences Inc., a Delaware corporation (“ENDRA” or the “Company”), e…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026134620/0001213900-26-134620-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1681682/0001213900-26-134620.txt",
+      "source": "current-feed",
+      "found_at": "2027-01-01T01:35:25Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001213900-26-134616",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "company_name": "ENDRA Life Sciences Inc.",
+      "cik": 1681682,
+      "ticker": "NDRA",
+      "all_tickers": [
+        "NDRA"
+      ],
+      "filer_name": "ENDRA Life Sciences Inc.",
+      "filer_cik": 1681682,
+      "filer_ticker": "NDRA",
+      "items": [
+        "1.01",
+        "9.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 31, 2026 ENDRA Life Sciences Inc. (Exact name of registrant as specified in its charter) Delaware 001-37969 26-0579295 (State or other jurisdiction of incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 3600 Green Court , Suite 350 Ann Arbor , MI 48105 (Address of Principal Executive Offices) (Zip Code) Registrant’s telephone number, including area code: ( 734 ) 335-0468 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.0001 par value per share NDRA The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1",
+      "context": "…unting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 1.01. Entry into a Material Definitive Agreement. Second Amendment to Agreement and Plan of Merger As previously disclosed, on June 25, 2026, ENDRA Life Sciences Inc., a Delaware corporation (“ENDRA” or the “Company”), e…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026134616/0001213900-26-134616-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1681682/0001213900-26-134616.txt",
+      "source": "current-feed",
+      "found_at": "2027-01-01T01:35:31Z",
       "status": "new"
     },
     {
@@ -98,6 +383,63 @@
       "status": "new"
     },
     {
+      "accession": "0001193125-26-516382",
+      "form": "DEFM14A",
+      "filed_date": "2026-12-31",
+      "company_name": "Shoals Technologies Group, Inc.",
+      "cik": 1831651,
+      "ticker": "SHLS",
+      "all_tickers": [
+        "SHLS"
+      ],
+      "filer_name": "Shoals Technologies Group, Inc.",
+      "filer_cik": 1831651,
+      "filer_ticker": "SHLS",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "termination fee",
+        "hart-scott-rodino",
+        "exchange ratio"
+      ],
+      "snippet": "DEFM14A Table of Contents UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 SCHEDULE 14A Proxy Statement Pursuant to Section 14(a) of the Securities Exchange Act of 1934 Filed by the Registrant ☒ Filed by a Party other than the Registrant ☐ Check the appropriate box: ☐ Preliminary Proxy Statement ☐ Confidential, for Use of the Commission Only (as permitted by Rule 14a-6(e)(2)) ☒ Definitive Proxy Statement ☐ Definitive Additional Materials ☐ Soliciting Material Pursuant to §240.14a-12 SHOALS TECHNOLOGIES GROUP, INC. (Name of Registrant as Specified In Its Charter) (Name of Person(s) Filing Proxy Statement, if other than the Registrant) Payment of Filing Fee (Check the appropriate box): ☒ No fee required. ☐ Fee paid previously with preliminary materials. ☐ Fee computed on table in exhibit required by Item 25(b) per Exchange Act Rules 14a-6(i)(1) and 0-11. Table of Contents JOINT LETTER TO STOCKHOLDERS OF ARRAY TECHNOLOGIES, INC. AND STOCKHOLDERS OF SHOALS TECHNOLOGIES GROUP, INC. Dear Stockholders: On behalf of the boards of directors of Array Technologies, Inc. (“Array”) and Shoals Technologies Group, Inc. (“Shoals”), we are pleased to enclose this joint proxy statement/prospectus relating to the proposed combination of Array and Shoals in a stock-for-stock merger. We are requesting that you take certain actions as a holder of Array common stock (an “Array stockholder”) or a holder of Shoals common stock (a “Shoals stockholder”), as applicable. On November 4, 2026, Array, Pensacola Merger Sub, Inc., a newly formed Delaware corporation and a direct wholly owned subsidiary of Array (“Merger Sub”), and Shoals entered into an Agreement and Plan of Merger and Reorganization (as it may be amended from time to time, the “Merger Agreement”), which provides that, upon the terms and subject to the conditions set forth in the Merger Agreement, Merger Sub will merge with and into Shoals (the “Merger”), with Shoals continuing as the surviving corporation in ",
+      "context": "…sacola Merger Sub, Inc., a newly formed Delaware corporation and a direct wholly owned subsidiary of Array (“Merger Sub”), and Shoals entered into an Agreement and Plan of Merger and Reorganization (as it may be amended from time to time, the “Merger Agreement”), which provides that, upon the terms…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526516382/0001193125-26-516382-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1831651/0001193125-26-516382.txt",
+      "source": "current-feed",
+      "found_at": "2027-01-01T01:35:36Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001193125-26-516374",
+      "form": "425",
+      "filed_date": "2026-12-31",
+      "company_name": "SYNLOGIC, INC.",
+      "cik": 1527599,
+      "ticker": "SYBX",
+      "all_tickers": [
+        "SYBX"
+      ],
+      "filer_name": "SYNLOGIC, INC.",
+      "filer_cik": 1527599,
+      "filer_ticker": "SYBX",
+      "items": [],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "425 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 31, 2026 SYNLOGIC, INC. (Exact name of Registrant as Specified in Its Charter) Delaware 001-37566 26-1824804 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) PO Box 30, Winchester, Massachusetts 01890 (Address of Principal Executive Offices) (Zip Code) (617) 659-2802 (Registrant’s Telephone Number, Including Area Code) Not applicable (Former Name or Former Address, if Changed Since Last Report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below): ☒ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered N/A N/A N/A Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR § 230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR § 240.12b-2). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 5.07. Submission of Matters to a Vote of Security Holders. O",
+      "context": "…s and Exchange Commission on December 10, 2026 (the “Proxy Statement”). All proposals were approved by the Company’s stockholders. 1. Approval of the Agreement and Plan of Merger, dated July 28, 2026, as amended by the Amendment to Agreement and Plan of Merger, dated September 10, 2026 (the “Merger…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1527599/000119312526516374/0001193125-26-516374-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1527599/0001193125-26-516374.txt",
+      "source": "current-feed",
+      "found_at": "2027-01-01T01:35:25Z",
+      "status": "new"
+    },
+    {
       "accession": "0001193125-26-515956",
       "form": "8-K",
       "filed_date": "2026-12-31",
@@ -160,6 +502,36 @@
       "url_txt": "https://www.sec.gov/Archives/edgar/data/1389170/0001193125-26-515557.txt",
       "source": "current-feed",
       "found_at": "2026-12-31T20:29:28Z",
+      "status": "new"
+    },
+    {
+      "accession": "0001108426-26-000076",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "company_name": "TXNM ENERGY INC",
+      "cik": 1108426,
+      "ticker": "TXNM",
+      "all_tickers": [
+        "TXNM"
+      ],
+      "filer_name": "TXNM ENERGY INC",
+      "filer_cik": 1108426,
+      "filer_ticker": "TXNM",
+      "items": [
+        "8.01"
+      ],
+      "score": 10,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger",
+        "in cash, without interest"
+      ],
+      "snippet": "pnm-20261231 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of The Securities Exchange Act of 1934 Date of Report (Date of earliest event reported) December 31, 2026 (December 31, 2026) Name of Registrant , State of Incorporation , Address Of Principal Executive Offices , Telephone Number , Commission File No. , IRS Employer Identification No. TXNM Energy, Inc. (A New Mexico Corporation) 414 Silver Ave. SW Albuquerque , New Mexico 87102-3289 Telephone Number - ( 505 ) 241-2700 Commission File No. - 001-32462 IRS Employer Identification No. - 85-0468296 Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4 (c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Registrant Title of each class Trading Symbol(s) Name of exchange on which registered TXNM Energy, Inc. Common Stock, no par value TXNM New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). Emerging growth company ☐ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 8.01 Other Events. TXNM Energy, Inc. (the “Company”) toda",
+      "context": "…s previously disclosed, on May 18, 2025, the Company, Troy ParentCo, LLC (the “Parent”), and Troy Merger Sub Inc. (the “Merger Sub”), entered into an Agreement and Plan of Merger (the “Merger Agreement”), pursuant to which Merger Sub will merge with and into the Company, with the Company surviving t…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1108426/000110842626000076/0001108426-26-000076-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1108426/0001108426-26-000076.txt",
+      "source": "current-feed",
+      "found_at": "2027-01-01T01:35:30Z",
       "status": "new"
     },
     {
