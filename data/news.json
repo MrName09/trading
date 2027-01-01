@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T01:35:42Z",
+  "generated_at": "2027-01-01T01:52:10Z",
   "feeds": {
     "businesswire-all": "ok (1)",
     "prnewswire-ma": "ok (20)",
@@ -10,6 +10,41 @@
     "finnhub": "ok (30)"
   },
   "items": [
+    {
+      "title": "CVRX Deadline: CVRX Investors Have Opportunity to Lead CVRx, Inc. Securities Fraud Lawsuit",
+      "url": "https://www.prnewswire.com/news-releases/cvrx-deadline-cvrx-investors-have-opportunity-to-lead-cvrx-inc-securities-fraud-lawsuit-302977153.html",
+      "published": "2027-01-01T01:42:00Z",
+      "summary": "NEW YORK, Dec. 31, 2026 /PRNewswire/ -- Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock of CVRx, Inc. (NASDAQ: CVRX) between July 25, 2023 and August 6, 2026, inclusive (the \"Class Period\"), of the important January 8, 2027 lead plaintiff deadline. So...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "CVRX"
+      ],
+      "id": "a3912af66ebc462c",
+      "fetched_at": "2027-01-01T01:52:09Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "securities fraud"
+        }
+      ]
+    },
+    {
+      "title": "Creative analytics platform Motion changes its name to Runneth",
+      "url": "https://www.prnewswire.com/news-releases/creative-analytics-platform-motion-changes-its-name-to-runneth-302977183.html",
+      "published": "2027-01-01T01:39:00Z",
+      "summary": "TORONTO, Dec. 30, 2026 /PRNewswire/ -- Motion (also known as Motion App, motionapp.com), the creative analytics platform used by creative strategists, today announced it has changed its name to Runneth. Runneth, previously the name of the company's AI agent for marketing, is now the name...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "debdb3eb0e04c7c6",
+      "fetched_at": "2027-01-01T01:52:09Z",
+      "risk_tags": []
+    },
     {
       "title": "Chalio's Celebrates National Restaurant Association's 2027 What's Hot Culinary Forecast Highlighting Birria as a Dish Focused on \"Comfort, Reimagined\"",
       "url": "https://www.prnewswire.com/news-releases/chalios-celebrates-national-restaurant-associations-2027-whats-hot-culinary-forecast-highlighting-birria-as-a-dish-focused-on-comfort-reimagined-302977155.html",
