@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T02:13:58Z",
+  "generated_at": "2027-01-01T20:47:04Z",
   "processed": {
     "0001213900-26-128465": {
       "status": "ok",
@@ -401,10 +401,127 @@
     "0001108426-26-000076": {
       "status": "ok",
       "at": "2027-01-01T01:35:38Z"
+    },
+    "0001865200-26-000131": {
+      "status": "ok",
+      "at": "2027-01-01T20:47:04Z"
     }
   },
   "extractor_version": 1,
   "drafts": [
+    {
+      "extractor_version": 1,
+      "target_name": {
+        "value": "Angel Studios, Inc.",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000131/0001865200-26-000131-index.htm",
+        "note": "Din antetul SEC (SUBJECT COMPANY sau depunătorul)."
+      },
+      "target_ticker": {
+        "value": "ANGX",
+        "snippet": null,
+        "confidence": "mare",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000131/0001865200-26-000131-index.htm",
+        "note": "Din fișierul oficial SEC CIK→ticker."
+      },
+      "acquirer_name": {
+        "value": "Angel Studios, Inc.",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000131/0001865200-26-000131-index.htm",
+        "note": "Din antetul SEC (depunătorul); poate să nu fie cumpărătorul real."
+      },
+      "financing": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000131/0001865200-26-000131-index.htm",
+        "note": "Nu am găsit sursa finanțării."
+      },
+      "offer_price_cash": {
+        "value": 0.0001,
+        "snippet": "entitled to receive (a) that number of shares of the Company’s Class A Common Stock, par value $0.0001 per share (the “ Angel Common Stock ”), equal to (i)(A) the Per Share Merger Consideration",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000131/0001865200-26-000131-index.htm",
+        "note": null
+      },
+      "consideration_type": {
+        "value": "cash",
+        "snippet": "entitled to receive (a) that number of shares of the Company’s Class A Common Stock, par value $0.0001 per share (the “ Angel Common Stock ”), equal to (i)(A) the Per Share Merger Consideration",
+        "confidence": "mediu",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000131/0001865200-26-000131-index.htm",
+        "note": null
+      },
+      "consideration_label": "cash",
+      "announced_date": {
+        "value": "2026-12-31",
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000131/0001865200-26-000131-index.htm",
+        "note": "Estimată din data depunerii 8-K (Item 1.01)."
+      },
+      "closing_period": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000131/0001865200-26-000131-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "proposed_close_date": {
+        "value": null,
+        "snippet": null,
+        "confidence": "mic",
+        "verify": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000131/0001865200-26-000131-index.htm",
+        "note": "Nu am găsit o perioadă estimată de închidere."
+      },
+      "milestones": [],
+      "flags": [],
+      "verify_list": [
+        "Verifică toate valorile în documentul original (link) înainte de a le copia.",
+        "Prețul ofertei: încredere mediu – verifică.",
+        "Tipul contraprestației: încredere mediu – verifică.",
+        "Data anunțului: încredere mic – verifică.",
+        "Data de închidere propusă: negăsit – completează manual.",
+        "Cumpărătorul: încredere mic – verifică."
+      ],
+      "status": "de verificat",
+      "proposal_block": {
+        "id": "ANGX-2026-12",
+        "target_ticker": "ANGX",
+        "target_name": "Angel Studios, Inc.",
+        "acquirer_name": "Angel Studios, Inc.",
+        "offer_price_cash": 0.0001,
+        "expected_dividends": 0,
+        "downside_price": null,
+        "announced_date": "2026-12-31",
+        "expected_close_date": null,
+        "status": "pending",
+        "filing_url": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000131/0001865200-26-000131-index.htm",
+        "notes": "Draft automat din 8-K 0001865200-26-000131 – DE VERIFICAT: Prețul ofertei: încredere mediu – verifică.; Tipul contraprestației: încredere mediu – verifică.; Data anunțului: încredere mic – verifică.; Data de închidere propusă: negăsit – completează manual.; Cumpărătorul: încredere mic – verifică."
+      },
+      "excluded_reason": null,
+      "accession": "0001865200-26-000131",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000131/0001865200-26-000131-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1865200/0001865200-26-000131.txt",
+      "origin": "candidate",
+      "cik": 1865200,
+      "deal_id": null,
+      "is_amendment": false,
+      "truncated": false,
+      "created_at": "2027-01-01T20:47:04Z"
+    },
     {
       "extractor_version": 1,
       "target_name": {

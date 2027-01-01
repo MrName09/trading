@@ -1,7 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T02:13:57Z",
+  "generated_at": "2027-01-01T20:47:03Z",
   "candidates": [
+    {
+      "accession": "0001865200-26-000131",
+      "form": "8-K",
+      "filed_date": "2026-12-31",
+      "company_name": "Angel Studios, Inc.",
+      "cik": 1865200,
+      "ticker": "ANGX",
+      "all_tickers": [
+        "ANGX"
+      ],
+      "filer_name": "Angel Studios, Inc.",
+      "filer_cik": 1865200,
+      "filer_ticker": "ANGX",
+      "items": [
+        "1.01"
+      ],
+      "score": 7,
+      "matched_keywords": [
+        "merger agreement",
+        "agreement and plan of merger"
+      ],
+      "snippet": "Angel Studios, Inc._December 23, 2026 ​ ​ UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 ​ FORM 8-K ​ CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 ​ Date of Report (Date of earliest event reported): December 23, 2026 ​ Angel Studios, Inc. (Exact Name of Registrant as Specified in Its Charter) ​ Delaware ​ ​ ​ 001-41150 ​ ​ ​ 86-3483780 (State or other jurisdiction of incorporation or organization) (Commission File Number) (I.R.S. Employer Identification No.) ​ 295 W Center St. Provo , UT 84601 (Address of principal executive offices) ​ ( 760 ) 933-8437 (Registrant’s telephone number, including area code) ​ ​ Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ​ ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) ​ Securities registered pursuant to Section 12(b) of the Act: ​ Title of each class Trading symbol(s) Name of each exchange on which registered Class A Common Stock, par value $0.0001 per share ANGX The New York Stock Exchange ​ Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). ​ Emerging growth company ☒ ​ If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ ​ ​ ",
+      "context": "…nt As previously disclosed, on November 14, 2025, Angel Studios, Inc., a Delaware corporation (the “ Company ” or “ Angel Studios ”), entered into an Agreement and Plan of Merger (the “ Original Black Autumn Merger Agreement ,” and the transactions contemplated thereby, the “ Black Autumn Merger ”),…",
+      "url_index": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000131/0001865200-26-000131-index.htm",
+      "url_txt": "https://www.sec.gov/Archives/edgar/data/1865200/0001865200-26-000131.txt",
+      "source": "daily-index",
+      "found_at": "2027-01-01T20:47:02Z",
+      "status": "new"
+    },
     {
       "accession": "0001829126-26-014041",
       "form": "425",

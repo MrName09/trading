@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T02:14:03Z",
+  "generated_at": "2027-01-01T20:47:08Z",
   "feeds": {
     "businesswire-all": "ok (1)",
     "prnewswire-ma": "ok (20)",
@@ -10,6 +10,461 @@
     "finnhub": "ok (30)"
   },
   "items": [
+    {
+      "title": "RxWellness Spine & Health Begins National Expansion With Acquisition of Olympia Chiropractic & Physical Therapy, Adding Four Chicago Clinics",
+      "url": "https://www.prnewswire.com/news-releases/rxwellness-spine--health-begins-national-expansion-with-acquisition-of-olympia-chiropractic--physical-therapy-adding-four-chicago-clinics-302975779.html",
+      "published": "2027-01-01T20:00:00Z",
+      "summary": "CHICAGO, Jan. 1, 2027 /PRNewswire/ -- RxWellness Spine & Health, a multidisciplinary chiropractic and wellness organization based in Northern Virginia, today announced its acquisition of and partnership with Olympia Chiropractic & Physical Therapy, a four-clinic practice that has served...",
+      "source": "prnewswire-ma",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "d3956f5cdcc44ab1",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "WorldOS's annualized revenue estimated at $20 million or more",
+      "url": "https://www.prnewswire.com/news-releases/worldoss-annualized-revenue-estimated-at-20-million-or-more-302977248.html",
+      "published": "2027-01-01T19:48:00Z",
+      "summary": "On WorldOS, haggling over rent with a fictional landlord can cost real money. The writer who created him earns a share of the credits players spend. STANFORD, Calif., Jan. 1, 2027 /PRNewswire/ -- Just months after its launch, WorldOS has reached at least $20 million in annualized revenue,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3da0bb08398084f5",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Opendoor Launches Rails, the AI infrastructure for title for enterprises and developers",
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429019/0/en/opendoor-launches-rails-the-ai-infrastructure-for-title-for-enterprises-and-developers.html",
+      "published": "2027-01-01T18:00:00Z",
+      "summary": "Opendoor’s AI does most of the work, a licensed title and escrow team handles the rest, and agencies pay one flat fee per file Opendoor’s AI does most of the work, a licensed title and escrow team handles the rest, and agencies pay one flat fee per file",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "525a7d343c6af3f4",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Alec H. King Begins Tenure as President and CEO of Memorial Hermann Health System",
+      "url": "https://www.prnewswire.com/news-releases/alec-h-king-begins-tenure-as-president-and-ceo-of-memorial-hermann-health-system-302977235.html",
+      "published": "2027-01-01T15:30:00Z",
+      "summary": "Longtime health care executive and Houston native assumes leadership of Southeast Texas' largest nonprofit health system HOUSTON, Jan. 1, 2027 /PRNewswire/ -- Alec H. King today officially begins his tenure as President and CEO of Memorial Hermann Health System. A Houston native with more...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "638295fb2e9a47c2",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Florastor®, a Leader in Probiotic Science, Champions Wellness That's Built to Last This New Year in Collaboration with ClassPass",
+      "url": "https://www.prnewswire.com/news-releases/florastor-a-leader-in-probiotic-science-champions-wellness-thats-built-to-last-this-new-year-in-collaboration-with-classpass-302976661.html",
+      "published": "2027-01-01T15:14:00Z",
+      "summary": "Through its \"Built to Last\" campaign, Florastor encourages consumers to look beyond fleeting wellness trends, invest in habits that stand the test of time and build lasting confidence from the inside out Florastor, the probiotic brand whose proprietary strain is backed by 130 clinical...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7a63f88e0dd0fa46",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Synavelle to Unveil Brainwave-Adaptive Earbuds for Restorative Sleep at CES 2027",
+      "url": "https://www.prnewswire.com/news-releases/synavelle-to-unveil-brainwave-adaptive-earbuds-for-restorative-sleep-at-ces-2027-302976923.html",
+      "published": "2027-01-01T15:08:00Z",
+      "summary": "LOS ANGELES, Dec. 31, 2026 /PRNewswire/ -- AI and brain science company Synavelle Technology Inc. will exhibit its brainwave-adaptive earbuds at CES 2027 in Las Vegas (Booth Number 60661, Hall G, Venetian Expo). Engineered for seamless day-to-night wear, the brainwave-adaptive earbuds...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9ff16b42807f6c3d",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Labor & Employment Attorneys, at Blumenthal Nordrehaug Bhowmik De Blouw LLP, File Suit Against Arthur J. Gallagher Service Company, LLC for Alleged Failure to Pay Accurate Wages",
+      "url": "https://www.prnewswire.com/news-releases/labor--employment-attorneys-at-blumenthal-nordrehaug-bhowmik-de-blouw-llp-file-suit-against-arthur-j-gallagher-service-company-llc-for-alleged-failure-to-pay-accurate-wages-302972522.html",
+      "published": "2027-01-01T15:00:00Z",
+      "summary": "Arthur J. Gallagher Service Company, LLC allegedly failed to accurately record employees' time during their shifts. Allegedly, this resulted in violations of various California Labor Codes. **THIS IS AN ATTORNEY ADVERTISEMENT** TULARE, Calif., Jan. 1, 2027 /PRNewswire/ -- The Los Angeles...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "f04842238027d0c1",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "ServiceNow (NOW) Faces Securities Class Action Amid Surprise cRPO Sequential Growth Slowdown, $42 Billion Market Value Erased - Hagens Berman",
+      "url": "https://www.prnewswire.com/news-releases/servicenow-now-faces-securities-class-action-amid-surprise-crpo-sequential-growth-slowdown-42-billion-market-value-erased--hagens-berman-302976789.html",
+      "published": "2027-01-01T15:00:00Z",
+      "summary": "SAN FRANCISCO, Jan. 1, 2027 /PRNewswire/ -- ServiceNow (NYSE: NOW) and certain executives face a securities class action in the wake of a massive 27% fall in the price of the stock on October 29, 2026. The move lower wiped out roughly $42 billion of the company's market value in a single...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NOW"
+      ],
+      "id": "15d96b0f285e3df3",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Medline Inc. (NASDAQ: MDLN) Securities Class Action: Hagens Berman Alerts Investors in $MDLN Stock Fraud Lawsuit Ahead of January 25, 2027 Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/medline-inc-nasdaq-mdln-securities-class-action-hagens-berman-alerts-investors-in-mdln-stock-fraud-lawsuit-ahead-of-january-25-2027-lead-plaintiff-deadline-302976790.html",
+      "published": "2027-01-01T15:00:00Z",
+      "summary": "SAN FRANCISCO, Jan. 1, 2027 /PRNewswire/ -- Hagens Berman, a national trial law firm specializing in securities fraud litigation and shareholder rights, alerts investors in Medline Inc. (NASDAQ: MDLN) ($MDLN) that a Medline securities class action lawsuit has been filed in the U.S....",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "MDLN"
+      ],
+      "id": "86cea08e31bdc2f3",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "TCL CSOT and MSI Unveil World's First 27-Inch 4K 120Hz IJP OLED Monitor",
+      "url": "https://www.prnewswire.com/news-releases/tcl-csot-and-msi-unveil-worlds-first-27-inch-4k-120hz-ijp-oled-monitor-302976959.html",
+      "published": "2027-01-01T15:00:00Z",
+      "summary": "SHENZHEN, China, Jan. 1, 2027 /PRNewswire/ -- TCL CSOT and MSI unveil the PRO MAX OLED 271UPJW12, the world's first 27-inch 4K 120Hz inkjet-printed (IJP) OLED monitor. Powered by TCL CSOT's IJP OLED display solution, the new monitor combines exceptional visual clarity, precise color...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3764cbcd332105ca",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Alibaba Group Holding (BABA) Scrutinized Over Reported Links to Megaspeed, Hagens Berman Invites Investors Who Suffered Over $1 Million in Losses to Contact its Attorneys Regarding the Case and January 19, 2027 Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/alibaba-group-holding-baba-scrutinized-over-reported-links-to-megaspeed-hagens-berman-invites-investors-who-suffered-over-1-million-in-losses-to-contact-its-attorneys-regarding-the-case-and-january-19-2027-lead-plaintiff-dead-302976781.html",
+      "published": "2027-01-01T15:00:00Z",
+      "summary": "SAN FRANCISCO, Jan. 1, 2027 /PRNewswire/ -- Hagens Berman alerts investors in Alibaba Group Holding (NYSE: BABA) to a newly filed securities class action with an expanded Class Period. The lawsuit seeks to represent investors who purchased or otherwise acquired Alibaba securities between...",
+      "source": "prnewswire-all",
+      "ma": true,
+      "ma_keywords": [
+        "acquire"
+      ],
+      "tickers": [
+        "BABA"
+      ],
+      "id": "db0433e7f7d4d117",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Stryker Corporation (SYK) Faces Securities Class Action Amid Questions About Inari Being \"Fully Operational\"",
+      "url": "https://www.prnewswire.com/news-releases/stryker-corporation-syk-faces-securities-class-action-amid-questions-about-inari-being-fully-operational-302976775.html",
+      "published": "2027-01-01T15:00:00Z",
+      "summary": "SAN FRANCISCO, Jan. 1, 2027 /PRNewswire/ -- Stryker Corporation (NYSE: SYK) and certain of its executives face a securities class action lawsuit after the company revealed ongoing problems with Inari Medical, the clot-removal device company Stryker bought in February 2025 for about $80...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "SYK"
+      ],
+      "id": "2b30fae8f5d80e41",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "ALHC INVESTOR ALERT: Hagens Berman Urges Alignment Healthcare (NASDAQ: ALHC) Investors with Substantial Losses to Contact Firm Ahead of Feb. 19, 2027 Lead Plaintiff Deadline",
+      "url": "https://www.prnewswire.com/news-releases/alhc-investor-alert-hagens-berman-urges-alignment-healthcare-nasdaq-alhc-investors-with-substantial-losses-to-contact-firm-ahead-of-feb-19-2027-lead-plaintiff-deadline-302976782.html",
+      "published": "2027-01-01T15:00:00Z",
+      "summary": "SAN FRANCISCO, Jan. 1, 2027 /PRNewswire/ -- Hagens Berman, a prominent national trial law firm specializing in securities fraud and shareholder rights, alerts investors in Alignment Healthcare, Inc. (NASDAQ: ALHC) to a class action lawsuit filed in federal court. The firm encourages ALHC...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "ALHC"
+      ],
+      "id": "1f043981a6286a68",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Intel (INTC) Faces Expanded Class Period in Pending Securities Lawsuit - Hagens Berman",
+      "url": "https://www.prnewswire.com/news-releases/intel-intc-faces-expanded-class-period-in-pending-securities-lawsuit--hagens-berman-302976785.html",
+      "published": "2027-01-01T15:00:00Z",
+      "summary": "SAN FRANCISCO, Jan. 1, 2027 /PRNewswire/ -- National securities litigation firm Hagens Berman is alerting investors in Intel Corporation (NASDAQ: INTC) to another federal securities class action filed against Intel and certain executives, expanding the Class Period. The new action is...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "INTC"
+      ],
+      "id": "5910ecd7acaf78f9",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Fervo Energy Company (NASDAQ: FRVO) Securities Class Action: Hagens Berman Alerts FRVO IPO Investors of Jan. 19, 2027 Lead Plaintiff Deadline Following Q3 2026 Losses and Technology Disclosures",
+      "url": "https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302976786.html",
+      "published": "2027-01-01T15:00:00Z",
+      "summary": "SAN FRANCISCO, Jan. 1, 2027 /PRNewswire/ -- National shareholder rights law firm Hagens Berman reminds investors of the pending Fervo Energy Company (NASDAQ: FRVO) securities class action and urges FRVO investors who suffered substantial losses to submit your losses to Hagens Berman ahead...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "FRVO"
+      ],
+      "id": "a4478a961beef5f8",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "Michelin: Information concerning a cybersecurity incident",
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html",
+      "published": "2027-01-01T14:15:00Z",
+      "summary": "Michelin is currently facing a cybersecurity incident impacting a part of its information systems.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "741d09398654d5b8",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Michelin: Information relative à un incident de cybersécurité",
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/fr/michelin-information-relative-%C3%A0-un-incident-de-cybers%C3%A9curit%C3%A9.html",
+      "published": "2027-01-01T14:15:00Z",
+      "summary": "Michelin fait actuellement face à un incident de cybersécurité affectant une partie de ses systèmes informatiques.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "3b24f3b1722e8d96",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Crunch Franchise Brings Premier Fitness Destination to West Knoxville, TN",
+      "url": "https://www.prnewswire.com/news-releases/crunch-franchise-brings-premier-fitness-destination-to-west-knoxville-tn-302977237.html",
+      "published": "2027-01-01T14:12:00Z",
+      "summary": "Presale now underway for the 53,500-square-foot Mega Crunch at Kingston Overlook, one of the first Crunch gyms to feature an Immersive Training Zone KNOXVILLE, Tenn., Jan. 1, 2027 /PRNewswire/ -- Crunch Fitness today announced the upcoming opening of Crunch West Knoxville in Knoxville,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fc8ce54e57293557",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "STEMREGEN® Announces RESET, Expanding Its Scientific Approach to Cellular Health and Renewal",
+      "url": "https://www.prnewswire.com/news-releases/stemregen-announces-reset-expanding-its-scientific-approach-to-cellular-health-and-renewal-302976524.html",
+      "published": "2027-01-01T14:00:00Z",
+      "summary": "New formulation supports autophagy, the body's natural cellular recycling process, and introduces a proprietary botanical extract developed by STEMREGEN. AUSTIN, Texas, Jan. 1, 2027 /PRNewswire/ -- STEMREGEN®, a global leader in stem cell and regenerative health science, today announced...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "b5263bb54a2fa4bb",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Regal Serves Up Blockbuster Bites with a $5 Popcorn Day Combo on January 19",
+      "url": "https://www.prnewswire.com/news-releases/regal-serves-up-blockbuster-bites-with-a-5-popcorn-day-combo-on-january-19-302977175.html",
+      "published": "2027-01-01T14:00:00Z",
+      "summary": "KNOXVILLE, Tenn., Jan. 1, 2027 /PRNewswire/ -- Every movie star deserves a stellar supporting cast, and cinema's favorite snack is no exception. After serving 3.2 billion ounces of popcorn in 2026, Regal is celebrating National Popcorn Day by pairing popcorn with its snack buddies, soda...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7755176b840d103a",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "MasterClass Launches Build a Superhuman Memory, Taught by 2 Leading Neuroscientists and a 6-Time USA Memory Champion",
+      "url": "https://www.prnewswire.com/news-releases/masterclass-launches-build-a-superhuman-memory-taught-by-2-leading-neuroscientists-and-a-6-time-usa-memory-champion-302974131.html",
+      "published": "2027-01-01T14:00:00Z",
+      "summary": "In an age when smartphones and AI can store almost anything, Dr. Amishi Jha, Dr. Charan Ranganath and Nelson Dellis show why memory still matters, and how anyone can train it SAN FRANCISCO, Jan. 1, 2027 /PRNewswire/ -- MasterClass, the learning platform that gives access to the world's...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "a04a98fca28aab1b",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NVDA 8-DAY DEADLINE ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors on New Reporting Regarding Extended Payment Terms Amid Securities Class Action and Regulatory Scrutiny",
+      "url": "https://www.prnewswire.com/news-releases/nvda-8-day-deadline-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302976726.html",
+      "published": "2027-01-01T14:00:00Z",
+      "summary": "SAN FRANCISCO, Jan. 1, 2027 /PRNewswire/ -- Hagens Berman alerts investors in NVIDIA Corporation (NASDAQ: NVDA) to new reporting examining Nvidia's use of extended payment terms—including agreements giving major customers up to 364 days to pay for high-end AI chips—as the firm continues...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [
+        "NVDA"
+      ],
+      "id": "331db77d9b66cc16",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": [
+        {
+          "category": "investigation",
+          "label": "Investigații / avocați",
+          "severity": "medium",
+          "keyword": "class action"
+        }
+      ]
+    },
+    {
+      "title": "JAKKS Pacific Launches All-New Toy Line Inspired by Paramount Pictures’ Sonic the Hedgehog 4",
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429003/0/en/jakks-pacific-launches-all-new-toy-line-inspired-by-paramount-pictures-sonic-the-hedgehog-4.html",
+      "published": "2027-01-01T14:00:00Z",
+      "summary": "ALL-NEW SEGA-LICENSED TOY LINE ARRIVING SOON AT MAJOR RETAILERS",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "bb7c7bc2e23333aa",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "FNBO Closes Acquisition of InBank, Expanding Colorado Market",
+      "url": "http://www.businesswire.com/news/home/20270101517459/en/FNBO-Closes-Acquisition-of-InBank-Expanding-Colorado-Market/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+      "published": "2027-01-01T14:00:00Z",
+      "summary": "OMAHA, Neb. & DENVER--(BUSINESS WIRE)--FNBO closes InBank acquisition, growing to 30 Colorado branches with its first locations in Denver, Colorado Springs and southern Colorado.",
+      "source": "finnhub:BusinessWire",
+      "ma": true,
+      "ma_keywords": [
+        "acquisition"
+      ],
+      "tickers": [],
+      "id": "fddc46a2445399d6",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "New Year, New Goals: Planet Fitness Helps Everyone Prioritize Fitness in 2027",
+      "url": "https://www.prnewswire.com/news-releases/new-year-new-goals-planet-fitness-helps-everyone-prioritize-fitness-in-2027-302976710.html",
+      "published": "2027-01-01T13:30:00Z",
+      "summary": "New members can join with a $0 startup fee January 1 through January 13, with memberships starting at $15 per month* HAMPTON, N.H., Jan. 1, 2027 /PRNewswire/ -- Planet Fitness, one of the largest and fastest-growing fitness center operators with more members than any other fitness brand,...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "7e8befbaaff0514f",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Form 8.3 - Irish Residential Properties REIT plc",
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429002/0/en/form-8-3-irish-residential-properties-reit-plc.html",
+      "published": "2027-01-01T13:03:00Z",
+      "summary": "FORM 8.3",
+      "source": "globenewswire-ma",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "fc963dfe63b54113",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Aberdeen Announces Management Change",
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3428999/0/en/aberdeen-announces-management-change.html",
+      "published": "2027-01-01T12:30:00Z",
+      "summary": "TORONTO, Jan. 01, 2027 (GLOBE NEWSWIRE) -- ABERDEEN INTERNATIONAL INC. (“ Aberdeen ” or the “ Company ”) (TSX: AAB, F:A8H, OTC:AABVF) is pleased to announce the appointment of Sundra Toor as the Chief Financial Officer of the Company, effective immediately.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "e3cf9a79f34495fb",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Future Mineral Announces Management Change",
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429000/0/en/future-mineral-announces-management-change.html",
+      "published": "2027-01-01T12:30:00Z",
+      "summary": "TORONTO, Jan. 01, 2027 (GLOBE NEWSWIRE) -- Future Mineral Resources Inc. (“ Future Mineral ” or the “ Company ”) (TSX: FMR) is pleased to announce the appointment of David Miller as the Chief Financial Officer and Corporate Secretary of the Company, effective immediately.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "6060f5bef059f811",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
+    {
+      "title": "NIO Inc. Provides December, Fourth Quarter and Full Year 2026 Delivery Update",
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3428966/0/en/nio-inc-provides-december-fourth-quarter-and-full-year-2026-delivery-update.html",
+      "published": "2027-01-01T04:30:00Z",
+      "summary": "SHANGHAI, Dec. 31, 2026 (GLOBE NEWSWIRE) -- NIO Inc. (NYSE: NIO; HKEX: 9866; SGX: NIO) (“NIO” or the “Company”), a pioneer and a leading company in the global smart electric vehicle market, today announced its December, fourth quarter and full year 2026 delivery results.",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "9552a8f1974115bd",
+      "fetched_at": "2027-01-01T20:47:07Z",
+      "risk_tags": []
+    },
     {
       "title": "Li Auto Inc. December 2026 Delivery Update",
       "url": "https://www.globenewswire.com/news-release/2027/01/01/3428964/0/en/li-auto-inc-december-2026-delivery-update.html",

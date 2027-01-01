@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T02:14:03Z",
+  "generated_at": "2027-01-01T20:47:09Z",
   "state": {
     "spreads": {
       "PRTH-2026-09": 1.5132,
@@ -8,6 +8,27 @@
     }
   },
   "alerts": [
+    {
+      "id": "2ba70a35d01c",
+      "key": "candidate:0001865200-26-000131",
+      "type": "candidate",
+      "severity": "info",
+      "title": "Candidat nou: Angel Studios, Inc. (ANGX)",
+      "message": "8-K din 2026-12-31, scor 7; cuvinte: merger agreement, agreement and plan of merger",
+      "ticker": "ANGX",
+      "link": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000131/0001865200-26-000131-index.htm",
+      "created_at": "2027-01-01T20:47:09Z",
+      "notify": [
+        "issue_digest",
+        "ntfy"
+      ],
+      "notified": {
+        "issue": 14,
+        "ntfy": true
+      },
+      "score": 7,
+      "form": "8-K"
+    },
     {
       "id": "00488990b8eb",
       "key": "candidate:0001829126-26-014041",

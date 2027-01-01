@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T02:14:03Z",
+  "generated_at": "2027-01-01T20:47:11Z",
   "runs": [
     {
       "job": "prices",
@@ -9073,6 +9073,179 @@
       "message": "Alerte noi: 0",
       "stats": {
         "new_alerts": 0
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "edgar",
+      "started_at": "2027-01-01T20:46:57Z",
+      "finished_at": "2027-01-01T20:47:03Z",
+      "duration_s": 6.24,
+      "status": "ok",
+      "message": "1 candidați noi din 7 filing-uri noi",
+      "stats": {
+        "listed": 204,
+        "new": 7,
+        "fetched": 7,
+        "skipped_items": 5,
+        "candidates_new": 1,
+        "fetch_errors": 0,
+        "index_missing": 1,
+        "index_status": {
+          "2027-01-01": 403,
+          "2026-12-31": 200
+        },
+        "requests": 18
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "deal_filings",
+      "started_at": "2027-01-01T20:47:03Z",
+      "finished_at": "2027-01-01T20:47:04Z",
+      "duration_s": 0.36,
+      "status": "ok",
+      "message": "Filing-uri noi la tranzacțiile urmărite: 0",
+      "stats": {
+        "deals": 2,
+        "new_filings": 0,
+        "queued_for_extraction": 0,
+        "requests": 2
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "drafts",
+      "started_at": "2027-01-01T20:47:04Z",
+      "finished_at": "2027-01-01T20:47:04Z",
+      "duration_s": 0.06,
+      "status": "ok",
+      "message": "Draft-uri noi: 1 (în așteptare: 0)",
+      "stats": {
+        "pending": 1,
+        "processed_now": 1,
+        "drafts_total": 101,
+        "mismatches": 0,
+        "requests": 1
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "prices",
+      "started_at": "2027-01-01T20:47:04Z",
+      "finished_at": "2027-01-01T20:47:05Z",
+      "duration_s": 1.05,
+      "status": "ok",
+      "message": "2/2 prețuri",
+      "stats": {
+        "tickers": 2,
+        "providers": [
+          "alpaca",
+          "finnhub",
+          "stooq"
+        ],
+        "quotes": 2,
+        "by_source": {
+          "alpaca": 2
+        },
+        "rows_added": 0
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "downside",
+      "started_at": "2027-01-01T20:47:05Z",
+      "finished_at": "2027-01-01T20:47:05Z",
+      "duration_s": 0.0,
+      "status": "ok",
+      "message": "Downside automat: 2/2",
+      "stats": {
+        "deals": 2,
+        "ok": 2,
+        "requests": 0
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "news",
+      "started_at": "2027-01-01T20:47:05Z",
+      "finished_at": "2027-01-01T20:47:08Z",
+      "duration_s": 3.56,
+      "status": "ok",
+      "message": "29 știri noi (2260 în total)",
+      "stats": {
+        "fetched": 111,
+        "added": 29,
+        "total": 2260,
+        "risk_tagged": 224,
+        "ma_total": 447,
+        "feeds": {
+          "businesswire-all": "ok (1)",
+          "prnewswire-ma": "ok (20)",
+          "prnewswire-all": "ok (20)",
+          "globenewswire-ma": "ok (20)",
+          "globenewswire-public": "ok (20)",
+          "finnhub": "ok (30)"
+        }
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "deal_news",
+      "started_at": "2027-01-01T20:47:08Z",
+      "finished_at": "2027-01-01T20:47:09Z",
+      "duration_s": 1.13,
+      "status": "ok",
+      "message": "Știri potrivite: 14 pentru 2 tranzacții",
+      "stats": {
+        "deals": 2,
+        "items": 14,
+        "requests": 2
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "calendar",
+      "started_at": "2027-01-01T20:47:09Z",
+      "finished_at": "2027-01-01T20:47:09Z",
+      "duration_s": 0.0,
+      "status": "ok",
+      "message": "Repere: 4 (1 în următoarele 30 de zile)",
+      "stats": {
+        "items": 4,
+        "next_30_days": 1
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "alerts",
+      "started_at": "2027-01-01T20:47:09Z",
+      "finished_at": "2027-01-01T20:47:11Z",
+      "duration_s": 1.22,
+      "status": "ok",
+      "message": "Alerte noi: 1",
+      "stats": {
+        "new_alerts": 1,
+        "notify": {
+          "issues": [
+            {
+              "number": 14,
+              "action": "comment",
+              "kind": "candidates"
+            }
+          ],
+          "ntfy": 1,
+          "warnings": []
+        }
       },
       "warnings": [],
       "errors": []
