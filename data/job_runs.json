@@ -1,145 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T20:47:11Z",
+  "generated_at": "2027-01-02T01:56:05Z",
   "runs": [
-    {
-      "job": "prices",
-      "started_at": "2026-12-14T08:55:40Z",
-      "finished_at": "2026-12-14T08:55:40Z",
-      "duration_s": 0.0,
-      "status": "ok",
-      "message": "Nicio tranzacție activă – nimic de actualizat",
-      "stats": {
-        "tickers": 0
-      },
-      "warnings": [],
-      "errors": []
-    },
-    {
-      "job": "alerts",
-      "started_at": "2026-12-14T08:55:40Z",
-      "finished_at": "2026-12-14T08:55:40Z",
-      "duration_s": 0.0,
-      "status": "ok",
-      "message": "Alerte noi: 0",
-      "stats": {
-        "new_alerts": 0
-      },
-      "warnings": [],
-      "errors": []
-    },
-    {
-      "job": "edgar",
-      "started_at": "2026-12-14T09:04:25Z",
-      "finished_at": "2026-12-14T09:05:39Z",
-      "duration_s": 73.75,
-      "status": "ok",
-      "message": "19 candidați noi din 335 filing-uri noi",
-      "stats": {
-        "listed": 335,
-        "new": 335,
-        "fetched": 279,
-        "skipped_items": 166,
-        "candidates_new": 19,
-        "fetch_errors": 0,
-        "index_missing": 6,
-        "requests": 295
-      },
-      "warnings": [],
-      "errors": []
-    },
-    {
-      "job": "prices",
-      "started_at": "2026-12-14T09:05:39Z",
-      "finished_at": "2026-12-14T09:05:48Z",
-      "duration_s": 9.64,
-      "status": "ok",
-      "message": "10/10 prețuri",
-      "stats": {
-        "tickers": 10,
-        "providers": [
-          "finnhub",
-          "stooq"
-        ],
-        "quotes": 10,
-        "by_source": {
-          "finnhub": 10
-        },
-        "rows_added": 10
-      },
-      "warnings": [],
-      "errors": []
-    },
-    {
-      "job": "news",
-      "started_at": "2026-12-14T09:05:48Z",
-      "finished_at": "2026-12-14T09:05:51Z",
-      "duration_s": 2.6,
-      "status": "ok",
-      "message": "115 știri noi (115 în total)",
-      "stats": {
-        "fetched": 116,
-        "added": 115,
-        "total": 115,
-        "ma_total": 32,
-        "feeds": {
-          "businesswire-all": "ok (5)",
-          "prnewswire-ma": "ok (20)",
-          "prnewswire-all": "ok (20)",
-          "globenewswire-ma": "ok (20)",
-          "globenewswire-public": "ok (20)",
-          "finnhub": "ok (31)"
-        }
-      },
-      "warnings": [],
-      "errors": []
-    },
-    {
-      "job": "alerts",
-      "started_at": "2026-12-14T09:05:51Z",
-      "finished_at": "2026-12-14T09:05:53Z",
-      "duration_s": 1.45,
-      "status": "ok",
-      "message": "Alerte noi: 19",
-      "stats": {
-        "new_alerts": 19,
-        "notify": {
-          "issues": [
-            {
-              "number": 1,
-              "action": "created",
-              "kind": "candidates"
-            }
-          ],
-          "ntfy": 0,
-          "warnings": []
-        }
-      },
-      "warnings": [],
-      "errors": []
-    },
-    {
-      "job": "prices",
-      "started_at": "2026-12-14T09:22:17Z",
-      "finished_at": "2026-12-14T09:22:18Z",
-      "duration_s": 1.02,
-      "status": "ok",
-      "message": "1/1 prețuri",
-      "stats": {
-        "tickers": 1,
-        "providers": [
-          "finnhub",
-          "stooq"
-        ],
-        "quotes": 1,
-        "by_source": {
-          "finnhub": 1
-        },
-        "rows_added": 1
-      },
-      "warnings": [],
-      "errors": []
-    },
     {
       "job": "alerts",
       "started_at": "2026-12-14T09:22:18Z",
@@ -9243,6 +9105,172 @@
               "kind": "candidates"
             }
           ],
+          "ntfy": 1,
+          "warnings": []
+        }
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "edgar",
+      "started_at": "2027-01-02T01:55:53Z",
+      "finished_at": "2027-01-02T01:55:59Z",
+      "duration_s": 5.93,
+      "status": "ok",
+      "message": "0 candidați noi din 0 filing-uri noi",
+      "stats": {
+        "listed": 142,
+        "new": 0,
+        "fetched": 0,
+        "skipped_items": 0,
+        "candidates_new": 0,
+        "fetch_errors": 0,
+        "index_missing": 1,
+        "index_status": {
+          "2027-01-01": 403
+        },
+        "requests": 10
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "deal_filings",
+      "started_at": "2027-01-02T01:55:59Z",
+      "finished_at": "2027-01-02T01:55:59Z",
+      "duration_s": 0.22,
+      "status": "ok",
+      "message": "Filing-uri noi la tranzacțiile urmărite: 0",
+      "stats": {
+        "deals": 2,
+        "new_filings": 0,
+        "queued_for_extraction": 0,
+        "requests": 2
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "drafts",
+      "started_at": "2027-01-02T01:55:59Z",
+      "finished_at": "2027-01-02T01:55:59Z",
+      "duration_s": 0.02,
+      "status": "ok",
+      "message": "Draft-uri noi: 0 (în așteptare: 0)",
+      "stats": {
+        "pending": 0,
+        "processed_now": 0,
+        "drafts_total": 101,
+        "mismatches": 0,
+        "requests": 0
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "prices",
+      "started_at": "2027-01-02T01:55:59Z",
+      "finished_at": "2027-01-02T01:56:00Z",
+      "duration_s": 1.03,
+      "status": "ok",
+      "message": "2/2 prețuri",
+      "stats": {
+        "tickers": 2,
+        "providers": [
+          "alpaca",
+          "finnhub",
+          "stooq"
+        ],
+        "quotes": 2,
+        "by_source": {
+          "alpaca": 2
+        },
+        "rows_added": 0
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "downside",
+      "started_at": "2027-01-02T01:56:00Z",
+      "finished_at": "2027-01-02T01:56:00Z",
+      "duration_s": 0.01,
+      "status": "ok",
+      "message": "Downside automat: 2/2",
+      "stats": {
+        "deals": 2,
+        "ok": 2,
+        "requests": 0
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "news",
+      "started_at": "2027-01-02T01:56:00Z",
+      "finished_at": "2027-01-02T01:56:04Z",
+      "duration_s": 4.22,
+      "status": "ok",
+      "message": "4 știri noi (2264 în total)",
+      "stats": {
+        "fetched": 110,
+        "added": 4,
+        "total": 2264,
+        "risk_tagged": 224,
+        "ma_total": 447,
+        "feeds": {
+          "businesswire-all": "ok (0)",
+          "prnewswire-ma": "ok (20)",
+          "prnewswire-all": "ok (20)",
+          "globenewswire-ma": "ok (20)",
+          "globenewswire-public": "ok (20)",
+          "finnhub": "ok (30)"
+        }
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "deal_news",
+      "started_at": "2027-01-02T01:56:04Z",
+      "finished_at": "2027-01-02T01:56:04Z",
+      "duration_s": 0.2,
+      "status": "ok",
+      "message": "Știri potrivite: 14 pentru 2 tranzacții",
+      "stats": {
+        "deals": 2,
+        "items": 14,
+        "requests": 0
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "calendar",
+      "started_at": "2027-01-02T01:56:04Z",
+      "finished_at": "2027-01-02T01:56:04Z",
+      "duration_s": 0.0,
+      "status": "ok",
+      "message": "Repere: 4 (1 în următoarele 30 de zile)",
+      "stats": {
+        "items": 4,
+        "next_30_days": 1
+      },
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "job": "alerts",
+      "started_at": "2027-01-02T01:56:04Z",
+      "finished_at": "2027-01-02T01:56:05Z",
+      "duration_s": 0.16,
+      "status": "ok",
+      "message": "Alerte noi: 1",
+      "stats": {
+        "new_alerts": 1,
+        "notify": {
+          "issues": [],
           "ntfy": 1,
           "warnings": []
         }

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T20:47:08Z",
+  "generated_at": "2027-01-02T01:56:04Z",
   "feeds": {
-    "businesswire-all": "ok (1)",
+    "businesswire-all": "ok (0)",
     "prnewswire-ma": "ok (20)",
     "prnewswire-all": "ok (20)",
     "globenewswire-ma": "ok (20)",
@@ -10,6 +10,58 @@
     "finnhub": "ok (30)"
   },
   "items": [
+    {
+      "title": "Ecer.com Advances E-E-A-T Strategies Following Google's December Core Update",
+      "url": "https://www.prnewswire.com/news-releases/ecercom-advances-e-e-a-t-strategies-following-googles-december-core-update-302977236.html",
+      "published": "2027-01-02T01:30:00Z",
+      "summary": "BEIJING, Jan. 1, 2027 /PRNewswire/ -- Google advanced its December 2026 Core Update through its Search Status Dashboard, continuing to improve how its search systems understand longer, more complex queries while placing greater emphasis on high-quality, reliable content. As search...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "edd8433bab5774e9",
+      "fetched_at": "2027-01-02T01:56:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Core Nutritionals, LLC Recalls Core Glucose Disposal Agent Dietary Supplement Due to Undeclared Caffeine",
+      "url": "https://www.prnewswire.com/news-releases/core-nutritionals-llc-recalls-core-glucose-disposal-agent-dietary-supplement-due-to-undeclared-caffeine-302977256.html",
+      "published": "2027-01-02T00:00:00Z",
+      "summary": "STATESVILLE, N.C., Jan. 1, 2027 /PRNewswire/ -- Core Nutritionals, LLC is recalling one lot of Core Clinical Strength Glucose Disposal Agent (GDA), a dietary supplement sold in jars of 180 vegetable capsules, because it contains undeclared caffeine. The recall covers lot 0926094 only....",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5c480fce07e0b6d2",
+      "fetched_at": "2027-01-02T01:56:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "Hampton to Issue Shares for Debt",
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429031/0/en/hampton-to-issue-shares-for-debt.html",
+      "published": "2027-01-01T20:55:00Z",
+      "summary": "NOT FOR DISTRIBUTION TO U.S. NEWSWIRE SERVICES OR FOR DISSEMINATION IN THE UNITED STATES",
+      "source": "globenewswire-public",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "5424ba3daede7e6d",
+      "fetched_at": "2027-01-02T01:56:03Z",
+      "risk_tags": []
+    },
+    {
+      "title": "STATEMENT FROM BRENDAN DASSEY'S ATTORNEYS FROM AND JUSTICE FOR ALL",
+      "url": "https://www.prnewswire.com/news-releases/statement-from-brendan-dasseys-attorneys-from-and-justice-for-all-302977253.html",
+      "published": "2027-01-01T20:51:00Z",
+      "summary": "CHICAGO, Jan. 1, 2027 /PRNewswire/ -- Today, Brendan Dassey is grateful to Governor Tony Evers for granting him a commutation. Out of more than 1,800 applicants, Brendan is one of only 59 whose sentences were commuted. Without this action, Brendan would have had to wait until 2048 before...",
+      "source": "prnewswire-all",
+      "ma": false,
+      "ma_keywords": [],
+      "tickers": [],
+      "id": "346e996bd1c5ab6b",
+      "fetched_at": "2027-01-02T01:56:03Z",
+      "risk_tags": []
+    },
     {
       "title": "RxWellness Spine & Health Begins National Expansion With Acquisition of Olympia Chiropractic & Physical Therapy, Adding Four Chicago Clinics",
       "url": "https://www.prnewswire.com/news-releases/rxwellness-spine--health-begins-national-expansion-with-acquisition-of-olympia-chiropractic--physical-therapy-adding-four-chicago-clinics-302975779.html",
